@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Ablehnung",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Ablehnung der Vorlage"
+ ],
+ "beleg_zitat": "Die Versicherer und ihre massgebenden Verbände lehnen die Vorlage einstimmig ab.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Die Tabelle des Ergebnisberichts führt die Suva (mit AXA und SVV) unter «Ablehnung». Der zugeordnete Brief stammt vom Ombudsman der Privatversicherung und der Suva, einer eigenständigen Stelle, und nicht von der Suva selbst. Die Position beruht daher nur auf dem Ergebnisbericht.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5097,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 367
+}

@@ -1,0 +1,20 @@
+{
+ "teilnahme": "teilnahme_ohne_inhalt",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Im Verzeichnis der Adressaten bzw. Teilnehmenden steht «Swisscom Health» mit «ja», was auf eine Eingabe der Swisscom-Untereinheit hindeutet. Es gibt aber weder einen Brief noch inhaltliche Aussagen im Ergebnisbericht, daher keine inhaltliche Position erkennbar.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 750,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 323
+}

@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Technologiewahl nicht an Bundesrat delegieren, Kompetenz beim Parlament",
+  "Weniger weitreichende Delegation, Art. 18 Abs. 4 präzisieren",
+  "Abgabehöhe auf Gesetzesebene belassen"
+ ],
+ "beleg_zitat": "Der Vernehmlassungsvorlage zur Totalrevision des NSAG stimmt economiesuisse mit Vorbehalt zu.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse unterstützt die E-Vignette im Grundsatz und verlangt punktuelle Änderungen (weniger Delegation an den Bundesrat, Präzisierung Datenschutz, Kosten-Nutzen). Diese berühren weder ein Kernelement der Vorlage noch Kerngeschäft oder Finanzierung des Verbands, daher zustimmung_mit_aenderungen trotz der Bezeichnung «Zustimmung mit Vorbehalt».",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10265,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 488
+}

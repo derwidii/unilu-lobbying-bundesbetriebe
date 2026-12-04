@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Der zugeordnete Brief ist das Einladungsschreiben der Zollverwaltung (EZV) an die Verbände, darunter info@sbv-usp.ch, als Adressat. Die beigelegten Fragebögen stammen vom Verband öV und der ATE, nicht vom Schweizer Bauernverband. Der Ergebnisbericht erwähnt den Akteur nicht.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5079,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 316
+}

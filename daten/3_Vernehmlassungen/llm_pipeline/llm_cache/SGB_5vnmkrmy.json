@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Nein, aber",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Art. 10 Abs. 6 ergänzen: Integration ins Gesamtverkehrssystem, Verlagerung auf die Schiene",
+  "Gesetzlich abgesicherte Einflussnahme des Bundes",
+  "GAV-Arbeitsbedingungen für CST"
+ ],
+ "beleg_zitat": "Zum Plangenehmigungsverfahren fordern wir eine Ergänzung bei Art. 10 Abs. 6",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGB hat zwei identische Briefe (Doppelscan) eingereicht. Er beantwortet die Kernfragen zum allgemeingültigen Gesetz, Sachplan und Plangenehmigungsverfahren mit Ja und beantragt nur punktuelle Ergänzungen, lehnt aber das Konzept CST inhaltlich skeptisch ab. Die Gesetzesvorlage selbst wird nicht abgelehnt, daher zustimmung_mit_aenderungen. Die Kategorie «Nein, aber» im Ergebnisbericht betrifft die Bedarfsfrage 1 und ist nur eine Einordnung als Hinweis.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 14715,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 567
+}

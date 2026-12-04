@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Verzicht auf Zahlstellenprinzip",
+  "Keine Stärkung der Sicherungsfunktion",
+  "Dividenden-Verrechnungssteuer auf 15% senken, Meldeverfahren ab 10%"
+ ],
+ "beleg_zitat": "Du fait de la complexité du projet et de la non prise en compte des intérêts des PME, l’usam ne peut accepter le projet en l’état.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der sgv lehnt im Brief die Vorlage in der vorliegenden Form ab, da sie die drei Anforderungen \"in keiner Weise\" erfülle, und verlangt den Verzicht auf das Zahlstellenprinzip sowie die Nichtstärkung der Sicherungsfunktion. Er fordert eine umfassende Neuausarbeitung, lehnt aber die Reform nicht ausdrücklich im Grundsatz ab; dennoch spricht die Formulierung \"ne peut accepter le projet\" für Ablehnung.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7709,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 490
+}

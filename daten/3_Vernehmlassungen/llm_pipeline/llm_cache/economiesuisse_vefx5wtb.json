@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "begrüssen grundsätzlich die Vorlage, teilweise jedoch mit Vorbehalten",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Stärkere Ausrichtung auf verwaltungsinterne Digitalisierung und standardisierte Schnittstellen",
+  "Konsequentere Umsetzung von Open Government Data, weniger Ausnahmen",
+  "Keine Aufgabenübertragung an Bundesunternehmen"
+ ],
+ "beleg_zitat": "economiesuisse begrüsst die Grundabsicht und die Stossrichtung des EMBaG.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse begrüsst die Stossrichtung, verlangt aber deutlich mehr als die Vorlage: Schnittstellen als durchsetzbarer Standard, weniger OGD-Ausnahmen und Geltung auch für staatseigene Unternehmen. Dies sind Zusatzregelungen und Änderungen an zentralen Elementen (Kriterium c). Der Ergebnisbericht führt economiesuisse unter den grundsätzlich Zustimmenden mit Vorbehalten.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9644,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 537
+}

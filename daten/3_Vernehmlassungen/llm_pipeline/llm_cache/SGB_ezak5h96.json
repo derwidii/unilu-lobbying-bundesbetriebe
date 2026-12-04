@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Zwei weitere Stufen von 150 und 180 Tagen",
+  "Angebrochene Tage aufsummieren (begrüsst)",
+  "Plafond Krankheitskosten ungenügend"
+ ],
+ "beleg_zitat": "Der SGB erachtet die stufenweise Unterscheidung nach Verweildauer und die damit getroffenen Annahmen als sinnvoll. Auch er verlangt zwei weitere Stufen von 150 und 180 Tagen.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGB die Begrüssung der Vorlage im Grundsatz zu, aber auch die Forderung nach zwei zusätzlichen Stufen (150 und 180 Tage). Das ist mehr als die Vorlage vorsieht (Kriterium c), daher grundlegende Vorbehalte. Es liegt kein Brief vor.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2506,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 491
+}

@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Gesetz deutlich schlanker und subsidiärer gestalten",
+  "Verzicht auf Versorgungssicherheits-, Planungs- und Speicherpflichten",
+  "Technologieneutraler Geltungsbereich"
+ ],
+ "beleg_zitat": "Vor diesem Hintergrund befürwortet economiesuisse das GasVG, da es Leitplanken für den geöffneten Gasmarkt setzt – heute und in Zukunft.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse befürwortet das GasVG im Grundsatz, verlangt aber den Verzicht auf die Versorgungssicherheitsvorschriften (ein Kernelement), eine technologieneutrale Ausgestaltung und eine deutliche Reduktion der Regulierungsdichte. Das sind mehr als punktuelle Änderungen, daher grundlegende Vorbehalte. Der Brief stammt vom Akteur selbst.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5242,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 484
+}

@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Unternehmen und Infrastrukturbetreiber ... begrüssten die Verordnung ebenfalls, brachten aber zum Teil spezifische Anliegen ihrer Branchen vor",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Meldepflicht auf kritische Infrastruktur beschränken (Art. 18)",
+  "Meldeverfahren harmonisieren",
+  "Umsetzungsfrist von mindestens 6 Monaten"
+ ],
+ "beleg_zitat": "Die Präzisierungen der Vorgaben des ISG in der vorgeschlagenen CSV erachten wir grundsätzlich als zweckmässig und angemessen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Sunrise ist als Betreiberin einer kritischen Infrastruktur direkt betroffen, unterstützt die Verordnung grundsätzlich und verlangt punktuelle Anpassungen (Art. 18, 19, Übergangsfrist). Diese berühren weder ein Kernelement der Vorlage noch grundlegend das Kerngeschäft, daher Zustimmung mit Änderungen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5458,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 524
+}

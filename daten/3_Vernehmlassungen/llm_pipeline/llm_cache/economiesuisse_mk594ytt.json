@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "Grundlegende Vorbehalte",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Umfassende Diskussion über Risiken und Weiterentwicklung von E-Voting vor weiterem Ausbau",
+  "Andere E-Government-Projekte priorisieren",
+  "Keine weiteren Ressourcen für E-Voting vor breiter Debatte"
+ ],
+ "beleg_zitat": "economiesuisse steht dem Vorhaben des Bundes, E-Voting in der vorgeschlagenen Form weiterzuentwickeln, weiterhin skeptisch gegenüber.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse begrüsst die technische Umsetzung, lehnt aber die Ausdehnung von E-Voting als Kernelement der Vorlage skeptisch ab und verlangt zuerst eine breite Diskussion. Der Ergebnisbericht ordnet sie den grundlegenden Vorbehalten zu; als Wirtschaftsdachverband ist sie nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8697,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 504
+}

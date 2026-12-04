@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Zustimmungen",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Die Suva hält fest, dass sie aus Sicht des Gesundheitsschutzes am Arbeitsplatz zur Vorlage keine Ergänzungen oder Änderungswünsche anzubringen habe.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht ordnet die Suva bei den 13 Zustimmungen zur VVEA-Vorlage ein und hält fest, dass sie keine Ergänzungen oder Änderungswünsche hat. Auch bei der ChemRRV und VOCV stimmt sie vorbehaltlos zu bzw. hat keine Bemerkungen. Die Vorlage betrifft sie nur als Arbeitgeberin bzw. aus Sicht des Gesundheitsschutzes.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5160,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 444
+}

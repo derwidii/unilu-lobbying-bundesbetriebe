@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Ablehnung der Erhöhung des Netzzuschlags",
+  "Kein Ausbau mittels KEV bei Stromüberschuss"
+ ],
+ "beleg_zitat": "Abgelehnt wird sie auch von economiesuisse. Der Verband erwähnt diesbezüglich die damit verbundenen signifikanten Mehrausgaben",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt economiesuisse ausdrücklich die Ablehnung der Erhöhung des Netzzuschlags zu, mit Verweis auf Mehrausgaben und Standortattraktivität. Die Vorlage betrifft den Verband als Wirtschaftsvertreter nur indirekt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1561,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 402
+}

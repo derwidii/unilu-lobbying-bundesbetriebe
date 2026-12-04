@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Eine einzige Gesetzesvorlage statt zwei Vorentwürfe",
+  "Bei Etappierung zuerst ausländische Wertschriften, Schritte gesetzlich fixieren",
+  "Verknüpfung mit Reform der Verrechnungssteuer"
+ ],
+ "beleg_zitat": "Die Abschaffung der Stempelabgaben muss in einer einzigen Gesetzesvorlage vorgenommen werden und nicht wie vorgeschlagen mit den zwei separaten Gesetzesprojekten (Vorentwürfe 2 und 3).",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBVg begrüsst die Abschaffung der Stempelabgaben sehr, verlangt aber eine einzige Vorlage, eine andere Reihenfolge der Etappen (ausländische vor inländischen Wertschriften) und die Verknüpfung mit der Verrechnungssteuerreform. Diese Anträge betreffen die Struktur und Etappierung als Kernelement der Vorlage und gehen über sie hinaus.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6405,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 537
+}

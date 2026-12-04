@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Verzicht auf Anhang 2.16 Ziff. 1ter ChemRRV (Chrom(VI)-Grenzwert 0.001 mg/m3)",
+  "Festlegung von Arbeitsplatzgrenzwerten weiterhin über Suva/Grenzwertkommission",
+  "Vollzug durch die Suva statt durch kantonale Chemikalienbehörden"
+ ],
+ "beleg_zitat": "Die Suva lehnt diese neu vorgesehene Regelung in dieser Form aus den folgenden Gründen ab",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 2 stammt von der Suva. Sie unterstützt die Asbestregelung, lehnt aber den neuen Chrom(VI)-Grenzwert ab, der ihre gesetzliche Kompetenz zur Festlegung von MAK-Werten (Art. 50b VUV) und ihre Aufsichtstätigkeit direkt berührt. Das ist ein wesentlicher Antrag zum Kerngeschäft. Brief 1 stammt im Namen des FACH und wurde nur von einem Suva-Mitarbeiter unterzeichnet, ist also keine eigene Stellungnahme der Suva.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6565,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 586
+}

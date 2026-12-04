@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Art. 5 Abs. 1bis KG: qualitative und quantitative Kriterien immer prüfen",
+  "Ablehnung SIEC-Test in der Zusammenschlusskontrolle",
+  "Erläuternden Bericht zur Erheblichkeit korrigieren"
+ ],
+ "beleg_zitat": "Der sgv lehnt die vorgeschlagene Änderung ab. Es ist nicht klar, welchen praktischen Nutzen sie hat.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der sgv stimmt Kartellzivilrecht, Widerspruchsverfahren und Fristen zu, lehnt aber die Änderung der Zusammenschlusskontrolle (SIEC-Test, ein Kernelement) ab und verlangt eine deutlich weitergehende Fassung von Art. 5 Abs. 1bis. Brief 1 ist eine Eingabe des sgv zusammen mit Bauenschweiz und Constructionromande und zu Art. 5 konsistent; Brief 2 ist die eigene Antwort des sgv.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 14926,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 535
+}

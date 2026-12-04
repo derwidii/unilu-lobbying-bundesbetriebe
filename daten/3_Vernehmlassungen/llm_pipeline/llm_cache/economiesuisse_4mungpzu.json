@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Grundsätzliche Zustimmung in den Begleitschreiben geäussert",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Keine Bevorteilung offizieller Vertriebskanäle (Unterstützung VFAS)",
+  "Praktikabel und kostengünstig für Klein- und Nischenanbieter",
+  "Tiefere Gebühr für Papier-CoC (CHF 10)"
+ ],
+ "beleg_zitat": "In diesem Sinne begrüssen wir die Vernehmlassungsvorlage insgesamt.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse begrüsst die Vorlage insgesamt und fordert nur punktuelle Anpassungen (Gebühren, Praktikabilität für Kleinanbieter, Unterstützung der VFAS-Stellungnahme). Der Verband ist als Dachverband der Wirtschaft nur indirekt betroffen; das Kerngeschäft eines Bundesbetriebs ist nicht berührt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 11308,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 475
+}

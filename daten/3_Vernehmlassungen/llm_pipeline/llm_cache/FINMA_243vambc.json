@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "direkt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Die FINMA wird im Ergebnisbericht nur von SGV und SRO-SLV erwähnt, die ein Einsichtsrecht für sie fordern. Es gibt keine Aussage der FINMA selbst und keinen Brief. Die Vorlage betrifft sie als Aufsichtsbehörde der Finanzintermediäre (Geldwäschereiprävention) nur begrenzt, aber direkt genug im Aufsichtsbereich.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2261,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 340
+}

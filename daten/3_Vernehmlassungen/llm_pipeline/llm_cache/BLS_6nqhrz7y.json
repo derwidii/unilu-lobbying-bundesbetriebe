@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "Grundsätzliche Zustimmung (Ja / eher Ja)",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Ergänzung Bundesbeschluss AS 2035 um Knoten Bern (Kapazitätsausbau)",
+  "Planungsressourcen für seitliche Erweiterung Bahnhof Bern",
+  "Vollausbau Lötschberg-Basistunnel"
+ ],
+ "beleg_zitat": "Wir erwarten, dass das BAV und die SBB nun unverzüglich die nötigen Planungsressourcen bereitstellen, um die genannte Erweiterung zu konkretisieren, und beantragen eine Ergänzung des zugehörigen Bundesbeschlusses.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die BLS AG hat einen eigenen Brief eingereicht und unterstützt Vorlage, Vollausbau des Lötschberg-Basistunnels und Perspektive BAHN 2050 im Grundsatz; der Ergebnisbericht ordnet sie der grundsätzlichen Zustimmung zu. Sie beantragt aber eine zusätzliche Ergänzung des Bundesbeschlusses um den Knoten Bern, der ihr Kerngeschäft betrifft und mehr als die Vorlage verlangt, daher grundlegende Vorbehalte (b, c).",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 11508,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 619
+}

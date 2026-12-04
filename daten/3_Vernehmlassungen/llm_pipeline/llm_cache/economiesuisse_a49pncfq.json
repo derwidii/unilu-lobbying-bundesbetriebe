@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "grundsätzlich einverstanden, aber Kommentare oder Anpassungsvorschläge",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Schwellenwerte und Fristen in TAV statt FDV, Umsetzungsfristen mind. 6 Monate",
+  "Meldestelle nach Art. 96b kritisch: Unternehmen sollen Organisation selbst bestimmen",
+  "One-stop-shop, NCSC statt NAZ als Meldestelle"
+ ],
+ "beleg_zitat": "In diesem Sinne begrüssen wir die Vernehmlassungsvorlage grundsätzlich.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse begrüsst die Vorlage grundsätzlich und verlangt punktuelle, präzisierende Änderungen (TAV statt FDV, Fristen, Meldestelle). Als Dachverband der Wirtschaft ist sie nur indirekt betroffen; die Anträge berühren keine Kernelemente der Vorlage. Der Ergebnisbericht ordnet sie den grundsätzlich Einverstandenen mit Anpassungsvorschlägen zu.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7769,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 536
+}

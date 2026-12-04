@@ -1,0 +1,20 @@
+{
+ "teilnahme": "teilnahme_ohne_inhalt",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Schweizer Bauernverband (USP/USC) steht im Verzeichnis der Eingaben, aber weder im Fliesstext des Ergebnisberichts noch in einem Brief findet sich eine inhaltliche Aussage. Die Datenschutzverordnung betrifft ihn nur wie andere Organisationen als Arbeitgeber und Datenbearbeiter.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 506,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 327
+}

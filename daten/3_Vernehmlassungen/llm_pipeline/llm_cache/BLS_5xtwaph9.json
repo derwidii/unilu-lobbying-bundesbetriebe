@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Der Brief und die Nennungen im Ergebnisbericht und Teilnehmerverzeichnis stammen von der BLS Cargo AG, einer eigenständigen Gesellschaft und nicht von der BLS AG (Bahnunternehmen). Für die BLS AG selbst gibt es im Material keinen Beleg einer Teilnahme. Ob BLS Cargo als Untereinheit der BLS AG gelten kann, ist im Material nicht belegt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7163,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 343
+}

@@ -1,0 +1,25 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Keine Senkung der Leistungsbeiträge für PV-Anlagen <100 kW und >100 kW",
+  "Leistungsbeiträge vom 01.04.2020 als Minimum beibehalten"
+ ],
+ "beleg_zitat": "Die SBB lehnt deshalb eine Senkung der Leistungsbeiträge für PV-Anlagen <100 kW und >100 kW auf den 01.04.2021 ab.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBB begrüsst die Stossrichtung, lehnt aber die Senkung der Leistungsbeiträge der Einmalvergütung ab, was die Wirtschaftlichkeit ihrer eigenen PV-Anlagen und damit ihre Tätigkeit als Grossbezügerin direkt betrifft. Der Antrag zielt auf einen zentralen Punkt (Vergütungssätze) der Vorlage und berührt finanzielle Interessen der SBB, daher grundlegende Vorbehalte (Kriterium b).",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3720,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 517
+}

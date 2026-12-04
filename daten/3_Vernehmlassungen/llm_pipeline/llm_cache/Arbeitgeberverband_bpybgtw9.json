@@ -1,0 +1,20 @@
+{
+ "teilnahme": "verzicht",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "Da dieses Dossier in den Behandlungsbereich von economiesuisse fällt, verzichtet der Schweizerische Arbeitgeberverband auf eine Stellungnahme.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der Ergebnisbericht nennt den Arbeitgeberverband unter denjenigen, die explizit auf eine Stellungnahme verzichtet haben. Die E-Mail des Verbands bestätigt den Verzicht und verweist auf economiesuisse.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3052,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 334
+}

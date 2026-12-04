@@ -1,0 +1,20 @@
+{
+ "teilnahme": "teilnahme_ohne_inhalt",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "direkt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Sunrise steht in einer Liste im Anhang (\"Anhang: Liste\"), deren Art unklar ist. Weder im Fliesstext noch in einem Brief findet sich eine inhaltliche Aussage. Die Vorlage betrifft Telekomanbieter direkt (Alarmierungskanäle, Mobilfunk). Da die Liste eher auf Teilnehmende hindeutet, wird teilnahme_ohne_inhalt codiert.",
+ "konfidenz": "tief",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 459,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 348
+}

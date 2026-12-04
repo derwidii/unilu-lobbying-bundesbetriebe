@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Fokus auf Winterproduktion",
+  "keine höhere Einmalvergütung für PV ohne Auktion",
+  "keine Verzinsung von Unterdeckungen"
+ ],
+ "beleg_zitat": "Daher begrüssen wir die Einführung eines marktwirtschaftlichen Instruments bei grösseren PV-Anlagen ab 150 kW.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse hat einen eigenen Brief eingereicht und wird im Ergebnisbericht mehrfach genannt. Sie begrüsst zentrale Elemente (Auktionen, ZEV-Erleichterungen) und verlangt punktuelle Änderungen sowie Ablehnung neuer Effizienzanforderungen. Das Kerngeschäft des Verbands ist nicht direkt berührt, daher zustimmung_mit_aenderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10456,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 459
+}

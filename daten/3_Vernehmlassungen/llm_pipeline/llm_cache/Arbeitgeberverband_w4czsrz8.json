@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Arbeitgeberverband erscheint nur im kombinierten Verzeichnis der Anhörungsadressaten und -teilnehmenden, das nicht zwischen Adressaten und Teilnehmenden unterscheidet. Es gibt weder einen Brief noch Aussagen im Ergebnisbericht, daher ist keine Teilnahme belegt. Die Vorlage betrifft ihn nur indirekt als Arbeitgeber bzw. Beschaffungs-Anbieter.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 706,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 356
+}

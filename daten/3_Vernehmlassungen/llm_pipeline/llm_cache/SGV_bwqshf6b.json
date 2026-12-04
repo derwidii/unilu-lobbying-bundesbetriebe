@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Variante 2",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Variante 2 bevorzugt",
+  "Fristverlängerung auf drei Legislaturperioden unterstützt"
+ ],
+ "beleg_zitat": "Von den beiden vorgeschlagenen Varianten spricht sich der sgv für die zweite aus",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGV hat einen eigenen Brief eingereicht, begrüsst die Fristverlängerung und wählt Variante 2 ohne materielle Änderungsanträge. Der Ergebnisbericht bestätigt dies (Pro Fristverlängerung, Variante 2). Als Wirtschaftsdachverband ist er nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6611,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 378
+}

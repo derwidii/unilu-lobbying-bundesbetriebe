@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Ausweitung der Vollstreckungshilfe auf weitere Steuerarten ausschliessen",
+  "Fortbestand der Quellensteuerbefreiung (Art. 9) sichern",
+  "DBA-Revision zur Quellensteuerfreistellung prüfen"
+ ],
+ "beleg_zitat": "Die Ausweitung der Vollstreckungshilfe auf weitere Steuerarten ist in jedem Fall zurückzuweisen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse stimmt der Revision grundsätzlich zu und akzeptiert die MWST-Vollstreckungshilfe, weil Art. 9 unerlässlich ist; sie ist kritisch, lehnt aber nur die Ausweitung auf weitere Steuerarten ab, was nicht in der Vorlage enthalten ist. Das ist ein punktueller Vorbehalt, der weder ein Kernelement noch ihr eigenes Kerngeschäft berührt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7697,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 497
+}

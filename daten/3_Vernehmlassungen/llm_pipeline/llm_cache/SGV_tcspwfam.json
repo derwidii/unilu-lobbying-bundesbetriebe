@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Wir begrüssen die Vorlage (weitgehend)",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Der sgv befürwortet die vorgeschlagenen Änderungen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der Brief des Schweizerischen Gewerbeverbands sgv befürwortet die Änderungen ohne Anträge. Der Ergebnisbericht führt SGV unter denjenigen, die die Vorlage weitgehend begrüssen. Der SGV ist als KMU-Dachverband nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5973,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 340
+}

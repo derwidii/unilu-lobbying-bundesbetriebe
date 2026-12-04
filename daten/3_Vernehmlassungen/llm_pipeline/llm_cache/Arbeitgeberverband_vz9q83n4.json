@@ -1,0 +1,20 @@
+{
+ "teilnahme": "verzicht",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Verzicht",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "Da die Vorlage nicht unter die durch den Schweizerischen Arbeitgeberverband behandelten Themen fällt, resp. die Arbeitgeber nicht direkt betrifft, verzichten wir auf eine Stellungnahme.",
+ "quelle": "beide",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht führt den Schweizerischen Arbeitgeberverband mit dem Vermerk «Verzicht». Das im Ergebnisbericht-Auszug enthaltene Schreiben vom 3. Juni 2016 bestätigt den ausdrücklichen Verzicht auf eine Stellungnahme.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2555,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 386
+}

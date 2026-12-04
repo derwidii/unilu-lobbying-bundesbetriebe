@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Hinterlegungslösung über SNB für Einlagensicherung",
+  "Verzicht auf neue Resolvability-Anforderungen",
+  "Keine Erweiterung der Bemessungsgrundlage für Gone-Concern-Kapital"
+ ],
+ "beleg_zitat": "So sind beispielsweise die neuen Anforderungen an die Sanier- und Liquidierbarkeit («Resolvability») systemrelevanter Banken weder notwendig noch verhältnismässig.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse unterstützt die SBVg-Stellungnahme und findet die Einlagensicherung zweckmässig, lehnt aber Resolvability-Verschärfungen und die erweiterte Bemessungsgrundlage ab. Das sind Anträge zu einzelnen Bestimmungen, die weder Kernelement der Vorlage noch das Kerngeschäft von economiesuisse als Dachverband betreffen. Die Gesamtvorlage wird im Grundsatz begrüsst, daher zustimmung_mit_aenderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4119,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 521
+}

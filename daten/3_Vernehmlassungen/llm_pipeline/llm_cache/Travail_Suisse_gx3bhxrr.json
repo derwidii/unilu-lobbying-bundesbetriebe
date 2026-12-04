@@ -1,0 +1,25 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Keine unbefristete Verankerung des Sondersatzes",
+  "Befristete Verlängerung bis Ende 2020"
+ ],
+ "beleg_zitat": "Nous nous opposons à l’ancrage durable du taux spécial de TVA applicable à l’hébergement mais approuvons sa poursuite jusqu’à la fin de l’année 2020",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Travail.Suisse lehnt das Kernelement der Vorlage, die dauerhafte und unbefristete Verankerung des Sondersatzes, ab und befürwortet nur eine befristete Verlängerung bis 2020. Das ist Kriterium a und damit grundlegende Vorbehalte. Der Brief stammt von Travail.Suisse (Logo) und ist an die ESTV adressiert, die Zuordnung stimmt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4910,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 452
+}

@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Moratoriumsverlängerung ablehnen",
+  "Gesetzesentwurf zur Regelung neuer Züchtungsmethoden",
+  "Forschungsförderung und Nachweismethoden"
+ ],
+ "beleg_zitat": "Ainsi, l’usam rejette la prolongation du moratoire de quatre ans et s’oppose encore plus à un moratoire illimité.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGV lehnt die Verlängerung des Moratoriums in Brief und Ergebnisbericht ausdrücklich ab und fordert stattdessen eine Regulierung neuer Züchtungsmethoden. Als KMU-Dachverband ist er wie viele andere Wirtschaftsakteure nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5815,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 408
+}

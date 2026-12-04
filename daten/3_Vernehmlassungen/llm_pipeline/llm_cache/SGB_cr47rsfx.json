@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "ambitioniertere, verbindliche Ziele und Regulierung statt Freiwilligkeit",
+  "Mittel und Finanzierung zur Umsetzung",
+  "Sozialpartner einbeziehen, Ex-ante-Folgenabschätzung"
+ ],
+ "beleg_zitat": "Der SGB begrüsst im Grundsatz die neue Strategie, aber verlangt dringende Verbesserungen gegenüber dem vorliegenden Entwurf.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGB reicht eine eigene Stellungnahme ein, begrüsst die Strategie im Grundsatz, verlangt aber eine deutlich ambitioniertere, verbindlichere Strategie mit Umsetzungsmitteln und Regulierung statt Freiwilligkeit. Das ist mehr als die Vorlage und betrifft Kernelemente (Zielsetzung, Freiwilligkeitsprinzip), daher grundlegende Vorbehalte.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10087,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 512
+}

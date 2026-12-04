@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Anschluss an Änderungsanträge der asut",
+  "Verzicht auf zusätzliche, technisch unverhältnismässige Auflagen",
+  "Stärkere Berücksichtigung von Datenschutz und Persönlichkeitsrechten"
+ ],
+ "beleg_zitat": "Die sehr umfangreiche Revision zielt aber über diesen vom Bundesrat aufgezeigten Rahmen hinaus.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Swisscom (Schweiz) AG hat einen eigenen Brief eingereicht und schliesst sich den Änderungsanträgen der asut an. Sie kritisiert zusätzliche, technisch kaum umsetzbare Auflagen für Anbieterinnen. Laut Ergebnisbericht kritisiert Swisscom zudem den massiven Ausbau der Überwachung sowie die Verschiebung der Grenze zwischen Auskunft und Überwachung. Das betrifft Kernelemente der Vorlage und das Kerngeschäft von Swisscom, daher grundlegende Vorbehalte.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5754,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 539
+}

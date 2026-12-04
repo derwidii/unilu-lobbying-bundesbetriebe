@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Keine Senkung der OKP-Beiträge an ambulante Pflege",
+  "Finanzierungslücke durch öffentliche Hand schliessen, Pflegematerial über OKP",
+  "Verzicht auf zweijährige Praxis als Bedingung"
+ ],
+ "beleg_zitat": "Der SGB lehnt die Senkung der OKP-Beiträge an die ambulante Pflege ab, sieht aber im aktuellen Finanzierungsmodell auch die Erhöhung der Beiträge an die Pflegeheime kritisch.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGB lehnt die Senkung der OKP-Beiträge in der ambulanten Pflege ab, die ein Kernelement der Vorlage (Kostenneutralität) ist. Zudem verlangt er mehr als die Vorlage (Pflegematerial, Finanzierung durch öffentliche Hand). Die Vorlage lehnt er insgesamt nicht ab, die Bedarfsermittlung unterstützt er im Grundsatz.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10082,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 540
+}

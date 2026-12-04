@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "Materielle Aussagen und Anträge zur Vorlage (Bahnen: BLS, RhB, MGB)",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Zusätzliche CHF 2 Mio. für Verladerampen Brig",
+  "Senkung des Deckungsbeitrags im Trassenpreis",
+  "Solidarbürgschaft des Bundes für Rollmaterialfinanzierung"
+ ],
+ "beleg_zitat": "Wir beantragen, zusätzlich zu den im Botschaftsentwurf erwähnten Projekten, für die Erneue- rung der Autoverladeanlagen in Brig (SBB) CHF 2 Mio. in den vorliegenden Zusatzkredit auf- zunehmen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die BLS unterstützt die Finanzierung aus Strassenmitteln, kritisiert aber den Systemwechsel bei der Rollmaterialfinanzierung und fordert Senkung des Deckungsbeitrags, Solidarbürgschaft und zusätzliche Mittel. Diese Anträge betreffen ihre Finanzierung und ihr Kerngeschäft (Autoverlad Lötschberg/Simplon) direkt, daher grundlegende Vorbehalte.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4000,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 588
+}

@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Ja: Vorbehaltlose Zustimmung",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Rahmenbedingungen Bewilligung Mobilfunkanlagen (RPG, NISV) verbessern",
+  "Versorgungsautonomie 72h differenziert nach Lagen",
+  "Wissen kommerzieller Netzbetreiber einbeziehen"
+ ],
+ "beleg_zitat": "Sunrise erachtet es grundsätzlich als sinnvoll, das heutige Polycom-Funknetz abzulösen und das Datenverbundsystem (SDVS) mit einer sicheren mobilen Datenkommunikation zu ersetzen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Sunrise unterstützt die Ablösung von Polycom, nimmt zu den BZG-Änderungen (Verantwortlichkeiten, Kostenschlüssel) ausdrücklich keine Stellung und macht nur Anregungen zu Netzkonzept und Bewilligungsverfahren. Diese berühren weder ein Kernelement der Vorlage noch zwingend das Kerngeschäft, daher Zustimmung mit Änderungen; der Bericht führt Sunrise unter vorbehaltloser Zustimmung.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9928,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 573
+}

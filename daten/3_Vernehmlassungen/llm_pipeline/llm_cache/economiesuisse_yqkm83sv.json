@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Abweichung von Verfassungsgrundsätzen in Art. 129a Abs. 3 auf Erforderlichkeit und OECD/G20-Projekt beschränken",
+  "Kantonsanteil an Ergänzungssteuer in der Grundnorm verankern",
+  "Streichung von «insbesondere» in Art. 129a Abs. 1"
+ ],
+ "beleg_zitat": "Das Vorgehen wird von der Wirtschaft ausdrücklich begrüsst.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "economiesuisse begrüsst das Vorgehen des Bundesrats und verlangt Präzisierungen der Verfassungsnorm (Eingrenzung der Abweichungskompetenz, Kantonsanteil, Verursacherprinzip). Diese sind präzisierend, berühren aber nicht das Kerngeschäft des Verbands, daher Zustimmung mit Änderungen. Brief 1 stammt von economiesuisse, Brief 2 von der CVCI und ist falsch zugeordnet.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 12352,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 515
+}

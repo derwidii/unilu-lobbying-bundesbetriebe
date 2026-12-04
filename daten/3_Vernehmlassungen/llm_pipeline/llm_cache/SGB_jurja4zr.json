@@ -1,0 +1,25 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Journalistische Basisorganisationen berücksichtigen",
+  "Art. 76b anpassen: Förderung von Recherche- und Reportagefonds"
+ ],
+ "beleg_zitat": "Gönnerverein Presserat, GRÜNE, investigativ.ch JournaFONDS, media Forti, öffentlichkeitsgesetz.ch, SGB, SSM und syndicom empfehlen eine Anpassung von Art. 76b",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGB Anträge zu, die Förderung auf Basisorganisationen und Recherchefonds auszuweiten. Das geht über die Vorlage hinaus (Kriterium c). Eine Gesamtbeurteilung fehlt im Material, daher ist die Einstufung unsicher.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2340,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 464
+}

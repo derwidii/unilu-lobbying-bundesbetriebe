@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "keine_gesamtbeurteilung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "direkt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Der SVV hat in seiner Stellungnahme hinsichtlich technischer Anforderungen auf die Ausführungen der SUVA verwiesen.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Die Suva steht im Verzeichnis der Teilnehmenden, und der Ergebnisbericht belegt, dass sie sich zu technischen Anforderungen geäussert hat. Ihre Position ist im Material nicht erkennbar, Anträge oder eine Haltung zur Vorlage fehlen. Daher wird keine Gesamtbeurteilung codiert.",
+ "konfidenz": "tief",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3559,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 377
+}

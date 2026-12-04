@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Allgemeine Zustimmung zum Vorentwurf",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [],
+ "beleg_zitat": "economiesuisse unterstützt den Vernehmlassungsentwurf.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse hat einen eigenen Brief eingereicht, unterstützt den Entwurf im Grundsatz ohne materielle Anträge und schliesst sich scienceindustries ergänzend an, die ebenfalls zustimmt. Der Ergebnisbericht ordnet sie unter «Allgemeine Zustimmung» ein. Als Dachverband ist sie von der Harmonisierung mit EU-Recht nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2695,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 381
+}

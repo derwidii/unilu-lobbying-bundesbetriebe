@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Ausdehnung der Tages- und Abendarbeit auf 17 Stunden ablehnen",
+  "Verkürzung der Ruhezeit und Liberalisierung der Sonntagsarbeit ablehnen",
+  "Mindesteinkommen als Voraussetzung für die Unterstellung"
+ ],
+ "beleg_zitat": "Allerdings geht die Kommission insbesondere mit der Verlängerung des Zeitraums für die Tages- und Abendarbeit auf 17 Stunden, der Verkürzung der Ruhezeit, sowie der Liberalisierung der Sonntagsarbeit deutlich zu weit.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Travail.Suisse ist im Verzeichnis der eingegangenen Stellungnahmen aufgeführt und hat einen eigenen Brief eingereicht (Brief 1). Es begrüsst die Regelung im Grundsatz, lehnt aber die Flexibilisierungen bei Tages-/Abendarbeit, Ruhezeit und Sonntagsarbeit strikt ab, die ein Kernelement der Vorlage sind. Brief 2 stammt von transfair und ist somit falsch zugeordnet, auch wenn er sich inhaltlich mit Travail.Suisse deckt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 12402,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 602
+}

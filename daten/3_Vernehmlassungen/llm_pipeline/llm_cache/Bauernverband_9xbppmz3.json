@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Verpflichtung der Branchen zu eigenen Massnahmen ablehnen, Verantwortung beim Bund",
+  "Biozide gleich behandeln: Absenkpfad, Fachbewilligung",
+  "100 Mio. Fr. jährlich für Forschung und Züchtung"
+ ],
+ "beleg_zitat": "Eine Verpflichtung der Branchen, selber risikobasierte Massnahmen zu definieren, durchzusetzen und darüber Rechenschaft abzulegen, wird abgelehnt.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der SBV unterstützt grundsätzlich das Reduktionsziel, lehnt aber die Branchenverpflichtung, ein Kernelement der Vorlage, ab und verlangt deutlich mehr (Biozid-Absenkpfad, 100 Mio. Fr. Forschung). Brief 1 stammt vom SBV; Brief 2 ist von der VSKP (Kartoffelproduzenten), also einem anderen Absender.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 15256,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 520
+}

@@ -1,0 +1,20 @@
+{
+ "teilnahme": "teilnahme_ohne_inhalt",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Travail.Suisse erscheint in einem Verzeichnis im Anhang des Ergebnisberichts (Liste mit Adresse), aber ohne eindeutige Überschrift, die auf Teilnehmende schliessen lässt. Es gibt weder Brief noch Aussagen im Fliesstext, daher keine inhaltliche Position erkennbar.",
+ "konfidenz": "tief",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 594,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 312
+}

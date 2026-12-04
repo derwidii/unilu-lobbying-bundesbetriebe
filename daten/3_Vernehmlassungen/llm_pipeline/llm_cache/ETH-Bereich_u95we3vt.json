@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "direkt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Der zugeordnete Brief stammt von der Association Suisse de Droit Aérien et Spatial (ASDA), nicht vom ETH-Bereich; EPFL/ETH werden nur als Ausbildungsorte einzelner Mitwirkender erwähnt. Im Ergebnisbericht findet sich keine Erwähnung des ETH-Bereichs, daher keine Teilnahme belegt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2091,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 321
+}

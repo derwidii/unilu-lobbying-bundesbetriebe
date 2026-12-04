@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Der zugeordnete Brief ist ein E-Mail des Bundesamts für Statistik an die Adressaten (Korrektur der Einsendeadresse), in dem info@sgb.ch nur als Empfänger erscheint. Der Ergebnisbericht erwähnt den SGB nicht; es liegt keine Stellungnahme oder Teilnahme belegt vor.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2295,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 310
+}

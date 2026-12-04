@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Art. 5-8 und Art. 10 FV-ÜPF ersatzlos streichen",
+  "Einzelfallentschädigung auf Niveau Status quo beibehalten",
+  "Sonderaufwendungen weiterhin nach Zeitaufwand entschädigen"
+ ],
+ "beleg_zitat": "Wir lehnen die FV-ÜPF ab, soweit diese die Überwachungs- und Auskunftsleistungen der Mitwirkungspflichtigen (MWP) neu im Rahmen einer Pauschalierungslösung (jährliche Entschädigungspauschale) abgelten will.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Sunrise lehnt das Kernelement der Vorlage (Pauschalentschädigung der Mitwirkungspflichtigen) ab und verlangt die Streichung der Art. 5-8 und 10, was ihre Finanzierung direkt betrifft; die Vorlage lehnt sie nicht als Ganzes ab. Der zugeordnete Brief enthält im hinteren Teil ein Formular von Threema, der Sunrise-Brief selbst ist aber korrekt zugeordnet.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10827,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 569
+}

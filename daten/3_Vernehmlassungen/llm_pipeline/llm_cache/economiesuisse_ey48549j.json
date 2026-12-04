@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Keine Überregulierung ausländischer Rückversicherer",
+  "Streichung Vorab-Genehmigung und staatlicher Ombudsstelle",
+  "Rentenumwandlungsgarantieprämie aufnehmen"
+ ],
+ "beleg_zitat": "economiesuisse unterstützt die Revision des Versicherungsaufsichtsgesetzes (VAG) auf der Basis des Vernehmlassungsentwurfs (VE-VAG) vom 14. November 2018.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der Dachverband unterstützt die Revision und verlangt Änderungen bei einzelnen Bestimmungen (Rückversicherer, Ombudsstelle, Kapitalanforderungen, Rentenumwandlungsgarantieprämie). Diese betreffen weder ein Kernelement der Vorlage noch das Kerngeschäft des Verbands, daher zustimmung_mit_aenderungen. Der Ergebnisbericht nennt ihn als Befürworter ohne besondere Bemerkungen zum kundenschutzbasierten Aufsichtsrecht, aber auch als Gegner der Vermittlerbestimmungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7620,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 565
+}

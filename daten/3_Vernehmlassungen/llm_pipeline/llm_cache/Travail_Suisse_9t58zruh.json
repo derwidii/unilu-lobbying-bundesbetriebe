@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage",
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "APD mindestens 0,5% des BNE, Asylkosten nicht anrechnen",
+  "Verbindliche Sozial- und Umweltstandards (IAO-Normen) in der Zusammenarbeit mit dem Privatsektor",
+  "Ukraine-Mittel nicht zulasten anderer Länder; keine übermässige Mittelverschiebung"
+ ],
+ "beleg_zitat": "Pour Travail.Suisse, la Suisse doit garantir une aide publique au développement (APD) d’au moins 0.5% du revenu national brut (RNB) pendant la période 2025-2028.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Travail.Suisse unterstützt die vier strategischen Ziele, verlangt aber deutlich mehr Mittel (0,5% BNE statt 0,36%) und verbindlichere Standards sowie die Ablehnung der Mittelflexibilisierung. Das sind Forderungen nach mehr als der Vorlage und eine Kritik am Finanzrahmen als Kernelement. Brücke Le Pont als Teil von Travail.Suisse ist zudem direkt von der IZA betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9799,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 563
+}

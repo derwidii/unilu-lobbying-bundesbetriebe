@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Keine zusätzlichen Einschränkungen für landwirtschaftliche Fahrzeuge",
+  "Sanktionen gezielt auf besonders laute Verkehrsteilnehmende ausrichten",
+  "Unterstützung der Stellungnahme des SVLT"
+ ],
+ "beleg_zitat": "Eine Verschärfung der Sanktionen darf daher nicht undifferenziert auf alle Fahrerinnen und Fah- rer aller Fahrzeugtypen angewendet werden",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SBV hat einen eigenen Brief eingereicht, der keine Ablehnung formuliert, aber verlangt, dass Sanktionen präzise auf besonders laute Fahrzeuge ausgerichtet und die Landwirtschaft nicht zusätzlich eingeschränkt wird. Er unterstützt die detaillierte Stellungnahme des SVLT, deren Inhalt nicht vorliegt; die Anliegen sind präzisierend, daher zustimmung_mit_aenderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2268,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 523
+}

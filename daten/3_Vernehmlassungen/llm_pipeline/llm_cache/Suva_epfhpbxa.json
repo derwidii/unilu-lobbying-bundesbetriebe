@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "direkt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Den Ausführungsbestimmungen zur Überwachung steht die Suva grundsätzlich positiv gegenüber. Auch die Bewilligungspflicht nach Art. 7a ATSV begrüsst die Suva, denn diese bürgt für Qualität.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Suva hat einen eigenen Brief eingereicht, in dem sie die Vorlage grundsätzlich positiv beurteilt und die Bewilligungspflicht begrüsst, ohne Anträge zu stellen. Der Ergebnisbericht bestätigt dies. Die Suva ist als Unfallversicherer direkt betroffen, da sie Observationen durchführen kann.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2250,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 407
+}

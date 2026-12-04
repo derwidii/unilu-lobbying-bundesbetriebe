@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Zustimmung ohne Vorbehalte",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Auch die Ersatzkasse UVG, die Suva, der Schweizerische Versicherungsverband ASA/SVV, der Schweizerische Gewerkschaftsbund SGB und der Schweizerische Arbeitgeberverband SAV haben ihre vorbehaltlose Zustimmung erklärt.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt die Suva ausdrücklich unter «Zustimmung ohne Vorbehalte». Die Vorlage betrifft die Ersatzkasse und die übrigen Versicherer, nicht die Suva, die vom Ausgleichsfonds ausgenommen ist; daher nur indirekte Betroffenheit.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2955,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 435
+}

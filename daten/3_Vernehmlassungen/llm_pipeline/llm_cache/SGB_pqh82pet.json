@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Kein sofortiger Zulassungsstopp durch Kantone bei Kostenanstieg",
+  "Keine Zulassungsinstanz der Versicherer",
+  "Nachweis lebenslanger Fortbildung und kantonale Akkreditierung der Studiengänge"
+ ],
+ "beleg_zitat": "Der SGB unterstützt grundsätzlich die vorgeschlagene Zulassungssteuerung durch die Kantone, ist aber nicht einverstanden mit dem Vorschlag, den Kantonen die Kompetenz zu übertragen, im Fall eines Kostenanstiegs die Zulassungen sofort stoppen zu können.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGB Aussagen zu: Er unterstützt die kantonale Zulassungssteuerung grundsätzlich, lehnt aber den raschen Interventionsmechanismus und eine Versicherer-Instanz ab. Der Bericht hebt ihn von den ablehnenden Wirtschaftsverbänden ab. Die Anträge betreffen nicht sein Kerngeschäft, sodass sie als punktuelle Änderungen gelten, auch wenn der Interventionsmechanismus Teil der Vorlage ist.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5298,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 601
+}

@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Flottenweiter Durchschnitt statt fahrzeugspezifischer Meldung in Art. 129f",
+  "Unabhängige Stelle im BAV für Ausnahmen bei Mineralölsteuer-Rückerstattung",
+  "Abstimmung der Finanzierungsmechanismen Dekarbonisierung"
+ ],
+ "beleg_zitat": "Die Post unterstützt das per 1.1.2025 in Kraft tretende CO2-Gesetz für die Zeit nach 2024 und die entsprechenden Ausführungsbestimmungen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Post (inkl. PostAuto) unterstützt die Ausführungsbestimmungen und stellt punktuelle Anträge (Art. 129f, Art. 49 MinöStV), die weder Kernelemente noch den Kernauftrag wesentlich berühren. Der Brief stammt von der Post bzw. PostAuto, die Zuordnung stimmt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5866,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 493
+}

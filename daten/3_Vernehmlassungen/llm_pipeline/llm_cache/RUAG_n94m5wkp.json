@@ -1,0 +1,28 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Satellitenkommunikation als Alternative statt blosse Ergänzung",
+  "Kein fester Kostenteiler festlegen",
+  "RUAG als Hauptintegrator / Konsortium «Implémentation CMS», MSK-AG"
+ ],
+ "beleg_zitat": "Par conséquent, celle-ci doit être considérée comme une alternative et non comme «complément possible».",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "RUAG AG äussert sich in eigenem Brief und wird im Ergebnisbericht mehrfach genannt (Kostenteiler, MSK-AG, Rollenklärung). Sie verlangt eine andere technologische Ausrichtung (Satellit als Alternative), keinen Kostenteiler und positioniert sich als Hauptintegrator, was ihr Kerngeschäft betrifft und deutlich über die Vorlage hinausgeht.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9222,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 476
+}

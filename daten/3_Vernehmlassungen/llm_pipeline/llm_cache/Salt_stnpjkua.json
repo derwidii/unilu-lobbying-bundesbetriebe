@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Kostentragung der Überwachung durch den Staat (Entschädigung auch für Investitionen)",
+  "Verzicht auf verkürzte Fristen und Pikettpflichten",
+  "Verhältnismässigkeit; Verzicht auf neue Auskunftstypen ohne richterliche Bewilligung"
+ ],
+ "beleg_zitat": "So lehnen wir etliche Punkte in der laufenden Revision der Verordnungen zum BÜPF ab, da es sich um einseitige Anpassungen zu Lasten der Fernmeldedienstanbieterinnen handelt unter dem Vorwand von technologischer Entwicklung.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Salt hat einen eigenen Brief eingereicht und lehnt etliche Punkte ab (neue Pflichten, verkürzte Fristen, Pikett, Auskunftstypen, Entschädigung), ohne die Vorlage insgesamt abzulehnen. Die Forderungen betreffen Kernelemente der Vorlage und das Geschäft sowie die Finanzierung der Anbieterin; zudem unterstützt Salt die Stellungnahme von asut vollumfänglich.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7320,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 569
+}

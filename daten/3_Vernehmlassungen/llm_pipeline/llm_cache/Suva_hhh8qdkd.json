@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Verzicht auf pauschalen KVV-Verweis in Art. 12 E-MVV",
+  "Bestehenden Mechanismus der Einzelprüfung beibehalten"
+ ],
+ "beleg_zitat": "Deshalb ist auf diesen Automatismus zu verzichten. Vielmehr soll am bestehenden Mechanismus festgehalten werden.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Suva Militärversicherung (Abteilung der Suva) begrüsst die redaktionelle Überarbeitung und stimmt mit Vorbehalt zu. Der Antrag zu Art. 12 ist ein punktueller Änderungswunsch, der weder ein Kernelement der Vorlage noch ihre Finanzierung oder ihren Auftrag wesentlich berührt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2833,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 434
+}

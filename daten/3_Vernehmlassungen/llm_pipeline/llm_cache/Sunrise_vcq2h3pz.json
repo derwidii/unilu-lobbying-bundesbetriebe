@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Überwachungspflichten auf eigene inländische Dienste beschränken",
+  "Kopfschaltung/netzexterne Identifikatoren und Antennensuchlauf WLAN nicht ausdehnen",
+  "angemessene Übergangsfristen"
+ ],
+ "beleg_zitat": "Die Verordnungsentwürfe dehnen die Überwachungsmöglichkeiten und damit die Pflichten der Fernmeldedienstanbieterinnen massiv aus, in einigen Fällen ungeachtet des gesetzlichen Rahmens.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Sunrise hat einen eigenen Brief eingereicht (Brief 1) und steht im Verzeichnis der Eingaben (Nr. 67). Sie erkennt die Notwendigkeit der Überwachung an, verlangt aber grundlegende Änderungen an zentralen Überwachungspflichten, die ihr Kerngeschäft als Fernmeldeanbieterin direkt betreffen. Brief 2 stammt von UPC Schweiz GmbH, im Ergebnisbericht separat aufgeführt; er wird hier nicht zugeordnet.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 14440,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 567
+}

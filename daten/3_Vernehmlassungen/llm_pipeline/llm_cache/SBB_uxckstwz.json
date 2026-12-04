@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Art. 29 Abs. 1quater ersatzlos streichen",
+  "Art. 45 Abs. 1 Bst. e ersatzlos streichen"
+ ],
+ "beleg_zitat": "Antrag: Art. 45 Abs. 1 Bst. e ist ersatzlos zu streichen.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 2 stammt von der SBB AG und enthält zwei punktuelle Anträge zur Emissionsrechte-Regelung, die weder Kernelement der Vorlage noch das Kerngeschäft der SBB berühren. Brief 1 ist das Teilnehmerverzeichnis der ESTV, also kein Brief der SBB, daher nur teilweise korrekte Zuordnung.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2831,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 419
+}

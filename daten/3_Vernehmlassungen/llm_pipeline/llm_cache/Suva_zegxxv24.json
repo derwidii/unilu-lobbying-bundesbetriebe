@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Der Brief stammt vom Centre Patronal und erwähnt die Suva nur. Im Ergebnisbericht wird die Suva lediglich als Stiftungsratsmitglied erwähnt (Antrag von Physioswiss), ihr werden keine Aussagen zugeschrieben. Die Suva ist von der Vorlage nur indirekt betroffen, da die Stiftung Gesundheitsförderung Schweiz der Gegenstand ist.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3080,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 339
+}

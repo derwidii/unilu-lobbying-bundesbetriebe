@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "keine",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Das Verzeichnis enthält nur das Kürzel SGH für die Schweizerische Gesellschaft für Hämatologie, nicht für die Schweizerische Gesellschaft für Hotelkredit. Es gibt weder Briefe noch Erwähnungen im Ergebnisbericht; die Vorlage hat zudem keinen erkennbaren Bezug zum Akteur.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 684,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 315
+}

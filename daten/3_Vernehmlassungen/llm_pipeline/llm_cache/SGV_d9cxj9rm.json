@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "billigen die Änderungen grundsätzlich, formulieren jedoch Einwände gegen gewisse Artikel",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Umsetzung der EnAW-Anpassungsvorschläge",
+  "Kein Alleingang / kein Swiss Finish",
+  "Verminderungsverpflichtung nach Opt-out weiterhin möglich"
+ ],
+ "beleg_zitat": "Der sgv ist mit den vorgeschlagenen Änderungen vorbehältlich der Umsetzung der Anpassungsvorschläge der EnAW (siehe anbei) einverstanden.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 2 stammt vom Schweizerischen Gewerbeverband und stimmt unter Vorbehalt der EnAW-Anpassungen zu; Brief 1 stammt vom Schweizerischen Gemeindeverband (ebenfalls SGV) und ist falsch zugeordnet. Der Ergebnisbericht ordnet den SGV den Teilnehmenden mit grundsätzlicher Billigung und Einwänden zu (Art. 41, 47, 48).",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 11044,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 526
+}

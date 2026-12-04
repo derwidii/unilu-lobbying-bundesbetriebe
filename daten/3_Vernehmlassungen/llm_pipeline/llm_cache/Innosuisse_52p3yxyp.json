@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "neutrale Stellungnahme",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Klärung des rechtlichen Status und offener Fragen zu NgV",
+  "Lösungen für Nachweisbarkeit von NgV",
+  "Transparenz entlang der Wertschöpfungskette"
+ ],
+ "beleg_zitat": "Zusätzlich gab es eine neutrale Stellungnahme (Innosuisse)",
+ "quelle": "beide",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt Innosuisse eine neutrale Stellungnahme mit Forderungen nach Klärung des NgV-Status, Nachweisbarkeit und Transparenz zu. Die Anträge berühren weder Kernelement der Vorlage noch das Kerngeschäft von Innosuisse, daher zustimmung_mit_aenderungen als Mindeststufe bei materiellen Anträgen. Die Einordnung ist wegen der neutralen Haltung etwas unsicher.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2725,
+ "_cache_write_tokens": 4600,
+ "_cache_read_tokens": 0,
+ "_output_tokens": 481
+}

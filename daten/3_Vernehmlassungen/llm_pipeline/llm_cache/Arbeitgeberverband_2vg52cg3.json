@@ -1,0 +1,20 @@
+{
+ "teilnahme": "verzicht",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "Der Schweizerische Gemeindeverband, der Schweizerischer Arbeitgeberverband, der Schweizerischer Verein von Gebäudetechnik-Ingenieuren, Fédération Romande des Consommateurs sowie die Vereinigung Kantonaler Gebäudeversicherungen verzichten auf eine Stellungnahme.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt den Schweizerischen Arbeitgeberverband ausdrücklich unter jenen, die auf eine Stellungnahme verzichten. Ein Brief liegt nicht vor.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1450,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 384
+}

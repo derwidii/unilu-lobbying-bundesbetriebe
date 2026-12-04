@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Klärung der Bestimmungen zur Kabelaufklärung"
+ ],
+ "beleg_zitat": "Die Swisscom ist in erster Linie von den Bestimmungen über die Kabelaufklärung betroffen und erklärt sich mit den übrigen Bestimmungen ausdrücklich einverstanden.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht führt Swisscom als Teilnehmerin auf. Sie ist mit den übrigen Bestimmungen einverstanden und äussert nur Klärungsbedarf bei der Kabelaufklärung, was als punktuelle, präzisierende Änderung gilt. Kein Brief vorhanden, daher Konfidenz mittel.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3103,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 417
+}

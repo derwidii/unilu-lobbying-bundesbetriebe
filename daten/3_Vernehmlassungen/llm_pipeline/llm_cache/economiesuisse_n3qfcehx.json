@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "weitgehende Zustimmung",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Kein Swiss Finish, kein bürokratischer Mehraufwand",
+  "Weitergehende Vereinfachung und Vereinheitlichung",
+  "Kohärenzprüfung EBG/GüTG bei Anschlussgleisen"
+ ],
+ "beleg_zitat": "Die technische Säule des 4. EU-Bahnpakets ist ein wichtiges Instrument zur Erreichung dieser Ziele. Sie erhöht die Interoperabilität im grenzüberschreitenden Bahnverkehr und führt zu besseren Angeboten mit tieferen Kosten.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "economiesuisse hat einen eigenen Brief eingereicht (Brief 2) und unterstützt die Vorlage als pragmatischen Zwischenschritt. Die Anliegen (kein Swiss Finish, weitergehende Vereinfachung, Anschlussgleise) sind punktuell und berühren kein Kernelement. Brief 1 stammt vom Kanton Zürich und wurde falsch zugeordnet. Der Ergebnisbericht nennt «weitgehende Zustimmung».",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9028,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 552
+}

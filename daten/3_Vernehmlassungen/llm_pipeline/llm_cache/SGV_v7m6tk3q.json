@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "ablehnend (LRV/EnV: Wirtschafts- und Fachverbände beurteilen den Entwurf mehrheitlich ablehnend)",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Kontrollrhythmus Feuerungen auf 3 Jahre",
+  "Streichung BAFU-Messempfehlungen (Art. 14)",
+  "Abgasverlust 5%/8% statt verschärfter Grenzwerte"
+ ],
+ "beleg_zitat": "Die Änderungen der Luftreinhalte-Verordnung werden vom sgv solange abgelehnt, bis nicht folgende Anliegen integral und kumulativ umgesetzt werden:",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der sgv lehnt die LRV-Änderungen ab, bis kumulative Anliegen erfüllt sind, und äussert sich nicht zu GSchV, LSV und PäV (zur LSV befürwortet ihn der Bericht ohne Kommentar). Da er die Vorlage nicht als Ganzes ablehnt, sondern den LRV-Teil als Kernelement bedingt ablehnt, gilt dies als grundlegende Vorbehalte. Brief 1 stammt vom sgv; Brief 2 enthält zusätzlich Anhänge anderer Absender (Kaminfeger, SMP), daher nur teilweise korrekt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 12437,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 612
+}

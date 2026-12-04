@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Strengere Produkt- und Verpackungsgestaltung direkt auf Gesetzesstufe",
+  "Verbindlichere Formulierung der Förderbestimmung",
+  "Kreislaufwirtschaft im öffentlichen Beschaffungswesen konkretisieren"
+ ],
+ "beleg_zitat": "Die Gestaltung von Produkten und Verpackungen sollte strenger und innovativer sein, als im Entwurf vorgesehen.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt Travail.Suisse eine insgesamt positive Beurteilung zu, zugleich aber Forderungen nach strengeren, verbindlicheren Regelungen und konkreterer Beschaffung. Das ist deutlich mehr als die Vorlage (Kriterium c), daher grundlegende Vorbehalte. Kein Brief vorhanden, daher nur Berichtsgrundlage.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4940,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 493
+}

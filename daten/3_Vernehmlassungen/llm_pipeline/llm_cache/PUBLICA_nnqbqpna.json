@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Höhere Strafe bei Art. 149 Abs. 1 Bst. g (10-25 % des NAV, mind. CHF 500'000)",
+  "Pflichten der Vorsorgeeinrichtungen bei Einanlegerfonds (Abstimmung, VegüV) im KAG angleichen"
+ ],
+ "beleg_zitat": "Deshalb wäre es wünschenswert, wenn im KAG die Pflichten der in Einanlegerfonds investierende Einrichtungen der beruflichen Vorsorge mit jenen der Fondsleitungen in Einklang gebracht würden.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "PUBLICA hat einen eigenen ausgefüllten Fragebogen eingereicht, der die Vorlage durchgehend unterstützt. Sie beantragt nur punktuelle Änderungen (höhere Busse, Abstimmungspflichten), die weder Kernelement der Vorlage noch ihr Kerngeschäft wesentlich berühren.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10062,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 508
+}

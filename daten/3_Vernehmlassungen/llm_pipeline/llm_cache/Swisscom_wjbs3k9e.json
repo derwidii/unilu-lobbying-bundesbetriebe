@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Rechtsunsicherheit bei direkten Korrekturen am unlevered Beta vermeiden",
+  "Sachgerechte, nachhaltige WACC-Herleitung",
+  "Jährliche Überprüfung des Betas problematisch"
+ ],
+ "beleg_zitat": "In Verbindung mit den sonst detaillierten Vorgaben zur Herleitung des WACC birgt diese Formulierung ein Risiko für Rechtsunsicherheit.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 2 stammt von Swisscom (Schweiz) AG und äussert sich punktuell zum WACC, begrüsst die Untergrenze beim risikolosen Zins und warnt vor Rechtsunsicherheit beim Beta. Brief 1 stammt von der WEKO und ist falsch zugeordnet. Die Vorlage betrifft Swisscom nur als Infrastrukturinvestor, daher indirekt; die Anliegen sind punktuell und nicht Kerngeschäft.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9334,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 510
+}

@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Zustimmung mit Vorbehalten / Anpassungsvorschlägen",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Art. 9: auch Sekundarstufe II/Berufsbildung berücksichtigen",
+  "Art. 14/15: Handlungskompetenzen statt nur Sensibilisierung",
+  "Art. 17: Finanzhilfen auf alle Kantone ausweiten"
+ ],
+ "beleg_zitat": "Der SGB ist jedoch der Ansicht, dass Finanzhilfen sich nicht auf die Förderung in mehrsprachigen Kantonen beschränken sollte und regt hierzu eine entsprechende Ausweitung auf alle Kantone an.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der SGB unterstützt die Revision und die Änderungen und bringt nur punktuelle Präzisierungen an, die weder Kernelement noch sein Kerngeschäft berühren. Der Brief enthält zusätzlich Text des Schweizerischen Gehörlosenbunds (SGB-FSS), der nicht vom Akteur stammt; der Brief des SGB ist aber korrekt zugeordnet.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6978,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 547
+}

@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [],
+ "beleg_zitat": "Diese Bestimmungen, die den Bahnfunk betreffen, werden von der SBB vollumfänglich unterstützt. Darüber hinaus unterstützen wir die Stellungnahme des asut.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 1 ist die Vernehmlassungsantwort der SBB AG und unterstützt die Bestimmungen zum Bahnfunk vollumfänglich, ohne Anträge. Brief 2 (Schreiben an das BAFU 2025) ist ein früheres Schreiben der SBB zu einem anderen Bericht, Teil des Briefs stammt von Seilbahnen Schweiz und von Postkarten, daher nur teilweise korrekt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7769,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 411
+}

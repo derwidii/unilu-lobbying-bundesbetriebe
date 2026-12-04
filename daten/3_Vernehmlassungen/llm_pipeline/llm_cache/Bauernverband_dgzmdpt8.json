@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "stimmen den Änderungen zu, fordern aber gleichzeitig eine verstärkte Unterstützung für Saatgut von Kartoffeln und die Einführung neuer Unterstützungen für Futtergetreide und Nischenkulturen",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Mehr Unterstützung für Kartoffelsaatgut, Futtergetreide und Nischenkulturen",
+  "Beibehaltung der Förderung der Sportpferdezucht",
+  "Beibehaltung der Möglichkeit zur Erhöhung der Pauschaltarife"
+ ],
+ "beleg_zitat": "Dagegen sprechen sich zahlreiche Organisationen aus, darunter die Kantone BE, GL, BL, AG, VD, NE und JU, die Konferenz der kantonalen Landwirtschaftsdirektoren, der Schweizer Bauernverband (SBV)",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Der Ergebnisbericht schreibt dem SBV Zustimmung bei gleichzeitigen Forderungen nach mehr Unterstützung (Kartoffelsaatgut, Futtergetreide, Nischenkulturen) zu und nennt zudem Widerstand gegen die Streichung der Sportpferdezucht-Förderung und der Pauschaltarif-Erhöhung. Das sind Mehrforderungen und Anträge zu Finanzierungsmechanismen, daher grundlegende Vorbehalte (b, c). Der zugeordnete Brief stammt von der IG öffentliche Märkte, nicht vom SBV.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4780,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 715
+}

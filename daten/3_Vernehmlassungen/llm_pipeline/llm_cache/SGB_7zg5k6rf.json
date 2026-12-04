@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Zustimmung",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "keine",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Alle Teilnehmer äusserten sich positiv zur Vorlage und begrüssten die vorgeschlagene Änderung, die im Regelfall zur Anwendung des Wohnsitzrechts führt.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt den SGB unter den Teilnehmenden, die der Vorlage zustimmen, und schreibt ihm mehrere positive Aussagen zu (Vereinfachung der Gerichtsarbeit, Rechtssicherheit, Rechtsgleichheit, Verhandlungslösung). Anträge werden keine erwähnt. Ein Brief liegt nicht vor.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2411,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 408
+}

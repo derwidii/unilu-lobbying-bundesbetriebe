@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Vorbehalte",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Art. 4: SRG von Art. 24a FiG ausnehmen (neue lit. c)",
+  "Art. 26: generelle Ausnahme von Berichterstattung für SRG",
+  "Vermeidung von Doppelspurigkeiten mit BAKOM-Berichterstattung"
+ ],
+ "beleg_zitat": "Für die SRG und ähnliche Fernsehveranstalter ist daher eine generelle Ausnahme vorzusehen.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der erste Brief ist die Stellungnahme der SRG, die die FQIV in Teilen begrüsst und punktuelle Anpassungen verlangt, um Doppelspurigkeiten zu vermeiden. Der Ergebnisbericht ordnet die SRG in die Spalte «Vorbehalte» ein, aber die Anträge sind präzisierend und berühren weder ein Kernelement noch Kerngeschäft oder Finanzierung wesentlich. Die weiteren Briefteile (TF1, Amazon) stammen von anderen Absendern, daher ist die Zuordnung nur teilweise korrekt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9588,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 551
+}

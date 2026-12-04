@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "Zustimmung zum Entwurf, teilweise mit Vorbehalten",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "TQV-Definition beibehalten (gleiche Indikation/ähnliche Wirkungsweise)",
+  "Patentschutz bei Indikationserweiterungen wahren",
+  "Verzicht auf Festbetrags-/Referenzpreissystem"
+ ],
+ "beleg_zitat": "economiesuisse begrüsst im Grundsatz die Revision der Verordnungen KVV und KLV im Bereich der Medikamente.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 2 stammt von economiesuisse, Brief 1 ist nur das Einladungsschreiben mit Verteiler und zählt nicht. economiesuisse begrüsst die Vorlage im Grundsatz, lehnt aber die neue TQV-Definition, die Schwächung des Patentschutzes und das Festbetragssystem ab. Das sind Kernelemente der Vorlage, daher grundlegende Vorbehalte.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 12563,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 504
+}

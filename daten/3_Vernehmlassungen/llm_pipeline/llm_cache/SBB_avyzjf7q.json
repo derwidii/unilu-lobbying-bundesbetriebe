@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [],
+ "beleg_zitat": "Mehrere öV-Unternehmen (TPC, STI, VBZ, SBB, tl, CJ, zb, transN, BLS, PAG, AAGL, BLT, Thurbo, SOB, tpf) haben eigene Stellungnahmen eingereicht. Sie begrüssen die vorgeschlagenen Änderungen grundsätzlich.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt die SBB in einer Aufzählung von öV-Unternehmen mit eigener Stellungnahme, die die Änderungen grundsätzlich begrüssen. Materielle Anträge der SBB sind im Material nicht erkennbar, daher Zustimmung.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2500,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 411
+}

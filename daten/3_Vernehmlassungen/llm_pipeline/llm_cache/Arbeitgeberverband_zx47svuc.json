@@ -1,0 +1,20 @@
+{
+ "teilnahme": "teilnahme_ohne_inhalt",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "4 Spitzen- verbände der Wirtschaft (SGB, Schweizerischer Arbeitgeberverband, Schweizerischer Ge- werbeverband und Travail.Suisse) und 35 Organisationen (u. a. Bildungsinstitutionen, Berufs- verbände, Verbände der Leistungserbringer) eine materielle Stellungnahme ein.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt den Arbeitgeberverband unter den Organisationen, die eine materielle Stellungnahme eingereicht haben, und das Verzeichnis weist ein «ja» aus. Im Material finden sich jedoch keine inhaltlichen Aussagen oder Positionen des Verbands, und es liegt kein Brief vor.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1738,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 452
+}

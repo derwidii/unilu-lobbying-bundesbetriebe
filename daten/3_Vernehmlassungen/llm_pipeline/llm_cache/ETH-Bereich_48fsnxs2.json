@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Reduktionsziel mind. 50 % als absolutes Minimum",
+  "Verknüpfung EHS nur bei Senkung des EU-Caps",
+  "Netto-Null langfristig anvisieren"
+ ],
+ "beleg_zitat": "Die ETHZ und das Paul Scherrer Institut sind der Meinung, dass eine Verminderung um 50 % ein absolutes Minimum darstelle.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt ETHZ, PSI, Empa und WSL inhaltliche Aussagen zu. ETHZ und PSI knüpfen die Verknüpfung des EHS an eine Senkung des EU-Caps und fordern mindestens 50 % Reduktion; das geht über die Vorlage hinaus (Kriterium c). Die Empa bezweifelt zudem, dass die Ziele erreicht werden.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4729,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 479
+}

@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Inlandleistung als Zuteilungskriterium beibehalten",
+  "Beiträge an öffentliche Märkte beibehalten",
+  "Weinklassierung nicht ändern"
+ ],
+ "beleg_zitat": "Ablehnung Kantone; KOLAS, LDK SVP, CVP, GPS SBV, VKMB und die meisten anderen bäu- erlichen Organisationen, Proviande, swiss granum und andere Branchenorganisatio- nen, kf, SWISSCOFEL, SCFA, primavera, SAB, SGV,",
+ "quelle": "beide",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGV die Ablehnung mehrerer Einzelbestimmungen zu (Inlandleistung, Beiträge an öffentliche Märkte, Weinklassierung). Eine Gesamtposition ist nicht erkennbar; die Ablehnung von Kernelementen wird als grundlegende Vorbehalte gewertet. Die Betroffenheit ist indirekt, die Einordnung eher unsicher, da kein Brief vorliegt.",
+ "konfidenz": "tief",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4177,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 545
+}

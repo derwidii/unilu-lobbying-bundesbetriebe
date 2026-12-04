@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Ausdrückliche gesetzliche Auskunftspflicht der Finanzintermediäre",
+  "Sachlich erhärteter Verdacht als Voraussetzung",
+  "Klarstellung Verhältnis zum DSG"
+ ],
+ "beleg_zitat": "Deshalb muss als Voraussetzung ausdrücklich geregelt werden, dass sie auf einem bereits bestehenden sachlich erhärteten Verdacht basieren müssen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBVg hat einen eigenen Brief eingereicht und äussert sich nur zu punktuellen Bestimmungen (Art. 26 Abs. 1 lit. f E-NDG, DSG-Verhältnis) mit präzisierenden Anträgen. Die Stossrichtung wird nicht bestritten; Kerngeschäft oder Kernelement sind nicht wesentlich berührt, daher Zustimmung mit Änderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5664,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 486
+}

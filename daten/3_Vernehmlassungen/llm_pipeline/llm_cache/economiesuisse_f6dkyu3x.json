@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "befürworten das Paket Schweiz–EU (Bilaterale III) grundsätzlich",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Massnahme 14 (Kündigungsschutz) ablehnen",
+  "schlanke, unternehmensfreundliche Umsetzung",
+  "Schutzklausel auf AIG beschränken"
+ ],
+ "beleg_zitat": "economiesuisse unterstützt das aussenpolitisch mit der EU ausgehandelte Vertragspaket der Bilateralen III.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse unterstützt das Paket und die innenpolitische Umsetzung im Grundsatz. Sie stellt punktuelle Forderungen (Ablehnung Massnahme 14, Schutzklausel, schlanke Umsetzung), die kein Kernelement des Pakets abändern. Als Wirtschaftsdachverband ist sie nur indirekt betroffen. Beide Briefe (deutsch/französisch) stammen von economiesuisse.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 14661,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 483
+}

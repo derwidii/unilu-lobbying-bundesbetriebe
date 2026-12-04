@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Einbezug aller Akteure bei Mindestvorschriften NDS HF",
+  "Sanktionen bei Titelzusätzen (Art. 63b) streichen",
+  "Englisch nur zusätzlich zu den Landessprachen"
+ ],
+ "beleg_zitat": "Travail.Suisse unterstützt deshalb dieses Massnahmenpaket zur Stärkung der Höheren Berufsbildung insgesamt",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Travail.Suisse unterstützt das Massnahmenpaket insgesamt (Ergebnisbericht: Dachverbände stimmen zu). Die Anträge sind punktuell (Sanktionen Art. 63b ablehnen, Einbezug bei Mindestvorschriften, Englisch nur zusätzlich) und berühren weder ein Kernelement noch das Kerngeschäft des Verbands.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9252,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 456
+}

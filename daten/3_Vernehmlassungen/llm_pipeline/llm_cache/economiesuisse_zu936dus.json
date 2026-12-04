@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Ja",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Diskriminierungsfreier Zugang, Dritte in Branchenvereinbarungen einbeziehen",
+  "Technologieneutralität, keine NOVA-Verankerung im Gesetz",
+  "Open Government Data, keine Quersubventionierung"
+ ],
+ "beleg_zitat": "In diesem Sinne befürwortet economiesuisse die vorgeschlagene Anpassung des Personenbeförderungsgesetzes (PBG).",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse befürwortet die PBG-Anpassung und die Öffnung der öV-Vertriebssysteme, verlangt aber präzisierende Änderungen (Governance, Technologieneutralität, OGD). Diese betreffen weder ein Kernelement der Vorlage noch das Kerngeschäft des Verbands. Der Ergebnisbericht ordnet ihn bei der generellen Zielsetzung unter «Ja» ein.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10621,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 475
+}

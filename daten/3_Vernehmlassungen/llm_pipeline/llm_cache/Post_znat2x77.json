@@ -1,0 +1,20 @@
+{
+ "teilnahme": "verzicht",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "wir sind zum Schluss gekommen, dass wir auf die Einreichung einer Stellungnahme verzichten.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Post CH AG (Corporate Center) teilt per E-Mail an die EZV ausdrücklich mit, auf eine Stellungnahme zu verzichten. Die Zuordnung des Briefs ist korrekt; die Vorlage betrifft die Post als Fahrzeughalterin nur indirekt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1121,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 331
+}

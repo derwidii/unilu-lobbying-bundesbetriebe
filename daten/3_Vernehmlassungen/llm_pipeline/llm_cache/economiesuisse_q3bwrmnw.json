@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Im Grundsatz befürwortende Stellungnahmen (Economiesuisse: mit der Vorlage einverstanden)",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [],
+ "beleg_zitat": "economiesuisse und seine Mitglieder sind mit dem Entscheid des Bundesrats vom 16. Juni 2017 einverstanden und setzen sich für die Übernahme der Änderung der EU-Waffengesetzrichtlinie ein.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der Brief stammt von economiesuisse und unterstützt die Übernahme der Richtlinie ohne materielle Anträge, vor allem wegen der Schengen-Mitgliedschaft und ihres wirtschaftlichen Nutzens. Der Ergebnisbericht nennt economiesuisse unter den im Grundsatz befürwortenden Stellungnahmen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3908,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 438
+}

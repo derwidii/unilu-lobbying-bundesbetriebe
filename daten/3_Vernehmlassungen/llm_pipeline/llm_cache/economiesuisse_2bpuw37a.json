@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "economiesuisse unterstützt die Vorlage mit zwei Änderungen",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Funktionsfähigkeit auch bei nicht aktualisiertem MRA",
+  "Lösungsansätze bei Versorgungsengpässen von CE-Produkten"
+ ],
+ "beleg_zitat": "Die Wirtschaft unterstützt die Vorlage mit zwei Änderungen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse unterstützt die Vorlage und beantragt zwei Ergänzungen, v.a. Funktionsfähigkeit bei nicht nachgeführtem MRA. Als Dachverband ist er nur indirekt betroffen. Die MRA-Anpassung nennt er zwar «Kernproblem», sie ist aber eine ergänzende Absicherung und kein Kernelement der Vorlage.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9663,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 444
+}

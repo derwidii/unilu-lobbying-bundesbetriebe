@@ -1,0 +1,20 @@
+{
+ "teilnahme": "verzicht",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "Da dieses Geschäft aufgrund Ressorteilung zwischen dem SAV und economiesuisse in deren Bereich fällt, verzichten wir auf eine Stellungnahme.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der SAV hat in seinem Brief ausdrücklich auf eine Stellungnahme verzichtet und verweist auf economiesuisse. Der zweite zugeordnete Text stammt von scienceindustries und gehört nicht zum SAV, daher ist die Zuordnung nur teilweise korrekt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6490,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 356
+}

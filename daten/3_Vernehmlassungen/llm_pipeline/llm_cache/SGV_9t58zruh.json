@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "nicht unterstützt",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Verpflichtungskredite um mindestens 10 % kürzen",
+  "Schweizer Interessen als erste Priorität",
+  "Fokus statt Sammelsurium"
+ ],
+ "beleg_zitat": "Der sgv lehnt die Vorlage ab.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der sgv hat einen eigenen Brief eingereicht und lehnt die Vorlage ausdrücklich als Ganzes ab. Der Ergebnisbericht ordnet ihn bei «nicht unterstützt» ein. Gewerbeverband ist als Vergleichsakteur nur indirekt betroffen; im Vordergrund stehen Kosten und Mittelkürzung.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7155,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 390
+}

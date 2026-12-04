@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage",
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "MINT-Anteil auf mindestens 30% erhöhen",
+  "Art. 3 Abs. 2 um disziplinäre Fachinhalte ergänzen",
+  "Interdisziplinäres Arbeiten auf die letzten zwei Jahre beschränken"
+ ],
+ "beleg_zitat": "Dies sehen wir in der Vorlage nur In Ansätzen umgesetzt.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der ETH-Rat hat eine eigene Stellungnahme eingereicht (Brief 1), begrüsst die Stossrichtung, verlangt aber deutlich mehr MINT-Gewicht (Art. 20, mind. 30%) und eine Erweiterung der Gleichwertigkeitskriterien. Das geht über punktuelle Präzisierungen hinaus. Brief 2 stammt vom Fachverband Chinesisch und gehört nicht zum Akteur.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 16352,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 483
+}

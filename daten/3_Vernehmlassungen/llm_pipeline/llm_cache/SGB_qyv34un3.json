@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Streichung von Art. 28 FKV ablehnen",
+  "Art. 27 FKV um Veranstalterkonzession ergänzen",
+  "Weitere Versorgungsgebiete für komplementäre Radios"
+ ],
+ "beleg_zitat": "Die Streichung wird von VSP, Radio Central, SGB und SSM abgelehnt.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGB mehrere Aussagen zu: Ablehnung der Streichung von Art. 28 FKV und der Änderung von Art. 3 der Richtlinien, Ergänzung von Art. 27 sowie die Forderung nach weiteren Versorgungsgebieten für komplementäre Radios. Das sind die Ablehnung von Kernelementen der Vorlage und Forderungen über die Vorlage hinaus, eine Gesamtbeurteilung fehlt aber im Material.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3575,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 505
+}

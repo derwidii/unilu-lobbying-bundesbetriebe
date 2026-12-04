@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Zustimmung",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Explizit wird der Vorschlag in fünf Stellungnahmen befürwortet (unter anderem SGB).",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Der Ergebnisbericht ordnet den SGB in der Tabelle zur allgemeinen Stellungnahme der Kategorie «Zustimmung» zu und schreibt ihm Unterstützung für mehrere Elemente zu. Der zugeordnete Brief ist nur die Teilnehmerliste und kein Brief des SGB. Die Vorlage betrifft den SGB als Dachverband nur indirekt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6175,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 377
+}

@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Aquakulturbetriebe in TVD erfassen, Kantone melden an TVD-Betreiberin",
+  "Ohrmarke statt Microchip prüfen, Registrierung und Meldewesen für Kameliden",
+  "vollständige Erfassung der Bienenstöcke in der TVD"
+ ],
+ "beleg_zitat": "Um eine glaubwürdige Rückverfolgbarkeit aufzubauen, sind Investitionen in die TVD nötig und die Finanzierung des Betriebes bedingt eine neue Gebühr für die Halter von Kameliden.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Identitas AG hat einen eigenen Brief eingereicht (Art. 11, 21, 274), der im Ergebnisbericht bestätigt wird. Sie unterstützt die Vorlage im Grundsatz, verlangt aber Ausweitungen der Tierverkehrsdatenbank (Aquakulturbetriebe, Bienenstöcke, Kameliden-Registrierung) und eine neue Gebühr, was ihr Kerngeschäft und ihre Finanzierung betrifft und über die Vorlage hinausgeht. Die weiteren Briefe (FIWI, Parasitologie-Institute) stammen von anderen Absendern.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9522,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 617
+}

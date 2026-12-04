@@ -1,0 +1,25 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Gebührenanpassung (Anhang 2) unterstützen, Finanzierung der TVD sichern",
+  "Einsichtsrechte in eTransit auf Seuchenfall beschränken"
+ ],
+ "beleg_zitat": "Wir begrüssen die Anpassung der Gebühren auf das tatsächliche Kostenniveau und unterstützen die Anpassung in den einzelnen Artikeln.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 2 stammt von Identitas AG (Unterschrift des Geschäftsführers) und äussert sich zur IdTVD-V. Sie unterstützt die Gebührenerhöhung, die ihre Finanzierung direkt betrifft, und beantragt die Beschränkung der Einsichtsrechte auf Seuchenfälle. Die Briefe 1 (Bell, Coop) und Migros stammen von anderen Absendern. Gebühren und Einsichtsrechte betreffen ihr Kerngeschäft; dennoch geht sie mit der Vorlage weitgehend einig, daher knappe Einordnung zwischen den Stufen, mittlere Konfidenz.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10806,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 563
+}

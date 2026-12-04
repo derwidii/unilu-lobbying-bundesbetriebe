@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "Teilweise",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Kein Zwang zur Öffnung der NOVA-Vertriebsplattform",
+  "Reziprozität für alle Mobilitätsanbieter",
+  "Streichung der Sonderregeln für den öV im Datenschutz"
+ ],
+ "beleg_zitat": "Dem vorgeschlagenen Zwang zur Öffnung der digitalen Vertriebsinfrastruktur des öffentlichen Verkehrs (sog. NOVA-Plattform) stehen wir kritisch gegenüber",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBB teilt das Ziel, lehnt aber den gesetzlichen Zwang zur Öffnung der Vertriebsinfrastruktur (Kernelement der Vorlage) ab, der ihr Vertriebsgeschäft direkt betrifft. Sie fordert zudem Reziprozität und ein etappiertes Vorgehen. Der Ergebnisbericht ordnet sie bei der generellen Zielsetzung als «Teilweise» ein.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 11247,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 518
+}

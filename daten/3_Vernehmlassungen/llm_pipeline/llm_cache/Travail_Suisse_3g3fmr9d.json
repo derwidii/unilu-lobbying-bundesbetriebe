@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Ablehnung",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Ablehnung der Vorlage (steuerliche Mehreinnahmen notwendig)",
+  "Einschränkung auf systemrelevante Banken, falls Umsetzung"
+ ],
+ "beleg_zitat": "Vier Organisationen (SSV, Travail.Suisse, TREUHAND SUISSE, Städtische Steuerkonferenz) erachten die steuerlichen Mehreinnahmen als dringend notwendig.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht ordnet Travail.Suisse ausdrücklich der Kategorie Ablehnung zu und schreibt ihm Aussagen zu, etwa die Einschränkung auf systemrelevante Banken und Verfassungsbedenken. Als Arbeitnehmerdachverband ist er nur indirekt betroffen; sein Interesse ist fiskalisch.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3850,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 459
+}

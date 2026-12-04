@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Teilnehmer, welche die Vorlage ablehnen",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Kein neues Gesetz, Zuwarten bis VAG-Revision in Kraft",
+  "Anpassungen nur im KVAG/VAG",
+  "Bussenhöhe mit VAG-Revision abstimmen"
+ ],
+ "beleg_zitat": "Zweitens geht das neue Bundesgesetz zu weit und konkurrenziert die bestehende Regulierung der Versicherungsvermittlertätigkeit im VAG.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse wird im Ergebnisbericht unter den Teilnehmern aufgeführt, die die Vorlage ablehnen, und hält im eigenen Brief ein neues Gesetz für nicht sinnvoll, da die VAG-Revision läuft. Eventualiter nennt der Brief Eckpunkte, die Haltung ist aber insgesamt ablehnend. Der Verband ist als Dachverband nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10862,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 482
+}

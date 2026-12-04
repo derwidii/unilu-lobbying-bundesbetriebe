@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Keine Verlängerung der Fördermassnahmen und des Netzzuschlags bis 2035",
+  "Richtwerte statt verbindlicher Ziele (2035/2050)",
+  "Technologieneutralität und Fokus auf Winterproduktion"
+ ],
+ "beleg_zitat": "economiesuisse spricht sich klar gegen eine Verlängerung der Fördermassnahmen bis 2035 aus und lehnt somit eine Verlängerung der Erhebung des Netzzuschlags in Höhe von 2.3 Rp./kWh ab.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse lehnt die Verlängerung der Förderung bis 2035 und die verbindlichen Ziele ab, beides Kernelemente der Vorlage. Die Vorlage wird aber nicht als Ganzes abgelehnt: Die marktnähere Ausgestaltung der Instrumente wird grundsätzlich begrüsst. Daher grundlegende Vorbehalte nach Kriterium a. Der Brief stammt vom Verband selbst.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8937,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 520
+}

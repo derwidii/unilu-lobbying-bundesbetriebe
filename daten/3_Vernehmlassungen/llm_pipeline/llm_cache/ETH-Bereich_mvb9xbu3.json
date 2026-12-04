@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Art. 26 Abs. 2 und 3 SaV um Ansprechperson für Orte ausserhalb von Anlagen ergänzen"
+ ],
+ "beleg_zitat": "Zur neuen Version des Entwurfs der SaV haben wir noch einen spezifischen Kommentar mit Änderungsantrag, dies mit Bezug zu Forschung und Entwicklung in Nicht-Kernanlagen",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Das PSI als Institution des ETH-Bereichs hat eine eigene Stellungnahme eingereicht und steht im Teilnehmerverzeichnis. Es stellt nur einen punktuellen, präzisierenden Änderungsantrag zu Art. 26 SaV, der weder Kernelement noch Kerngeschäft wesentlich berührt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2730,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 446
+}

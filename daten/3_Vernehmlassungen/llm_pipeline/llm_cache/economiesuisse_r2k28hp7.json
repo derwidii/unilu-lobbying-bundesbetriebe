@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Einbezug Fahrtkosten in Pauschale überprüfen",
+  "Pauschalhöhe vorab festlegen (Untergrenze/Gesetzesstufe)",
+  "Keine Deklarationspflicht für Homeoffice-Tage für Arbeitgeber"
+ ],
+ "beleg_zitat": "Das Anliegen, verschiedene Arbeitsformen hinsichtlich der steuerlichen Abzugsfähigkeit von Berufskosten neutral zu behandeln und gleichzeitig administrative Erleichterungen zu erzielen, erachten wir als grundsätzlich unterstützenswert.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse unterstützt die Stossrichtung, äussert aber Vorbehalte und verlangt punktuelle Änderungen (Fahrtkosten, Pauschalhöhe, keine Bescheinigungspflicht). Diese berühren weder ein Kerngeschäft des Verbands noch zwingend ein Kernelement der Vorlage. Der Verband ist kein Bundesbetrieb und nur indirekt betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4836,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 533
+}

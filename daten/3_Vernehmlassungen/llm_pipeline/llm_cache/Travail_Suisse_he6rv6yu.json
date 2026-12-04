@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Ja, aber",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Dachverbände Wirtschaft SGB, Travail.Suisse, economiesuisse",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht führt Travail.Suisse in der Tabelle zum Gesamtpaket unter «Ja, aber» auf, d.h. Unterstützung mit Vorbehalten. Konkrete Anträge sind im Material nicht erkennbar. Als Arbeitnehmendenverband ist Travail.Suisse nur indirekt betroffen; es liegt kein Brief vor, daher keine Kernforderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4181,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 380
+}

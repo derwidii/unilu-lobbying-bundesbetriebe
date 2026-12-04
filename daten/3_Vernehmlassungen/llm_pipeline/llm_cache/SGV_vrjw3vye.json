@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Ablehnung der Vorlage",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Ablehnung der Vorlage",
+  "Reformen bei strukturellen Kostentreibern statt Lohndeckel",
+  "Keine zusätzliche Regulierung und Bürokratie"
+ ],
+ "beleg_zitat": "Au vu de ce qui précède, l’usam rejette l’avant-projet.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der sgv/usam hat einen eigenen Brief eingereicht und lehnt die Vorlage als Ganzes ab. Der Ergebnisbericht führt ihn unter «Ablehnung der Vorlage». Als KMU-Dachverband ist er nur indirekt betroffen; im Vordergrund stehen regulatorische Einwände (Eingriff in die Marktordnung, Bürokratie).",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6514,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 419
+}

@@ -1,0 +1,20 @@
+{
+ "teilnahme": "verzicht",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "haben auf einen Kommentar verzichtet",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "Fünf Verbände und Organi- sationen (SGV, Travail.Suisse, SSV, frc, SAV) haben auf einen Kommentar verzichtet.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Der Ergebnisbericht nennt SGV unter den Organisationen, die auf einen Kommentar verzichtet haben. Der zugeordnete Brief stammt vom Schweizerischen Gemeindeverband (SGV), nicht vom Gewerbeverband; das Verzeichnis nennt zudem den Gewerkschaftsbund, was die Zuordnung des Kürzels unsicher macht.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2427,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 398
+}

@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "unterstützen grundsätzlich den Mehrheitsantrag",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Befristung streichen",
+  "GAV-Verhandlungspflicht für Frühzustellorganisationen (Art. 19b)",
+  "Ausbau für Mitgliedschafts- und Stiftungspresse beibehalten"
+ ],
+ "beleg_zitat": "Der SGB ist mit der vorgeschlagenen Lösung im Grundsatz einverstanden, hat jedoch zwei gewichtige Änderungs- sowie ein Stützungsantrag",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der SGB unterstützt die Vorlage im Grundsatz, verlangt aber die Streichung der Befristung, die ein Kernelement der Vorlage ist, sowie eine GAV-Verhandlungspflicht, die über die Vorlage hinausgeht. Damit trifft grundlegende_vorbehalte zu. Der erste Brief stammt vom SGB, der zweite (SGKM) von einer anderen Organisation.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7957,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 526
+}

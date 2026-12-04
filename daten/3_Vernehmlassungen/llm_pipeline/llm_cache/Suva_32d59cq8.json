@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Datensicherheit risikogerecht und verhältnismässig",
+  "Abgrenzung zum Verfahrensrecht",
+  "Streichung Bestreitungsvermerk/Einschränkung (Art. 57u Abs. 3)"
+ ],
+ "beleg_zitat": "Wir begrüssen grundsätzlich, dass mit der Vorlage für den Umgang mit Daten juristischer Personen durch Bundesorgane nach Ablauf der Übergangsfrist von Artikel 71 des Daten- schutzgesetzes (DSG) eine dauerhafte Rechtsgrundlage geschaffen wird.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Suva begrüsst die Vorlage grundsätzlich und beantragt punktuelle, präzisierende Änderungen (risikobasierte Datensicherheit, Abgrenzung zum Verfahrensrecht, Pilotversuche, Streichung eines Absatzes, Ergänzung im UVG). Diese berühren weder ein Kernelement der Vorlage noch wesentlich das Kerngeschäft der Suva; die Vorlage betrifft sie als datenbearbeitende Organisation eher allgemein.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6599,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 573
+}

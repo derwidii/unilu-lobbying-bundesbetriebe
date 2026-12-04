@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Der SGB kann sich mit den vorgeschlagenen Änderungen der Verordnung einverstanden erklären.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGB eine Stellungnahme zu: Er befürwortet die Änderungen und unterstützt die Parameter der Kostenziele. Kritik an Wirksamkeit und am Entlastungspaket 2027 wird geäussert, es werden aber keine materiellen Anträge genannt. Das Verzeichnis führt den SGB als Teilnehmer.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4365,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 362
+}

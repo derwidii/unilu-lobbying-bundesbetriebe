@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Rückfahrkamera/Umrüstung von Transportfahrzeugen und Baumaschinen",
+  "Absturzhöhe einheitlich 2 m",
+  "Leitern nur wenn kein besseres Arbeitsmittel"
+ ],
+ "beleg_zitat": "Der SGB, syna, Travail.Suisse, unia und SP unterstützen explizit die Vereinheitlichung der Absturzhöhe auf 2 Meter.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt Travail.Suisse in Aufzählungen mit SGB, syna, unia und SP mehrere unterstützende Aussagen zu (Stärkung Gesundheitsschutz, Absturzhöhe 2 m, Leiterregelung). Die Vorlage wird unterstützt; Anträge (z.B. Umrüstung mit technischer Rückfahrhilfe) sind im Kern Konkretisierungen, die Position bleibt Zustimmung. Kein eigener Brief vorhanden, daher mittlere Konfidenz.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4632,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 528
+}

@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Die KTI wird im Ergebnisbericht nur von FR und VD als Förderinstrument erwähnt; es werden ihr keine eigenen Aussagen zugeschrieben. Es liegt kein Brief vor und kein Teilnehmerverzeichnis belegt eine Eingabe. Die Vorlage regelt die Hochschulbeiträge und betrifft die Innovationsförderung nur indirekt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1476,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 327
+}

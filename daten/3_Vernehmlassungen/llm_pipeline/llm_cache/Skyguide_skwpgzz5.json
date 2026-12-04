@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Finanzierung der Klimainvestitionen klären (Gebührenmodell, Zugang zu Fördermitteln)",
+  "Flexibles Scope-3-Ziel",
+  "Präzisierung Art. 30a Ziff. 4"
+ ],
+ "beleg_zitat": "Die zur Erreichung der festgelegten Ziele notwendigen Investitionen stellen Skyguide vor grosse finanzielle Herausforderungen.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Skyguide unterstützt die Anliegen der Verordnung, weist aber auf ungeklärte Finanzierung der Investitionen und Wettbewerbsnachteile hin, was ihre Finanzierung direkt berührt. Zudem beantragt sie eine präzisierte Formulierung zum Scope-3-Ziel. Dies spricht für grundlegende Vorbehalte nach Kriterium b, obwohl kein expliziter Änderungsantrag zur Finanzierung gestellt wird.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1798,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 498
+}

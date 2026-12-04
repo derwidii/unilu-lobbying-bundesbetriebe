@@ -1,0 +1,20 @@
+{
+ "teilnahme": "verzicht",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "wobei Suva und Swissmem ausdrücklich auf die Eingabe verzichten",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht hält ausdrücklich fest, dass die Suva auf eine Eingabe verzichtet. Sie steht zwar im Teilnehmerverzeichnis, es liegt aber keine inhaltliche Aussage vor. Die Vorlage betrifft die Suva als Arbeitgeberin und Vollzugsorgan nur indirekt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1621,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 345
+}

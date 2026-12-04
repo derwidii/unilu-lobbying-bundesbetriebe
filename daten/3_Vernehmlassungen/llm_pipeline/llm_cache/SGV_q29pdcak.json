@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Verzicht auf Revision der Verordnung",
+  "Sofortmassnahmen: Verlängerung Zielvereinbarungen, Treibstoffkompensation, Gebäudeprogramm",
+  "Neue sanfte Gesetzesrevision einleiten"
+ ],
+ "beleg_zitat": "Das Volk hat das entsprechende Gesetz verworfen. Folgerichtig muss auf die Revision der Verordnung verzichtet werden.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der sgv reicht eine eigene Vernehmlassungsantwort ein und fordert wegen des Volksneins zum CO2-Gesetz den Verzicht auf die Verordnungsrevision; der Ergebnisbericht zählt ihn zu jenen, die den Abbruch der Vernehmlassung verlangen. Er verlangt zudem Sofortmassnahmen und eine Gesetzesrevision.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4192,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 460
+}

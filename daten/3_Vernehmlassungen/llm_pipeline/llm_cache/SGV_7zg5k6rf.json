@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "keine",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Das Kürzel SGV im Ergebnisbericht und im Verzeichnis meint den Schweizerischen Gemeindeverband, nicht den Schweizerischen Gewerbeverband (sgv/USAM). Der zugeordnete Brief stammt ebenfalls vom Gemeindeverband, der zudem auf eine Stellungnahme verzichtet. Für den Gewerbeverband gibt es keine Belege für eine Teilnahme.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2416,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 336
+}

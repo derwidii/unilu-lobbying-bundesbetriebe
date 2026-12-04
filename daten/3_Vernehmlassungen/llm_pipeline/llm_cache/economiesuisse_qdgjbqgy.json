@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Ja, aber: Grundsätzliche Zustimmung (bzw. keine grundsätzliche Ablehnung) mit Änderungsanträgen",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Bestimmung zu Betriebskontinuität und Resilienz militärischer Lieferketten überdenken",
+  "Rechtssicherheit und Planungssicherheit gewährleisten",
+  "Investitionsschutz stärken"
+ ],
+ "beleg_zitat": "Economiesuisse, SAV und ASA unterstützen die Vorlage.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Economiesuisse unterstützt die Vorlage laut Ergebnisbericht und verlangt punktuelle Änderungen, v.a. bei der Bestimmung zur Betriebskontinuität militärischer Lieferketten (Rechtssicherheit, Investitionsschutz). Als Wirtschaftsdachverband ist sie nur indirekt betroffen, und die Änderungen betreffen kein Kerngeschäft des Akteurs, weshalb zustimmung_mit_aenderungen passt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4861,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 526
+}

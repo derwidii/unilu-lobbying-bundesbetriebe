@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "NADIM auf schlanken Datenaustauschstandard beschränken, keine MDA mit weitreichenden Kompetenzen",
+  "Freiwilligkeit und Gleichbehandlung von öV und Privaten gesetzlich festhalten",
+  "Systemführerschaft Kundeninformation (SKI) aus MODIG ausklammern"
+ ],
+ "beleg_zitat": "Die SBB spricht sich dafür aus, dass die SKI von MODIG ausgeklammert und weiterhin durch die SBB im Rahmen der SKI wahrgenommen wird.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBB hat einen eigenen Brief eingereicht. Sie unterstützt das Ziel der Vorlage, lehnt aber die Mobilitätsdatenanstalt (MDA) mit weitreichenden Kompetenzen und den Ausbau der NADIM über einen reinen Standard hinaus ab (Kernelement). Zudem verlangt sie, die SKI auszuklammern, was ihren Auftrag direkt betrifft. Laut Ergebnisbericht lehnt sie auch die Nutzerfinanzierung ab.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 11565,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 566
+}

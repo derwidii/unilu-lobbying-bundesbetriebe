@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Anrechnung abgeschlossener BM1-Leistungen in der BM2",
+  "Koordination der Kantone bei der Zulassung",
+  "Bildungssystematische Überarbeitung der Ausgangslage im erläuternden Bericht"
+ ],
+ "beleg_zitat": "SAV und economiesuisse begrüssen die Bestrebungen zur Optimierung der BMV sowie des RLP- BM.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt economiesuisse (zusammen mit SAV und sgv) Zustimmung zur Reform sowie punktuelle Änderungsanträge zu. Diese betreffen weder Kernelemente der Vorlage noch Kerngeschäft oder Finanzierung des Verbands, daher Zustimmung mit Änderungen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4948,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 450
+}

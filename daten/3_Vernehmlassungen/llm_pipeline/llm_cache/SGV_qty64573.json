@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Ablehnung der Erhöhung des Netzzuschlags"
+ ],
+ "beleg_zitat": "Der Gewerbeverband lehnt die Anpassung ab. Er spricht von einer „verheerenden Kostenwirkung für die KMU-Wirtschaft“.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem Gewerbeverband ausdrücklich die Ablehnung der Netzzuschlagserhöhung zu, mit Verweis auf die Kostenwirkung für KMU. Die Vorlage besteht nur aus dieser Anpassung, daher Ablehnung der Gesamtvorlage; der Verband ist als Stromkonsumentenvertreter indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1502,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 412
+}

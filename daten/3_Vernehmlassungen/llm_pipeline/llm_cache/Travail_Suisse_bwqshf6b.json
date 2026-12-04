@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Aussetzung der Ergänzungsregel zur Schuldenbremse",
+  "Keine Schuldenabbau-Massnahmen, stattdessen Investitionen",
+  "Ausgleich über ausserordentliche Einnahmen (Einmalabgabe Krisengewinner)"
+ ],
+ "beleg_zitat": "Travail.Suisse rejette les deux solutions proposées pour réduire la dette extraordinaire résultant de la pandémie de Covid-19.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Travail.Suisse lehnt beide Varianten (Kernelemente) ab und verlangt die Aussetzung der Ergänzungsregel sowie mehr Investitionen, also mehr als die Vorlage; die Vorlage als Ganzes wird nicht abgelehnt, da sie Sparprogramme vermeidet. Brief 1 und der erste Teil von Brief 2 stammen von Travail.Suisse, der Rest von Brief 2 ist der Fragebogen des Centre Patronal, also falsch zugeordnet.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10190,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 538
+}

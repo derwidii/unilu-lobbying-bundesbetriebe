@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Bundesratsgenehmigung für jede Requisition/Nutzungseinschränkung",
+  "Volle Entschädigung statt angemessener Entschädigung",
+  "Anhörung der betroffenen Betreiber, klare Kompetenzabgrenzung"
+ ],
+ "beleg_zitat": "Allerdings sieht Sunrise im Hinblick auf mehrere Aspekte des Vorentwurfs VE-MG Problemstellungen und Änderungsbedarf. Dies insbesondere bei der geplanten Ausweitung der Requisitionsmöglichkeiten und -mittel.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Sunrise unterstützt die Revision im Grundsatz, verlangt aber wesentliche Änderungen an der Ausweitung der Requisition, an Art. 95 und 100a sowie volle Entschädigung. Diese Anträge betreffen ein Kernelement der Vorlage und Sunrises Geschäft als Fernmeldeanbieterin, daher grundlegende Vorbehalte. Der Brief stammt von Sunrise; der Ergebnisbericht nennt Sunrise ebenfalls unter den Teilnehmenden.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7989,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 582
+}

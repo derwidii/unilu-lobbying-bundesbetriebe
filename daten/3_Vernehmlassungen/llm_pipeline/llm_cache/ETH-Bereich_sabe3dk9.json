@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "Ja zur Variante AS 2030 (7 Milliarden Franken)",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Variante AS 2030 statt AS 2035",
+  "20 Mio. CHF für Machbarkeitsstudie zu neuen Technologien (Swissmetro)"
+ ],
+ "beleg_zitat": "Die EPFL und die SwissMetro-NG wünschen, dass von den geplanten 200 Millionen Franken, die für «Projektbegleitung, Planung und Studien der nächsten Ausbaustufe» vorgesehen sind, 20 Millionen Franken für eine Machbarkeitsstudie zu neuen Technologien bereitgestellt werden.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt der EPFL (Teil des ETH-Bereichs) die Präferenz für die Variante AS 2030 statt der Variante AS 2035 und die Forderung nach 20 Mio. Franken für eine Machbarkeitsstudie zu. Das ist eine Abweichung bei einem Kernelement (Umfang des Ausbauschritts) und eine Forderung nach zusätzlichen Mitteln.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2619,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 580
+}

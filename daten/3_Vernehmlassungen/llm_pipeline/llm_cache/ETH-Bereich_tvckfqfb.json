@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "keine",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Im Ergebnisbericht erscheint nur das Institut für Agrarwissenschaften der ETH Zürich, also eine Untereinheit auf Ebene Institut/Lehrstuhl und keine Stellungnahme der Institution ETH Zürich. Ein Brief wurde nicht gefunden. Die Aussagen der ETH Zürich zu Art. 3 sind im Bericht nicht klar der Institution zuordenbar, daher keine Teilnahme des ETH-Bereichs.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3557,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 354
+}

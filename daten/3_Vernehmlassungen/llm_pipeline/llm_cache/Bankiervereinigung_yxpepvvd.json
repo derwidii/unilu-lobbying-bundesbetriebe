@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Streichung Art. 9 Abs. 1 c",
+  "Präzisierung Art. 3 Abs. 3 (50% Berufstätigkeit permanent)",
+  "Anerkennungsgesuche gesamtschweizerischer Anbieter direkt beim SBFI"
+ ],
+ "beleg_zitat": "Wir begrüssen, dass die Arbeitsmarktorientierung erhöht und die Rolle der OdA gestärkt werden sollen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBVg begrüsst die Stossrichtung (Arbeitsmarktorientierung, Stärkung der OdA) und stellt punktuelle, präzisierende Anträge. Diese berühren weder ein Kernelement der Vorlage noch ihr Kerngeschäft, daher zustimmung_mit_aenderungen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6575,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 448
+}

@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Rahmengesetz ohne subjektive Rechte oder direkte Arbeitgeberpflichten",
+  "Freiwilligkeit und Anreize statt Zwang",
+  "Art. 3 Bst. g BehiG-Revision streichen"
+ ],
+ "beleg_zitat": "La nouvelle loi sur l’inclusion doit, à cet égard, rester un instrument-cadre définissant des objectifs et des principes généraux, sans créer de droits subjectifs ni d’obligations directes pour les employeurs.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der sgv unterstützt den indirekten Gegenvorschlag grundsätzlich und will eine pragmatische, verhältnismässige Umsetzung. Seine Anträge (keine einklagbaren Rechte, Streichung einer Bestimmung im BehiG) sind punktuell und berühren sein Kerngeschäft als Dachverband nicht direkt, daher Zustimmung mit Änderungen. Der Brief stammt vom sgv.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6149,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 496
+}

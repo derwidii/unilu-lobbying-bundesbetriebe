@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Umsetzung nur soweit technisch möglich",
+  "Verzicht auf koordinierte Massnahmen und Netztrennung bei Fehlalarmen",
+  "Umsetzungsfrist 24 Monate, Vorgaben vor Fristbeginn"
+ ],
+ "beleg_zitat": "Sunrise stimmt der geplanten FDV-Revision grundsätzlich zu, einige Elemente des Entwurfs müs- sen jedoch angepasst werden.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Sunrise begrüsst die Vorlage grundsätzlich, lehnt aber die Koordinationspflicht und Netztrennung bei Fehlalarmen dezidiert ab und verlangt Technikvorbehalte sowie längere Fristen. Diese Anträge betreffen die Pflichten Sunrises als Fernmeldedienstanbieterin und damit ihr Kerngeschäft; deshalb grundlegende Vorbehalte (Kriterium b). Der Ergebnisbericht nennt Sunrise unter denen, die die Vorlage begrüssen, aber materielle Anpassungen beantragen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10574,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 559
+}

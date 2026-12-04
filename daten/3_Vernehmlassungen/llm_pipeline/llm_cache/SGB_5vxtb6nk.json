@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Geschlechteradäquanz als Qualitätskomponente",
+  "Vertretung des Pflegepersonals in der EQK"
+ ],
+ "beleg_zitat": "Der SGB USS begrüsst die Vorlage.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGB USS ausdrücklich Zustimmung zur Vorlage zu sowie zwei punktuelle Anliegen (Geschlechteradäquanz, Vertretung des Pflegepersonals in der EQK). Diese berühren weder ein Kernelement der Vorlage noch das Kerngeschäft des SGB, daher Zustimmung mit Änderungen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4096,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 396
+}

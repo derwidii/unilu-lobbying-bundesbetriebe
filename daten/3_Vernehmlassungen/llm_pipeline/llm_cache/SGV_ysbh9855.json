@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Einheitssatz statt Ausnahmen",
+  "Ablehnung Bezugsteuer B2B, Subventionsvermutung, Reisebüros",
+  "Plattformbesteuerung auf alle Dienstleistungen ausweiten"
+ ],
+ "beleg_zitat": "Compte tenu de ce qui pré cè de, l’usam s’oppose à l’avant-projet en l’é tat.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 2 stammt vom Schweizerischen Gewerbeverband (usam) und lehnt den Vorentwurf ausdrücklich ab. Brief 1 stammt vom Schweizerischen Gemeindeverband und ist falsch zugeordnet. Der Ergebnisbericht nennt den sgv bei Plattformbesteuerung mit Vorbehalten und bei mehreren Massnahmen ablehnend.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10675,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 440
+}

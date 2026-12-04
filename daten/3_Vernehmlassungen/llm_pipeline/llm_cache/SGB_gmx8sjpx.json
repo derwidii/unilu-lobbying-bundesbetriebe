@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Stellenmeldung ausschliesslich elektronisch",
+  "Frist zur Übermittlung passender Dossiers auf 2 Tage kürzen",
+  "einheitliche Rahmenvorgaben zur Arbeitsmarktfähigkeit"
+ ],
+ "beleg_zitat": "Die SP, der SGB und einige Verbände sprechen sich für eine Kürzung der Frist auf 2 Tage aus, u.a. weil dies einen positiven Effekt auf die Akzeptanz der Massnahme hätte.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGB mehrere konkrete Anträge zu Einzelbestimmungen (Meldewege, Fristen, Arbeitsmarktfähigkeit) und Zustimmung (Meldepflicht, Berichterstattung). Die Anträge sind präzisierend und berühren weder ein Kernelement noch das Kerngeschäft des SGB; eine explizite Gesamtbeurteilung fehlt, daher Zustimmung mit Änderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5172,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 540
+}

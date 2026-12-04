@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Emissionsbegrenzungspflicht nicht auf Anlagenbetreiber überwälzen",
+  "Pflicht auf im Baubewilligungsverfahren beurteilte Immissionsorte beschränken",
+  "Rechtssicherheit für Bahninfrastrukturbetreiber"
+ ],
+ "beleg_zitat": "Die SBB befürchten, dass die Pflicht zur Emissionsbegrenzung auf den Anlagenbetreiber überwälzt wird, wenn Grenzwerte überschritten werden.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt der SBB einen Antrag zu und führt sie im Teilnehmerverzeichnis. Der Antrag zur Emissionsbegrenzungspflicht betrifft das Kerngeschäft als Bahninfrastrukturbetreiberin wesentlich, daher grundlegende Vorbehalte nach Kriterium b. Es liegt kein Brief vor, die Gesamtposition ist nur indirekt erkennbar.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2342,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 534
+}

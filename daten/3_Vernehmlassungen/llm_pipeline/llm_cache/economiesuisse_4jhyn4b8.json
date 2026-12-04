@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Dritter Weg statt Variante 1 oder 2: organisatorische Neuausrichtung des EWLV",
+  "Gesetzliche Anpassungen pauschal ablehnen, ausser Rheinschifffahrt",
+  "Finanzierung aus bestehenden Mitteln, Regulierungsfolgenabschätzung"
+ ],
+ "beleg_zitat": "Obwohl wir den Grundgedanken hinter der Variante 1 (Schienengüterverkehr fit machen für die Zukunft) teilen, stellt aus unserer Sicht keine der beiden Varianten eine sinnvolle Option dar.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse hat eine eigene Stellungnahme eingereicht und lehnt beide Varianten sowie die gesetzlichen Anpassungen pauschal ab, verlangt aber einen alternativen Weg. Das betrifft Kernelemente der Vorlage (EWLV-Förderung, Gesetzesänderungen), nicht aber die Vorlage als Ganzes, da einzelne Elemente wie die Rheinschifffahrt unterstützt werden. Als Wirtschaftsdachverband ist economiesuisse nur indirekt betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8590,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 578
+}

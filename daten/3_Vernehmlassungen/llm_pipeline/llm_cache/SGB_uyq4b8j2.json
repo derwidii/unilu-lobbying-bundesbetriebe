@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "zugestimmt",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Von den Verbänden und Organi- sationen haben neun der Vorlage zugestimmt (SUVA, SGB, SVS, Swissmem, AK LPG, bfu, SP Schweiz, SVGW, suissetec).",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt den SGB unter den Verbänden, die der Vorlage zugestimmt haben. Es sind keine Anträge ersichtlich, daher Zustimmung. Die Vorlage ist eine technische Produktesicherheitsverordnung und betrifft den SGB nur indirekt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1914,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 383
+}

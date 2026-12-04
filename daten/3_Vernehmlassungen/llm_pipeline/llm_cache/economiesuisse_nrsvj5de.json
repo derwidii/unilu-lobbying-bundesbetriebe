@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Schutz älterer Marken unabhängig von aktiver Geltendmachung",
+  "Register mit Spezifikationen und Übersetzung",
+  "Einheitliche Prüfungspraxis des IGE"
+ ],
+ "beleg_zitat": "Wir begrüssen die vorgesehene Genehmigung und Umsetzung der Genfer Akte. Wichtige Fragen und Wünsche der Wirtschaft betreffen aber die konkrete Umsetzung der Genfer Akte.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse begrüsst die Vorlage und verlangt nur präzisierende Umsetzungsklärungen, die weder ein Kernelement der Vorlage noch das Kerngeschäft des Verbands berühren. Der Brief stammt vom Akteur und der Ergebnisbericht nennt ihn im Teilnehmerverzeichnis und bei Bedenken zu älteren Rechten.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3248,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 484
+}

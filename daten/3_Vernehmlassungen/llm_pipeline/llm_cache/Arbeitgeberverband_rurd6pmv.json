@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Art. 119 Abs. 1 lit. b E-AVIV um alternative örtliche Zuständigkeit am Ort des Betriebsteils ergänzen"
+ ],
+ "beleg_zitat": "Der SAV begrüsst die Anpassung in der Arbeitslosenversicherungsverordnung AVIV und die Schaffung der neuen Informationssystemeverordnung ALV-IsV.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SAV reichte eine eigene Stellungnahme ein, begrüsst die Verordnungen und beantragt nur eine punktuelle Ergänzung zur örtlichen Zuständigkeit bei Kurzarbeitsentschädigung. Dies berührt kein Kernelement der Vorlage.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3018,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 419
+}

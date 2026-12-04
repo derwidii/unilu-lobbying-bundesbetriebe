@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Anpassungen als Maximum",
+  "Keine Aufnahme psychosozialer Erkrankungen"
+ ],
+ "beleg_zitat": "Seitens des sgv können wir uns daher den vorgeschlagenen Anpassungen anschliessen.",
+ "quelle": "beide",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der SGV schliesst sich der Verordnungsänderung an, weil keine spürbaren finanziellen Auswirkungen erwartet werden. Er lehnt lediglich eine Ausweitung auf psychosoziale Erkrankungen ab, was die Vorlage nicht verändert und keinen materiellen Antrag zur Vorlage darstellt. Der Text im Ergebnisbericht und im Anhang stammt vermutlich aus der Stellungnahme des SGV; ein separater Brief wurde nicht zugeordnet.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3361,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 433
+}

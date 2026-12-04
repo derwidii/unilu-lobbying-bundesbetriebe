@@ -1,0 +1,25 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Betreiber von Bahnstrom-Wasserkraftwerken von Reserveverpflichtung (Art. 4 Abs. 1) ausnehmen",
+  "Alternativ Präzisierung in den Erläuterungen"
+ ],
+ "beleg_zitat": "Die Betreiber von Wasserkraftwerken für das Bahnstromnetz der Eisenbahnen sind von dieser Verpflichtung ausgenommen.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "SBB Infrastruktur begrüsst die Reserve grundsätzlich, verlangt aber eine Ausnahme von der Verpflichtung für ihre Bahnstrom-Wasserkraftwerke. Dies betrifft ihren gesetzlichen Auftrag (Bahnstromversorgung, Systemführerschaft) direkt und ist deshalb mehr als eine punktuelle Präzisierung.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2157,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 479
+}

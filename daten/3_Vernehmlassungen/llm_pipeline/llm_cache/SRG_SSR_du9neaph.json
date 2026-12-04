@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Ausnahmebestimmung Art. 17 Abs. 2 streichen",
+  "Kriterium öffentliches Interesse einführen",
+  "Gebührenobergrenze 2000 Franken"
+ ],
+ "beleg_zitat": "Die SRG begrüsst, dass der Zugang zu amtlichen Dokumenten künftig grundsätzlich kostenlos sein soll.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SRG SSR unterstützt das Kernelement der Kostenlosigkeit und verlangt Änderungen an der Ausnahmebestimmung (Art. 17 Abs. 2), vor allem zum Schutz der Medienschaffenden. Das berührt weder ihr Kerngeschäft noch ihre Finanzierung wesentlich, da die SRG nur als Medienakteur und Gesuchstellerin indirekt betroffen ist.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8464,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 454
+}

@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "zustimmend (Wirtschaftsverbände)",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Auftrag der SRG bei nächster Konzession schärfen"
+ ],
+ "beleg_zitat": "Den vorliegenden Vorschlag für eine moderate Senkung der Abgaben der privaten Haushalte auf 300 Franken und der Kollektiv- haushalte auf 600 Franken sowie den vorgeschlagenen Mindestumsatz von 1.2 Mio. Franken für die Abgabe- pflicht der Unternehmen unterstützen wir deshalb.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der Schweizer Bauernverband unterstützt die Senkung der Abgaben und die Umsatzgrenze für Unternehmen ausdrücklich. Die Anmerkung zur Schärfung des SRG-Auftrags betrifft die künftige Konzession, nicht die Vorlage, und ist kein materieller Antrag dazu. Der Ergebnisbericht nennt ihn unter den zustimmenden Wirtschaftsverbänden.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2445,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 511
+}

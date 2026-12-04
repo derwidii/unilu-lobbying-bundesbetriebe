@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Zahlstellensteuer nur für inländische Zinsen (SBVg-Konzept)",
+  "Keine Verrechnungssteuer auf ausländische Zinsen: Status quo oder Meldeverfahren",
+  "Abbau der Stempelabgaben und Anpassung des Beteiligungsabzugs"
+ ],
+ "beleg_zitat": "economiesuisse befürwortet eine Reform der Verrechnungssteuer klar.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse unterstützt die Reform im Grundsatz, lehnt aber die Ausdehnung der Sicherung auf ausländische Zinsen (Kernelement der Vorlage) ab und verlangt zusätzlich Stempelabgabenabbau und Anpassung des Beteiligungsabzugs. Das ist mehr als die Vorlage und ein Eingriff in ein Kernelement, daher grundlegende Vorbehalte. Der Verband ist als Dachverband nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10297,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 511
+}

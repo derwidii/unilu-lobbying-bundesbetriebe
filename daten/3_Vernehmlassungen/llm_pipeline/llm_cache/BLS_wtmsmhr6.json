@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "unterstützen grundsätzlich die Vorschläge des Bundesrats, regen jedoch Präzisierungen an",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Planungs- und Projektierungskosten als anrechenbar belassen",
+  "Eigentümer als Anschliesser/Vertragspartner bevorzugen",
+  "Anschlussvorrichtungen an Mindestmengen koppeln"
+ ],
+ "beleg_zitat": "SBB, BLS, VAP, VöV, RailCare, Swissterminal, Swissmill, ASTAG, Migros und weitere unterstützen grundsätzlich die Vorschläge des Bundesrats, regen jedoch Präzisierungen in einzelnen Bestimmungen an.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt die BLS unter den Teilnehmenden, die die Vorlage grundsätzlich unterstützen und Präzisierungen anregen. Die Anträge (Kostenanrechenbarkeit, Anschliesserbegriff, Mindestmengen) sind punktuell und technisch, sie berühren kein Kernelement der Vorlage.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3482,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 545
+}

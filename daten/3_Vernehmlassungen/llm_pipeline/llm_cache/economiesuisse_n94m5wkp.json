@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Ja: Vorbehaltlose Zustimmung (Aufbau und Betrieb von MSK); zu den rechtlichen Aspekten der BZG-Vorlage: Nein: Vollumfängliche Ablehnung",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Verzicht auf 72h-Stromautonomie / «ausfallsichere» Stromversorgung in Art. 20 Abs. 3 BZG",
+  "Beibehaltung der geltenden Regelung bzw. klare Aufgabenteilung in Art. 20 BZG",
+  "Technologische Flexibilität (Satellit, Network-Slicing)"
+ ],
+ "beleg_zitat": "Die Wirtschaft befürwortet den Aufbau eines MSK grundsätzlich.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse unterstützt den Aufbau des MSK und die hybride Lösung grundsätzlich. Sie verlangt punktuelle Änderungen (Stromautonomie, Aufgabenteilung Art. 20), die weder Kernelement noch ihr Kerngeschäft grundlegend berühren, daher zustimmung_mit_aenderungen. Der Ergebnisbericht ist uneinheitlich (vorbehaltlose Zustimmung zum Aufbau, Ablehnung der BZG-Änderungen), massgebend sind aber die Anträge im Brief.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9228,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 623
+}

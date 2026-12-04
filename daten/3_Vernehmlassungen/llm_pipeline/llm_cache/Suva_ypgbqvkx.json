@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Wir begrüssen die vorgeschlagene Änderung betreffend die länger dauernde Mutterschafts- entschädigung bei längerem Spitalaufenthalt des Neugeborenen.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Suva hat einen eigenen Brief eingereicht, in dem sie die Vorlage begrüsst und die Rechtssicherheit hervorhebt. Es werden keine Anträge gestellt. Sie ist auch im Teilnehmerverzeichnis aufgeführt. Die Vorlage betrifft sie nur als Arbeitgeberin bzw. Versicherungsträgerin am Rande.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1012,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 395
+}

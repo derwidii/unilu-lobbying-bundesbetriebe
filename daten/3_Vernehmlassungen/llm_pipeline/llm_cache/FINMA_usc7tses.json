@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "keine",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Die zugeordneten Briefe stammen vom Schweizerischen Gewerbeverband (usam) und vom Schweizer Bauernverband (SBV); die FINMA wird nur als Aufsichtsbehörde der Versicherer erwähnt. Der Ergebnisbericht enthält keine Erwähnung, somit liegt keine Teilnahme der FINMA vor.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4982,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 310
+}

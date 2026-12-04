@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [],
+ "beleg_zitat": "Eine grosse Mehrheit der Vernehmlassungsteilnehmenden unterstützt die Änderung von Art. 20 VE- SBBG (KöV, AG, AI, AR, BE, BL, BS, FR, GE, GL, GR, LU, NW, OW, SG, SH, SO, SZ, TG, TI, UR, VS, ZG, ZH, Die Mitte, Travail.Suisse, SGV, SBB,",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Der Ergebnisbericht führt die SBB bei der Unterstützung von Art. 20, Art. 26b und Art. 19 SVAG auf, ohne dass Anträge genannt werden. Beide zugeordneten Briefe stammen von anderen Absendern (AG Berggebiet, ASTAG). Der SBB-Brief fehlt, daher ist die Position nur aus dem Bericht ableitbar: Zustimmung.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 13652,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 486
+}

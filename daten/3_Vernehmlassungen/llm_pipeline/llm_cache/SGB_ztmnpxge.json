@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Ablehnung",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Ablehnung der Individualbesteuerung",
+  "Keine Steuerausfälle zulasten tiefer und mittlerer Einkommen",
+  "Förderung der ausserhäuslichen Kinderbetreuung statt Steuerentlastung"
+ ],
+ "beleg_zitat": "Der SGB lehnt die vorgeschlagene Revision ab, da sie erstens die hohen und höchsten Einkommen steuerlich sehr stark entlastet, zweitens zu Steuerausfällen von rund 1 Milliarde Franken führt",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGB lehnt die Vorlage im Brief ausdrücklich als Ganzes ab; der Ergebnisbericht führt ihn unter «Ablehnung». Als Dachverband der Arbeitnehmenden ist er nur indirekt betroffen, sein Interesse ist verteilungs- und sozialpolitisch.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7900,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 472
+}

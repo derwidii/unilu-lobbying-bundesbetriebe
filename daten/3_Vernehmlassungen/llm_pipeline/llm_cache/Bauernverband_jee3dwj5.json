@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Gesetzliche Grundlage für finanzielle Entschädigungen bei behördlichen Einschränkungen",
+  "Einbezug Sozialpartner und Branchen bei Massnahmen",
+  "Selbständigerwerbende einbeziehen"
+ ],
+ "beleg_zitat": "Wir sprechen uns dafür aus, dass auch die finanzielle Unterstützung für Unternehmen in die Reform aufgenom- men wird.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der SBV unterstützt die Revision grundsätzlich, verlangt aber zusätzliche Regelungen zu finanziellen Entschädigungen für Unternehmen und Selbständigerwerbende, was mehr als die Vorlage ist (Kriterium c). Der Brief enthält zudem Text des SGB (Gewerkschaftsbund), der nicht dem SBV zuzuordnen ist; der SBV-Teil ist aber klar.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4116,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 493
+}

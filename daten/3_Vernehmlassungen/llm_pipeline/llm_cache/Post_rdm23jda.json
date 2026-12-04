@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "begrüssen die Vorlage grundsätzlich, äussern aber Änderungswünsche",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Präzisierung Vorbildfunktion bundesnaher Betriebe (Art. 10 KlG, Scope 3)",
+  "Mindestspeichermenge CO2 senken",
+  "naturbasierte NET stärker berücksichtigen"
+ ],
+ "beleg_zitat": "Vor diesem Hintergrund unterstützt sie die im KlG vorgeschlagenen Massnahmen zum Erreichen der Klimaziele und schätzt die vorliegende Vernehmlassungsvorlage grundsätzlich positiv ein.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Post unterstützt die Vorlage grundsätzlich und verlangt Präzisierungen (Vorbildfunktion, Netto-Null-Definition, NET-Richtlinien) sowie eine Senkung der Mindestspeichermenge. Das sind punktuelle Änderungen, die weder ein Kernelement noch klar Kerngeschäft oder Finanzierung wesentlich berühren; der Ergebnisbericht ordnet sie ebenfalls als grundsätzliche Zustimmung mit Änderungswünschen ein.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7517,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 578
+}

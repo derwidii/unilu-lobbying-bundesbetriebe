@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Sicherheitszuschlag beibehalten bzw. erhöhen (200 %)",
+  "Anlagerendite auf 1.5 % senken, höhere Teuerungsrate",
+  "Kürzere Betriebsdauer als 50 Jahre"
+ ],
+ "beleg_zitat": "Der Sicherheitszuschlag von 30% soll schlicht gestrichen werden. Er ist unbedingt beizubehalten.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der SGB begrüsst die Governance- und Rückerstattungsänderungen, lehnt aber die Abschaffung des Sicherheitszuschlags (Kernelement der Revision) ab und verlangt strengere Parameter (Rendite, Teuerung, Betriebsdauer), also mehr als die Vorlage. Brief 1 ist das Verzeichnis des BFE, Brief 2 ist die echte SGB-Stellungnahme.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6506,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 495
+}

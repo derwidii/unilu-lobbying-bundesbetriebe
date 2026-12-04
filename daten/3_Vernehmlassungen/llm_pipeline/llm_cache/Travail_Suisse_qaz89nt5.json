@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "begrüsst die Vorlage unter Vorbehalt",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Verzicht auf Senkung der Laufzeitvorgabe für Tageszeitungen",
+  "Arbeitsbedingungen und Sozialpartnerschaft sichern",
+  "Einsparungen ins Personal reinvestieren"
+ ],
+ "beleg_zitat": "Travail.Suisse begrüsst grundsätzlich weite Teile der Modernisierung der Postverordnung sowie die Anpassung an neue gesellschaftliche, technologische und wirtschaftliche Realitäten.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Travail.Suisse unterstützt die Stossrichtung (Siedlungsbegriff akzeptabel, hybrides System begrüsst) und stellt punktuelle Anträge, v.a. zu Tageszeitungen und Arbeitsbedingungen. Als Arbeitnehmerverband sind weder Kerngeschäft noch Finanzierung betroffen; die Zeitungszustellung ist kein Kernelement der Vorlage, daher Zustimmung mit Änderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9486,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 529
+}

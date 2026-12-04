@@ -1,0 +1,25 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Art. 11a Abs. 5 E-NISV ersatzlos streichen",
+  "Antennendaten als Geschäftsgeheimnis nicht veröffentlichen"
+ ],
+ "beleg_zitat": "Die neu geschaffene Möglichkeit zur Veröffentlichung solcher Daten für das BAKOM lehnen wir jedoch ab, da sie Geschäftsgeheimnisse der Mobilnetzbetreiberinnen enthalten, und beantragen deshalb die Streichung des fünften Absatzes",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Salt stimmt der Meldepflicht grundsätzlich zu, verlangt aber die ersatzlose Streichung der Veröffentlichungsmöglichkeit (Abs. 5), da diese ihre Geschäftsgeheimnisse und damit ihr Kerngeschäft (Netzplanung) betrifft. Dies ist eine wesentliche Änderung an einer das Kerngeschäft direkt berührenden Bestimmung, daher grundlegende Vorbehalte nach Kriterium b.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3436,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 543
+}

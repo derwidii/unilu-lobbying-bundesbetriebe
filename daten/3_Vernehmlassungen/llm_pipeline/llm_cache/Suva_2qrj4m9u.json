@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Begrüssen Totalrevision der Verordnung im Grundsatz",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Ausnahmen von Gewerbsmässigkeit direkt in Art. 2 aufführen",
+  "Tauchen dem Gesetz unterstellen",
+  "Regelungen praxistauglich und einfach"
+ ],
+ "beleg_zitat": "Wir schliessen uns der Stellungnahme der bfu vollumfänglich an.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Suva schliesst sich in ihrem eigenen Brief vollumfänglich der bfu-Stellungnahme an. Der Ergebnisbericht ordnet beide den Befürwortern im Grundsatz zu; sie fordern punktuelle Anpassungen, die den gesetzlichen Auftrag der Suva nicht wesentlich berühren.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5061,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 440
+}

@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Ablehnung der Vorlage",
+  "Keine Ausnahme bei der Umsatzabgabe (Stempelabgabe)"
+ ],
+ "beleg_zitat": "Nous émettons un avis défavorable à ce projet. En effet, Travail.Suisse s’oppose sur le principe à la suppression du droit de timbre.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Im Ergebnisbericht-Auszug findet sich ein Schreiben von Travail.Suisse vom 22. Juni 2016, das die Vorlage ablehnt, weil es eine Abschaffung der Stempelabgabe und ein Einfallstor zu deren generellem Abbau befürchtet. Travail.Suisse ist zudem im Teilnehmerverzeichnis aufgeführt. Als Dachverband der Arbeitnehmenden ist er nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2245,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 452
+}

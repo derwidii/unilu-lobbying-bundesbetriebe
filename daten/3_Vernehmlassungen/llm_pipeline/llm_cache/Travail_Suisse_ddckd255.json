@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Ja oder eher Ja zur Gletscher-Initiative",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Internationales Verhältnis in Absatz 1 aufnehmen",
+  "Verbot fossiler Energieträger ab 2050 gemäss Initiative",
+  "Reihenfolge der Absätze 2 und 3 wie in der Initiative"
+ ],
+ "beleg_zitat": "eine Gruppe klar oder eher für die Initiative aus (SP, EVP, Travail Suisse, Initiativkomitee, Umweltfreisinnige St. Gallen, FFU, Kantone GE, VD, AR, Unisanté)",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt Travail.Suisse Unterstützung der Initiative sowie Änderungsanliegen zum direkten Gegenentwurf zu. Die Anträge (internationales Verhältnis, Absatzreihenfolge, Verbot ab 2050) sind präzisierend und berühren weder das Kerngeschäft noch die Finanzierung von Travail.Suisse. Es handelt sich um einen Dachverband ohne eigenes wirtschaftliches Interesse. Die Position zum Gegenentwurf ist nur indirekt erkennbar, daher mittlere Konfidenz.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4039,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 595
+}

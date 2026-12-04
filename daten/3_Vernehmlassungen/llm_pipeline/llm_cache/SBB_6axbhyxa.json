@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Direkter Abfragezugriff der Transportpolizei auf ISA",
+  "Aufnahme der TPO in Anhang 1 VAwG, Spalte «Dritte»"
+ ],
+ "beleg_zitat": "Antrag: Gestützt auf Art. 12 Abs. 2 Bst. d AwG, Aufnahme der Transportpolizei in Anhang 1 VAwG, Spalte «Dritte»",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBB AG äussert sich mit eigenem Brief und beantragt einen punktuellen Zugriff der Transportpolizei auf das ISA. Dies berührt weder ein Kernelement der Vorlage noch das Kerngeschäft der SBB wesentlich, daher Zustimmung mit Änderungen. Die Vorlage betrifft die SBB nur am Rande (Transportpolizei).",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2912,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 463
+}

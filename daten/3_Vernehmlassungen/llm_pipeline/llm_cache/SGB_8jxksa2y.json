@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Migrationsbeitrag nur für Schutz und Integration, keine zwangsbasierten Verfahren",
+  "Zivilgesellschaft und Sozialpartner stärken, Fonds für Zivilgesellschaft",
+  "Grundrechte bei Grenzmanagement beachten"
+ ],
+ "beleg_zitat": "Die Schweiz ist dank den Bilateralen Verträgen an den EU-Binnenmarkt angeschlossen und profi- tiert dementsprechend von den Vorteilen. Deshalb sollte die Schweiz auch einen Beitrag",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGB unterstützt den zweiten Beitrag grundsätzlich und befürwortet die Schwerpunkte Migration und Berufsbildung. Er verlangt präzisierende Änderungen (Fokus auf Schutz und Integration, Zivilgesellschaft, Wortwahl), die weder ein Kernelement der Vorlage noch sein Kerngeschäft betreffen. Der Brief stammt vom SGB; am Ende ist zusätzlich ein SBVg-Deckblatt angehängt, das aber nicht relevant ist.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6288,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 558
+}

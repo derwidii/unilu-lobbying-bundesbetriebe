@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "grundsätzlich einverstanden, aber Kommentare oder Anpassungsvorschläge",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "NCSC statt NAZ als Meldestelle in Art. 96 FDV",
+  "CPE-Grundsatz zu End of Life umformulieren",
+  "Dienst-Deaktivierungsgrundsatz streichen; internationale Standards"
+ ],
+ "beleg_zitat": "Sunrise UPC begrüsst die vorgeschlagene Revision der FDV.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Sunrise UPC begrüsst die Revision und stellt nur punktuelle, präzisierende Anträge (Meldestelle, CPE-Formulierungen), die kein Kernelement der Vorlage berühren. Der Ergebnisbericht ordnet Sunrise UPC unter «grundsätzlich einverstanden, aber Kommentare/Anpassungsvorschläge» ein.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9627,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 466
+}

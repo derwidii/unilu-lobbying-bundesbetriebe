@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Höhere Ausbauziele 2035/2050 (Art. 2)",
+  "Nationales Interesse für alle Speichertechnologien",
+  "Mindestvergütung und schweizweit einheitliche Rückliefervergütung"
+ ],
+ "beleg_zitat": "L’EPFL relève avec satisfaction l’intention du Conseil fédéral de renforcer les incitations à l’investissement dans les installations de production d’électricité issue des énergies renouvelables en Suisse",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Die EPFL (Teil des ETH-Bereichs) hat einen eigenen Brief eingereicht und wird im Ergebnisbericht mehrfach genannt; der ETH-Rat steht im Teilnehmerverzeichnis und wird als Unterstützer genannt. Die EPFL begrüsst die Stossrichtung, verlangt aber deutlich höhere Ausbauziele und weitergehende Regelungen (Mindesttarif, Speicher), also mehr als die Vorlage. Die Briefzuordnung ist teilweise korrekt: Der EPFL-Brief stimmt, der Brief der Akademien bzw. der AELSI-Brief stammt von anderen Absendern.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10272,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 592
+}

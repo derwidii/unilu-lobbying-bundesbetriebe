@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Freileitungsgrundsatz auch für Bahnstromübertragungsnetz",
+  "Art. 15b Abs. 1 VE-EleG um Bahnstromleitungen ergänzen"
+ ],
+ "beleg_zitat": "Wir bitten daher, auch das Bahnstromnetz in den Anwendungsbereich des Art. 15 EleG aufzunehmen, um eine gleichwertige Behandlung und eine effiziente Umsetzung der notwendigen Massnahmen zu gewährleisten.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBB begrüsst die Vorlage und unterstützt den Freileitungsgrundsatz. Sie beantragt nur eine punktuelle Ausweitung auf das Bahnstromnetz, was kein Kernelement der Vorlage ändert und die Vorlage nicht wesentlich erweitert. Der Ergebnisbericht bestätigt Zustimmung und diesen Wunsch.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4400,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 481
+}

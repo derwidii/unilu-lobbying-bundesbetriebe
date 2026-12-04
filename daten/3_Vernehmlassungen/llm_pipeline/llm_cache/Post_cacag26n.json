@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Höherer Rahmenkredit, da beantragter nicht ausreicht",
+  "Mehrbedarf Bahn nicht zulasten Bus",
+  "Zusätzliche Mittel für Dekarbonisierung"
+ ],
+ "beleg_zitat": "Wir teilen die Einschätzung des Verbands öffentlicher Verkehr, dass der beantragte Rahmenkredit unter Berücksichtigung der geplanten Rollmaterialinvestitionen und Angebotsausbauten nicht ausreichen wird",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "PostAuto AG (Teil der Post) hat eine eigene Stellungnahme eingereicht, begrüsst den Verpflichtungskredit, hält ihn aber für zu tief und verlangt mehr Mittel für Abgeltungen und Dekarbonisierung. Das betrifft ihre Finanzierung direkt und geht über die Vorlage hinaus. Der angehängte RhB-Brief und das VöV-Papier stammen von anderen Absendern.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7202,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 524
+}

@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Zustimmung (mindestens grundsätzlicher Zuspruch)",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Neuer Art. 9 Abs. 5: Konzept zur Nutzbarmachung der Gebäudedaten für Dritte",
+  "Klassifizierung von Liegenschaften nach Klimaeffizienz",
+  "Prinzipien- und risikobasierte, verhältnismässige Überprüfung durch FINMA/SNB"
+ ],
+ "beleg_zitat": "Die SBVg erkennt die Dringlichkeit einer Revision des CO2-Gesetzes und begrüsst die Vorlage im Grundsatz klar.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBVg hat einen eigenen Brief eingereicht und begrüsst die Vorlage klar. Sie beantragt nur eine ergänzende Bestimmung zur Datennutzung (Art. 9 Abs. 5) und Präzisierungen, was weder Kernelement der Vorlage noch ihr Kerngeschäft wesentlich berührt. Sie fordert zwar weitere Schritte über die Revision hinaus, aber ohne konkrete weitergehende Anträge ausser der Datenkonzeptprüfung.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9964,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 565
+}

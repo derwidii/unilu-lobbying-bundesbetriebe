@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "Ablehnung",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "umfassende Überarbeitung der Verordnungsentwürfe",
+  "Verzicht auf Swiss Finish und Entlastung der KMU",
+  "längere Übergangsfristen"
+ ],
+ "beleg_zitat": "economiesuisse fordert eine umfassende Überarbeitung der vorliegenden Verordnungsentwürfe.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 1 stammt von economiesuisse; Brief 2 ist von der SBVg und gehört nicht dazu. economiesuisse fordert eine substanzielle Überarbeitung beider Entwürfe, lehnt sie aber nicht als Ganzes ab; der Ergebnisbericht zählt sie zu den allgemein negativen bzw. ablehnenden Teilnehmenden. Die Vorlage betrifft sie nur als Spitzenverband der Wirtschaft, nicht direkt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 16417,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 467
+}

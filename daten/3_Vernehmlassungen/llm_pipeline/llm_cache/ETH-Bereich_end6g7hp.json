@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Aufhebung ehehafter Wasserrechte bereits per 31.12.2030 statt 2040",
+  "Verbindliche Sanierungsplanung bei Aufschub (neuer Art. 74a Abs. 3)",
+  "Zusatzkonzessionen für gemischte Werke im erläuternden Bericht streichen"
+ ],
+ "beleg_zitat": "Aus gewässerwissenschaftlicher Sicht erachten wir den Zeithorizont bis 2040 für die Aufhebung der ehehaften Wasserrechte als zu lang.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Eawag, Teil des ETH-Bereichs, begrüsst den Rahmen, verlangt aber eine deutlich kürzere Frist (2030 statt 2040) und zusätzliche Sanierungspflichten. Die Frist ist ein Kernelement der Vorlage, die Anträge gehen über die Vorlage hinaus. Der Akteur ist nur indirekt betroffen, die Argumentation ist fachwissenschaftlich.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3476,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 546
+}

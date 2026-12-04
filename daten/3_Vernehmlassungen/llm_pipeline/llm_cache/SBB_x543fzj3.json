@@ -1,0 +1,28 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Flexibles Wasserzinsmodell ab 2023 mit fixem Grundpreis 41 Fr./kWbr und variablem Teil",
+  "Fixe Obergrenze von 110 Fr./kWbr",
+  "Ablehnung der Variante nur für notleidende Kraftwerke"
+ ],
+ "beleg_zitat": "Die vorgeschlagene, auf drei Jahre befristete Senkung des Wasserzinses auf 80 CHF/kWbr, d.h. auf das Niveau der Jahre 1997 bis 2010, ist ein erster Schritt auf dem Weg zu einer marktnahen Wasserzinsregelung.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Die SBB (Infrastruktur) begrüsst die Übergangssenkung auf 80 Fr. als ersten Schritt, verlangt aber ein flexibles Wasserzinsmodell (fixer Teil 41 Fr., variabler Teil) und lehnt die Alternativvariante ab. Das betrifft ihre Kosten der Bahnstromproduktion und geht über die Vorlage hinaus. Brief 2 stammt von SBB Infrastruktur, Brief 1 ist nur das Teilnehmerverzeichnis des BFE, und der Schlussteil gehört zur Handelskammer beider Basel, daher nur teilweise korrekte Zuordnung.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 11792,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 652
+}

@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "keine",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Die Verzeichniseinträge mit dem Kürzel SSR betreffen die Schweizerische Gesellschaft für Rheumatologie bzw. Radiologie, nicht die SRG SSR. Im Ergebnisbericht wird der Akteur nicht erwähnt und es wurde kein Brief gefunden; die Vorlage (Tarifstrukturen Krankenversicherung) hat keinen Bezug zur SRG.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 815,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 332
+}

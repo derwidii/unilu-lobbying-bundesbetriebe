@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Eingehendere Prüfung satellitengestützter Alarmierungssysteme",
+  "Mehr Angaben zum neuen Kernsystem"
+ ],
+ "beleg_zitat": "SGB hält die Neuordnung für nachvollziehbar und erachtet es im Sinne der fiskalischen Äquivalenz als gerechtfertigt, dass die Kantone sämtliche Sirenenkosten",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGB mehrere Aussagen zu: Er begrüsst die Stossrichtung, Cell Broadcast und die Ablösung von Polyalert, und akzeptiert die Sirenenübertragung. Er regt nur eine vertiefte Prüfung von Satellitensystemen an, ohne ein Kernelement oder sein Kerngeschäft zu berühren.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5039,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 468
+}

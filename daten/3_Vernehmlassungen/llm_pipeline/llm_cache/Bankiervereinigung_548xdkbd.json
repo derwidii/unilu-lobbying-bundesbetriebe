@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Unabhängige Stelle zur Plausibilisierung der Regulierungskosten (Regulierungskostenbremse)",
+  "Ex-post-Analyse als Controlling",
+  "Unterstützung der Zusatzvorschläge von Economiesuisse"
+ ],
+ "beleg_zitat": "Die Schweizerische Bankiervereinigung unterstützt die beiden Vorlagen und betont deren Bedeutung und Dringlichkeit für den Schweizer Finanzplatz.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBVg unterstützt beide Vorlagen und verlangt nur eine Ergänzung bei der Regulierungskostenbremse (unabhängige Stelle, Ex-post-Analyse), die das Unternehmensentlastungsgesetz nicht in seinem Kern berührt. Sie schliesst sich zudem den Zusatzvorschlägen von Economiesuisse an. Der Brief stammt klar von der SBVg.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1470,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 492
+}

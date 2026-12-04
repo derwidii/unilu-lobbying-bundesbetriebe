@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Variante der Kommissionsminderheit statt Mehrheitsvorschlag",
+  "Zutrittsregelung nicht nur über Ratsmitglieder-Badges",
+  "SPAG-Kriterien für das Register anwenden"
+ ],
+ "beleg_zitat": "Swisscom unterstiitzt deshalb, mit einigen Anpassungsvorschlagen, die Stossrichtung der Kommissionsminderheit, wahrend sie in der seitens der Mehrheit der Kommission geforderten Form eher einen Ruckschritt sieht und diese deshalb ablehnt.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Swisscom reicht eine eigene Stellungnahme ein und lehnt das Kernelement der Mehrheitsvariante (Zutritt nur über Badges einzelner Ratsmitglieder) ab, zugunsten der Minderheitsvariante. Die Vorlage betrifft Swisscom nur als Unternehmen mit Lobbying-Interessen, daher indirekt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6457,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 513
+}

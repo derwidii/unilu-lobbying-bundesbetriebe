@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Die Treffer beziehen sich auf die «NGO-Koordination post Beijing Schweiz (Post Beijing CH)», eine andere Organisation, nicht auf die Schweizerische Post AG. Es liegt kein Brief vor, und die Post AG ist weder im Ergebnisbericht noch im Teilnehmerverzeichnis genannt. Die Vorlage betrifft die Post nur als Arbeitgeberin.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4124,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 333
+}

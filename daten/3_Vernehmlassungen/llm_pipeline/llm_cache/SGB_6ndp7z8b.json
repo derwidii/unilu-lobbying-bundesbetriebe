@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Defizitdeckung auch im Personenfernverkehr durch den Bund",
+  "Unterstützung des touristischen Verkehrs",
+  "Defizitdeckung im Ortsverkehr analog RPV"
+ ],
+ "beleg_zitat": "Es braucht also auch im Personenfernverkehr eine Defizitdeckung durch den Bund",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 2 stammt vom SGB; Brief 1 ist von der SVP und Brief-Teil mit Verbandsliste nennt SGB nur. Der SGB unterstützt die Vorlage im Grundsatz, verlangt aber deutlich mehr Massnahmen (Fernverkehr, touristischer Verkehr, Ortsverkehr), also Kriterium c.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8873,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 441
+}

@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der ETH-Bereich erscheint im Auszug nur als Urheber eines Gutachtens der ETH Zürich, auf das andere Stellen (AG, FR, SH, Privatim) verweisen; das ist keine Stellungnahme der Institution. Es gibt keinen Brief und keinen Eintrag als Teilnehmer. Die Vorlage betrifft ihn nur indirekt, etwa als Labor- bzw. Chemikalienanwender.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1580,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 343
+}

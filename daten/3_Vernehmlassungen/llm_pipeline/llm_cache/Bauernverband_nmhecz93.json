@@ -1,0 +1,25 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Landwirtschaftliche Betriebe und Bauernfamilien sollen ebenfalls von der Regelung profitieren",
+  "Beschwerderecht auch ausserhalb der Bauzone (Ökonomiegebäude) einschränken"
+ ],
+ "beleg_zitat": "Auch hier muss das Beschwerderecht eingeschränkt werden.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SBV begrüsst die Vorlage ausdrücklich, verlangt aber eine Ausweitung der Einschränkung des Beschwerderechts auf Ökonomiegebäude ausserhalb der Bauzone und damit deutlich mehr als die Vorlage (Kriterium c). Der Brief stammt klar vom SBV.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1435,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 421
+}

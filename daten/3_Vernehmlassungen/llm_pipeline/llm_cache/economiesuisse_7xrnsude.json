@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "mit der Verordnungsänderung einverstanden und machen keinen Anpassungsbedarf geltend",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Vereinfachung aktive Veredelung beibehalten"
+ ],
+ "beleg_zitat": "Die im Verordnungspaket vorgesehenen Regelungen folgen grundsätzlich der Zielsetzung des Bundesrats und der Absicht des Parlaments.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse äussert sich nur zur Umsetzung der Abschaffung des Schoggigesetzes und unterstützt die Regelungen, insbesondere die Vereinfachung der aktiven Veredelung. Der Ergebnisbericht führt sie bei der Zollverordnung als einverstanden ohne Anpassungsbedarf. Es werden keine materiellen Änderungsanträge gestellt, nur die Beibehaltung wird verlangt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2396,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 456
+}

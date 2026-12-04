@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Unbefristeter Sondersatz",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Unbefristete Verlängerung des Sondersatzes",
+  "Sondersatz als struktureller Bestandteil des Steuersystems"
+ ],
+ "beleg_zitat": "sgv stimmt der Verlängerung der Geltungsdauer des Sondersatzes zwar zu, hält aber fest, dass es wirtschaftspolitisch bessere Instrumente gäbe",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der Ergebnisbericht führt den sgv als Teilnehmer mit Zustimmung zur Verlängerung, gleichzeitig steht er unter den Verzichtenden. Brief 2 stammt vom sgv (französisch, mit inhaltlicher Stellungnahme), Brief 1 ist das Verzeichnis der ESTV und nicht vom sgv. Die Haltung ist Zustimmung, wobei der sgv eine unbefristete Verlängerung wünscht, was die Vorlage nur leicht ausweitet; ich werte das als Zustimmung mit Änderungen, da sein Kerngeschäft nicht direkt betroffen ist.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6249,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 549
+}

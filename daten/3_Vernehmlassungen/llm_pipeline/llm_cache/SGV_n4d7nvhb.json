@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "begrüssen die vorgeschlagenen Änderungen",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Art. 5 Abs. 2 ArGV 5 Satz 1 streichen (Mindestalter Gastgewerbe)",
+  "Berufliche Grundbildung formal und inhaltlich nicht betroffen (keine Anpassung der Bildungsverordnungen)"
+ ],
+ "beleg_zitat": "Der Schweizerische Gewerbeverband sgv unterstützt diese Revision und stellt zwei Zusatzanträge.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der sgv unterstützt die Revision und stellt zwei Zusatzanträge: Streichung des ersten Satzes von Art. 5 Abs. 2 und Vermeidung von Anpassungen der Bildungsverordnungen. Diese betreffen weder ein Kernelement der Vorlage noch Kerngeschäft oder Finanzierung des Verbands, daher Zustimmung mit Änderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6648,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 481
+}

@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Flugticketabgabe als Ergänzung",
+  "Weitergehende Massnahmen im Bereich Zivilluftfahrt",
+  "Begrenzungen oder Mindestpreis für Emissionsrechte"
+ ],
+ "beleg_zitat": "Travail.Suisse begrüsst die Einbindung der Zivilluftfahrt und der fossil-thermischen Kraftwerke.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt Travail.Suisse Aussagen zu: Sie begrüsst die Einbindung von Zivilluftfahrt und Kraftwerken, hält die Revision aber bei der Zivilluftfahrt für zu wenig weitgehend und fordert eine Flugticketabgabe sowie Mindestpreis/Begrenzungen. Die Forderungen gehen deutlich über die Vorlage hinaus (Kriterium c).",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2836,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 488
+}

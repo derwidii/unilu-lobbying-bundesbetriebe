@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "skeptisch",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Differenzierung der Finanzdienstleister (Vermögensverwaltung, Treuhand, Beratung, Trusteeship)",
+  "Kaskadierung nach Unternehmensgrösse",
+  "Art. 18: Frist auf zehn Arbeitstage verlängern"
+ ],
+ "beleg_zitat": "Die vorliegenden Entwürfe müssen vom sgv noch erheblich verbessert werden.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der SGV hat einen eigenen Brief mit Fragebogen eingereicht (Haltung: Unterstützung mit Vorbehalt) und verlangt erhebliche Verbesserungen, insbesondere bei der Differenzierung der Finanzinstitute, was ein Kernelement der Verordnungen betrifft. Der angehängte Text von Acolin gehört zu einem anderen Absender, daher stimmt die Zuordnung nur teilweise.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8618,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 476
+}

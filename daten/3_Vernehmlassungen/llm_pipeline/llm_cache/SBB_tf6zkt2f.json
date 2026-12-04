@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Transportunternehmen von Bestimmungen für Bundesorgane ausnehmen (Art. 5, 7, 31, 32, 43)",
+  "Protokollierungspflicht Art. 3 beschränken, Abs. 4 streichen",
+  "Strafbewehrung ausnehmen"
+ ],
+ "beleg_zitat": "Dies hätte gewichtige Änderungen in den Prozessen des Personenverkehrs und damit des Kerngeschäfts der SBB zur Folge.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBB hat einen eigenen Brief eingereicht, schliesst sich dem VUD an und verlangt, Transportunternehmen von zahlreichen Bestimmungen für Bundesorgane auszunehmen oder diese zu streichen. Dies betrifft ihr Kerngeschäft im Personenverkehr wesentlich. Der Ergebnisbericht nennt die SBB in mehreren Aufzählungen mit Änderungsforderungen, aber ohne ausdrückliche Kategorie.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 11016,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 525
+}

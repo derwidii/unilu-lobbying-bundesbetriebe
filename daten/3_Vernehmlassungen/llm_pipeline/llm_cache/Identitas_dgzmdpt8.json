@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Art. 3 Abs. 5 Bst. b (Login-Support) unverändert lassen",
+  "Art. 15: TVD-Nummer-Vergabe während Doppelnutzung beibehalten",
+  "Koordinaten durch GIS-Daten ersetzen"
+ ],
+ "beleg_zitat": "Identitas AG begrüsst die Anpassungen für den Tierverkehr mehrheitlich, beschreiben sie doch einerseits den tatsächlichen Zustand oder vereinfachen die Verordnung.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Identitas AG hat eine eigene Stellungnahme zur IdTVD-V eingereicht (Gesamtvorlage: eher Zustimmung). Sie lehnt aber Änderungen zu Art. 3 Abs. 5 Bst. b und Art. 15 ab, die ihre Aufgaben und ihr Kerngeschäft als Betreiberin der TVD direkt betreffen. Deshalb wird grundlegende_vorbehalte nach Kriterium b codiert.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9094,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 533
+}

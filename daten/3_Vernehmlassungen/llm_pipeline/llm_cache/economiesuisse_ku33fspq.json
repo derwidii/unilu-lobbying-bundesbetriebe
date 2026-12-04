@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Grundsätzlich positiv, mit spezifischen Bemerkungen oder Änderungsvorschlägen",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Klare Trennung von Regulierung und Aufsicht in der FINMA",
+  "Art. 12 (Konsultationspflicht Selbstregulierung) ersatzlos streichen",
+  "Frist in Art. 16 von fünf auf drei Jahre verkürzen"
+ ],
+ "beleg_zitat": "Die Mitglieder von economiesuisse begrüssen den Verordnungsentwurf FINMAV (VE-FINMAV) grossmehrheitlich und sind der Auffassung, dass die wichtigsten Anliegen der Motion Landolt gebührend berücksichtigt werden.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse unterstützt die Vorlage im Grundsatz und verlangt punktuelle Änderungen (Trennung Regulierung/Aufsicht, Streichung Art. 12, kürzere Frist Art. 16). Diese berühren weder ein Kernelement der Vorlage noch das Kerngeschäft des Verbands. Der Ergebnisbericht ordnet den Verband der grundsätzlich positiven Gruppe mit Änderungsvorschlägen zu.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10928,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 577
+}

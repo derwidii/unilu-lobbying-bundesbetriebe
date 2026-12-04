@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Ausweitung auf EL zur IV",
+  "Betreuungspauschale statt Vergütung über Krankheitskosten",
+  "Mindestbetrag auf 36'000 Franken erhöhen"
+ ],
+ "beleg_zitat": "Nicht einverstanden sind wir hingegen damit, dass das betreute Wohnen nur für Bezügerinnen und Bezüger von EL zur AHV gelten soll und nicht auch für Bezügerinnen und Bezüger von EL zur IV.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Travail.Suisse begrüsst die Vorlage im Grundsatz, verlangt aber die Ausweitung auf den IV-Bereich und ein anderes Finanzierungsmodell (Pauschale), was Kernelemente der Vorlage betrifft. Zudem fordert sie deutlich höhere Beträge und einen weiteren Leistungskatalog, also mehr als die Vorlage. Der Ergebnisbericht nennt sie unter den Befürwortern, aber die Anträge gehen weiter.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10359,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 534
+}

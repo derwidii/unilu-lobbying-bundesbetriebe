@@ -1,0 +1,20 @@
+{
+ "teilnahme": "teilnahme_ohne_inhalt",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Die SNB steht in der Liste der Teilnehmenden (interessierte Kreise) und im Verzeichnis der Eingaben. In den Auszügen werden ihr aber keine inhaltlichen Aussagen zugeschrieben, und es liegt kein Brief vor. Die Verordnung betrifft die SNB nur indirekt (Bankenregulierung, Einlagen bei der SNB werden erwähnt).",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2285,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 340
+}

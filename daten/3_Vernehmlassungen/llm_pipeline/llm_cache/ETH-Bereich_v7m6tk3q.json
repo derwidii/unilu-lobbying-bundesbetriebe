@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Temperaturmanagement auf Einzugsgebietsebene statt Wärmeeintrag-Regel in GSchV",
+  "Obere Limite für Maximaltemperatur",
+  "Ausnahme für Forschungskoordination und Ausdehnung auf Drohnen/Biosphärenreservate (PäV, WSL)"
+ ],
+ "beleg_zitat": "Wir lehnen den Gesetzesentwurf in der Form aus gewässerökologischer Sicht teilweise ab.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Die Eawag (Institution des ETH-Bereichs) lehnt die GSchV-Änderung zur Wassertemperatur mehrheitlich ab und stellt materielle Anträge. Die WSL äussert sich kritisch zur PäV. Brief 1 ist nur eine Teilnehmerliste und kein Inhalt, Brief 2 stammt von der Eawag. Die Eawag-Position ist fachlich-gewässerökologisch, aber betrifft Kernbereich Gewässerschutz; ich stufe sie als grundlegende Vorbehalte ein.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 13035,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 554
+}

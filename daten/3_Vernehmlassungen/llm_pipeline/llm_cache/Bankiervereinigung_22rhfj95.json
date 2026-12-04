@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Art. 12a E-GwV: «von sich aus» einfügen und Sicherstellungsmassnahmen präzisieren",
+  "Art. 12b: keine Abbruchmitteilung an MROS",
+  "Art. 4 E-MGwV: Fristbeginn am Tag der Meldung"
+ ],
+ "beleg_zitat": "Insgesamt hätten wir es begrüsst, wenn die Banken weiterhin lediglich der GwV-FINMA unterstellt geblieben wären.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBVg hat einen eigenen Brief eingereicht und steht im Verzeichnis der Eingaben. Sie stellt punktuelle, präzisierende Änderungsanträge zu Art. 12a, 12b E-GwV und Art. 4 E-MGwV. Diese berühren weder ein Kernelement der Vorlage noch den Auftrag der SBVg und lehnen die Vorlage nicht ab. Daher zustimmung_mit_aenderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8064,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 504
+}

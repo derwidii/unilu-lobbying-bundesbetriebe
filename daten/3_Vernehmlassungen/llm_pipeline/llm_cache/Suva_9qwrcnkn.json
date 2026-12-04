@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Zustimmend zur Teilrevision der Vorlage äusserten sich die IV-Stellen-Konferenz, die Arbeitsintegration Schweiz, die Medizinaltarifkommission MTK sowie die SUVA.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt der SUVA eine Zustimmung zur IVG-Teilrevision zu (Art. 21bis Abs. 3) und hält fest, dass sie sich nicht zum Inklusionsrahmengesetz äussert. Es sind keine Anträge erkennbar, daher Zustimmung. Die Vorlage betrifft die Suva nur indirekt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4083,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 408
+}

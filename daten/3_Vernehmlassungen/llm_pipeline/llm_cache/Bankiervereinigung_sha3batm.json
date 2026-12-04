@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Verzicht auf Erhöhung der Risikogewichte für Wohnrenditeliegenschaften",
+  "Leverage Ratio im Kleinbankenregime bei 8 Prozent belassen",
+  "LCR-Schwellenwert von 120 auf 110 Prozent senken"
+ ],
+ "beleg_zitat": "Wir lehnen die Verschärfung der ERV bzw. die Erhöhung der Risikogewichte für grundpfandgesicherte Kredite für Wohnrenditeliegenschaften im Inland mit Belehnungsgrad von über zwei Drittel des Verkehrswerts vehement ab.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBVg begrüsst das Kleinbankenregime ausdrücklich, lehnt aber die Erhöhung der Risikogewichte für Wohnrenditeliegenschaften, ein Kernelement der Vorlage, vehement ab und will stattdessen Selbstregulierung. Zudem verlangt sie Anpassungen der Schwellenwerte. Beide Briefe stammen von der SBVg.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8345,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 531
+}

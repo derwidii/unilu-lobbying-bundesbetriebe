@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Pro",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Kürzung der BIF-Einlage (Bundesanteil) prüfen",
+  "Dezentrale Aufgabenverteilung und fiskalische Äquivalenz beim Geoinformationsgesetz",
+  "Umsetzungskosten dürfen Entlastung nicht übersteigen"
+ ],
+ "beleg_zitat": "economiesuisse befürwortet die Überprüfung der Bundesaufgaben und das damit verbundene Ziel, den Bundeshaushalt durch Effizienzsteigerungen und Lockerung von Ausgabenbindungen zu entlasten.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "economiesuisse unterstützt die Vorlage im Grundsatz und stellt nur punktuelle Anliegen (u.a. Prüfung einer weiteren BIF-Kürzung, Umsetzungskosten), die weder ihr Kerngeschäft noch ein Kernelement ablehnen. Der Brief 1 stammt von economiesuisse; der zweite Teil (Kanton Aargau) und der dritte (SP Schweiz) stammen von anderen Absendern, daher teilweise korrekte Zuordnung.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 12789,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 558
+}

@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "keine_gesamtbeurteilung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Von der Identitas AG wird bemerkt, dass die vorgeschlagenen Änderungen in diesen Artikeln technische Anpassungen seitens",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt der Identitas AG eine Bemerkung zu den Änderungen der IdTVD-V zu (technische Anpassungen). Es ist kein Antrag und keine erkennbare Gesamthaltung ersichtlich, der Text ist aber abgeschnitten. Die Vorlage betrifft Identitas direkt, da sie ihre eigene Verordnung regelt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2096,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 393
+}

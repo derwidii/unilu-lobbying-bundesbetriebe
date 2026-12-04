@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Kantonsanteil 75% an der Ergänzungssteuer",
+  "Bundesanteil nur für Standortattraktivität (in der Verfassung verankern)",
+  "Keine Senkung der Schwellenwerte, KMU ausgenommen"
+ ],
+ "beleg_zitat": "Toute- fois, le projet mis en consultation remplit les exigences de l’usam, puisqu’il prévoit l’exclusion des PME ainsi que des mesures compensatoires.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der sgv lehnt die Mindestbesteuerung grundsätzlich ab, widersetzt sich dem Projekt aber nicht, da KMU ausgenommen sind. Er verlangt aber eine Änderung der Verteilung der Einnahmen (Kantonsanteil 75% statt 100%, Zweckbindung des Bundesanteils, in der Verfassung zu verankern), was ein Kernelement der Vorlage berührt. Daher grundlegende Vorbehalte.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8768,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 496
+}

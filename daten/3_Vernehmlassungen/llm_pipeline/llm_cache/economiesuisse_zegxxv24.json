@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "Zustimmung mit Vorbehalt",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Verdoppelung des Prämienzuschlags ablehnen, nur moderate Erhöhung",
+  "Stiftung: Projekte extern vergeben, Personalkosten senken",
+  "Keine Finanzierung von Sozialpartnerschafts-/BGM-Aktivitäten"
+ ],
+ "beleg_zitat": "economiesuisse lehnt die Verdoppelung des Prämienzuschlages für die Prävention ab.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse lehnt die Verdoppelung des Beitrags, also das Kernelement der Vorlage (Erhöhung auf 4.80 Franken), ab und stimmt nur einer ersten, moderaten Erhöhung unter Bedingungen zu. Der Ergebnisbericht ordnet sie als Zustimmung mit Vorbehalt ein, nach Codebuch ist es aber grundlegende_vorbehalte (Kriterium a). Der Brief stammt tatsächlich von economiesuisse.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8480,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 511
+}

@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "grundsätzlich begrüsst",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Förderungsvoraussetzungen niederschwelliger (Art. 2 Abs. 2, früher geförderte Projekte zulassen)",
+  "Innovationscharakter (Art. 2 Abs. 1 lit. e) streichen",
+  "Auflage zur freien Verwendung der Ergebnisse lockern"
+ ],
+ "beleg_zitat": "Die Post begrüsst es, dass der Bund Massnahmen ergreift, um E-Government voranzutreiben.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Post begrüsst die Vorlage im Grundsatz und verlangt punktuelle Lockerungen der Förderungsvoraussetzungen sowie Open-Source-Auflagen. Dies berührt weder Kernelement der Vorlage noch ihr Kerngeschäft; sie ist als potenzielle Gesuchstellerin nur indirekt betroffen. Der Ergebnisbericht nennt sie unter den grundsätzlich Begrüssenden.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10287,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 514
+}

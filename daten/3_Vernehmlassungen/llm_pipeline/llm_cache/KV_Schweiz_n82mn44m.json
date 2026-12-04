@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Alle Finanzierungsvarianten ablehnen",
+  "Keine Reduktion des Bundesbeitrags",
+  "Gesamtperspektive der Finanzierung im Reformvorschlag 2026"
+ ],
+ "beleg_zitat": "Der Kaufmännische Verband lehnt alle Finanzierungsvarianten in der Vorlage in dieser Form ab.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der KV Schweiz hat einen eigenen Brief eingereicht und lehnt alle Finanzierungsvarianten ab, also das Kernelement Finanzierung, nicht aber die Umsetzung der 13. AHV-Rente als Ganzes. Daher grundlegende Vorbehalte (Kriterium a). Er ist als Verband nur indirekt betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3664,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 436
+}

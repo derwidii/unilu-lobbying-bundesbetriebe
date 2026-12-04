@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "EBG als Spezialgesetz geht RPG vor (Art. 16 Abs. 4 nicht auf Bahninfrastruktur anwendbar)",
+  "Ausnahmen für Verkehrsanlagen bei Stabilisierungszielen beibehalten",
+  "separates Ausweisen der Bodenversiegelung durch Verkehrsanlagen"
+ ],
+ "beleg_zitat": "Nach Auffassung der SBB geht das Eisenbahngesetz (EBG; SR 742.101) als Spezialgesetz dem RPG vor. Folglich finde der vorgeschlagene Absatz 4 auf Bahninfrastrukturen keine Anwendung.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt die SBB bei den Unterstützern der allgemeinen Ziele und bei jenen, die Verbesserungen fordern. Ihre Anliegen sind klärend bzw. punktuell und begrüssen die Ausnahmen für Verkehrsanlagen, sodass zustimmung_mit_aenderungen passt. Ein Brief liegt nicht vor.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5053,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 552
+}

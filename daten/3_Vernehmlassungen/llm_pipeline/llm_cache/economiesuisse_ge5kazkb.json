@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Zusätzliche Werbeverbote (Art. 17 Abs. 2, Art. 18, Art. 19) ersatzlos streichen",
+  "Neuartige Produkte differenzierter regeln",
+  "Swiss Finish bei Warnhinweisen und Konsumenteninformationsverbote streichen"
+ ],
+ "beleg_zitat": "Abschliessend kann gesagt werden, dass der zweite Vorentwurf nur unter Berücksichtigung der Änderungs- und Streichungswünsche akzeptiert werden kann.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse hat zwei identische Briefe eingereicht (Duplikat) und verlangt die ersatzlose Streichung der zusätzlichen Werbeverbote, ein Kernelement der Vorlage, sowie weitere Änderungen. Die Vorlage wird nur unter diesen Bedingungen akzeptiert, daher grundlegende Vorbehalte. Als Wirtschaftsdachverband ist economiesuisse nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8475,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 530
+}

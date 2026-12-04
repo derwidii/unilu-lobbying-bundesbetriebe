@@ -1,0 +1,25 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "eignerpolitisch_organisatorisch",
+ "kernforderungen": [
+  "Art. 4 IdTVD-V: Verantwortung statt Eigentum an IT-Infrastruktur",
+  "Ergänzung Art. 13 Abs. 2 (Nutzungsart auf Tierebene)"
+ ],
+ "beleg_zitat": "Identitas AG unterstützt als Betreiberin der TVD die vorgeschlagenen Anpassungen. Zusätzlich schlagen wir Ergänzungen in den Art. 4 und 13 vor.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Identitas AG unterstützt die Anpassungen der IdTVD-Verordnung grundsätzlich, verlangt aber eine wesentliche Änderung von Art. 4 (Eigentum vs. Verantwortung für die IT-Infrastruktur), was ihr Kerngeschäft und ihren gesetzlichen Auftrag direkt betrifft. Der Ergebnisbericht bestätigt die Forderung zu Art. 4. Der Brief stammt von Identitas AG.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8150,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 524
+}

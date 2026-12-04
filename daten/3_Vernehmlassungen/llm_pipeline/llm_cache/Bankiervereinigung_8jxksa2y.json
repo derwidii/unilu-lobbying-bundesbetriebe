@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Dachverbände: stimmen dem zweiten Beitrag grundsätzlich zu, sofern bestimmte Bedingungen eingehalten werden",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Gesamtbeurteilung mit laufenden Verhandlungen (u.a. Äquivalenz im Finanzbereich)",
+  "Schwerpunkte Berufsbildung und Migration befürwortet"
+ ],
+ "beleg_zitat": "Gemäss economiesuisse und SBVg muss aber im Rahmen einer Gesamtbeurteilung der laufenden Verhandlungen (Marktzugangsregelung, Strom, Äquivalenzverfahren im Finanzbereich sowie der anderen für die Wirtschaft relevanten Dossiers) über einen zweiten Beitrag entschieden werden.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt der SBVg Zustimmung zum Beitrag als Investition zu, verbunden mit der Bedingung einer Gesamtbeurteilung der Verhandlungen. Das ist ein politischer Vorbehalt, aber kein Antrag, der ein Kernelement der Vorlage oder das Kerngeschäft der SBVg direkt ändert; daher Zustimmung mit Änderungen. Die Bankiervereinigung ist von der Vorlage nur indirekt betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2149,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 622
+}

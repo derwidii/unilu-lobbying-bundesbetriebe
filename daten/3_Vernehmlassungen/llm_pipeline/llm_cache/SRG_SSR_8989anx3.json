@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "begrüssen die Vernehmlassungsvorlage weitgehend, sehen aber zu einzelnen Themen Anpassungsbedarf",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Art. 182a Abs. 3 E-AVO präzisieren",
+  "Medienberichterstattung zu Versicherungsprodukten nicht als Versicherungsvermittlung"
+ ],
+ "beleg_zitat": "Insbesondere keine Versicherungsvermittlung liegt vor bei Medienberichterstattungen zu Versicherungsprodukten",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SRG hat einen eigenen Brief eingereicht und äussert sich nur zu einer Bestimmung (Art. 182a Abs. 3 E-AVO) mit einem präzisierenden Antrag. Dieser berührt weder Kernelement noch Kerngeschäft der SRG; der Ergebnisbericht ordnet sie unter weitgehende Zustimmung mit Anpassungsbedarf ein.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4903,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 493
+}

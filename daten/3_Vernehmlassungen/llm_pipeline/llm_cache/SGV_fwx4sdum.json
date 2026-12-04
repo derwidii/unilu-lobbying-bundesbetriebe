@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Frist Art. 17d Abs. 3 auf drei Monate senken",
+  "Handelbarkeit von CO2 erleichtern",
+  "Änderung NISV und Methan-Werte ablehnen"
+ ],
+ "beleg_zitat": "Der sgv lehnt die Änderungen ab. Sie sind in der Lage, den weiteren Ausbau von 5G noch stärker zu blockieren.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der sgv hat einen eigenen Brief eingereicht und lehnt mehrere Kernelemente des Pakets ab (Methan-Werte in Anhang 1, NISV-Änderung, Massnahmen für Personenwagen, Lärmschutz Art. 7). Er lehnt die Vorlage nicht als Ganzes ab, daher grundlegende Vorbehalte.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8835,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 447
+}

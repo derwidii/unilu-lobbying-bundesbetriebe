@@ -1,0 +1,20 @@
+{
+ "teilnahme": "teilnahme_ohne_inhalt",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Schweizerische Bauernverband steht im Anhang «Liste», doch die Überschrift lässt offen, ob es sich um Adressaten oder Teilnehmende handelt. Fliesstext und Brief fehlen, daher liegt keine inhaltliche Aussage vor. Die Zeile nennt zudem zusammen mit der Bankiervereinigung ein gleiches Kürzel, was die Zuordnung unsicher macht.",
+ "konfidenz": "tief",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 733,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 341
+}

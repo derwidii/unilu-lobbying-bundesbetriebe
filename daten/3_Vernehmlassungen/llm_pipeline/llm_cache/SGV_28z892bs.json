@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Grundsätzliche Zustimmung",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Art. 21 E-AFV streichen (Aufklärungspflichten Automobilhändler)",
+  "Einzelgenehmigungen/nationale Typengenehmigungen ermöglichen (Art. 12)",
+  "Art. 29 Parkierungsflächen präzisieren"
+ ],
+ "beleg_zitat": "Der Schweizerische Gewerbeverband befürwortet die Vorlagen im Grundsatz.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der sgv (Brief 1) befürwortet die Vorlagen im Grundsatz und verlangt nur punktuelle Anpassungen (Art. 12, 21, 29, 18), die weder Kernelemente der Vorlage noch sein Kerngeschäft wesentlich berühren; er vertritt KMU als Dachverband. Brief 2 stammt von Greenpeace und Brief 3 von der RZU, also von anderen Absendern.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 13550,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 476
+}

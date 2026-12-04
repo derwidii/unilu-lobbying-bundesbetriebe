@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "direkt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Die Suva ist Gegenstand der Vorlage, im Material finden sich aber nur Aussagen anderer. Die beiden Briefe stammen vom Kanton Zürich und von der Mitte, nicht von der Suva. Im Ergebnisbericht werden der Suva keine Aussagen zugeschrieben und das Verzeichnis der Teilnehmenden ist nicht ersichtlich.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5806,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 319
+}

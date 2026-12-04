@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Zugriff auf Grundbuchdaten von Drittparzellen auch für Firmen und Institutionelle wie die SBB als Bundesbetrieb"
+ ],
+ "beleg_zitat": "Wir stellen den Antrag, dass der Zugriff auf Grundbuchdaten von Drittparzellen auch zukünftig durch Firmen und Institutionelle, die wie die SBB schweizweit als Bundesbetrieb wirken, ermöglicht wird.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBB AG (Immobilien) hat einen eigenen Brief eingereicht und verlangt einen punktuellen Zugriff auf Drittparzellen-Grundbuchdaten. Das berührt weder ein Kernelement der Vorlage noch das Kerngeschäft oder die Finanzierung wesentlich, daher Zustimmung mit Änderungen. Beide Briefe sind identisch (Duplikat) und stammen von der SBB.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5088,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 495
+}

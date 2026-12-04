@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Beizug fachlich qualifizierter Person zwingend (Art. 24a Abs. 2 ArGV 3)",
+  "Tätigkeitenliste beibehalten"
+ ],
+ "beleg_zitat": "Der SGB begrüsst die Revision der ArGV 1 und ArGV 3 zur Umsetzung und Vollzug der Pflichten zum sicheren Umgang mit Chemikalien am Arbeitsplatz.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGB unterstützt die Revision und verlangt nur eine Verschärfung in Art. 24a Abs. 2 (zwingender Beizug einer Fachperson). Das ist ein punktueller Antrag, der weder Kernelement der Vorlage noch das Kerngeschäft des SGB betrifft; die Vorlage wird als Ganzes unterstützt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6759,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 448
+}

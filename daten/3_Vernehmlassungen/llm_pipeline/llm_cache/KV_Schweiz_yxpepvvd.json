@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Geschütztes Bezeichnungsrecht als Höhere Fachschule",
+  "Gemeinsame Trägerschaft von OdA und Bildungsanbietern",
+  "Streichung der Voraussetzungen b und c sowie der staatlichen Befristung"
+ ],
+ "beleg_zitat": "Der Kaufmännische Verband fordert das geschützte Bezeichnungsrecht der Bildungsstätte als Höhere Fachschule, wenn mindestens ein anerkannter HF-Bildungsgang geführt wird.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der KV Schweiz begrüsst die Aktualisierung der MiVo-HF grundsätzlich, verlangt aber als unabdingbar ein neues Bezeichnungsrecht (mehr als die Vorlage). Als Träger Höherer Fachschulen (SIB) verlangt er zudem wesentliche Änderungen bei Trägerschaft, Genehmigungsvoraussetzungen und Befristung, was sein Kerngeschäft berührt. Der erste Brief stammt vom KV Schweiz, der zweite (sfb Bildungszentrum) von einem anderen Absender.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10126,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 576
+}

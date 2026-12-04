@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Subsidiäres E-ID-System des Bundes als Pflicht ab Inkrafttreten",
+  "Identitäts-Broker als Bindeglied der IdP",
+  "Antragstellung auch bei Passstelle/Migrationsbehörde"
+ ],
+ "beleg_zitat": "Aus Sicht der Swisscom sollte das subsidiäre E-ID-System des Bundes gemäss Art. 13 VE nicht eine Möglichkeit, sondern eine Pflicht auf den Zeitpunkt des Inkrafttretens des Gesetzes sein.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt Swisscom mehrere Positionen zu: Sie begrüsst die Aufgabenteilung, verlangt aber eine Pflicht des Bundes zu einem eigenen E-ID-System, einen Identitäts-Broker und weitere Ergänzungen. Die Pflicht des Bundes geht deutlich über die Vorlage hinaus (Kriterium c). Swisscom steht zudem im Verzeichnis der Eingaben.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4107,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 544
+}

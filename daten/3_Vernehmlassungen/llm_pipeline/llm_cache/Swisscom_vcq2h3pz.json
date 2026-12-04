@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "direkt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Swisscom AG steht im Ergebnisbericht in der Tabelle als Teilnehmerin mit Stellungnahmen zu fünf Verordnungen. Die beiden Briefe stammen vom Regierungsrat Zürich und von der SSK und erwähnen Swisscom nur; die Zuordnung ist falsch. Der Inhalt von Swisscoms eigener Stellungnahme ist im Material nicht enthalten, daher keine Positionsangabe.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 13540,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 351
+}

@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "direkt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "PostAuto AG, RegionAlps, Schweizerische Südostbahn AG, die Verkehrsbetriebe Zürich, die Zentralbahn AG haben auf die Stellungnahme des VöV verwiesen.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "PostAuto AG (zur Post gehörig) steht im Teilnehmerverzeichnis und verweist laut Ergebnisbericht auf die Stellungnahme des VöV, der die Verordnung begrüsst und nur Konkretisierungen wünscht. Die Haltung des VöV wird übernommen: Zustimmung mit offenerer Formulierung, im Material nicht klar als materieller Antrag der Post erkennbar.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4001,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 415
+}

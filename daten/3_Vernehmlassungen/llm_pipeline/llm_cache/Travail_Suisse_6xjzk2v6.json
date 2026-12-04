@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "begrüssen die Vorlage im Grundsatz, wünschen aber weitergehende Massnahmen",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Kurzurlaub auf 5 Tage verlängern",
+  "Betreuungsurlaub 24 statt 14 Wochen",
+  "Einbezug von Angehörigen ohne Erwerbstätigkeit und Behinderung/chronische Krankheit"
+ ],
+ "beleg_zitat": "Nous regrettons que les mesures proposées soient minimalistes et incomplètes.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Travail.Suisse unterstützt die Vorlage im Grundsatz, verlangt aber deutlich weitergehende Massnahmen (längere Urlaube, zusätzliche Personenkreise), was Kriterium c erfüllt. Brief 1 stammt von Travail.Suisse selbst; Brief 2 ist die Eingabe der IG Betreuende und pflegende Angehörige (Travail.Suisse als Mitglied), nicht von Travail.Suisse allein.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 16170,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 512
+}

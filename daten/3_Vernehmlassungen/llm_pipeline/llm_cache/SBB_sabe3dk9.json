@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "TEILWEISE einverstanden (Frage 4a, Personenverkehr)",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "zusätzliche Angebote bzw. Haltestellen in den Ausbauschritt aufnehmen",
+  "Klärung der Folgekosten bei Finanzierung durch Dritte",
+  "Klärung von Eigentumsverhältnissen und Abschreibung"
+ ],
+ "beleg_zitat": "Verschiedene Teilnehmende (u.a. Kanton BS sowie SAB, SBB, BLS) regen an, zusätzliche Angebote bzw. Haltestellen in den Ausbauschritt aufzunehmen.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt der SBB Anregungen zu zusätzlichen Angeboten/Haltestellen und zur Klärung von Folgekosten bei Drittfinanzierung zu; sie ist unter 'teilweise einverstanden' bei Frage 4a aufgeführt. Eine Gesamtposition ist nicht ausdrücklich belegt; die Anregungen sind punktuell, ohne Ablehnung eines Kernelements, daher Zustimmung mit Änderungen. Kein Brief vorhanden, Einordnung daher unsicher.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5203,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 592
+}

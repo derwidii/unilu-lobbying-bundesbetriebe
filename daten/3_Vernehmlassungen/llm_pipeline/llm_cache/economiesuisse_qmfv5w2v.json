@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Verzicht auf Abschaffung gleichwertiger kantonaler Weinhandelskontrolle",
+  "Keine Verschärfung der Zulassungsbedingungen in der Strukturverbesserungsverordnung",
+  "Keine höheren Staatsausgaben bei Direktzahlungen"
+ ],
+ "beleg_zitat": "Deshalb sollte auf die vorgeschlagene Abschaffung der gleichwertigen kantonalen Weinhandelskontrolle für Eigenproduzenten verzichtet werden.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse äussert sich in einem eigenen Brief aus gesamtwirtschaftlicher Sicht, begrüsst mehrere Änderungen und lehnt einzelne (Strukturverbesserung, Weinkontrolle) ab. Dies sind punktuelle Anträge, die weder Kernelement der Vorlage noch das Kerngeschäft des Verbands betreffen. Der Ergebnisbericht bestätigt die Haltung.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5790,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 517
+}

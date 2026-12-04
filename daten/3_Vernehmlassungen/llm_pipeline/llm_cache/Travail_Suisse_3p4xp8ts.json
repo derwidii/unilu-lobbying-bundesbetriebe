@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Verzicht auf Flexibilisierung des Arbeitsgesetzes",
+  "Erhalt der Arbeitszeiterfassung",
+  "Schutz der Sozialpartnerschaft (Art. 73a ArGV 1)"
+ ],
+ "beleg_zitat": "Insbesondere die Gewerkschaften39 empfinden das Vorgehen, bereits innert Kürze nach Inkrafttreten der sozialpartnerschaftlich gefundenen Lösung wieder eine Änderung vorzunehmen, als stossend.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Travail.Suisse steht im Verzeichnis der eingereichten Stellungnahmen und wird im Ergebnisbericht (Fussnote 39) den Gewerkschaften zugerechnet, die das Vorgehen als stossend empfinden und die Vorlage ablehnen. Die Ablehnung ist nur indirekt aus der Gruppenzuordnung und dem Kontext abgeleitet, daher mittlere Konfidenz.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1904,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 511
+}

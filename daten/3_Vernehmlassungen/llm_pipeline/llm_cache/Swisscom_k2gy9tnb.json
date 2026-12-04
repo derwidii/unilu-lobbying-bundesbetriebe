@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Kostentragung durch Bund/Kantone für nur BZG-bedingte Anforderungen",
+  "Beeinträchtigung des Mobilfunknetzes nur gemäss FMG",
+  "Frühzeitige Planung Migration UKW auf DAB+"
+ ],
+ "beleg_zitat": "Swisscom trägt die Kosten für Dinge, die sie selber nutzt und für Anforderungen, die sie für eigene Zwecke erfüllen muss.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt Swisscom mehrere Aussagen zu einzelnen Artikeln zu (Kostenregelung, Mobilfunknetz, Notfallradio). Sie zeigt Interesse an Zusammenarbeit und stellt punktuelle Anträge; eine grundsätzliche Ablehnung eines Kernelements oder ihres Kerngeschäfts ist nicht erkennbar, die Kostenregelung ist eher präzisierend.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4549,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 504
+}

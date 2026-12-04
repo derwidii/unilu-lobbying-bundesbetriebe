@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Keine zusätzlichen Grundkosten für aushelfenden Träger, der bereits als zuständiger Träger Grundkosten trägt"
+ ],
+ "beleg_zitat": "SUVA und SGV sind nicht damit einverstanden, dass ein Versicherer in seiner Funktion als aushelfender Träger zusätzliche Grundkosten zu tragen hat",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Der Ergebnisbericht schreibt der SUVA Unterstützung der Verbindungsstellen (Art. 17b) und eine Ablehnung bei Art. 17g (Grundkosten) zu. Der Brief stammt von der Medizinaltarif-Kommission UVG (MTK), nicht von der Suva; die Suva ist nur in Cc. Der Antrag ist punktuell und betrifft weder ein Kernelement noch Auftrag oder Finanzierung wesentlich, daher Zustimmung mit Änderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3079,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 493
+}

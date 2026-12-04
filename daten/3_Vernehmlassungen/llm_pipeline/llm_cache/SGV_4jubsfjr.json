@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Verwaltungsaufwand auf Minimum beschränken",
+  "Regulierungsfolgenabschätzung"
+ ],
+ "beleg_zitat": "L'usam soutient les mesures de preparation et de prevention de graves penuries proposees,",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 2 stammt vom Schweizerischen Gewerbeverband (usam) und unterstützt die Vorlage, verlangt nur eine Folgenabschätzung und minimalen Verwaltungsaufwand. Brief 1 stammt vom Schweizerischen Gemeindeverband und ist falsch zugeordnet.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5644,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 372
+}

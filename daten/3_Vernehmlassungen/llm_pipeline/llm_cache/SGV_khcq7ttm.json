@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "begrüsst den vorgeschlagenen Kredit von 4398 Millionen",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Der Schweizerische Gewerbeverband sgv unterstützt die Vorlage.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der sgv hat einen eigenen Brief eingereicht, in dem er die Vorlage unterstützt und keine materiellen Anträge stellt. Der Ergebnisbericht nennt ihn unter denen, die den Kredit begrüssen. Als Wirtschaftsdachverband ist er nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4004,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 352
+}

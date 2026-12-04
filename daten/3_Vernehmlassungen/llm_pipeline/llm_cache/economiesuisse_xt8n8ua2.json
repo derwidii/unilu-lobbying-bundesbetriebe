@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Allgemeine Zustimmung zum Vorentwurf",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [],
+ "beleg_zitat": "Die Übertragung von Unternehmen oder anderer Vermögen, die eine Gesamtheit bilden, wird erleichtert. Das ist gut für die Wirtschaft.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht führt economiesuisse unter den Organisationen mit allgemeiner Zustimmung zum Vorentwurf und nennt sie bei mehreren positiven Argumenten (Pflichtteile, Unternehmensnachfolge, Mittelweg) sowie bei der Befürwortung des Pflichtteilsverlusts bei Scheidungsverfahren. Anträge sind im Material nicht erkennbar; es liegt kein Brief vor.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5535,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 426
+}

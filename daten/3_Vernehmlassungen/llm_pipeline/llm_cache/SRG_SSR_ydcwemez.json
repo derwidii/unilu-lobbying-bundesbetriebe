@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "SRG von zyklischen Netzabschaltungen ausnehmen (inkl. Produktion)",
+  "Angebote der SRG vom Streaming-Verbot ausnehmen",
+  "Streaming-Auflösung nur auf HD statt SD beschränken"
+ ],
+ "beleg_zitat": "Die SRG als wichtige kritische Infrastruktur muss ebenfalls von zyklischen Netzabschaltungen ausgenommen werden, damit sie ihren gesetzlichen und konzessionsrechtlichen Verpflichtungen nachkommen",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Die SRG hat einen eigenen Brief eingereicht und der Ergebnisbericht schreibt ihr die Anregung zur Ausnahme vom Streaming-Verbot zu. Sie verlangt wesentliche Änderungen, die ihren Leistungsauftrag direkt betreffen (Ausnahme von Netzabschaltungen, Streaming), ohne die Vorlage insgesamt abzulehnen. Der Brief 1 stammt von der SRG; im Material hängen jedoch fremde Dokumente an (Drogistenverband-Formular), daher nur teilweise korrekt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6884,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 582
+}

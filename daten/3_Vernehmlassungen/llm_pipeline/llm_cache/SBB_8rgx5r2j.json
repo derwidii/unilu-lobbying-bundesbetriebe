@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Busse nicht nur bei Vorsatz, auch Fahrlässigkeit/Höhe in Frage gestellt",
+  "Art. 53: Pflicht statt Möglichkeit, Verantwortliche zu bestrafen"
+ ],
+ "beleg_zitat": "Unter anderem SBB, Raiffeisen.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt die SBB in Fussnoten 607 (Bussenhöhe in Frage gestellt) und 618 (Art. 53), womit ihr inhaltliche Aussagen zu einzelnen Strafbestimmungen zugeschrieben werden. Es sind punktuelle Anträge ohne Berührung von Kernelement oder Kerngeschäft; die Gesamthaltung ist nicht erkennbar, daher moderat eingestuft.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2251,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 462
+}

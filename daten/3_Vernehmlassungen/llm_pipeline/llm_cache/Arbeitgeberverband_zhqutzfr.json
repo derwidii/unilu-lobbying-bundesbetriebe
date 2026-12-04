@@ -1,0 +1,20 @@
+{
+ "teilnahme": "verzicht",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "keine",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "Da das Vernehmlassungsverfahren «Multikanalstrategie zur Information, Warnung und Alarmierung der Bevölkerung» unsere Mitglieder nicht tangiert, verzichtet der Schweizerische Arbeitgeberverband auf eine Stellungnahme zu dieser Vernehmlassung.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 2 stammt vom SAV und enthält einen ausdrücklichen Verzicht auf Stellungnahme. Brief 1 ist von der KSSD (Konferenz der Städtischen Sicherheitsdirektoren) an den Städteverband, nur die letzte Seite (Rückmeldeformular) gehört zum SAV. Der Akteur steht zudem im Verzeichnis.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6749,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 433
+}

@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Bahnspezifische Bedürfnisse berücksichtigen (Kabotage, Begriff Fahrzeuge)",
+  "Anmeldepflicht natürliche Person im Bahnverkehr ersatzlos streichen",
+  "Begriff «Beförderer» statt «Transportverantwortliche»"
+ ],
+ "beleg_zitat": "Grundsätzlich begrüsst die SBB die durch die Totalrevision angestossene Bestrebung nach vereinfachten und vereinheitlichten Zollprozessen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBB begrüsst die Vorlage grundsätzlich, verlangt aber wesentliche Änderungen, die ihr Kerngeschäft im Schienenverkehr betreffen: ersatzlose Streichung der Anmeldepflicht der natürlichen Person im Eisenbahnverkehr, Anpassungen bei der Kabotage und beim Transitverfahren. Der Brief stammt von der SBB und ist korrekt zugeordnet.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10485,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 511
+}

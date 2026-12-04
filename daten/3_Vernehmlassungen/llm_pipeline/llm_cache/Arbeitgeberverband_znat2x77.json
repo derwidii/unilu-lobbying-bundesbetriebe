@@ -1,0 +1,20 @@
+{
+ "teilnahme": "verzicht",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "Gerne senden wir Ihnen in der Beilage unseren Verzicht auf Stellungnahme wunschgemäss als pdf- und word- Dokument in eingangs erwähnter Angelegenheit",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Brief 1 stammt vom Schweizerischen Arbeitgeberverband und enthält ausdrücklich den Verzicht auf Stellungnahme. Brief 2 ist die Einladung der EZV an die Verbände sowie Fragebögen anderer Organisationen (Verband öV, ATE), die dem Akteur nicht zuzuordnen sind.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5680,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 379
+}

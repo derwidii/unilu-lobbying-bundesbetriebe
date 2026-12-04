@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Nachhaltigkeit und soziale Standards als verbindliche Bedingung",
+  "Paritätische Kommission zur Kontrolle",
+  "Wettbewerbsüberwachung und transparente Konzessionsvergabe"
+ ],
+ "beleg_zitat": "Der Kaufmännische Verband Schweiz begrüsst grundsätzlich die vorgeschlagene Befreiung der Konzessionserteilung an Flughäfen von der öffentlichen Ausschreibungspflicht",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der KV Schweiz hat einen eigenen Brief eingereicht und begrüsst die Befreiung von der Ausschreibungspflicht, verlangt aber Auflagen zu Nachhaltigkeit, Sozialstandards und Kontrolle. Diese Anträge betreffen weder ein Kernelement der Vorlage noch Kerngeschäft oder Finanzierung des Verbands, daher Zustimmung mit Änderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9261,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 501
+}

@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Abgrenzung E-ID als Identifikations- statt Authentifikationsmittel (Art. 1 Abs. 1bis)",
+  "Öffentliche oder private Anlaufstellen (Art. 8)",
+  "Finanzhilfen für digitale Geschäftsmodelle (Art. 25bis)"
+ ],
+ "beleg_zitat": "Wir sind der Ansicht, dass der vorliegende Gesetzesentwurf den politischen Auftrag gut umsetzt und die zentralen Grundsätze «privacy by design», «Datensparsamkeit» und «dezentrale Datenspeicherung» angemessen berücksichtigt.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Post begrüsst den Entwurf klar und stellt punktuelle Änderungsanträge (Abgrenzung Authentifizierung, private Anlaufstellen, Finanzhilfen, Weiterführung bestehender Systeme). Diese berühren weder ein Kernelement der Vorlage noch das Kerngeschäft der Post wesentlich, daher Zustimmung mit Änderungen. Direkt betroffen als möglicher Anbieter im E-ID-Ökosystem (SwissSign, Filialnetz).",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10011,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 570
+}

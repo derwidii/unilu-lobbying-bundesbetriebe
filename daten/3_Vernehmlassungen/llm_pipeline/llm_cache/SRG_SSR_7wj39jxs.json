@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Art. 28 Abs. 2 NDG beibehalten",
+  "Keine Abschwächung von Art. 58 Abs. 3 NDG in Art. 50 Abs. 2 NDG-Rev.",
+  "Quellenschutz der Medienschaffenden wahren"
+ ],
+ "beleg_zitat": "Die Streichung von Art. 28 Abs. 2 des Nachrichtendienstgesetzes («NDG») beeinträchtigt den Quellen- schutz, womit die redaktionellen Interessen der Medienschaffenden und somit auch der SRG erheblich betroffen sind.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SRG SSR hat einen eigenen Brief eingereicht und im Ergebnisbericht wird sie der negativen Medien-Stellungnahme gegen die Streichung von Art. 28 Abs. 2 NDG zugeordnet. Sie lehnt die Vorlage nicht ganz ab, verlangt aber die Beibehaltung des Quellenschutzes, der ihre redaktionelle Tätigkeit (Kerngeschäft) berührt. Die Vorlage betrifft sie nur als Medienunternehmen, daher indirekt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8191,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 586
+}

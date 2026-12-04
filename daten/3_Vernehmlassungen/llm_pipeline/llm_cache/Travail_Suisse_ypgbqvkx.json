@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Streichung der Voraussetzung der Wiederaufnahme der Erwerbstätigkeit (Art. 16c Abs. 3 Bst. b)",
+  "Notfall-Hospitalisierung innert 7 Tagen nach Geburt einbeziehen",
+  "Prüfung durch Ausgleichskassen statt Arbeitgeber"
+ ],
+ "beleg_zitat": "Travail.Suisse, l’organisation faîtière indépendante des travailleurs et des travailleuses, soutient le principe général de la modification de la LAPG",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Travail.Suisse unterstützt die Vorlage im Grundsatz und verlangt präzisierende Änderungen (Streichung einer administrativen Voraussetzung, Ausweitung auf Notfall-Hospitalisierungen innert 7 Tagen). Diese berühren weder ein Kernelement der Vorlage noch das Kerngeschäft des Verbands. Der Ergebnisbericht sagt zwar, die Vorlage gehe nicht weit genug, die Anträge bleiben aber punktuell.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8061,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 542
+}

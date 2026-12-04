@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "begrüssen die Revision im Grundsatz, äusserten jedoch ergänzende und redaktionelle Anpassungsvorschläge",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Streichung des Wortes «mindestens» in Art. 13 Abs. 3bis",
+  "Überdenken der 11-Stunden-Ruhezeitregel nach Auslandreisen",
+  "Präzisierung der Feiertage in Art. 32a Abs. 1"
+ ],
+ "beleg_zitat": "Der Schweizerische Gewerbeverband sgv unterstützt diese Präzisierung, beantragt aber, das Wort «mindestens» zu streichen, da der Begriff unnötigen Interpretationsspielraum schafft und zu Unklarheiten führen kann.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der sgv reichte einen eigenen Brief ein, unterstützt die Revision im Grundsatz und beantragt nur punktuelle Präzisierungen. Der Ergebnisbericht ordnet ihn den Teilnehmenden zu, die die Revision im Grundsatz begrüssen. Kein Kernelement und kein Kerngeschäft des Verbands ist wesentlich berührt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7198,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 559
+}

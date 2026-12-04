@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "Zustimmende Stellungnahmen (Zustimmung mit Einschränkungen)",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Maximallohn deutlich unter einer Million Franken",
+  "Einheitlicher Maximallohn in allen bundesnahen Unternehmen",
+  "Unterstützung Minderheit Piller Carrard (Geschlechtervertretung)"
+ ],
+ "beleg_zitat": "Der Schweizerische Gewerkschaftsbund (SGB) begrüsst den Grundsatz der Vorlage, dass die Gehälter der Topkader von bundesnahen Unternehmen gedeckelt werden sollen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGB begrüsst den Grundsatz, verlangt aber einen deutlich tieferen Maximallohn als die Vorlage (eine Million) und eine einheitliche Regelung für alle Unternehmen. Das betrifft das Kernelement der Vorlage (Höhe der Obergrenze) und geht über die Vorlage hinaus. Der Ergebnisbericht ordnet ihn den Zustimmenden mit Einschränkungen zu.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6540,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 551
+}

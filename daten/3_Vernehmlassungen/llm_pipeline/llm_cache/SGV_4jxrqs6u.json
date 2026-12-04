@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Streichung der landwirtschaftlichen Stimmenmehrheit bei PRE (Art. 11a Abs. 3 Bst. a SVV)",
+  "Investitionskredite auf 100'000 Franken begrenzen (Art. 46)",
+  "Keine wettbewerbsverzerrenden Auswirkungen auf gewerbliche Betriebe"
+ ],
+ "beleg_zitat": "Der Schweizerische Gewerbeverband sgv befürwortet daher die vorgeschlagenen Änderungen, steht dem hohen Regulierungsgrad in der Landwirtschaft und den vor- und nachgelagerten Branchen jedoch kritisch gegenüber.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der erste Brief stammt vom SGV und befürwortet die Vorlage mit punktuellen Anträgen zur SVV, die weder Kernelement der Vorlage noch Kerngeschäft des Verbandes betreffen. Der zweite Teil (SBV-Mail und -Stellungnahme, ACSI) stammt von anderen Absendern und ist falsch zugeordnet.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8043,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 542
+}

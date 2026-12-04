@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Kein Swiss Finish gegenüber EU-Anforderungen",
+  "Sanktionensystem überarbeiten",
+  "Begriffe wie Dritter und EDÖB klarer definieren"
+ ],
+ "beleg_zitat": "Nach Meinung der Hälfte der Teilnehmer14 geht er unnötigerweise über die europäi- schen Anforderungen hinaus («Swiss Finish»)",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt die SBVg mehrfach, u.a. bei der Kritik am Swiss Finish und am Sanktionensystem sowie bei Begriffsdefinitionen. Die Kritik am Sanktionensystem, einem Kernelement der Vorlage, spricht für grundlegende Vorbehalte; eine ausdrückliche Gesamtposition fehlt im Material. Die Betroffenheit ist indirekt, da die Bank als Datenbearbeiterin betroffen ist.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4792,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 496
+}

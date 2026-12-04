@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Äussern Skepsis oder lehnen Winterspiele in der Schweiz ab",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Ablehnung der Bundesbeiträge unter den gegebenen Bedingungen",
+  "Infragestellung der öffentlichen Finanzierung von über 52 Prozent",
+  "Klärung bei unzureichender Finanzierung"
+ ],
+ "beleg_zitat": "Der SGB steht der Vorlage unter den gegebenen Bedingungen ablehnend gegenüber.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGB ausdrücklich eine ablehnende Haltung zur Vorlage zu und nennt ihn in der Spalte der Skeptiker bzw. Gegner. Die Kritik betrifft vor allem die Finanzierung und das Kosten-Nutzen-Verhältnis.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3427,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 443
+}

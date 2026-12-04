@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Unabhängige, verwaltungsexterne Prüfung der Regulierungskosten",
+  "Datenschutz und Datensicherheit auf der zentralen Plattform gewährleisten",
+  "Entlastung der Unternehmen inkl. Landwirtschaftsbetriebe"
+ ],
+ "beleg_zitat": "Der SBV begrüsst auch das Unternehmensentlastungsgesetz. Es schafft Grundlagen für eine effiziente Regulie- rung, konkrete Instrumente und Entlastungsmassnahmen.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SBV hat einen eigenen Brief eingereicht, begrüsst das Unternehmensentlastungsgesetz und verlangt punktuelle Präzisierungen (unabhängige Prüfung der Kostenschätzungen, Datenschutz). Diese berühren weder ein Kernelement der Vorlage noch das Kerngeschäft des Verbands wesentlich. Als Verband ist er nur indirekt betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3041,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 509
+}

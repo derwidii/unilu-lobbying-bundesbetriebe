@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Koordination der Anforderungen und Klarheit zum Geltungsbereich der Fahrpläne (Art. 5 ff.)",
+  "Einbezug der Finanzbranche in die Plattform",
+  "Austausch BAFU–Finanzbranche zur Methodik des Klimatests"
+ ],
+ "beleg_zitat": "Die SBVg begrüsst die Schaffung einer solchen Plattform.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBVg unterstützt das Netto-Null-Ziel und die Verordnung im Grundsatz und schliesst sich economiesuisse an, die im Grundsatz einverstanden ist. Ihre Anliegen (Koordination, Klarheit zum Geltungsbereich, Dialog zum Klimatest) sind präzisierend und berühren weder ein Kernelement der Vorlage noch ihr Kerngeschäft wesentlich.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9325,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 466
+}

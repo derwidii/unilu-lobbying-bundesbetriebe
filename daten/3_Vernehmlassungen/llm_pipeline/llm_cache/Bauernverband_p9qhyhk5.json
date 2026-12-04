@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Gebührenerhöhung ablehnen",
+  "Kosten im Zulassungsprozess senken",
+  "In EU geprüfte Produkte nicht nochmals prüfen"
+ ],
+ "beleg_zitat": "Schweizer Bauernverband, Schweizerischer Saatgutproduzenten-Verband, Schweizerischer Verband der Zuckerrübenpflanzer, Schweizerischer Weinbauernverband SWBV, St. Galler Bauernverband, Verband Lohnunternehmer Schweiz,",
+ "quelle": "beide",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der SBV steht im Ergebnisbericht in der Aufzählung jener Organisationen, die die Anpassungen der Gebührenverordnung ablehnen, und im Verzeichnis der eingegangenen Stellungnahmen. Die Ablehnung der Gebührenerhöhung betrifft einen Teil der Vorlage und die Kosten seiner Mitglieder; die Gesamthaltung ist nur aus den Auszügen erkennbar, daher mittlere Konfidenz.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2594,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 533
+}

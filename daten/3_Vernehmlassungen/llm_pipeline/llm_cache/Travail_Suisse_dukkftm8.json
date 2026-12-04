@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "Allgemein kritisch",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Bereiche mit mehr Nacht- und Sonntagsarbeit ablehnen",
+  "Art. 27 Abs. 1 Bst. b Ziff. 2: bisherige Regelung beibehalten",
+  "Selbstverschuldete Umstände nicht als dringendes Bedürfnis"
+ ],
+ "beleg_zitat": "Allgemein kritisch äussern sich sechs Teilnehmende (SGB, SP, Syna, syndicom Travail.Suisse und UNIA) und lehnen diejenigen Bereiche der Revision ab, die zu mehr Nacht- und Sonntagsarbeit führen.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt Travail.Suisse allgemeine Kritik zu und die Ablehnung der Bereiche mit mehr Nacht- und Sonntagsarbeit, was ein Kernelement der Revision betrifft. Die Vorlage lehnt er nicht als Ganzes ab. Zudem äussert er sich zu einzelnen Artikeln (Art. 27 ArGV 1).",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4323,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 552
+}

@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "Grundsätzliche Zustimmung",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Baldmöglichst umfassende SVG-Revision auf Gesetzesstufe",
+  "Flankierende Massnahmen: Umschulung und Weiterbildung für Chauffeure",
+  "Privilegierung von ÖV-Projekten in der ÖStFV"
+ ],
+ "beleg_zitat": "Umso wichtiger bleibt aber, dass in absehbarer Zeit eine umfassende SVG-Revision folgt, welche diese Fragen im Lichte der bis dahin gewonnenen Klarheit auf Gesetzesstufe regelt.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der SGB begrüsst die Verordnungen grundsätzlich, verlangt aber deutlich mehr als die Vorlage: eine rasche umfassende Gesetzesrevision, sozialpolitische Begleitmassnahmen und ein klares ÖV-Privilegierungskriterium. Der erste Brief stammt vom SGB; der zweite Teil ist ein Fragebogen des ACVS und gehört nicht zum SGB. Daher ist die Zuordnung nur teilweise korrekt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10475,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 562
+}

@@ -1,0 +1,20 @@
+{
+ "teilnahme": "verzicht",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "Da diese Vorlage gemäss Dossieraufteilung zwischen economiesuisse und dem Schweizerische Arbeitgeberverband von economiesuisse behandelt wird, verzichtet der SAV auf eine Stellungnahme zu dieser Vernehmlassung.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "In der Sammlung findet sich eine E-Mail des SAV, in der er ausdrücklich auf eine Stellungnahme verzichtet. Der Hauptbrief stammt vom Comité unitaire romand und die SBB-Mail von einem anderen Absender, daher stimmt die Zuordnung nur teilweise. Der Ergebnisbericht listet den SAV nur in einem Verzeichnis.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6422,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 422
+}

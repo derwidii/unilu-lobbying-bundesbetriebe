@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "Zustimmende Gesamtschweizerische Dachverbände der Wirtschaft",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Automatische Anwendung der 40/60-Lösung bei weiteren Pandemiewellen",
+  "Ausweitung auf indirekt betroffene Betriebe",
+  "Mieterbelastung von 40 Prozent zu hoch"
+ ],
+ "beleg_zitat": "Der SGB begrüsst die vorliegende, durch das Parlament initiierte Vorlage zur Finanzierung der Geschäftsmieten während des durch die Covid-19-Pandemie bedingten Teilstillstands des wirtschaftlichen Lebens grundsätzlich.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGB begrüsst die Vorlage grundsätzlich, verlangt aber eine Ergänzung um eine automatische Wiederanwendung bei künftigen Wellen, eine Ausweitung auf indirekt betroffene Betriebe und eine geringere Mieterbelastung. Das ist mehr als die Vorlage (Kriterium c). Der Ergebnisbericht führt ihn unter den Zustimmenden.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4316,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 551
+}

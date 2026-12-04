@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "JA",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Variante AS 2035 (11.5 Mia.)",
+  "Zusätzliche konkrete Massnahmen",
+  "Erweiterung der Langfristperspektive"
+ ],
+ "beleg_zitat": "Verschiedene Teilnehmende sind grundsätzlich mit den Zielen des Ausbauschrittes einverstanden, wünschen aber die Umsetzung zusätzlicher konkreter Massnahmen oder eine Erweiterung der Langfristperspektive (u.a. Kanton BS, Travail.Suisse).",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht ordnet Travail.Suisse bei den JA-Antworten ein, es unterstützt den Überlastabbau und die Variante AS 2035. Es verlangt aber zusätzliche konkrete Massnahmen und eine erweiterte Langfristperspektive, also mehr als die Vorlage (Kriterium c). Ohne Brief bleibt die Einordnung etwas unsicher.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4522,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 517
+}

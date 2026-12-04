@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "MWST-Erhöhung max. 0,3 Prozentpunkte",
+  "Ausgleichsmassnahmen für Frauen ablehnen",
+  "Flexibilisierung des Rentenalters verschieben"
+ ],
+ "beleg_zitat": "Der sgv lehnt die beantragte Erhöhung der Mehrwertsteuersätze um 1,5 Prozentpunkte entschieden ab.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGV begrüsst den Ansatz und die Angleichung des Referenzalters, lehnt aber die Mehrwertsteuererhöhung (Zusatzfinanzierung) und die Ausgleichsmassnahmen als Kernelemente der Vorlage ab und will die Flexibilisierung verschieben. Das sind Vorbehalte zu Kernelementen, nicht blosse punktuelle Änderungen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10750,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 453
+}

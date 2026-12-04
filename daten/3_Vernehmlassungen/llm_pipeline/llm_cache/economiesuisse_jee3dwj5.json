@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Wirtschaftliche Auswirkungen bei Massnahmen berücksichtigen",
+  "Begriff «wichtige medizinische Güter» präziser definieren",
+  "Finanzierung und fiskalische Äquivalenz klar regeln"
+ ],
+ "beleg_zitat": "economiesuisse begrüsst, dass der Bundesrat die Lehren aus der Covid-19-Pandemie rasch zieht und entsprechend eine Revision des EpGs vorlegt. Diese geht insgesamt in die richtige Richtung.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse hat einen eigenen Brief eingereicht, ist mehrheitlich einverstanden und fordert Präzisierungen sowie Berücksichtigung der Wirtschaftsfolgen. Als Wirtschaftsdachverband ist er nur indirekt betroffen; die Anträge berühren keine Kernelemente der Vorlage.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 11026,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 471
+}

@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Technische Mindestanforderungen an Register im regulierten Finanzmarktbereich",
+  "Klare Definition des verteilten elektronischen Registers",
+  "Transparenzpflichten wie bei Inhaberaktien"
+ ],
+ "beleg_zitat": "Daher erachten wir Mindestanforderungen an die verwendeten Register jedenfalls bei einer Verwendung im regulierten Finanzmarktbereich für erforderlich.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Die FINMA begrüsst die Stossrichtung, hält das rein privatrechtliche Registerkonzept ohne technische Mindeststandards und mit blosser Haftung aber für ungenügend und verlangt mehr als die Vorlage (Mindestanforderungen, Definition, Transparenzpflichten). Der Brief stammt von der FINMA; der Schluss des Dokuments (englischer Text zu Art. 973c ff.) gehört offenbar zu einem anderen Absender, daher teilweise korrekt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9796,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 513
+}

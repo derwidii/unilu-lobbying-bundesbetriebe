@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Zustimmung",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Unterstützung der SAV-Stellungnahme",
+  "praxisnahe, unbürokratische Umsetzung des Inländervorrangs"
+ ],
+ "beleg_zitat": "economiesuisse setzt sich für eine FZA konforme Umsetzung der Masseneinwanderungsinitiative ein und trägt deshalb die vom Parlament am 16. Dezember 2016 beschlossene Umsetzung von Art. 121a BV mit.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse trägt die Umsetzung mit, fordert praxisnahe Lösungen und schliesst sich vorbehaltlos der SAV-Stellungnahme an, deren Inhalt im Material nicht vorliegt. Der Ergebnisbericht führt economiesuisse unter Zustimmung zu Art. 82 und 91b E-VZAE auf.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3168,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 455
+}

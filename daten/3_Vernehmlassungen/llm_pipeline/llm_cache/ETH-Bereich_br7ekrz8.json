@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "im Grundsatz mit der Gesamtvorlage einverstanden",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Prozentsatz betroffener Gewässer von 5 % auf 2 % senken",
+  "Kriterium «mindestens in fünf Gewässern» streichen"
+ ],
+ "beleg_zitat": "Eawag möchte den Prozentsatz der von Überschreitungen betroffenen Gewässer von fünf Prozent auf zwei Prozent senken und die Anforderung \"und mindestens auch in fünf Gewässern\" streichen.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Die Eawag als Institution des ETH-Bereichs steht im Teilnehmerverzeichnis, und der Ergebnisbericht ordnet sie den im Grundsatz Zustimmenden zu und schreibt ihr Anträge zur Definition der verbreiteten Überschreitung zu. Diese Anträge betreffen weder ein Kernelement noch ihr Kerngeschäft. Der Brief ist nur die Übersichtsliste der Stellungnahmen, kein Brief des Akteurs.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7945,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 536
+}

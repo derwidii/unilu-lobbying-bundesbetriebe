@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Travail.Suisse und der SGB unterstützen die Stossrichtung der Vorlage grundsätzlich, auch wenn das heutige System gut funktioniere.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGB mehrfach Unterstützung der Stossrichtung, des neuen Aufsichtsmodells, des QMS/IKS und der Good Governance zu. Es werden keine materiellen Anträge erwähnt, daher Zustimmung. Der SGB ist als Dachverband nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4235,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 370
+}

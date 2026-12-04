@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Variante 1 mit höherem Forschungsanteil in Art. 7 und 9",
+  "Zahl der Bachelor- und Masterabschlüsse als Kriterium bei Fachhochschulen"
+ ],
+ "beleg_zitat": "Travail.Suisse unterstützt die Variante 1, die für die Verteilung der Beiträge einen höheren Forschungsanteil enthält.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Travail.Suisse hat einen eigenen Brief eingereicht und äussert sich zu Art. 7 und 9 mit punktuellen Präferenzen für Varianten und einer Ergänzung. Kein Kernelement und kein eigenes Kerngeschäft betroffen, daher Zustimmung mit Änderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1475,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 428
+}

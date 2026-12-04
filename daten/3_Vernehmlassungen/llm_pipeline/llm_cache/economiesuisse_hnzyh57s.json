@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Vollassoziierung an Erasmus+ weiterhin oberste Priorität",
+  "Entflechtung nur als Ergänzung, nicht als Ersatz"
+ ],
+ "beleg_zitat": "economiesuisse erachtet die Totalrevision der Verordnung über die internationale Zusammenarbeit und Mobilität in der Bildung als adäquate Umsetzung des totalrevidierten Bundesgesetzes.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse begrüsst die Totalrevision als adäquate Umsetzung des Gesetzes und stellt keine materiellen Anträge, betont nur die Priorität der Erasmus+-Assoziierung. Der Brief stammt vom Verband selbst und der Ergebnisbericht bestätigt die Haltung.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4358,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 425
+}

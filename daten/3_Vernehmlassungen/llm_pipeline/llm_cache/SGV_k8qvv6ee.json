@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Ablehnung",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Aussetzung der Umsetzung der Mindestbesteuerung",
+  "Beschränkung auf tatsächliche internationale Anforderungen",
+  "Korrekturregel für Kapitalgewinne (Art. 13 Abs. 2)"
+ ],
+ "beleg_zitat": "L’usam demande donc la suspension de la mise en œuvre de l’imposition minimale, ou à défaut, une application strictement limitée aux exigences internationales réelles",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der sgv reicht einen eigenen Brief ein und wird im Ergebnisbericht ausdrücklich unter «Ablehnung» geführt. Er verlangt die Aussetzung der Mindestbesteuerung und äussert sich zusätzlich zu einzelnen Artikeln (Art. 13, Art. 16). Als Dachverband der KMU ist er indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7635,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 450
+}

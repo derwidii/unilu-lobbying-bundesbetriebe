@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Alternativmodell SBV/Swiss Retail/Banken statt Rentenzuschlag",
+  "Abbau systemfremder Umverteilung",
+  "Mehrkosten begrenzen"
+ ],
+ "beleg_zitat": "Eine Reform, die die systemfremde Umverteilung in der beruflichen Vorsorge aus- statt abbauen will, und die aufgrund eines umfassenden Leistungsausbaus mit zu hohen Mehrkosten verbunden ist, wird vom sgv hingegen klar abgelehnt und bekämpft.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der sgv ist im Ergebnisbericht mit eigenen Aussagen vertreten und im Teilnehmerverzeichnis aufgeführt. Er unterstützt die Senkung des Umwandlungssatzes, lehnt aber das Kernelement des Rentenzuschlags (Umverteilung, Mehrkosten) ab und unterstützt ein Alternativmodell.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4782,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 499
+}

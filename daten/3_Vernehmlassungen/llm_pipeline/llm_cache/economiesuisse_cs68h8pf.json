@@ -1,0 +1,20 @@
+{
+ "teilnahme": "verzicht",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "Economiesuisse, der SBV, die SBV und der KV Schweiz reichten keine Stel- lungnahme ein.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht hält fest, dass economiesuisse keine Stellungnahme eingereicht hat. Das Verzeichnis im Anhang belegt nur die Nennung, ohne inhaltliche Aussage. Mangels Stellungnahme ist keine Position erkennbar; als Verzicht codiert, da explizit keine Eingabe erfolgte.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1274,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 357
+}

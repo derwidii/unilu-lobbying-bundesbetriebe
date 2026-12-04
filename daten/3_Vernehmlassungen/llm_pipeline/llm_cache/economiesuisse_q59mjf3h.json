@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "stimmen der Vorlage betreffend die Festlegung einer Entgeltobergrenze mit Einschränkungen zu",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Swisscom AG von Regelung ausnehmen",
+  "Art. 16a TUG ersatzlos streichen",
+  "Keine Regelung für börsenkotierte Unternehmen"
+ ],
+ "beleg_zitat": "economiesuisse unterstützt den vom Vorentwurf vorgesehenen Referenzrahmen für die Saläre von Kaderangestellten von Bundes- und bundesnahen Unternehmen im Grundsatz",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse unterstützt die Vorlage im Grundsatz, verlangt aber die Ausnahme börsenkotierter Unternehmen (Swisscom). Als Dachverband ist sie nicht direkt betroffen, und die Änderung betrifft kein Kernelement der Vorlage im Sinne der Gesamtvorlage, sondern eine punktuelle Ausnahme; daher zustimmung_mit_aenderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4723,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 520
+}

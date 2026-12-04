@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "eignerpolitisch_organisatorisch",
+ "kernforderungen": [
+  "Vertretung der Arbeitgeber- und Arbeitnehmerverbände in den strategischen Gremien",
+  "Vollständige Übernahme der Mitarbeitenden der SFAM",
+  "Sozialpartnerschaft und Einbezug der Personalverbände in der Personalverordnung sicherstellen"
+ ],
+ "beleg_zitat": "Travail.Suisse und transfair schlagen im gleichen Sinn Vertretungen von Arbeitgeber- und Arbeitnehmerverbänden in die strategischen Gremien vor.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt Travail.Suisse unter den Verbänden, die der Vorlage grundsätzlich zustimmen, und schreibt ihm punktuelle Anträge zu: Vertretung in den Gremien, Übernahme des Personals und Sozialpartnerschaft. Diese berühren weder ein Kernelement der Vorlage noch das Kerngeschäft oder die Finanzierung von Travail.Suisse. Ein Brief liegt nicht vor.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4715,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 538
+}

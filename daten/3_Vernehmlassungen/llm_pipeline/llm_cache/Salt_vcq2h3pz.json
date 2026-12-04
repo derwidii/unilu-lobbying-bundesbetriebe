@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Automatisierungspflicht streichen, da gesetzwidrig",
+  "Keine Ausdehnung von Antennensuchlauf, Kopfschaltung und Identifikationspflichten",
+  "Pikettpflichten und Anrufversuche verhältnismässig begrenzen"
+ ],
+ "beleg_zitat": "Diese Grundsätze werden nach Ansicht von Salt bei der VÜPF und bei den weiteren Verordnungsentwürfen verschiedentlich nicht eingehalten.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Salt hat einen eigenen, umfangreichen Brief eingereicht und steht im Teilnehmerverzeichnis. Sie anerkennt die Notwendigkeit der Überwachung, rügt aber zahlreiche zentrale Bestimmungen der VÜPF als gesetzeswidrig oder unverhältnismässig, die ihre Pflichten als Fernmeldedienstanbieterin direkt betreffen (Kriterien a und b).",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8011,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 518
+}

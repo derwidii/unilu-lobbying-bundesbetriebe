@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Gone-concern-Anforderungen unverändert umsetzen",
+  "Kalibrierung nicht unter 40 Prozent",
+  "keine Abschwächung bei Qualität"
+ ],
+ "beleg_zitat": "Die SNB unterstützt die vorgeschlagenen Gone-concern-Kapitalanforderungen für inlandorientierte systemrelevante Banken.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SNB unterstützt die Vorlage und verlangt, dass sie nicht abgeschwächt wird. Der Ergebnisbericht nennt, der Satz dürfe nicht unter 40 Prozent fallen, was der Vorlage entspricht und keine Mehrforderung darstellt. Die SNB ist als Fachstelle für Finanzstabilität beteiligt, die Vorlage regelt weder ihre Tätigkeit noch ihre Finanzierung.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3399,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 458
+}

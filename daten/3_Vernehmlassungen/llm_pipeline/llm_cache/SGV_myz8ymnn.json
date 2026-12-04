@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Kein zusätzlicher Verwaltungsaufwand für Leistungserbringer",
+  "Datenerhebung auf das Notwendige beschränken",
+  "Verhältnismässige Integration des ambulanten Bereichs"
+ ],
+ "beleg_zitat": "Der SGV begrüsst die Verringerung des Verwaltungsaufwands durch die Umsetzung des Grundsatzes der einmaligen Datenerhebung als Ziel des Entwurfs zur Änderung des KVG",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGV eine inhaltliche Stellungnahme zu, die die Vorlage begrüsst und nur Anliegen zur Umsetzung (Aufwand, Verhältnismässigkeit) formuliert. Dies berührt weder ein Kernelement der Vorlage noch das Kerngeschäft des Verbands, daher Zustimmung mit Änderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3351,
+ "_cache_write_tokens": 4600,
+ "_cache_read_tokens": 0,
+ "_output_tokens": 493
+}

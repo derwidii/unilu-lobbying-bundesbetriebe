@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Technologieoffenheit und Einbezug abschaltbarer Lasten (Demand Side Management)",
+  "Ausschreibungen/Auktionen und Kosteneffizienz",
+  "Temporäre Anpassung der Luftreinhalteverordnung für Notstromgruppen"
+ ],
+ "beleg_zitat": "economiesuisse begrüsst ausdrücklich die vom Bundesrat vorgenommenen Massnahmen in dieser Verordnung, da damit einer möglichen Mangellage im Winter entgegengewirkt werden kann.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse hat einen eigenen Brief eingereicht und begrüsst die Winterreserve ausdrücklich. Sie verlangt punktuelle Änderungen (Technologieneutralität, Lastabwurf, Kosteneffizienz, LRV), die weder Kernelement der Vorlage noch ihr Kerngeschäft betreffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7969,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 486
+}

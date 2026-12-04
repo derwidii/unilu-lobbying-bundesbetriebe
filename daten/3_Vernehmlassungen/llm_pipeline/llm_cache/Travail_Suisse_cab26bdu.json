@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "unterstützen die Vorlage, wobei die beiden Gewerkschaftsdachverbände (Travail.Suisse, SGB) Vorbehalte haben",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Rentenzuschlag Übergangsgeneration an Teuerung anpassen (Art. 53quater Abs. 2 streichen)",
+  "Teil-AHV-Rente bei Teil-IV-Rente für Frühpensionierung ermöglichen",
+  "Regelung zum Vorbezug für frühe Berufseinsteigende kritisiert"
+ ],
+ "beleg_zitat": "Für Travail.Suisse ist klar, dass der Rentenzuschlag genauso wie die AHV-Rente der Teuerung angepasst werden muss.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Travail.Suisse hat einen eigenen Brief eingereicht und verlangt die Teuerungsanpassung des Rentenzuschlags sowie die Kombination von Teil-IV- und Teil-AHV-Rente, also deutlich mehr als die Vorlage vorsieht. Der Ergebnisbericht nennt Unterstützung mit Vorbehalten; die Anträge gehen über die Vorlage hinaus (Kriterium c).",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6898,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 588
+}

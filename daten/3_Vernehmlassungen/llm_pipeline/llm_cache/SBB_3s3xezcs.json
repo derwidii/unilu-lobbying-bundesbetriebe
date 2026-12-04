@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Art. 13 Abs. 3 (strukturelle Selbständigkeit) streichen",
+  "Kompetenzen der Abgabeerhebungsstelle in einem Artikel differenziert regeln",
+  "Übertragung auch an Kantone ermöglichen"
+ ],
+ "beleg_zitat": "Die SBB unterstützt die Stossrichtung des Vorentwurfs, regt aber gewisse Präzisierungen und Änderungen in der Ausgestaltung der Aufgabenübertragung an.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBB AG (Personenverkehr) stimmt der E-Vignette und der Stossrichtung zu und beantragt punktuelle Änderungen zur Aufgabenübertragung. Diese berühren weder ein Kernelement der Vorlage noch das Kerngeschäft der SBB; die Vorlage betrifft sie nur wie andere Unternehmen auch.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7266,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 476
+}

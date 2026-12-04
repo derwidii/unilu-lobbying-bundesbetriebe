@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "eignerpolitisch_organisatorisch",
+ "kernforderungen": [
+  "Positionierung als Fachhochschulinstitut prüfen",
+  "Anschluss an SAV-Eingabe (Art. 2, 3, 4 präzisieren)",
+  "Einbezug der Organisationen der Arbeitswelt sichern"
+ ],
+ "beleg_zitat": "Wir bitten Sie daher, nochmals eingehend zu prüfen, ob die Organisationsform eines Fachhochschulinstitutes nicht die geeignetere für das EHB wäre.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse schliesst sich der SAV-Eingabe an und stellt die zentrale Rechtsform der EHB als pädagogische Hochschule infrage (Kernelement der Vorlage), schlägt stattdessen ein Fachhochschulinstitut vor. Das ist mehr als punktuelle Änderung, aber keine Ablehnung der Vorlage insgesamt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3118,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 475
+}

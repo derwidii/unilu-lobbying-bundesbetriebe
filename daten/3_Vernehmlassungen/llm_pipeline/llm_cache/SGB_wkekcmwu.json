@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Verbindliche statt Kann-Bestimmungen",
+  "Ziele und Erfolgsindikatoren für Kreislaufwirtschaft durch den Bundesrat",
+  "Kreislaufwirtschaft im Artikel zur Reduktion der Umweltbelastung verankern"
+ ],
+ "beleg_zitat": "Der SGB spricht von einem wichtigen und längst fälligen Schritt, bedauert jedoch die vielen unverbindlichen Bestimmungen.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGB Aussagen zu: Er begrüsst die Vorlage als längst fälligen Schritt, bedauert aber unverbindliche Bestimmungen (Kann-Formulierungen) und fordert Ziele und Indikatoren sowie eine stärkere Verankerung der Kreislaufwirtschaft. Das geht über die Vorlage hinaus (Kriterium c). Eine generelle Aussage trifft er laut Bericht nicht, daher mittlere Konfidenz.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5129,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 543
+}

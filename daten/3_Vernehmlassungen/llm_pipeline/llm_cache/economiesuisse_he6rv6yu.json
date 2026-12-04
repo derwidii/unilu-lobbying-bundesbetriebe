@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "Nein, aber",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Rückzahlbare Darlehen statt Defizitdeckung",
+  "Keine Bundesunterstützung für Ortsverkehr und Tourismusverkehr",
+  "Keine Verstetigung der Nothilfe"
+ ],
+ "beleg_zitat": "Wir sind weiterhin der Ansicht, dass die Defizitdeckung für die Transportunternehmen zu falschen Anreizen führt und der Bund stattdessen auf rückzahlbare Darlehen setzen sollte.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse befürwortet grundsätzlich die Unterstützung, lehnt aber das Kernelement der Defizitdeckung im regionalen Personenverkehr ab und verlangt stattdessen rückzahlbare Darlehen. Der Ergebnisbericht ordnet sie bei der Gesamtbeurteilung unter «Nein, aber» ein. Die Vorlage betrifft sie als Dachverband nur indirekt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7444,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 501
+}

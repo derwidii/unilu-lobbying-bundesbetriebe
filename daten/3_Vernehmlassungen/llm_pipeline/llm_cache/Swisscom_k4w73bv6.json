@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Ablehnung der Verbandsklage (Art. 89, 89a)",
+  "Ablehnung des Gruppenvergleichsverfahrens (Art. 352a ff.)",
+  "Ablehnung der Prozesskostenänderungen"
+ ],
+ "beleg_zitat": "",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Swisscom steht im Verzeichnis der Eingaben, und der Ergebnisbericht nennt sie in Fussnotenaufzählungen zu den Gruppen, die den kollektiven Rechtsschutz (Art. 89/89a, 352a ff.) ablehnen und der Gruppe von Teilnehmern mit Haltung zu den Prozesskostenänderungen. Die Ablehnung eines Kernelements (kollektiver Rechtsschutz) führt zu grundlegenden Vorbehalten; die Vorlage betrifft Swisscom nur als Unternehmen indirekt. Der genaue Wortlaut fehlt, da kein Brief vorliegt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4648,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 516
+}

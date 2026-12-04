@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Präzisierung Art. 29a und Art. 44a BBG",
+  "Reihenfolge «Bachelor Professional»/«Master Professional» prüfen",
+  "Enger Einbezug der OdA bei Mindestverordnung"
+ ],
+ "beleg_zitat": "Der SAV unterstützt sowohl die Anpassung des Berufsbildungsgesetzes als auch der Berufsbildungsverordnung unter Berücksichtigung der in der Vernehmlassungsantwort aufgeführten Hinweise",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SAV hat einen eigenen Brief eingereicht, unterstützt alle Massnahmen und verlangt nur präzisierende Änderungen sowie den Einbezug der OdA. Kein Kernelement oder Kerngeschäft des Verbands wird grundlegend infrage gestellt; als Spitzenverband ist er nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6522,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 474
+}

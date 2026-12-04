@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Keine Erhöhung des Referenzalters der Frauen",
+  "Rentenformel zugunsten tiefer Einkommen ändern",
+  "Stabile Zusatzfinanzierung (MWSt) statt Leistungsabbau"
+ ],
+ "beleg_zitat": "SGB und Travail.Suisse lehnen die Erhöhung des Referenzalters der Frauen ab.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt Travail.Suisse mehrere Aussagen zu. Er lehnt die Erhöhung des Referenzalters der Frauen als Kernelement der Vorlage ab und verlangt eine Stärkung der AHV-Renten über die Vorlage hinaus. Eine ausdrückliche Gesamtablehnung liegt nicht vor, daher grundlegende Vorbehalte.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4331,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 472
+}

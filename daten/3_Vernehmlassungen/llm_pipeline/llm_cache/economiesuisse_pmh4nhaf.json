@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Aufhebung von Art. 3 Abs. 3 POG ablehnen",
+  "Post vom Grundversorgungsauftrag im Zahlungsverkehr entbinden, Leistungsauftrag ausschreiben",
+  "Umfang der Grundversorgung anpassen"
+ ],
+ "beleg_zitat": "Gegen die Aufhebung von Art. 3 Abs. 3 sprechen sich 42 Teilnehmer aus.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt economiesuisse unter den Teilnehmern, die die Aufhebung von Art. 3 Abs. 3 POG ablehnen, die Verfassungsgrundlage bezweifeln und den Markteingriff als verzerrend kritisieren. Das spricht für eine Ablehnung der Kernvorlage. Economiesuisse ist ein Verband und von der Vorlage nur indirekt betroffen. Ein Brief liegt nicht vor.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4590,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 489
+}

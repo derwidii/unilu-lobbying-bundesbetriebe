@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Qualitätssicherungssystem ohne Bürokratieausbau und hohe Kosten"
+ ],
+ "beleg_zitat": "glp, SP, der Schweizerische Gewerkschaftsbund (SGB), der Schweizerische Städteverband (SSV) und SSM begrüssten das Verbot der Gewinnstrebigkeit.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGB mehrere Aussagen zu: Er begrüsst das Verbot der Gewinnstrebigkeit, die Grundsätze und die Online-Beiträge, ist aber skeptisch gegenüber dem Qualitätssicherungssystem. Es sind keine materiellen Kernanträge erkennbar, daher Zustimmung mit Änderungen. Als Gewerkschaftsbund ist er nur indirekt betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3017,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 475
+}

@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Weniger enger Behinderungsbegriff",
+  "Rechtsanspruch auf selbstbestimmtes Wohnen",
+  "Stärkere Berücksichtigung des Arbeitsbereichs"
+ ],
+ "beleg_zitat": "Der SGB begrüsst die Bemühungen zur Förderung der Inklusion von Menschen mit Behinderungen, hält die Vorlage jedoch für unzureichend, um die Ziele der Inklusionsinitiative zu erreichen.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGB eine Stellungnahme zu: Er hält die Vorlage für unzureichend, kritisiert den zu engen Behinderungsbegriff und fordert einen Rechtsanspruch auf selbstbestimmtes Wohnen sowie klare Verpflichtungen von Bund und Kantonen. Das ist deutlich mehr als die Vorlage und betrifft ein Kernelement, daher grundlegende Vorbehalte.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4237,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 531
+}

@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Der zugeordnete Brief stammt vom Schweizerischen Gemeindeverband (ebenfalls SGV), nicht vom Schweizerischen Gewerbeverband, und teilt zudem nur den Verzicht mit. Das Verzeichnis ohne erkennbare Überschrift liefert nur Adressfragmente, und der Ergebnisbericht erwähnt den Gewerbeverband nicht; daher keine belegte Teilnahme.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1423,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 339
+}

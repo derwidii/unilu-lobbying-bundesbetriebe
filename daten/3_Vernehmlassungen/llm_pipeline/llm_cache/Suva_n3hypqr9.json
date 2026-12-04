@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Keine grundsätzliche Haltung",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Nutzungsobligatorium auf öffentlich-rechtliche Anstalten ausdehnen",
+  "Pauschalgebühr auch für Nutzer mit grossem Volumen",
+  "Schriftverkehr ohne Medienbruch, einheitliche Dateiformate"
+ ],
+ "beleg_zitat": "Die Suva empfiehlt, diese Pauschalisierung der Nutzungskosten auch für weitere Nutzer mit beträchtlichem Volumen (Massenverwaltung) vorzusehen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Suva hat einen eigenen Brief eingereicht und äussert sich zu einzelnen Punkten (Obligatorium, Gebühren, Technik) mit punktuellen Anträgen, ohne ausdrückliche Gesamthaltung. Der Ergebnisbericht wertet dies als implizite Zustimmung mit Änderungsvorschlägen; ihr Kerngeschäft oder ihre Finanzierung ist nicht wesentlich berührt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4559,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 534
+}

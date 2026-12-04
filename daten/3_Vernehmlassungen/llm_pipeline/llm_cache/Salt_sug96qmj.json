@@ -1,0 +1,25 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "VREG-Revision ablehnen",
+  "Bestehendes freiwilliges Swico-Recyclingsystem beibehalten"
+ ],
+ "beleg_zitat": "Wir lehnen den Vernehmlassungentwurf somit klar ab und verweisen auch auf die Stellungnahmen der asut und von Swico selbst, welche wir unterstützen.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Salt hat einen eigenen Brief eingereicht, der nur die VREG-Revision behandelt und diese klar ablehnt. Die Vorlage ist ein Paket mit mehreren Verordnungen, daher wird nur ein Kernelement abgelehnt und nicht die Gesamtvorlage. Salt ist als Verkäuferin elektronischer Geräte und Fernmeldedienstanbieterin wie viele andere Anbieter betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1554,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 463
+}

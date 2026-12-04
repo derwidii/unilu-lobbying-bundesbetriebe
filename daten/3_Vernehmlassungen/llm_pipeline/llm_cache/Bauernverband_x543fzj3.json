@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Ablehnung der Senkung des Wasserzinsmaximums auf 80 Fr./kWbr",
+  "Zuerst andere Instrumente zur Wasserkraftförderung auf Wirksamkeit prüfen",
+  "Flexibilisierung des Wasserzinses nur als letzte Priorität"
+ ],
+ "beleg_zitat": "Der SBV lehnt daher die vorgeschlagene Vorlage momentan ab.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der Brief stammt vom Schweizer Bauernverband selbst und lehnt die Vorlage ausdrücklich ab, weil Berggemeinden durch die Senkung des Wasserzinses in finanzielle Probleme geraten und die Planungssicherheit fehlt. Die Landwirtschaft ist nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2784,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 437
+}

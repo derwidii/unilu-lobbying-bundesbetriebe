@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Nutzung von SICHEM freiwillig",
+  "Art. 24a ArGV 3 ablehnen",
+  "Kompatibilität mit Branchenlösungen, keine Doppelspurigkeiten"
+ ],
+ "beleg_zitat": "Der SAV begrüsst die Einführung und Schaffung der Legitimationsgrundlage für das IT- System SICHEM, solange die Nutzung von SICHEM auf freiwilliger Basis erfolgt.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SAV unterstützt das IT-System SICHEM nur bei Freiwilligkeit und lehnt den neuen Art. 24a ArGV 3, der die Pflichten der Arbeitgeber präzisiert und ein Kernelement der Revision ist, ab. Das ist die Ablehnung eines Kernelements, nicht der ganzen Vorlage.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3757,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 458
+}

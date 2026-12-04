@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Zustimmung",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Die Suva ist überzeugt, dass dieser Entscheid des Bundesrates ein wichtiger Schritt ist, auf dem Weg schwere Kopfverletzungen von Velofahrenden im Strassenverkehr zu verhindern",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Suva äussert sich nur zu den E-Bike-Sicherheitsmassnahmen und stimmt allen Fragen (Helmpflicht, Tagfahrlicht, Geschwindigkeitsmesser) zu, ohne Änderungsanträge. Der Ergebnisbericht führt sie bei diesen Fragen unter Zustimmung. Als Unfallversicherer ist sie nur indirekt betroffen, ihr Interesse ist die Unfallprävention.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7767,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 443
+}

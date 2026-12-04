@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Umsatzgrenze auf 200'000 Franken anheben",
+  "Keine Erhöhung auf 300'000 Franken, zuerst Auswirkungen beobachten"
+ ],
+ "beleg_zitat": "Der SGB ist mit dem Vorschlag der Kommissionsmehrheit einverstanden.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der SGB unterstützt den Vorschlag der Kommissionsmehrheit (200'000 Franken) und lehnt vorerst 300'000 ab, was der Vorlage entspricht. Der erste Brief stammt vom SGB, der zweite und dritte (Swiss Golf) von einem anderen Absender und sind falsch zugeordnet.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5576,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 395
+}

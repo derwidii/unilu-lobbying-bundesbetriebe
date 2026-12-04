@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Ablehnung der Vorlage als Überregulierung",
+  "Drei Vertreter der Ärzteschaft in der EQK",
+  "Präzisere Definition der Wissenschaftsvertretung"
+ ],
+ "beleg_zitat": "Der sgv lehnt die Vorlage ab.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem sgv ausdrücklich die Ablehnung der Vorlage zu und nennt Überregulierung als Grund. Zudem stellt er konkrete Anträge zur Zusammensetzung der EQK. Ein Brief liegt nicht vor.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3310,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 372
+}

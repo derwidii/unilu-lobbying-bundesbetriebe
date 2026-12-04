@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Einbezug der Bundesbehörden (Skyguide) auf allen drei Verfahrensstufen",
+  "Koordination des kantonalen Plangenehmigungsverfahrens mit Spezialbewilligung für Luftfahrthindernisse"
+ ],
+ "beleg_zitat": "Skyguide begrüsst eine Verkürzung der Verfahrensdauer beim Bau von Windenergieanla­ gen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Skyguide hat einen eigenen Brief eingereicht, begrüsst die Verfahrensbeschleunigung bei Windenergieanlagen und verlangt punktuell die Koordination mit luftfahrtrechtlichen Bewilligungen und den Einbezug der Bundesbehörden. Dies berührt weder ein Kernelement der Vorlage noch das Kerngeschäft grundlegend; das Energiegesetz betrifft Skyguide nur am Rand (Luftfahrthindernisse, CNS-Anlagen).",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4825,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 506
+}

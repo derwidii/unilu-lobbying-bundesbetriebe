@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "direkt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Swissmedic wird im Ergebnisbericht nur als beigezogene Fachbehörde und von anderen Organisationen (scienceindustries, KomABC, GE) erwähnt; es werden ihr keine eigenen Aussagen zugeschrieben, und es liegt weder ein Brief noch ein Eintrag im Teilnehmerverzeichnis vor. Die Vorlage ändert das Heilmittelgesetz und betrifft Swissmedic direkt in ihrer Rolle bei der Beurteilung.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3043,
+ "_cache_write_tokens": 4600,
+ "_cache_read_tokens": 0,
+ "_output_tokens": 363
+}

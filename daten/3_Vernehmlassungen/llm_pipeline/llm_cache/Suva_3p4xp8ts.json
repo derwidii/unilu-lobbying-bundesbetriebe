@@ -1,0 +1,20 @@
+{
+ "teilnahme": "verzicht",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Verzicht auf Stellungnahme bzw. kein besonderes Bedürfnis nach Änderung",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "Unserer Ansicht nach obliegt es den Sozialpartnern, in dieser Hinsicht tragfähige Lösungen auszuhandeln. Aus diesem Grund verzichten wir auf eine Stellungnahme.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Die Suva hat per E-Mail ausdrücklich auf eine Stellungnahme verzichtet, der Ergebnisbericht ordnet sie ebenfalls dem Verzicht zu. Der zweite Teil des Briefs (SwissErgo-Fragebogen) stammt von der Schweizerischen Gesellschaft für Ergonomie, nicht von der Suva, daher ist die Zuordnung nur teilweise korrekt. Die Vorlage betrifft die Suva als Arbeitsmedizin-Akteurin und Arbeitgeberin nur indirekt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6908,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 499
+}

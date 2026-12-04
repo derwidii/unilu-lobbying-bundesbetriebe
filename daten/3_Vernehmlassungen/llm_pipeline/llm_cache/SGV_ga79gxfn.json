@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Vorlage ablehnen",
+  "Generelle Erhöhung von Franchise und Selbstbehalt statt selektiver Gebühr",
+  "Alternativen zur Spitalnotaufnahme stärken"
+ ],
+ "beleg_zitat": "En conséquence, l’usam rejette ce projet.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGV/USAM hat einen eigenen Brief eingereicht und lehnt die Vorlage wegen zweifelhafter Wirksamkeit und zusätzlichem administrativem Aufwand ab. Der Ergebnisbericht bestätigt die Ablehnung. Als Dachverband der KMU ist er nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2857,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 383
+}

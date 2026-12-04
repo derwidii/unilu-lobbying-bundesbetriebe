@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Das Kürzel «SGV» im Ergebnisbericht und im Verzeichnis steht für andere Organisationen: «SGV ACS» ist der Schweizerische Gemeindeverband, ausserdem gibt es die Schweizerische Gesellschaft Vertrauensärzte. Der Gewerbeverband (sgv/USAM) ist nicht belegt. Es gibt keinen Brief, und die Vorlage betrifft ihn nur als Arbeitgeberverband indirekt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3689,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 769
+}

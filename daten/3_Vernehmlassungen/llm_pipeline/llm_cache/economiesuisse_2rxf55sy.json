@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Kapitalzuschuss von 1.25 Mrd. ablehnen",
+  "Tresorerie-Schulden strikt deckeln, kommerzielle Investitionen am Kapitalmarkt",
+  "Senkung Deckungsbeitrag und LSVA-Erhöhung ablehnen"
+ ],
+ "beleg_zitat": "Daher ist der Kapitalzuschuss von 1.25 Mrd. CHF weder dringend nötig noch sachgerecht.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse hat einen eigenen Brief eingereicht und lehnt mit dem Kapitalzuschuss, der Senkung des Deckungsbeitrags samt LSVA-Erhöhung sowie der vorgeschlagenen Verschuldungsregelung mehrere Kernelemente der Vorlage ab, nicht aber die Vorlage als Ganzes. Eine Änderung des SBBG befürwortet der Verband im Grundsatz, mit anderer Lösung. Die Vorlage betrifft ihn als Wirtschaftsdachverband nur indirekt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10474,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 532
+}

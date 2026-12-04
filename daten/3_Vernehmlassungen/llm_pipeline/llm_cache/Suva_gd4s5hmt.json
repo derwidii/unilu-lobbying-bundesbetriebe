@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "Grundsätzliche Ablehnung (zu einzelnen Fragen, u.a. Geschwindigkeit, Fahrzeugbreite 1.2 m); Grundsätzliche Zustimmung (zu anderen Fragen, z.B. Lenkstangen, Reibbremse)",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Höchstgeschwindigkeit nicht erhöhen (Unfallrisiko)",
+  "Fahrzeugbreite 1.2 m ablehnen",
+  "Reibbremse für jedes Rad"
+ ],
+ "beleg_zitat": "Erhöhung der Geschwindigkeit erhöht das Unfallrisiko. BE, LU, AefU, BFU, DTC, L- drive, ProVelo, RoadCross, SUVA, SwissCycling",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt der Suva Aussagen zu: Sie lehnt die Geschwindigkeitserhöhung für schnelle Motorfahrräder und die Breite von 1.2 m aus Sicherheitsgründen ab, unterstützt aber Lenkstangen und Reibbremsen. Das sind Kernelemente der Vorlage, die sie ablehnt, daher grundlegende Vorbehalte. Die Suva ist als Unfallversicherer von der Vorlage direkt betroffen, äussert sich aber als Fachstelle für Unfallprävention.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5713,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 655
+}

@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Ja (grundsätzliche Stossrichtung eines verkehrsträgerübergreifenden MODIG)",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "enge Definition von Mobilitätsdaten als Infrastruktur",
+  "Freiwilligkeit und keine Gebühren der MDA",
+  "Luftfahrt einbeziehen"
+ ],
+ "beleg_zitat": "In diesem Sinne begrüsst economiesuisse die Schaffung einer Mobilitätsdateninfrastruktur (MODI) grundsätzlich.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse ist ein Wirtschaftsdachverband und begrüsst die MODI grundsätzlich, verlangt aber Optimierungen (enge Definition, Wettbewerb, Freiwilligkeit, keine Nutzergebühren). Diese Anträge berühren weder ein Kernelement der Vorlage grundlegend noch das Kerngeschäft des Verbands, daher Zustimmung mit Änderungen. Der Brief stammt eindeutig von economiesuisse.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 11522,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 506
+}

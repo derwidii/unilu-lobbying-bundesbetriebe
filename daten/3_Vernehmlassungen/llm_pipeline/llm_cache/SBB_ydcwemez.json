@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Erfordernisse des öV bei sicherheitsrelevanten Ausnahmen berücksichtigen",
+  "Rolltreppenbetrieb weiterhin ermöglichen",
+  "Formulierung «konzessionierte Unternehmen des öV» in den Verordnungen ersetzen"
+ ],
+ "beleg_zitat": "Die Systemführerschaft öV Schiene (SBB) und Strasse (PostAuto) verlangt, dass bei der Festlegung der sicherheitsrelevanten Ausnahmen die Erfordernisse des öffentlichen Verkehrs auf der Strasse be- rücksichtigt werden.",
+ "quelle": "beide",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Die SBB stehen als «SBB & PostAuto» im Teilnehmerverzeichnis, und der Ergebnisbericht schreibt der Systemführerschaft öV Schiene (SBB) mehrere punktuelle Anträge zu. Diese sind präzisierend und betreffen kein Kernelement der Vorlage, auch wenn der öV betroffen ist. Eine Gesamtbeurteilung fehlt, daher zustimmung_mit_aenderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4596,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 558
+}

@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "VIPaV-Änderung (Ausnahme vom Cassis-de-Dijon-Prinzip bei Kosmetika) ablehnen",
+  "Allergengruppen-Kennzeichnung wie in der EU zulassen",
+  "EU-kompatible Herkunftsdeklaration"
+ ],
+ "beleg_zitat": "Klar abzulehnen sind die vorgeschlagenen Änderungen der VIPaV.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 1 stammt von economiesuisse; die anderen Dokumente (EFfCI, Ei AG) stammen von anderen Absendern. economiesuisse unterstützt die Vorlage im Grundsatz, lehnt aber die VIPaV-Änderung (ein Element der Vorlage) klar ab und verlangt weitere EU-Kompatibilität. Das ist ein abgelehntes Kernelement, daher grundlegende Vorbehalte.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8860,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 474
+}

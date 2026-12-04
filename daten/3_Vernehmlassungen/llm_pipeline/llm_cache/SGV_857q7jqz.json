@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "SVP, SGV und CP lehnen die Verordnungsänderungen grundsätzlich ab.",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Preisschild/Regulierungskosten ausweisen und erneute Vernehmlassung nach Volksabstimmung",
+  "Stromkennzeichnung nicht obligatorisch",
+  "Wettbewerbsneutrale, marktwirtschaftliche Umsetzung"
+ ],
+ "beleg_zitat": "Doch der sgv kann den hier gemachten Umsetzungsvorschlägen aus drei Gründen nicht zustimmen.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 1 stammt vom SGV und lehnt die Umsetzungsvorschläge ab; der Ergebnisbericht ordnet den SGV ausdrücklich den grundsätzlichen Ablehnern zu. Brief 2 stammt vom VFAS (nur Mitgliedervermerk sgv) und ist falsch zugeordnet.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 16196,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 465
+}

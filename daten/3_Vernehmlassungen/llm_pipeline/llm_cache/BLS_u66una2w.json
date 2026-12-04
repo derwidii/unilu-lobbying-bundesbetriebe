@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "stimmen der Revision als Ganzes zu",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Gleisaushub nicht als Rückbaumaterial einstufen",
+  "Keine höheren Entsorgungskosten"
+ ],
+ "beleg_zitat": "Die BLS Netz AG erwartet durch die Einstufung von Gleisaushub als Rückbaumaterial und die Anpassung in der Gleisaushubrichtlinie (2023) merkbar höhere Entsorgungskosten",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt der BLS Netz AG Zustimmung zur Revision als Ganzes mit Bemerkungen zu. Sie weist auf höhere Entsorgungskosten durch die Einstufung von Gleisaushub hin, ohne einen Kernpunkt grundlegend abzulehnen. Die Zuordnung der BLS Netz AG zur BLS AG ist plausibel, aber nicht vollständig sicher.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3748,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 480
+}

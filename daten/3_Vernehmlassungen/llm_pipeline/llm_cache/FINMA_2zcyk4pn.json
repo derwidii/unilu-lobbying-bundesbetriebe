@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "direkt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Die FINMA wird im Ergebnisbericht nur als zustimmende bzw. bewilligende Stelle in Anträgen anderer (Baker, SwissBanking) erwähnt, nicht als Teilnehmerin. Der zugeordnete Brief stammt von einem Anwalt (Einzelperson) bzw. von ISDA; die FINMA erscheint nur in der Adresszeile. Die FINMA ist von der Vorlage als Aufsichtsbehörde direkt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5896,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 353
+}

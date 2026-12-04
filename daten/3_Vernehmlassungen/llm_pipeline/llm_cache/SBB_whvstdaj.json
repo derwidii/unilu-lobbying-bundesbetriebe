@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Klarstellung in Botschaft: nicht hauptsächlich im Finanzbereich tätige Unternehmen sind keine Zahlungsmittelinstitute",
+  "Halbtax PLUS als Ausnahmebeispiel im erläuternden Bericht nennen"
+ ],
+ "beleg_zitat": "Wir würden es begrüssen, wenn die Botschaft klarstellen würde, dass ein Unternehmen, das nicht hauptsächlich im Finanzbereich tätig ist, nicht als Zahlungsmittelinstitut qualifiziert wird.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBB äussert sich in eigenem Brief nur zu Klarstellungen bezüglich Halbtax PLUS und Geltungsbereich des FINIG, ohne die Vorlage grundsätzlich zu kritisieren. Die Anträge sind präzisierend und betreffen weder ein Kernelement der Vorlage noch das Kerngeschäft der SBB wesentlich.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2279,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 511
+}

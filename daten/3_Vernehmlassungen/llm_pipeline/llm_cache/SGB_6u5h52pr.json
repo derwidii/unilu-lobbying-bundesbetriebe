@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Neue Mietzinse bereits per 1.1.2020 in Kraft setzen",
+  "Nebenkostenpauschale regelmässig überprüfen",
+  "Streichung der Einschränkung «aus gesundheitlichen Gründen» bei Kinderbetreuungskosten"
+ ],
+ "beleg_zitat": "ZG, AvenirSocial, EFS, INSOS, SBLV und SGB schlagen die Streichung der Ein- schränkung «aus gesundheitlichen Gründen» vor.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGB mehrere Anträge zu (frühere Inkraftsetzung der Mietzinse, regelmässige Überprüfung der Nebenkostenpauschale, Streichung einer Einschränkung). Diese sind punktuell und präzisierend, sie berühren kein Kernelement. Der SGB ist ein Vergleichsakteur ohne eigenen Auftrag. Einen Gesamturteil-Hinweis gibt es nicht, die Haltung ist aber unterstützend.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4268,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 545
+}

@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "«mobil» durch «tragbar» ersetzen",
+  "Begriff «hineintreten» beibehalten",
+  "Absturzhöhen vereinheitlichen"
+ ],
+ "beleg_zitat": "Die Suva und EKAS sind der Meinung, dass der Begriff «mobil» im Zusammenhang mit Leiter nicht geläufig ist. Der Begriff «tragbar» wird sowohl von der Suva als auch von den umliegenden europäischen Ländern verwendet.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt der Suva mehrere Anträge zu einzelnen Artikeln zu (Begrifflichkeiten, Vereinheitlichung der Absturzhöhen). Diese sind präzisierend bzw. technisch und stellen weder ein Kernelement der Vorlage noch Auftrag oder Finanzierung der Suva grundlegend infrage. Es liegt kein Brief vor, die Position ist daher nur aus dem Ergebnisbericht abgeleitet.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4119,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 528
+}

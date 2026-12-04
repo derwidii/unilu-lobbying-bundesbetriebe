@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Die Revision des Artikels 1 RLV wird von den Kantonen AI, AR, GE, GR, LU, NE, SH, SZ, SO, VD, VS, ZH, den Grünliberalen und der SP sowie EKK, AEE Suisse, SGB, Travail.Suisse, GVM, Transitgas AG, GGS und Eco Swiss begrüsst",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der Ergebnisbericht nennt Travail.Suisse bei EnEV, Investitionsbeitrag für Wasserkraft und RLV unter den Befürwortern, ohne Anträge. Der Brief stammt von Travail.Suisse ([Namen entfernt]). Als Arbeitnehmerverband ist der Akteur nur indirekt betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3478,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 442
+}

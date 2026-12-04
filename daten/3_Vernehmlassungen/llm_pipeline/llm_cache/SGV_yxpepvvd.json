@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Mehr Freiheiten und Stärkung der HF, Prozessvereinfachung",
+  "Schutz des Begriffs «höhere Fachschule»",
+  "Befristung der Rahmenlehrpläne ablehnen, bisherige Regelung beibehalten"
+ ],
+ "beleg_zitat": "Die in der MiVo vorgeschlagenen Massnahmen vermögen aus unserer Sicht die gesetzten Ziele nicht oder nur sehr bedingt zu erreichen.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 2 stammt vom Schweizerischen Gewerbeverband, Brief 1 hingegen vom Schweizerischen Gemeindeverband (ebenfalls SGV) und ist falsch zugeordnet. Der sgv teilt die Ziele, hält den Entwurf aber für ungenügend. Er verlangt mehr Stärkung der HF und Prozessvereinfachung sowie die Streichung der Befristung der Rahmenlehrpläne, was über punktuelle Änderungen hinausgeht.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9326,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 537
+}

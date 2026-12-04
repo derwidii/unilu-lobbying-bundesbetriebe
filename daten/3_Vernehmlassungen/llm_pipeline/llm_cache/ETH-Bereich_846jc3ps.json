@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Echte risikobasierte Differenzierung statt Pauschalbewilligung",
+  "Erleichterungen für Freisetzungsversuche in der Forschung",
+  "Wissenschaftliche Kriterien bei Vergleichbarkeit und weniger Kennzeichnung"
+ ],
+ "beleg_zitat": "Die Vorlage schreibt jeglichem Material aus NZT ein erhöhtes Risikopotenzial zu, ohne in irgendeiner Form «risikobasiert» zu differenzieren.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der ETH-Rat begrüsst das eigene Gesetz im Grundsatz, kritisiert aber das Kernelement (fehlende Risikobasierung, aufwändige Bewilligung) und sieht den Kernauftrag Forschung direkt betroffen (Freisetzungsversuche). Das entspricht grundlegenden Vorbehalten nach Kriterium a und b.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6371,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 493
+}

@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Stehen Winterspielen eher positiv bis sehr positiv gegenüber und/oder befürworten eine Beteiligung des Bundes unter bestimmten Voraussetzungen",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Laut Schweiz Tourismus begrüsst die Tourismusbranche die Idee der Winterspiele, um damit die Kernkompetenzen des Schweizer Wintersportes und der Schweizer Gastfreundschaft global präsentieren zu können.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt Schweiz Tourismus eine befürwortende Haltung zu und führt die Organisation in der Spalte der Winterspiele-Befürworter. Es werden keine materiellen Anträge genannt, daher Zustimmung. Die Vorlage betrifft den Akteur als Tourismus-Marketingorganisation nur indirekt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3260,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 471
+}

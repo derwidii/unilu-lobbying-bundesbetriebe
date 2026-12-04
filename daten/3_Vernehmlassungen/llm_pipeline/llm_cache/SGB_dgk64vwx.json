@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Ablehnung der Änderungen des Zweitwohnungsgesetzes",
+  "Schutz bezahlbarer Erstwohnungen für Arbeitnehmende",
+  "Einhaltung von Art. 75b BV"
+ ],
+ "beleg_zitat": "Die Gewerkschaften lehnen die zur Umsetzung der Parlamentarischen Initiative Candinas 20.456 [...] vorgeschlagenen Änderungen des Zweitwohnungsgesetzes rundweg ab.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 1 stammt vom SGB und lehnt die Vorlage rundweg ab. Brief 2 ist das Einladungsschreiben der Kommission (Verteiler mit SGB-Adresse) und keine Stellungnahme des SGB. Der Ergebnisbericht nennt den SGB nur im Abkürzungsverzeichnis.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5802,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 463
+}

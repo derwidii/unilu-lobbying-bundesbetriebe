@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "Äussern Skepsis oder lehnen Winterspiele in der Schweiz ab",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "verbindliche Kostendächer",
+  "keine Risikoabdeckungsgarantie",
+  "nur bestehende Anlagen und Infrastrukturen"
+ ],
+ "beleg_zitat": "Der SGV steht der Organisation von Winterspielen skeptisch gegenüber. Für eine Zustimmung müssten nachfolgende Kriterien kumulativ erfüllt und für die Dauer der Winterspiele garantiert sein:",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGV Skepsis gegenüber den Winterspielen zu und nennt kumulative Bedingungen für eine Zustimmung, etwa Kostendächer, keine Risikogarantie und nur bestehende Anlagen. Diese Bedingungen betreffen Kernelemente der Kreditbeschlüsse, und der SGV wird in der Spalte der Skeptiker oder Ablehner geführt. Die Position ist daher grundlegende Vorbehalte, keine Ablehnung als Ganzes.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3723,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 553
+}

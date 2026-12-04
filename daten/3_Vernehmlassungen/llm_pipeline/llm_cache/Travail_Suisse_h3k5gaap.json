@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Schnittstellen zu weiteren Sozialversicherungen frühzeitig klären",
+  "Datenschutz der Versicherten gewährleisten"
+ ],
+ "beleg_zitat": "Grundsätzlich begrüsst Travail.Suisse die Bestrebungen zur Vereinheitlichung und Standardisierung der Infor- mationssysteme in der 1. Säule.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Travail.Suisse hat einen eigenen Brief eingereicht und begrüsst die Vorlage grundsätzlich. Es werden nur allgemeine Hinweise (Schnittstellen, Datenschutz) ohne materielle Anträge geäussert. Als Dachverband der Arbeitnehmenden ist der Akteur nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1528,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 427
+}

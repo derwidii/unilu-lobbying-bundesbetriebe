@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Verbände der Wirtschaft: SGV unterstützt die Verordnungsänderungen",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Art. 1 Abs. 3 BVV 2: Schwelle auf 1,5-faches oberes BVG-Limit anpassen",
+  "Neubeurteilung der Lockerung bei Repo-Geschäften (Währungsabsicherungen)",
+  "Mindestanteil 10 % für Begünstigte Rang 1/2 zwingend garantieren"
+ ],
+ "beleg_zitat": "l’usam soutient la plupart des ajustements techniques, qui améliorent la lisibilité et la cohérence des ordonnances.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 1 stammt vom Schweizerischen Gemeindeverband (anderer SGV) und zählt nicht; Brief 2 ist die Stellungnahme des Gewerbeverbands. Er unterstützt die Vorlage und verlangt punktuelle Änderungen, die weder Kernelement der Vorlage noch sein Kerngeschäft betreffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6996,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 514
+}

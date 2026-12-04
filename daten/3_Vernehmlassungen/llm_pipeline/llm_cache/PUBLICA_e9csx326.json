@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Verordnungsveto aus rechtsstaatlichen Gründen ablehnen",
+  "Weitere Ausnahmen im Bereich der beruflichen Vorsorge (BVG-Verordnungen)",
+  "Technischer Zinssatz nicht dem Veto unterstellen"
+ ],
+ "beleg_zitat": "Aus rechtsstaatlichen Überlegungen stehen wir einem Verordnungsveto sehr kritisch und zurückhaltend gegenüber.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "PUBLICA hat einen eigenen Brief eingereicht, der vom Direktor und der Leiterin Rechtsdienst unterzeichnet ist. Sie lehnt das Verordnungsveto grundsätzlich ab (Gewaltenteilung) und fordert für die berufliche Vorsorge weitere Ausnahmen, wegen Rechtsunsicherheit und Mehraufwand. Die Formulierung «sehr kritisch und zurückhaltend» ist etwas abgeschwächt, daher mittlere Konfidenz.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4533,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 513
+}

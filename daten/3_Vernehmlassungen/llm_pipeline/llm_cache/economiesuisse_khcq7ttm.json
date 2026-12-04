@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "Infragestellung der Kreditaufstockung durch eine Minderheit",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Betrag des Kredits zu hoch, Effizienzsteigerungen statt Mehrabgeltung",
+  "Ausschreibungen und freie Gewinnverwendung",
+  "Wirtschaftlichkeitskriterien überarbeiten"
+ ],
+ "beleg_zitat": "Obwohl economiesuisse die Legitimität eines staatlich mitfinanzierten RPV nicht infrage stellt, halten wir den Trend der Kosten- und Abgeltungsentwicklung für besorgniserregend.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Economiesuisse hat einen eigenen Brief eingereicht und hält gemäss Ergebnisbericht den Kreditbetrag von 4398 Mio. für zu hoch. Die Höhe des Kredits ist das Kernelement der Vorlage, die Kritik daran und die Forderung nach Reformen und Ausschreibungen gehen über punktuelle Änderungen hinaus. Eine Totalablehnung liegt aber nicht vor.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9531,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 526
+}

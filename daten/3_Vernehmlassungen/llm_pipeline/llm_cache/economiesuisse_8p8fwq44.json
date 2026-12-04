@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "steht der Vorlage vorwiegend ablehnend gegenüber",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Hälftige Finanzierungsbeteiligung (50:50) beibehalten",
+  "Keine direkte Förderung von Start-ups und Spin-offs",
+  "Keine Ausweitung der Förderung nach Art. 20"
+ ],
+ "beleg_zitat": "economiesuisse lehnt die Aufweichung der hälftigen Finanzierungsbeteiligung von Innovationsprojekten ab.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse lehnt mit eigenem Brief mehrere Kernelemente der Vorlage ab (Flexibilisierung der Bandbreite, direkte Start-up-Förderung, Ausweitung Art. 20), begrüsst aber SNF-Reserven, Overhead und WTT. Die Vorlage als Ganzes wird nicht abgelehnt, daher grundlegende Vorbehalte (Kriterium a). Der Verband ist als Dachverband der Wirtschaft nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8257,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 523
+}

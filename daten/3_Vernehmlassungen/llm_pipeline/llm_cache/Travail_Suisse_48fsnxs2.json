@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Inlandziel auf mindestens 40 % erhöhen",
+  "Genehmigung des Pariser Übereinkommens dringlich",
+  "CO2-Abgabe auf 240 Franken erhöhen"
+ ],
+ "beleg_zitat": "Travail.Suisse, öbu und swisscleantech sind mit dem Emissionsverminderungsziel der Schweiz von 50 % einverstanden, sofern der minimale Anteil der in der Schweiz zu erzielenden Reduktionen auf 40 % erhöht werde.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt Travail.Suisse mehrere Aussagen zu: Zustimmung zu Paris und Verknüpfung, aber Forderung nach höherem Inlandziel (40 %), was ein Kernelement des CO2-Gesetzes betrifft und mehr als die Vorlage verlangt. Kein Brief vorhanden, daher Einordnung nur aus dem Bericht.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4235,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 520
+}

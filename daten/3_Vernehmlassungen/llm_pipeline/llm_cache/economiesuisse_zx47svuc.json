@@ -1,0 +1,20 @@
+{
+ "teilnahme": "teilnahme_ohne_inhalt",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "economiesuisse steht im Verzeichnis, das als «Liste der Vernehmlassungsadressaten bzw. -teilnehmer» überschrieben ist und daher nicht eindeutig eine Teilnahme belegt. Es gibt keinen Brief und keine Aussage im Ergebnisbericht, also keine inhaltliche Position. Die Vorlage betrifft den Wirtschaftsverband nur indirekt als Arbeitgeberdachverband.",
+ "konfidenz": "tief",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 774,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 349
+}

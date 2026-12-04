@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "begrüssen die Massnahmen",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Als Vorsorgeeinrichtung haben wir zu den vorgesehenen Änderungen keine Bemerkungen und unterstützen die Anliegen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "PUBLICA unterstützt die Vorlage im eigenen Brief ohne Anträge als Vorsorgeeinrichtung und hat als Arbeitgeberin den Fragebogen ausgefüllt. Der Ergebnisbericht nennt Publica unter denen, die die Massnahmen und den bezahlten Urlaub begrüssen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4686,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 369
+}

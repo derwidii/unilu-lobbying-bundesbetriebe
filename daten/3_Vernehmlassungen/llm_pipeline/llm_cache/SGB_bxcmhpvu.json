@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Einheitliche nationale Gutachterliste",
+  "Möglichkeit, im Einzelfall weitere Sachverständige vorzuschlagen",
+  "Anschluss an Inclusion Handicap"
+ ],
+ "beleg_zitat": "Der Schweizerische Gewerk- schaftsbund (SGB) unterstützt die Vorlage. Sie stärkt die Mitbestimmung der Versicherten im Prozess der medizinischen Begutachtung in der IV.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGB unterstützt die Vorlage und fordert ergänzend eine einheitliche Gutachterliste sowie die Möglichkeit, weitere Sachverständige vorzuschlagen. Dies sind präzisierende Anträge, die kein Kernelement der Vorlage ändern; der SGB ist als Gewerkschaftsdachverband nur indirekt betroffen. Der Brief stammt vom SGB.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4854,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 476
+}

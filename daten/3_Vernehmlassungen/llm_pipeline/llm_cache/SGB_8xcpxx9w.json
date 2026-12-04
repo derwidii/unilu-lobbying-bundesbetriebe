@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Grundsätzliche Zustimmung",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Streichung Art. 53b E-SVG (Bundesbeiträge für Kantone)",
+  "Streichung Art. 5a E-SKV",
+  "Verantwortung der Kantone für Lärmkontrollen in SKV festhalten"
+ ],
+ "beleg_zitat": "Der SGB beantragt daher, die vorgeschlagene Ergänzung des SVG um einen neuen Artikel 53b zu streichen (und damit auch die Ergänzung der SKV um einen neuen Artikel 5a).",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der SGB unterstützt die Vorlage grossmehrheitlich und begrüsst die Ordnungsbussen und den Führerausweisentzug. Er lehnt nur die Bundesfinanzierung der kantonalen Lärmkontrollen (Art. 53b E-SVG, Art. 5a E-SKV) ab, was weder ein Kernelement der Vorlage noch sein Kerngeschäft berührt. Der Brief enthält zusätzlich einen Fragebogen des AGVS, der nicht vom SGB stammt; die Zuordnung stimmt daher nur teilweise.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10690,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 571
+}

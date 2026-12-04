@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Verbände der Wirtschaft CP, SBV und SGV befürworten die Verordnungsänderungen",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Verbände der Wirtschaft CP, SBV und SGV befürworten die Verordnungsänderungen.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGV ausdrücklich die Befürwortung der Verordnungsänderungen zu, auch bei den Einzelpunkten (technischer Zinssatz «absolut erforderlich»). Es werden keine Anträge oder Vorbehalte genannt, ein Brief liegt nicht vor. Der SGV als Gewerbeverband ist nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5060,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 407
+}

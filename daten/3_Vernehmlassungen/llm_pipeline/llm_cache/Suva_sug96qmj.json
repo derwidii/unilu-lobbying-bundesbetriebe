@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "keine_gesamtbeurteilung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Einbezug der Suva bei der Vollzugshilfe zu Art. 33 VREG",
+  "Arbeitssicherheit und Gesundheitsschutz in der Vollzugshilfe berücksichtigen"
+ ],
+ "beleg_zitat": "Aus Sicht der Arbeitssicherheit und des Gesundheitsschutzes sollte deswegen die Suva bei der Ausarbeitung der unter Art. 33 geforderten Vollzugshilfe des BAFU miteinbezogen werden.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Suva hat einen eigenen Brief eingereicht und äussert sich nur zu Art. 33 VREG, wo sie sich als Fachstelle für Arbeitssicherheit in die Vollzugshilfe einbringen möchte. Zu den übrigen Verordnungen verzichtet sie auf Kommentare. Der Antrag ist eher eine Mitwirkungsbitte ohne erkennbare Haltung zur Vorlage, daher keine Gesamtbeurteilung.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1600,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 525
+}

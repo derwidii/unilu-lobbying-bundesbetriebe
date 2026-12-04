@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Weitere Organisationen und interessierte Kreise: begrüssen die vorgeschlagenen Rechtsänderungen grundsätzlich",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "E-Voting als barrierefreie Ergänzung",
+  "frühzeitiger Einbezug der Post bei Anpassung von Stimmrechtsausweis/Zweiwegcouvert"
+ ],
+ "beleg_zitat": "Grundsätzlich begrüsst die Post die Stossrichtung der vorgeschlagenen Änderungen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Post begrüsst die Stossrichtung und die neuen Terminregeln. Sie weist auf E-Voting als Ergänzung hin und bittet um frühzeitigen Einbezug bei Anpassungen von Couvert und Stimmrechtsausweis. Das sind keine materiellen Anträge zu Kernelementen oder zum Kerngeschäft der Post, daher Zustimmung.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6202,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 468
+}

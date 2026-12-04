@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "direkt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Beide zugeordneten Briefe stammen von Kantonsregierungen (Aargau, Appenzell Ausserrhoden) und erwähnen die RUAG nur als Gegenstand der Vorlage. Ein Ergebnisbericht liegt nicht vor, und es gibt keine Aussage der RUAG selbst. Die Vorlage betrifft die RUAG direkt, eine Teilnahme ist aber nicht belegt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3195,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 332
+}

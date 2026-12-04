@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Echte Technologiefreiheit (Art. 15, 18 E-FDV)",
+  "Vereinfachung des Subsidiaritätsprinzips (Art. 20 E-FDV)",
+  "Streichung des Kontrahierungsverbots (Art. 14b E-FDV)"
+ ],
+ "beleg_zitat": "Nach Ansicht von Swisscom wird jedoch sowohl das Prinzip der Technologiefreiheit als auch das Subsidiaritätsprinzip unzureichend umgesetzt. Hier besteht dringender Anpassungsbedarf.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Swisscom ist Grundversorgungskonzessionärin und von der Vorlage direkt betroffen. Sie unterstützt den 80-Mbit/s-Ausbau nur unter Bedingungen und verlangt wesentliche Änderungen bei Technologiefreiheit, Subsidiarität und Kontrahierungsverbot. Diese betreffen das Kernelement der Vorlage und ihr Kerngeschäft, daher grundlegende Vorbehalte.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10212,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 541
+}

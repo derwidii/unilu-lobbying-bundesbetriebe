@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage",
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Unabhängige, gerichtsähnliche Bewilligungsinstanz ausserhalb des BSV",
+  "Klare Definition der «allgemein zugänglichen Orte»",
+  "Abschliessende Liste der zugelassenen technischen Instrumente"
+ ],
+ "beleg_zitat": "Der SGB fordert eine unabhängige und gerichtsähnliche Instanz ausserhalb des BSV.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGB Aussagen zu: im Grundsatz befürwortend, aber er lehnt das BSV als Bewilligungsbehörde ab (Kernelement) und verlangt mehr Rechtssicherheit und restriktivere Regelungen. Damit gehen die Forderungen deutlich über die Vorlage hinaus und betreffen ein Kernelement.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4709,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 471
+}

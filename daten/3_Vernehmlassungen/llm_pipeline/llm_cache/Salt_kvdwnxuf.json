@@ -1,0 +1,25 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "Ablehnung",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Ablehnung der Investitionspflicht für Online-Filmanbieter",
+  "Ablehnung der Quote von 30 Prozent für europäische Filme"
+ ],
+ "beleg_zitat": "stossen die neuen Verpflichtungen für Online-Filmanbieter bei zwei Parteien (FDP und SVP), mehreren Wirtschaftsverbänden und verschiedenen Unternehmen auf deutliche Ablehnung",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht ordnet Salt in der Tabelle der Kategorie Ablehnung zu, bezogen auf die neuen Verpflichtungen für Online-Filmanbieter (Filmgesetz). Das ist ein Kernelement der Vorlage, nicht die Kulturbotschaft als Ganzes, daher grundlegende Vorbehalte. Salt ist als Telekomunternehmen nur indirekt betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2141,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 500
+}

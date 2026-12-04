@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Verzicht auf generelle Pflicht für Erkennungsmerkmale und Sicherheitsvorrichtungen",
+  "Fokus auf Bekämpfung des illegalen Online-Handels",
+  "Subsidiär Ausnahmen für in der Schweiz für die Schweiz hergestellte, komplementär- und phytotherapeutische Arzneimittel"
+ ],
+ "beleg_zitat": "L’usam rejette donc clairement l’introduction d’une obligation générale d’apposer des identifiants uniques et des dispositifs antieffraction, telle que prévue par le projet d’ordonnance.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der erste Teil des Briefs stammt vom Schweizerischen Gewerbeverband (usam) und lehnt die Verordnung klar als bürokratisch und unverhältnismässig ab. Die übrigen Teile (SHV, SMVO, SwissPedNet) stammen von anderen Absendern, daher ist die Zuordnung nur teilweise korrekt. Betroffen ist der Verband als KMU-Dachorganisation nur indirekt, vor allem über Kosten für seine Mitglieder.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6478,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 548
+}

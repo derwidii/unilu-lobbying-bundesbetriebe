@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "lehnten ... die Vorlagen entschieden ab",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Revisionen vollständig ablehnen",
+  "Keine Vorratsdatenspeicherung für FSCD (Art. 16g)",
+  "Zwei bestehende FSCD-Kategorien beibehalten, KMU entlasten"
+ ],
+ "beleg_zitat": "L’usam rejette en bloc les révisions proposées.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 2 stammt vom Schweizerischen Gewerbeverband (usam) und lehnt die Revisionen in globo ab; der Ergebnisbericht bestätigt dies. Brief 1 stammt vom Schweizerischen Gemeindeverband (ebenfalls SGV abgekürzt) und ist falsch zugeordnet. Die Vorlage betrifft KMU als Anbieter und Verpflichtete, den Gewerbeverband daher nur indirekt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8998,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 450
+}

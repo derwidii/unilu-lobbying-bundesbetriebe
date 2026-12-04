@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Handlungsbedarf bei Plattformbesteuerung elektronischer Dienstleistungen erhärten",
+  "Verzicht auf Netzsperren",
+  "Klare gesetzliche Definition elektronische Dienstleistung"
+ ],
+ "beleg_zitat": "economiesuisse erwartet deshalb, dass diese Aspekte vor einer allfälligen Umsetzung der Plattformbesteuerung für elektronische Dienstleistungen erhärtet werden.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse äussert sich mit eigenem Brief. Sie stellt den Handlungsbedarf für die Ausweitung der Plattformbesteuerung, ein Kernelement der Vorlage, infrage und lehnt die Netzsperren ab. Die 55/45-Regel unterstützt sie grundsätzlich, bei einer Ausweitung verlangt sie Optimierungen. Insgesamt besteht ein Vorbehalt gegenüber einem Kernelement.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6162,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 503
+}

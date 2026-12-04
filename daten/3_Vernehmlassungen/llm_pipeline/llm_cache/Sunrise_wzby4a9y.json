@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "keine_gesamtbeurteilung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Sunrise und UPC erscheinen im Ergebnisbericht in der Tabelle zum Bundesgesetz betreffend die Überwachung des Post- und Fernmeldeverkehrs, aber in der Spalte «ohne explizite Stellungnahme» bzw. in einer Spalte ohne erkennbare Aussage. Der Auszug gibt keine inhaltliche Aussage wieder; sie stehen im Verzeichnis der Teilnehmenden, daher bleibt die Zuordnung unsicher.",
+ "konfidenz": "tief",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1566,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 371
+}

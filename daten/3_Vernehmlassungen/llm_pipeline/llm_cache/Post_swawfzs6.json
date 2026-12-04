@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Die zugeordneten Briefe stammen von der SVP und vom Schweizerischen Alpwirtschaftlichen Verband. Die Erwähnung von PostFinance betrifft nur einen Postbegleitzettel, mit dem eine irrtümlich erhaltene Sendung ans BLV zurückgeschickt wurde, und enthält keine inhaltliche Aussage. Im Ergebnisbericht wird die Post nicht erwähnt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6594,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 338
+}

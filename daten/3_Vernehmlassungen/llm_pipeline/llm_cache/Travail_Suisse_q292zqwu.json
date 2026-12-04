@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Nous approuvons la modification de l'ordonnance sur les fonds propres mettant en ceuvre deux compléments au dispositif international de Bâle 111.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Travail.Suisse hat einen eigenen Brief eingereicht (auch im Ergebnisbericht und Verzeichnis genannt) und begrüsst die Vorlage insgesamt ohne materielle Anträge. Die Vorlage betrifft den Dachverband der Arbeitnehmenden nur indirekt; sein Anliegen ist die Stabilität des Finanzplatzes.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2283,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 370
+}

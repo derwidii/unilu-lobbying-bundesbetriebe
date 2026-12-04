@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Zucht belasteter Tiere: Präzisierung nur für belastete Tiere (Art. 118a)",
+  "Flexibilere Rollentrennung Tierschutzbeauftragte/Tierversuchsleitung (Art. 129)",
+  "Keine Meldepflicht für Tierschutzbeauftragte"
+ ],
+ "beleg_zitat": "Der ETH-Rat und die Institutionen des ETH-Bereichs begrüssen grundsätzlich die vorgesehenen Verordnungsanpassungen",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der ETH-Rat äussert sich im Namen des ETH-Bereichs und begrüsst die Revision grundsätzlich, verlangt aber punktuelle Präzisierungen und Flexibilisierungen. Diese betreffen weder ein Kernelement der Vorlage noch Auftrag oder Finanzierung wesentlich. Der Brief stammt vom ETH-Rat und enthält die Stellungnahmen von ETH Zürich und EPFL als Anhang; im Anhang ist zudem ein fremder Text von GalloSuisse enthalten.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6775,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 554
+}

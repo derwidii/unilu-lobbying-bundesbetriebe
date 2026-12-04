@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Ablehnung",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Rückweisung der Vorlage zur vollständigen Überarbeitung",
+  "Aufnahme einer Institutionenreform (Trennung Untersuchung/Entscheid)",
+  "Berücksichtigung von Compliance-Programmen"
+ ],
+ "beleg_zitat": "Wir fordern die Rückweisung der Vernehmlassungsvorlage zur vollständigen Überarbeitung und insbesondere die Aufnahme einer umfassenden Institutionenreform",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse hat einen eigenen Brief eingereicht und fordert die Rückweisung der Vorlage; der Ergebnisbericht ordnet sie ausdrücklich der Ablehnung zu. Als Wirtschaftsdachverband ist sie von der Kartellrechtsrevision nur indirekt betroffen (Vergleichsakteur).",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10683,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 448
+}

@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "begrüssen und unterstützen die Vorlage ausdrücklich, weisen indes auf Verbesserungsmöglichkeiten hin",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Anbieter- und Technologieneutralität statt Förderung einzelner Anbietersegmente",
+  "Keine Lücken bei Geldwäschereibekämpfung (Crowdfunding, Sandbox)",
+  "Tätigkeitsbasierte statt schwellenwertbasierte Regulierung"
+ ],
+ "beleg_zitat": "Die Fintech-Vorlage geht in die richtige Richtung. Die folgenden Anpassungen sind aber zwingend erforderlich:",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse unterstützt die Stossrichtung, verlangt aber zwingende Anpassungen an Kernelementen (Schwellenwert-Konzept, Privilegierung neuer Anbieter, GwG-Ausnahmen bei Crowdfunding/Sandbox). Das ist mehr als punktuelle Änderungen, daher grundlegende Vorbehalte nach Kriterium a, obwohl der Ergebnisbericht sie unter «unterstützen» einordnet. Der Brief stammt vom Akteur selbst.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9759,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 573
+}

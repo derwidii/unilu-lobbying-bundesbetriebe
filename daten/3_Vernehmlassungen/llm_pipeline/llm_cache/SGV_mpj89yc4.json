@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Befürworter der Initiative (Zustimmung)",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Unterstützung der Erhöhung auf zwölf Sonntage",
+  "Ablehnung des Minderheitsantrags"
+ ],
+ "beleg_zitat": "Der Schweizerische Gewerbeverband sgv unterstützt das Anliegen der Standesinitiative aus Zürich (23.325). Der Minderheitsantrag wird abgelehnt.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 2 stammt vom sgv und unterstützt die Vorlage, lehnt nur den Minderheitsantrag ab. Brief 1 stammt vom Gewerbeverband Basel-Stadt, einem anderen Absender. Der Satz im Ergebnisbericht, SGV verzichte auf eine Stellungnahme, bezieht sich auf einen anderen Akteur (SGV = Schweizerischer Gemeinde- oder Gehörlosenverband o.ä.), denn der sgv ist bei den Befürwortern aufgeführt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9355,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 499
+}

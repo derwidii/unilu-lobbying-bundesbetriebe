@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Gleichbehandlung der Schweizer Tochtergesellschaften der G-SIB mit D-SIB",
+  "Verzicht auf Swiss Finish, Ausrichtung am TLAC-Standard (Art. 33 Abs. 1bis ERV)",
+  "48-Stunden-Regel streichen"
+ ],
+ "beleg_zitat": "Für die Schweizer Tochtergesellschaften von Konzernen bzw. G-SIB sollen bei hinreichender Abschottung vom Konzern die gleichen Mindestanforderungen gelten wie für die inlandorientierten systemrelevanten Banken (D-SIBs).",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBVg begrüsst den Wechsel zur Risikogewichtung und den differenzierten D-SIB-Ansatz, lehnt aber Gone-concern-Anforderungen für die Stammhäuser der Grossbanken sowie Art. 33 Abs. 1bis ERV ab. Sie fordert zudem die Streichung der 48-Stunden-Regel und Einschränkungen des FINMA-Ermessens, was Kernelemente der Vorlage und das Kerngeschäft ihrer Mitglieder betrifft.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9739,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 585
+}

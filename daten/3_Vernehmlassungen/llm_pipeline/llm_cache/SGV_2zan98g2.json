@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Keine Vollstreckungshilfe bei Steuerforderungen (MWST)",
+  "Artikel 9 (Quellensteuerbefreiung) beibehalten",
+  "Keine Verknüpfung von Art. 9 mit Vollstreckungshilfe"
+ ],
+ "beleg_zitat": "L’usam rejette catégoriquement l’introduction de l’assistance administrative pour le recouvrement des créances fiscales, en particulier pour la TVA, telle que proposée dans le projet d’amendement.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGV lehnt die Vollstreckungshilfe, ein Kernelement der Vorlage, kategorisch ab, unterstützt aber die AIA-Anpassungen und Artikel 9. Damit liegt keine Gesamtablehnung vor, sondern Kriterium a (Kernelement). Der Brief stammt eindeutig vom SGV/usam.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6772,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 483
+}

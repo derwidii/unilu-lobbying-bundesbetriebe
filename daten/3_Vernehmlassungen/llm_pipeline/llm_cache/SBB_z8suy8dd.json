@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Trassenverfügbarkeit und Fahrplanauswirkungen in Etappe 3 prüfen",
+  "Szenarien externer Störungen des Bahntransports analysieren",
+  "Einbezug der SBB bei Erschliessungsvarianten"
+ ],
+ "beleg_zitat": "Die SBB beantragen, dass in Etappe 3 die Trassenverfügbarkeit sowie die Auswirkungen auf den Fahrplan und den Regelbetrieb geprüft werden.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt den SBB mehrere Anträge zu Transport und Erschliessung zu, und sie stehen in der Liste der Stellungnahmen. Die Anträge sind präzisierend und berühren weder ein Kernelement der Vorlage noch das Kerngeschäft der SBB wesentlich; eine explizite Gesamthaltung fehlt, die Anträge gelten als punktuelle Änderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4503,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 502
+}

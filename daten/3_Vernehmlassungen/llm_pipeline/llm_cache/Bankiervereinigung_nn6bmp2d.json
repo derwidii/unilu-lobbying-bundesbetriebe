@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "positiv zur Zielsetzung, gewisse Aspekte nicht ausgereift bzw. problematisch",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Art. 33 TJPV: Ausnahme von Diskrepanzmeldung bei unterschiedlichen gesetzlichen Definitionen",
+  "Registerauszüge sollen VSB-20-Formulare ersetzen können (Erläuternder Bericht anpassen)",
+  "Schwelle indirekte Kontrolle «mehr als 50 Prozent»; Kaskadenansatz statt paralleler Prüfung"
+ ],
+ "beleg_zitat": "Wir unterstützen das Ziel des TJPG und der TJPV, das Dispositiv der Schweiz zur Bekämpfung der Geldwäscherei und der Terrorismusfinanzierung zu stärken",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBVg unterstützt Ziel und Stossrichtung und verlangt präzisierende Anpassungen (Art. 33, Kaskadenansatz, Schwellenwerte, Erläuternder Bericht). Diese betreffen weder ein Kernelement der Vorlage noch grundlegend das Kerngeschäft; der Ergebnisbericht nennt sie unter den positiv eingestellten Teilnehmenden mit punktuellem Anpassungsbedarf.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10528,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 611
+}

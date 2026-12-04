@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "befürworten die Revision",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Travail.Suisse ne formule pas d’objections sur les précisions de certaines dispositions et les adaptations formelles qui visent à simplifier l’application de la loi.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Travail.Suisse hat per E-Mail geantwortet, keine Einwände gegen die Präzisierungen und formellen Anpassungen zu haben; der Ergebnisbericht führt sie unter den Befürwortern der Revision. Keine materiellen Anträge, daher Zustimmung.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2709,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 348
+}

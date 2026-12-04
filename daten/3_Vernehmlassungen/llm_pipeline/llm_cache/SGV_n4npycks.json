@@ -1,0 +1,25 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Zugang für private Organisationen und Wirtschaft",
+  "Teilnahme der Wirtschaft am ADG"
+ ],
+ "beleg_zitat": "Der Schweizerische Gewerbeverband sgv lehnt die Vorlage ab. Unter der Voraussetzung, dass private Organisationen und die Wirtschaft in angemessener, im Einzelnen noch zu definierender Weise am neuen Adressdienstgesetz (ADG) partizipieren können, kann der sgv die Vorlage unterstützen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGV lehnt die Vorlage in der vorliegenden Form ab, macht eine Unterstützung aber vom Zugang privater Akteure abhängig; dies ist eine Forderung nach deutlich mehr als der Vorlage (Kernelement: exklusiver Behördenzugang). Der Ergebnisbericht ordnet ihn bei den Stellen ein, die die Vorlage nicht im Grundsatz bestreiten, nennt aber auch Ablehnung; daher bedingte Unterstützung, keine vollständige Ablehnung.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6465,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 556
+}

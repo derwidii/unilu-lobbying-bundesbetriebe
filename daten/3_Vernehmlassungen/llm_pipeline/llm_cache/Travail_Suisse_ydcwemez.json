@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Medizinische Grundversorgung in Spitälern und Pflegeeinrichtungen sichern (Notstromgruppen)",
+  "Keine Entlassungen/Härtefallhilfen für Unternehmen bei Stromkosten",
+  "Versorgungssicherheit vor Marktliberalisierung"
+ ],
+ "beleg_zitat": "Travail.Suisse salue dans l’ensemble les mesures proposées et les niveaux de mise en œuvre, d’abord des mesures de restriction et des interdictions, puis de possibles contingentements et délestages.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 2 und der Teil von Brief 1 (Travail.Suisse-Fragebogen) stammen von Travail.Suisse; der Anfang von Brief 1 ist von Swisspower AG und gehört nicht dazu. Travail.Suisse begrüsst die Massnahmen im Grundsatz und stellt nur punktuelle Anträge (Spitäler, Härtefallhilfen), die nicht Kernelemente betreffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8702,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 513
+}

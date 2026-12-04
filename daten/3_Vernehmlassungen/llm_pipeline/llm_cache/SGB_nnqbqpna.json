@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Einzig SP, SGB, acsi und SKS lehnen die Vorlage ab",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Ablehnung der KAG-Änderung",
+  "Keine L-QIF wegen Risiken für 2. Säule"
+ ],
+ "beleg_zitat": "Der Schweizerische Gewerkschaftsbund (SGB) lehnt die Änderung des Kollektivanlagengesetzes ab",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGB hat einen eigenen Brief eingereicht und lehnt die Vorlage als Ganzes ab, wegen Risiken für Vorsorgegelder und fehlendem Nutzen. Der Ergebnisbericht bestätigt die Ablehnung.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3730,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 391
+}

@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Streichung Art. 37a–37c E-FinfraG (Ad-hoc-Publizität, Management Transaktionen)",
+  "Streichung Art. 151 Abs. 1 Bst. a E-FinfraG",
+  "Beibehaltung der Selbstregulierung statt Gesetz"
+ ],
+ "beleg_zitat": "Die partielle Aufgabe der Selbstregulierung und Überführung in ein formelles Gesetz lehnen wir ab.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Swisscom begrüsst die Revision grundsätzlich, lehnt aber die Überführung von Ad-hoc-Publizität und Management Transaktionen ins Gesetz (Art. 37a–37c, Art. 149a) ab und beantragt deren Streichung. Das betrifft ein Kernelement der Vorlage. Als börsenkotiertes Unternehmen ist Swisscom nur wie andere Emittenten betroffen, daher indirekt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3393,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 499
+}

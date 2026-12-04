@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Art. 3: «Kernanlage» durch «Kernkraftwerke» ersetzen",
+  "Art. 4: Forschungsreaktoren-Hinweis streichen",
+  "Einheitlicher Begriff für Sonderzone PSI/ZWILAG"
+ ],
+ "beleg_zitat": "Wir haben den Entwurf geprüft und die nachfolgenden Änderungsanträge identifiziert:",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Das PSI (Institution des ETH-Bereichs) hat eine eigene Stellungnahme (Brief 2) mit punktuellen, präzisierenden Änderungsanträgen eingereicht und steht im Teilnehmerverzeichnis. Brief 1 ist das Verzeichnis des BFE und keine Stellungnahme des Akteurs, daher teilweise korrekte Zuordnung. Die Anträge berühren weder Kernelemente noch das Kerngeschäft wesentlich.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3732,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 491
+}

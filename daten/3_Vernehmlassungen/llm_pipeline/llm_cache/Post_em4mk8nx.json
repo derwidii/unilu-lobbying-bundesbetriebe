@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Verzicht auf indirekte Änderung der Postverordnung (hybrides Zustellsystem)",
+  "Gleiche Voraussetzungen für private Anbieter im EPDG (keine Zertifizierungspflicht)",
+  "Poststellennetz für Vor-Ort-Überprüfung nutzen (Art. 24)"
+ ],
+ "beleg_zitat": "Wir beantragen, auf die indirekte Änderung der Postverordnung zu verzichten bzw. am Vorschlag aus der Postverordnung festzuhalten.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 1 stammt von der Schweizerischen Post und ist korrekt zugeordnet; Brief 2 stammt von SwissSign (inhaltsgleich, in Zusammenarbeit mit der Post) und zählt nicht als Post-Brief. Die Post ist insgesamt mehrheitlich einverstanden, beantragt aber die Streichung der Änderung der Postverordnung, die ihr Kerngeschäft (hybrides Zustellsystem) direkt betrifft, daher grundlegende Vorbehalte nach Kriterium b.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 12695,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 563
+}

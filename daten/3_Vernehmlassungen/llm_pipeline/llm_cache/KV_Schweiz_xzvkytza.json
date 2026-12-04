@@ -1,0 +1,25 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Vorlage kritisch: Steueroptimierung für hohe Einkommen",
+  "Flexiblere Einzahlungs- und Aufstockungsmöglichkeiten für mittlere Einkommen"
+ ],
+ "beleg_zitat": "Aus diesen Gründen ist der Kaufmännische Verband der Gesetzesvorlage gegenüber kritisch eingestellt.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der KV Schweiz hat einen eigenen Brief eingereicht und steht im Teilnehmerverzeichnis. Er steht der Vorlage kritisch gegenüber, da sie primär eine Steueroptimierung für höhere Einkommen sei, und stellt damit das Kernelement (Einkäufe in die Säule 3a) in Frage, lehnt sie aber nicht ausdrücklich ab.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2139,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 459
+}

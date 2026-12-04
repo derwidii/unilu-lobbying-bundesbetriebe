@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Nutzungs- und Kulturlandschutz prioritär berücksichtigen",
+  "Risiko-Begriff auf indirekte Schäden erweitern",
+  "Mehraufwand transparent herleiten"
+ ],
+ "beleg_zitat": "Der sgv unterstützt die Stossrichtung der Vernehmlassungsvorlage. In einigen Punkten muss die Vorlage aber überarbeitet werden",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der erste Brief stammt vom SGV (Vernehmlassungsantwort vom 13. Juli 2021) und unterstützt die Stossrichtung mit punktuellen Änderungswünschen, die weder Kernelement noch Kerngeschäft des Verbands berühren. Der zweite Brief stammt von Infra Suisse und ist nicht dem SGV zuzurechnen. Der SGV steht zudem im Teilnehmerverzeichnis.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2940,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 473
+}

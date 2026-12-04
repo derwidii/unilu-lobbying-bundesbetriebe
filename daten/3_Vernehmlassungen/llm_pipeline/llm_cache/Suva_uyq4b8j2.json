@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "zugestimmt (Verbände und Organisationen)",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Die Suva befürwortet die Schaffung einer eigenständigen Verordnung für Gasgeräte. Zum Inhalt der Verordnung hat sie nichts anzufügen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Suva hat einen eigenen Brief eingereicht, in dem sie die Verordnung befürwortet und keine Änderungen verlangt. Der Ergebnisbericht führt sie unter den Zustimmenden. Die Vorlage betrifft sie nur als Unfallversicherer bzw. Fachstelle indirekt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2403,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 378
+}

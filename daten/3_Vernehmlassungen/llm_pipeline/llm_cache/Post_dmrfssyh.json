@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Die Treffer beziehen sich auf «Post Beijing» (NGO-Koordination post Beijing Schweiz), eine andere Organisation als die Schweizerische Post AG. Weder Ergebnisbericht noch Verzeichnis belegen eine Teilnahme der Post; es gibt keinen Brief. Die Vorlage (Stalking-Strafnorm) betrifft die Post nur als Arbeitgeberin und Anbieterin wie viele andere.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4498,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 345
+}

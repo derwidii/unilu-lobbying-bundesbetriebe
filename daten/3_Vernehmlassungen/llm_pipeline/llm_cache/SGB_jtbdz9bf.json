@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "keine_gesamtbeurteilung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Zustimmung mit Alternativen",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Sozialversicherungsschutz obligatorisch für Betriebsbeitrag",
+  "Nationaler Normalarbeitsvertrag einführen"
+ ],
+ "beleg_zitat": "SBLV, SGB Alternativen  Sozialversicherungsschutz obligatorisch für Betriebsbeitrag  Nationaler Normalarbeitsvertrag einführen",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der SGB ist im Ergebnisbericht bei der Frage zum Sozialversicherungsschutz der Bäuerinnen mit Alternativen aufgeführt und steht in der Liste der Stellungnehmenden. Aus dem Material ist nur diese Einzelposition erkennbar, eine Gesamtbeurteilung der Vorlage fehlt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2361,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 452
+}

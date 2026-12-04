@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Längere Session-Dauer bzw. flexible Massnahmen gegen Session Hijacking",
+  "Technische Anpassungen im Anhang"
+ ],
+ "beleg_zitat": "SCH weist darauf hin, dass die Erfahrungen aus dem Swisscom Gesundheitsportal zeigen, dass eine kurze Session-Dauer als erhebliche Einschränkung der Benutz- barkeit wahrgenommen werde",
+ "quelle": "beide",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Swisscom Health (SCH, Untereinheit von Swisscom) steht im Verzeichnis der Stellungnahmen und der Ergebnisbericht schreibt ihr technische Anträge zur Session-Dauer zu. Es sind punktuelle technische Änderungen ohne erkennbare Ablehnung eines Kernelements, daher Zustimmung mit Änderungen; die Gesamthaltung ist nur indirekt erkennbar.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2159,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 482
+}

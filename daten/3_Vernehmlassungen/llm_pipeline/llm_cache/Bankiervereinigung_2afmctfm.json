@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Schwellenwerte Zahlungssysteme nach Risikokontrolle und Aufsichtssystem",
+  "Streichung Pflicht eigener Rechtseinheit für systemrelevante Zahlungssysteme",
+  "Kundenidentifikation nach EU-Standard statt nur wirtschaftlich Berechtigter"
+ ],
+ "beleg_zitat": "Wir beurteilen den vorgelegten Gesetzesentwurf über weite Strecken als gelungen und angemessen.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBVg unterstützt die Revision ausdrücklich und verlangt punktuelle Anpassungen, etwa bei Art. 4, Art. 28 und Art. 67a. Diese betreffen weder ein Kernelement der Vorlage noch grundlegend ihr Kerngeschäft, daher Zustimmung mit Änderungen. Der Brief stammt von der SBVg.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6367,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 480
+}

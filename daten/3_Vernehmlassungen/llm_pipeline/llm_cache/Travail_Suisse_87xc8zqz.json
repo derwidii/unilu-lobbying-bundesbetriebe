@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Unterstützung pflegender Angehöriger explizit in Art. 89a Abs. 8 Ziff. 4 ergänzen",
+  "Sicherstellen, dass Wohlfahrtsfonds nicht der Steueroptimierung oder AHV-Umgehung dienen",
+  "Transparenz und Kontrolle über Stiftungszweck"
+ ],
+ "beleg_zitat": "Travail.Suisse fordert deshalb, dass die Unterstützung für pflegende Angehörige explizit hinzugefügt und Artikel 89a Absatz 8 Ziffer 4 entsprechend angepasst wird.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Travail.Suisse begrüsst die Vorlage, verlangt aber eine Ergänzung um pflegende Angehörige und strengere Regeln gegen Missbrauch, also mehr als die Vorlage (Kriterium c). Brief 1 stammt von Travail.Suisse, Brief 2 ist die Einladungs-E-Mail der SGK-N und damit falsch zugeordnet.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7366,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 530
+}

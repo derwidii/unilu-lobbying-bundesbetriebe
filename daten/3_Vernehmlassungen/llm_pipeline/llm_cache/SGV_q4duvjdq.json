@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Kostenfolgen vermeiden (keine Mehraufwände)",
+  "Klimavorgaben (Art. 5) streichen",
+  "rechtliche statt buchhalterische Entflechtung"
+ ],
+ "beleg_zitat": "Der sgv unterstützt den Entwurf des GasVG in seiner vorliegenden Form – vor allem aufgrund der teilweise unnötigen Kostenfolgen – nur grundsätzlich.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der sgv unterstützt das GasVG nur grundsätzlich und verlangt zahlreiche Änderungen, u.a. rechtliche Entflechtung (Art. 6), Streichung der Klimavorgaben (Art. 5), Ausdehnung des Geltungsbereichs und Kostenvermeidung. Dies berührt Kernelemente der Vorlage und geht teils darüber hinaus. Als Dachverband ist er nur indirekt betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6498,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 493
+}

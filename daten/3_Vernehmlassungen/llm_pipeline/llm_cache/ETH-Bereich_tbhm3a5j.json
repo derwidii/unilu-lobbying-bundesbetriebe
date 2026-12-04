@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Nichteintreten auf Art. 160a und 160b",
+  "Maximale Verfahrensdauer gemäss Art. 160c",
+  "Kosten-Nutzen-Analyse und Sicherung der Schweizer Prüfkompetenz"
+ ],
+ "beleg_zitat": "Wir plädieren daher dafür, auf die vorgeschlagenen neuen Artikel 160 a und 160b nicht einzutreten.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Eawag (ETH-Bereich) lehnt mit dem Ökotoxzentrum die Kernelemente der Vorlage (vereinfachte Zulassung, Art. 160a/b) ab, hält aber Handlungsbedarf für gegeben und unterstützt Art. 160c. Der Ergebnisbericht nennt EAWAG unter den Ablehnenden. Der erste Brief stammt von der Eawag, die weiteren (EFBS, fenaco) von anderen Absendern.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7727,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 496
+}

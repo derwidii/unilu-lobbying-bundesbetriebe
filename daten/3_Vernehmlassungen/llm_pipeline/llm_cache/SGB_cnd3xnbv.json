@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Variante Optimierung statt Teilentflechtung",
+  "Ablehnung Effizienzanreize und Bonus-Malus",
+  "Arbeitsbedingungen im Benchmarking berücksichtigen"
+ ],
+ "beleg_zitat": "Wir unterstützen die Reformziele, lehnen aber das eine Ziel für mehr Anreiz zur Effizienzsteigerung ab, da wir befürchten, dass dies auf Kosten der Arbeitsbedingungen, der Qualität des Angebots und der Sicherheit ginge.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGB unterstützt die Reformziele grundsätzlich, lehnt aber das Effizienzanreiz-Ziel und das Bonus-Malus-System (Kernelemente) ab und widerspricht dem Bundesrat, indem er die Variante Optimierung statt der bevorzugten Teilentflechtung wählt. Zudem verlangt er mehr, nämlich Arbeitsbedingungen im Fokus und im Benchmarking.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10802,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 531
+}

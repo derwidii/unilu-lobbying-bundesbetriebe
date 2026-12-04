@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Pauschalzunahme von mindestens 2 Prozent statt 1 Prozent",
+  "Aufstockung des Kredits auf mindestens den BAV-Bedarf von 4462 Mio.",
+  "Verbesserung der Arbeitsbedingungen und Löhne des Personals"
+ ],
+ "beleg_zitat": "Der SGB fordert daher, dass entsprechend dem vom BAV berechneten Abgeltungsbedarf die jährliche Pauschalzunahme wieder aufgenommen und [...] von 1 Prozent auf mindestens 2 Prozent aufgestockt wird.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGB begrüsst den Verpflichtungskredit grundsätzlich, verlangt aber deutlich mehr Mittel (mindestens 2 Prozent Pauschalzunahme, höheren Betrag für Innovation und Dekarbonisierung, Aufstockung für neue Angebote). Das ist mehr als die Vorlage vorsieht (Kriterium c). Der Brief stammt vom SGB.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8918,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 535
+}

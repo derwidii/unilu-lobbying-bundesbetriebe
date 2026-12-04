@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "weitere Schritte zur Verbesserung des Finanzplatzes"
+ ],
+ "beleg_zitat": "Der Schweizerische Gewerbeverband sgv befürwortet daher die vorgeschlagene Änderung des Bundesgesetzes über die Stempelabgaben ohne Vorbehalte.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht-Auszug enthält den Brief des sgv, der die Vorlage ohne Vorbehalte befürwortet. Er erwähnt nur allgemein weitere dringende Schritte für den Finanzplatz, ohne materielle Anträge zur Vorlage. Der Brief wurde nicht automatisch zugeordnet, steht aber im Auszug des Berichts.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4451,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 420
+}

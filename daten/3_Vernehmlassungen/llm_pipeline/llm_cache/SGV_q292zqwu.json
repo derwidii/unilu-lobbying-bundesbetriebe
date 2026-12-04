@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Meldepflichten (Reporting) ersatzlos streichen",
+  "Banken der Kategorien 3-5 von 25%-Grenze ausnehmen",
+  "Leverage Ratio über 5% erhöhen"
+ ],
+ "beleg_zitat": "Der sgv lehnt die vorliegenden Änderungen an der Eigenmittelverordnung ab.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 2 stammt vom Schweizerischen Gewerbeverband und lehnt die Änderungen ausdrücklich ab. Brief 1 stammt vom Schweizerischen Gemeindeverband (ebenfalls SGV), also vom falschen Absender. Der Ergebnisbericht nennt den SGV als Teilnehmer mit Kritik an Leverage Ratio und Klumpenrisiko-Grenze.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7163,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 428
+}

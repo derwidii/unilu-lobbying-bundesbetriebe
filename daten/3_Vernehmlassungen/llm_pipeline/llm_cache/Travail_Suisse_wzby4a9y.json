@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "Contra (Eisenbahngesetz, Bahninfrastrukturfondsgesetz, Indexierung BIF-Einlagen)",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Keine Reduktion der Indexierung der BIF-Einlagen"
+ ],
+ "beleg_zitat": "LITRA, SAB, SBB, VCS, VöV, Travail.Suisse.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht führt Travail.Suisse in der Spalte der Gegner bei der Indexierung der BIF-Einlagen auf, der wichtigsten Massnahme der Vorlage. Die Ablehnung eines Kernelements ergibt grundlegende Vorbehalte; die Spaltenzuordnung ist aus dem Textauszug nur teilweise sicher ablesbar.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1592,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 447
+}

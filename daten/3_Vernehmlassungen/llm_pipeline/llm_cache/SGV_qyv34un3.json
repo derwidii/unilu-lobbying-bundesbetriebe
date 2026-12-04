@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "Zustimmung",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Verbindlicher DAB+-Zugang auch für nicht konzessionierte Radios",
+  "Mindestens gleich gute Versorgung wie bisher",
+  "Klärung der Rechtsunsicherheit"
+ ],
+ "beleg_zitat": "Der Schweizerische Gewerbeverband sgv unterstützt die Verordnungsänderungen, mit denen der Umstieg von der UKW zur DAS+-Technologie ermöglicht wird.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 1 stammt vom sgv, Brief 2 vom Schweizerischen Gemeindeverband (ebenfalls SGV abgekürzt) und zählt nicht. Der sgv unterstützt die Vorlage und der Bericht führt ihn unter Zustimmung. Er verlangt aber verbindlichen DAB+-Zugang für Radios ohne Konzession, was über die Vorlage hinausgeht (Kriterium c). Das lässt sich auch als punktuelle Präzisierung lesen, daher mittlere Konfidenz.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5352,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 530
+}

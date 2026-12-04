@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "weitere Vernehmlassungsteilnehmende; praktisch alle beurteilen die Vorlage als grundsätzlich positiv",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Eigenes Kapitel «Wiederverwendung» mit Werterhalt des Materials"
+ ],
+ "beleg_zitat": "Ein eigenes Kapitel «Wiederverwendung» wäre zu bevorzugen, in welchem die Werterhaltung des Materials und die ökologische Wirkung (Ressourcenschonung, kein oder wenig Energieeinsatz, kein Downcycling etc.) betont werden. (SBB)",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht führt die SBB unter den weiteren Teilnehmenden, die die Vorlage grundsätzlich positiv beurteilen und Anpassungsvorschläge einreichten; ihr konkreter Antrag (eigenes Kapitel Wiederverwendung) ist punktuell. Die SBB sind als Unternehmen nur indirekt betroffen, ihr Kerngeschäft ist nicht berührt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3609,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 541
+}

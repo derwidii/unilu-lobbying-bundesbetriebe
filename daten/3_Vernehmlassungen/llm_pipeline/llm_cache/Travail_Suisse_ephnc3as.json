@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Zustimmung (Verbände und Organisationen haben der Vorlage zugestimmt)",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Wir haben die vorgeschlagenen Änderungen geprüft und sind zum Schluss gekommen, dass wir Ihre Vorschläge unterstützen können. Wir haben keine weiteren Anmerkungen zu machen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Travail.Suisse unterstützt die Vorlage in einer eigenen E-Mail-Stellungnahme ohne Anträge; der Ergebnisbericht zählt sie ebenfalls zu den zustimmenden Verbänden. Als Arbeitnehmendenverband ist sie nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2529,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 405
+}

@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Grundsätzlich einverstanden",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Aufgabenteilung: Bund koordiniert, Kantone setzen um",
+  "Datenerfassung durch Privatwirtschaft"
+ ],
+ "beleg_zitat": "Der Schweizerische Gewerbeverband sgv unterstützt die Schaffung eines einheitlichen Leitungskatasters.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 2 stammt vom Schweizerischen Gewerbeverband und unterstützt den Leitungskataster. Er fordert nur Hinweise zur Aufgabenteilung, die das Kerngeschäft nicht berühren. Brief 1 stammt vom Schweizerischen Gemeindeverband (ebenfalls SGV) und ist daher falsch zugeordnet.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10493,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 429
+}

@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Ausdrückliche Ablehnung",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Verzicht auf Anpassung der Verordnungen im Nutztierbereich",
+  "Kein Verbot des Schwanzkürzens bei Lämmern und des Touchierens der Schnäbel",
+  "Beschränkung auf Hundeimport und Versuchstiere"
+ ],
+ "beleg_zitat": "Die vorgesehenen Änderungen werden abgelehnt.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SBV lehnt die Änderungen im Nutztierbereich ausdrücklich ab und verlangt Verzicht bzw. Beschränkung auf Hundeimport und Versuchstiere. Der Ergebnisbericht führt ihn unter «Ausdrückliche Ablehnung». Der Brief stammt vom SBV; der letzte Teil (SGP) ist ein anderer Absender, ändert aber nichts.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7844,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 446
+}

@@ -1,0 +1,20 @@
+{
+ "teilnahme": "verzicht",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "Da die Vorlage nicht unter die durch den Schweizerischen Arbeitgeberverband behandelten Themen fällt, resp. die Arbeitgeber nicht direkt betrifft, verzichten wir auf eine Stellungnahme.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der Ergebnisbericht hält fest, dass der SAV ausdrücklich auf eine Stellungnahme verzichtet hat, und Brief 2 des SAV bestätigt dies. Brief 1 ist nur ein Verzeichnis der Dachverbände und kein Brief des Akteurs, daher ist die Zuordnung nur teilweise korrekt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3023,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 391
+}

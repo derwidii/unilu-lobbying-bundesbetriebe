@@ -1,0 +1,20 @@
+{
+ "teilnahme": "verzicht",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "Aus Sicht des Gesundheitsschutzes am Arbeitsplatz (Strahlenschutz sowie Akustik) haben wir diesbezüglich keine Kommentare oder Änderungswünsche anzubringen.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Suva hat per E-Mail ausdrücklich mitgeteilt, keine Kommentare oder Änderungswünsche zu haben. Der Ergebnisbericht listet sie zwar unter den Organisationen, die die Vorlage grundsätzlich begrüssen, doch der Brief selbst enthält keine inhaltliche Aussage, daher Verzicht.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2284,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 391
+}

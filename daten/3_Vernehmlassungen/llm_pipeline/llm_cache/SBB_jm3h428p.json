@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Ausnahmen SF6-Verbot für Bahnstromnetz (16,7 Hz)",
+  "Übergangsfrist nach Bestelldatum",
+  "Ausnahme luftisolierte Aussenraumanlagen"
+ ],
+ "beleg_zitat": "Der vorliegende Verordnungsentwurf sieht eine Verschärfung bzw. Verbot von klimawirksamen, synthetischen Gasen vor, welche die SBB begrüsst.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBB AG hat einen eigenen Brief eingereicht und begrüsst die Stossrichtung der ChemRRV-Änderung. Sie beantragt punktuelle Ausnahmen und Übergangsfristen für das Bahnstromnetz. Kernelement der Vorlage wird nicht abgelehnt, die Anträge sind technischer Natur. Die Vorlage betrifft die SBB direkt (Bahnstromnetz).",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6402,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 487
+}

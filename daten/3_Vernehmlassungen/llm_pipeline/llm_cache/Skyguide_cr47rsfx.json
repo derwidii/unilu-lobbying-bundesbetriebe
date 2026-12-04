@@ -1,0 +1,20 @@
+{
+ "teilnahme": "teilnahme_ohne_inhalt",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Skyguide steht im Anhang-Verzeichnis des Ergebnisberichts, aber die Überschrift «Anhang: Liste» lässt nicht eindeutig auf ein Teilnehmerverzeichnis schliessen; es gibt keinen Brief und keine inhaltliche Aussage im Fliesstext. Die Strategie betrifft Skyguide nur wie andere Bundesunternehmen (indirekt).",
+ "konfidenz": "tief",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 596,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 342
+}

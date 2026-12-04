@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "eignerpolitisch_organisatorisch",
+ "kernforderungen": [
+  "Art. 25 Abs. 4 streichen (Weisungskompetenz ETH-Rat)",
+  "Art. 37 Abs. 2bis ersatzlos streichen (Beschwerderecht)",
+  "Erträge aus Energieverkauf frei verwenden"
+ ],
+ "beleg_zitat": "Es darf nicht sein, dass die Autonomie der ETH-Institutionen in irgendeiner Art beeinträchtigt wird.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse hat einen eigenen Brief eingereicht und lehnt zentrale Governance-Elemente der Revision (Weisungskompetenz des ETH-Rats, Einschränkung des Beschwerderechts) ab und akzeptiert Art. 25a nur bei deren Streichung. Das betrifft ein Kernelement der Vorlage (Corporate Governance), daher grundlegende Vorbehalte; andere Punkte (Personalrecht) werden begrüsst.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8539,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 498
+}

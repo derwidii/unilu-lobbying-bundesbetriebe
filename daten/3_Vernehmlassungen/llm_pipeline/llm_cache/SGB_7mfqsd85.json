@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Der SGB unterstützt die Vorlage. Nach ihm deckt die Vorlage den Handlungsbedarf ab, der sich mit Inkrafttreten des Ausgleichsfondsgesetzes im Bereich der Rechnungslegung ergeben hat.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGB ausdrücklich die Unterstützung der Vorlage und die Begrüssung der erhöhten Transparenz durch IPSAS zu. Es werden keine Änderungsanträge genannt. Als Gewerkschaftsdachverband ist er nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1813,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 397
+}

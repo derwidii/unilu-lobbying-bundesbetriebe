@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Vollständige Marktöffnung statt 100 MWh-Schwelle",
+  "Schlanke Regulierung, möglichst EU-kompatibel",
+  "Hälfte des MGV-Verwaltungsrats aus Branchenvertretern, Statuten durch Bundesrat"
+ ],
+ "beleg_zitat": "Allerdings erweist sich die vorgesehene Schwelle bei 100 MWh als vollkommen ungeeignet.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Economiesuisse begrüsst das GasVG und die Marktordnung im Grundsatz, lehnt aber die Teilmarktöffnung mit der 100-MWh-Schwelle als Kernelement ab und fordert vollständige Marktöffnung (mehr als die Vorlage). Der Brief stammt klar vom Akteur; der Ergebnisbericht bestätigt die Forderungen. Als Dachverband der Wirtschaft ist er von der Vorlage nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 11097,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 508
+}

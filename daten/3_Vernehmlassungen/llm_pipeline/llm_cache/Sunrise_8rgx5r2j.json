@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "keine_gesamtbeurteilung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Streichung/Anpassung einzelner Bestimmungen",
+  "Frist für Staatenliste des Bundesrats"
+ ],
+ "beleg_zitat": "Nach Auffassung einiger Teilnehmer189 sollte näher ausgeführt werden, dass der Bundesrat die Liste der Staaten, deren Gesetzgebung einen angemessenen Schutz gewährleistet, auf dem neuesten Stand halten muss.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt UPC (Teil von Sunrise) in Fussnoten bei mehreren Einzelbestimmungen, u.a. Staatenliste (Art. 5 Abs. 7) mit Frist-Forderung. Eine Gesamtbeurteilung ist nicht erkennbar. Die Adressatenliste belegt für sich keine Teilnahme, die Fussnoten schon.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4957,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 476
+}

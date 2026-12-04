@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Präzisierungen im erläuternden Text der Botschaft zur Militärversicherung von Sportsoldaten im Ausland"
+ ],
+ "beleg_zitat": "Die SUVA begrüsst und unterstützt die Ergänzungen im MG, macht jedoch darauf aufmerksam, dass Sportsoldatinnen und Sportsoldaten auch im Ausland militärversichert sind",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht führt die Militärversicherung (SUVA) als Teilnehmerin und schreibt ihr zu, die Ergänzungen zu Art. 48a MG zu unterstützen und Präzisierungen im erläuternden Text zu beantragen. Das sind nur punktuelle, redaktionelle Anträge, die kein Kernelement berühren.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2184,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 452
+}

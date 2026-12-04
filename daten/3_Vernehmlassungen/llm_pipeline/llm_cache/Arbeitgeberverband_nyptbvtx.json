@@ -1,0 +1,20 @@
+{
+ "teilnahme": "verzicht",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "Da diese Vorlage von economiesuisse behandelt wird, verzichtet der Schweizerische Arbeitgeberverband auf eine Stellungnahme zu dieser Vernehmlassung.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Die E-Mail des Arbeitgeberverbands erklärt ausdrücklich den Verzicht auf eine Stellungnahme. Der zweite Teil des Briefs stammt von der SASEG und ist dem Akteur nicht zuzurechnen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4008,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 341
+}

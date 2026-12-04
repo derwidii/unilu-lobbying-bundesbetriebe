@@ -1,0 +1,20 @@
+{
+ "teilnahme": "verzicht",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "Zehn Organisationen (Ecoswiss, SGV, SUVA, FKS, VKF, Unige, Arbeitgeberverband, FRC, scienceIndustries und SKS) verzichteten auf eine Stellungnahme.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Die Suva wird im Verzeichnis ausdrücklich unter den Organisationen aufgeführt, die auf eine Stellungnahme verzichteten. Ein Brief liegt nicht vor. Die Vorlage (Störfallverordnung, CO2, Abfall) betrifft die Suva höchstens indirekt, etwa als Arbeitgeberin bzw. Fachstelle für Arbeitssicherheit.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 523,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 415
+}

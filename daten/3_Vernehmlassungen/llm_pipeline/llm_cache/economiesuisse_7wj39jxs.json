@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Verhältnis NDG zu DSG ausdrücklich regeln",
+  "Cyberraum eingrenzen und präzisieren",
+  "Auskunftspflicht Finanzintermediäre gesetzlich absichern, sachlich erhärteter Verdacht"
+ ],
+ "beleg_zitat": "economiesuisse begrüsst die Revision grundsätzlich. Es ist wichtig, dass der NDB über die geeigneten Mittel verfügt, seinem Auftrag nachzukommen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse reichte eine eigene Stellungnahme ein, begrüsst die Revision grundsätzlich und verlangt punktuelle Präzisierungen (DSG-Verhältnis, Cyberraum, Finanzintermediäre, Verhältnismässigkeit). Diese berühren weder ein Kernelement noch das Kerngeschäft des Verbands, daher zustimmung_mit_aenderungen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7234,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 490
+}

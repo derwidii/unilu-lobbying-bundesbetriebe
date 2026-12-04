@@ -1,0 +1,25 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "Ja (Reformziele unterstützt); Ziele durch die Vorlage nicht erreicht: Nein",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Anreize für Transportunternehmen zu kostengünstiger, effizienter Leistung",
+  "Vorlage behandelt Anliegen unzureichend / geht zu wenig weit"
+ ],
+ "beleg_zitat": "Für die Transportunternehmen sollen Anreize entwickelt werden, damit sie die bestellten Leistungen kostengünstig, effizient und mit hoher Qualität erbringen (SGV, PostAuto, Thurbo).",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "PostAuto (zur Post gehörig) wird im Ergebnisbericht als Teilnehmerin geführt: unterstützt die Reformziele, verneint aber, dass die Vorlage sie erreicht, und fordert mehr Anreize. Da sie mehr als die Vorlage verlangt und die Anliegen als unzureichend behandelt sieht, werden grundlegende Vorbehalte (Kriterium c) codiert.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3938,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 526
+}

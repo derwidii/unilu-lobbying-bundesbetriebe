@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "Vorbehalte",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Umsatzschwelle für Fernsehdienste auf 5 Mio. Franken anheben",
+  "Unterhaltungssendungen als anrechenbare Formate",
+  "Einschränkung der Werbeleistungen auf Erstauswertung streichen"
+ ],
+ "beleg_zitat": "VSPF, Suissedigital, Telesuisse, Swissstream, Sunrise, die SVP u.a. möchten die Umsatzschwelle für Fernsehdienste auf 5 Millionen Franken anheben.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht ordnet Sunrise in der Kategorie Vorbehalte ein und schreibt ihm mehrere Anträge zu (Umsatzschwelle, anrechenbare Formate, Werbeleistungen). Diese betreffen als Anbieter von Fernseh- und Abrufdiensten sein Kerngeschäft direkt, daher grundlegende Vorbehalte nach Kriterium b.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4245,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 520
+}

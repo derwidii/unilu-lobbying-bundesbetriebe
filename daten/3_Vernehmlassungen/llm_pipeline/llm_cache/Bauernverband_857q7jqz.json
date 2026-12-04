@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Kulturlandschutz und Marktwert-Entschädigung bei Enteignung (neuer Art. 10b EnV)",
+  "Eigenverbrauch rentabel und klar regeln, Anschlusskosten max. 50% für Produzenten",
+  "Förderung Energieberatung und Ökonomiegebäude im Gebäudeprogramm"
+ ],
+ "beleg_zitat": "Aus Sicht des SBV ist zentral, dass die Gesetzesänderungen der Energiestrategie 2050 über die Verordnungen so umgesetzt werden, dass es sich auch für kleinere und mittlere Produzenten lohnt",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 1 stammt vom Schweizer Bauernverband (SBV), der auch im Teilnehmerverzeichnis steht. Brief 2 stammt von AGORA und Brief 3 von einem Professor der Uni Genf, beide sind daher falsch zugeordnet. Der SBV begrüsst die Stossrichtung und stellt Anträge zu Kulturlandschutz, Eigenverbrauch und Beratung, die weder Kernelemente der Vorlage noch den SBV-Auftrag direkt betreffen, deshalb zustimmung_mit_aenderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8928,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 603
+}

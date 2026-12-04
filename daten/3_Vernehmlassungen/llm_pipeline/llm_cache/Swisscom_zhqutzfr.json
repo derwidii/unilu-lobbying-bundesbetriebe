@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "IBBK-Notfallradio weiterbetreiben",
+  "Cell Broadcast nur nach gesicherter Bundesfinanzierung",
+  "WLAN an Notfalltreffpunkten ablehnen"
+ ],
+ "beleg_zitat": "hält Swisscom es für notwendig, den Betrieb im Rahmen der Multikanalstrategie fortzusetzen und die Funktionsfähigkeit von IBBK sicherzustellen, bis die neue Strategie vollständig umgesetzt ist.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Swisscom reicht eine eigene Stellungnahme ein, begrüsst Cell Broadcast, lehnt aber die ersatzlose Abschaffung des IBBK (ein Kernelement der Vorlage) ab. Swisscom Broadcast betreibt das IBBK im Auftrag des Bundes, was das Kerngeschäft direkt berührt. Der Brief stammt klar von Swisscom AG.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9491,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 509
+}

@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Schwerpunkt auf kompetitive Forschungs- und Innovationsförderung",
+  "Fokus auf Fachkräftemangel in MINT-Bereichen",
+  "Keine Verpolitisierung der Forschung"
+ ],
+ "beleg_zitat": "Von den gesamtschweizerischen Dachverbänden der Wirtschaft begrüsst economiesuisse die vorgesehene Finanzierung",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt economiesuisse mehrere inhaltliche Aussagen zu: Sie begrüsst die vorgesehene Finanzierung (nominal 2 %, real 1 %) und die Stossrichtung. Sie wünscht einen Schwerpunkt bei der kompetitiven Forschung und einen MINT-Fokus, was nur punktuelle Anliegen sind und keine grundlegenden Vorbehalte begründet.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4910,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 477
+}

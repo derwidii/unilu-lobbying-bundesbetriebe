@@ -1,0 +1,20 @@
+{
+ "teilnahme": "verzicht",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "verzichtet der Schweizerische Arbeitgeberverband auf eine Stellungnahme zu dieser Vernehmlassung.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 2 stammt vom Schweizerischen Arbeitgeberverband und enthält einen ausdrücklichen Verzicht auf eine Stellungnahme, da die Mitglieder nicht tangiert seien. Brief 1 ist die Eröffnungs-E-Mail des BAG und stammt nicht vom Akteur, daher ist die Zuordnung nur teilweise korrekt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3122,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 367
+}

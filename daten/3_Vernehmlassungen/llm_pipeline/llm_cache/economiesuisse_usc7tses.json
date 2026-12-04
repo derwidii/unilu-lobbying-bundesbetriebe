@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "keine_gesamtbeurteilung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Keine Grenzschutzerhöhung bei Brotgetreide",
+  "Keine monatliche Zollüberprüfung durch das BLW"
+ ],
+ "beleg_zitat": "Economiesuisse und Biscosuisse wehren sich gegen die von SGPV angekündigten Forderungen nach Grenzschutzerhöhungen bei Brotgetreide, zur Erhöhung des Referenzpreises",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt economiesuisse eine inhaltliche Aussage zu, nämlich die Ablehnung höherer Grenzschutzmassnahmen bei Brotgetreide. Eine Gesamthaltung zur Vorlage ist nicht erkennbar, und es gibt keinen Brief. Die Betroffenheit ist als Wirtschaftsverband indirekt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1306,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 460
+}

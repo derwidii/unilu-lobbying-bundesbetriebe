@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Ablehnung beider Vorentwürfe",
+  "Keine Abschaffung der Stempelsteuer ohne Kompensation"
+ ],
+ "beleg_zitat": "Aus diesem Grund lehnt der SBV die beiden Vorentwürfe ab.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SBV hat einen eigenen Brief eingereicht und lehnt beide Vorentwürfe wegen der Mindereinnahmen und fehlender Kompensation ab. Der Ergebnisbericht ist widersprüchlich (Verzicht in einer Tabelle), aber der Brief belegt eine inhaltliche Stellungnahme. Die Landwirtschaft ist nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3283,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 398
+}

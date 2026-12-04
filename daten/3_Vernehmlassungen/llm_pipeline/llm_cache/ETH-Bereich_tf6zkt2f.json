@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Art. 4 E-VDSG: neuer Abs. 2 mit Ausnahme für Bibliotheks-Ausleihdaten",
+  "Keine Pflicht zu Bearbeitungsreglement und Verzeichnis (Art. 26) für Bibliotheken"
+ ],
+ "beleg_zitat": "Nicht unter die vorstehenden Buchstaben a und b fallen Daten, die von Bibliotheken, Mediotheken, vergleichbaren Einrichtungen und ihren Auftragsbearbeitern für Medienausleihen erhoben werden.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die ETH-Bibliothek (Teil der ETH Zürich) äussert sich im Namen der Institutionseinheit und beantragt eine punktuelle Klarstellung zu Art. 4 E-VDSG. Das berührt weder ein Kernelement der Vorlage noch das Kerngeschäft der ETH; keine Gesamtablehnung, daher Zustimmung mit Änderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2622,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 519
+}

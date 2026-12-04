@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Im Verzeichnis steht nur «Schweizerischer Arbeitgeberverband SAVOIRSOCIAL», das ist der Branchenverband SAVOIRSOCIAL und nicht der Schweizerische Arbeitgeberverband (SAV). Der Ergebnisbericht erwähnt den SAV nicht im Fliesstext, und es gibt keinen Brief. Eine Teilnahme des SAV ist daher nicht belegt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 648,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 341
+}

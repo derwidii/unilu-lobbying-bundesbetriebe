@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Zukunftstaugliche Lösungen während der Verlängerung suchen",
+  "Gesellschaftliche Diskussion fördern"
+ ],
+ "beleg_zitat": "Die Verlängerung des Moratoriums ermögliche es aber, die Verfahren und ihre Auswirkungen noch besser einzuschätzen und insbesondere die gesellschaftliche Diskussion dazu zu fördern.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem ETH-Rat eine inhaltliche Aussage zu, die die Verlängerung des Moratoriums mittrage. Die Forderung nach Lösungen, die den Forschungsplatz nicht beeinträchtigen, ist ein Hinweis ohne materiellen Antrag; daher Zustimmung. Der Forschungsbereich ist betroffen, aber nicht direkt reguliert.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1490,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 467
+}

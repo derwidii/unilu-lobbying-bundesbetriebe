@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Bestehende Evaluationsstrukturen von SNF und Innosuisse nutzen",
+  "Übergangsmassnahmen-Mittel sofort dem Fonds zuweisen",
+  "Frühzeitige Einbindung der Forschungsorgane"
+ ],
+ "beleg_zitat": "Sie begrüsst das Vorhaben ausdrücklich, einen Horizon-Fonds zu schaffen, um die im Rahmen des Bundesbeschlusses zum Horizon-Paket 2021-2027 gesprochenen Mittel für die Forschung und die Innovation in der Schweiz zu sichern.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Innosuisse begrüsst den Fonds ausdrücklich und stellt nur punktuelle Anträge (bestehende Gremien nutzen, Mittelzuweisung, Anhörung), die weder ein Kernelement noch ihren Auftrag grundlegend berühren. Von den Briefen stammt nur der letzte Teil von Innosuisse; Brief 1 (Kanton Neuenburg) und der ETH-Rat-Teil sind andere Absender.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10372,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 541
+}

@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Ablehnung der Ausnahme vom Arbeitsgesetz",
+  "Keine bewilligungsfreie Sonntagsarbeit",
+  "Handelsregistereintrag nicht alleiniges Kriterium"
+ ],
+ "beleg_zitat": "Travail.Suisse lehnt die vorgeschlagene Gesetzesänderung ebenfalls ab und vertritt die Ansicht, dass die Erweiterung der Ausnahmen vom Geltungsbereich des Arbeitsgesetzes weder im öffentlichen Interesse noch im Interesse eines grossen Teils",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt Travail.Suisse ausdrücklich die Ablehnung des Entwurfs zu und nennt Gründe wie Sonntagsarbeit und Definition von Start-ups. Travail.Suisse ist als Dachverband der Arbeitnehmenden von der Vorlage nur indirekt betroffen. Das Interesse liegt im Arbeitnehmerschutz, also fachlich-sonstig.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4693,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 532
+}

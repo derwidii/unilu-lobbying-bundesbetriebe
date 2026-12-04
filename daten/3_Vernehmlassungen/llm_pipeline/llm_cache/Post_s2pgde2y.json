@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Präzisierung Transportverantwortliche in Verordnung",
+  "Aktivierung UPU-Kanal erst nach Verbringen ins Zollgebiet",
+  "Rollen Versandhändler/Plattformen klären, mit EU-Zollkodex harmonisieren"
+ ],
+ "beleg_zitat": "Die Post weist darauf hin, die Aktivierung für Waren im UPU-Kanal14 könne aufgrund der mangelnden Daten der ausländischen Postgesellschaften bis auf Weiteres nicht an der Zollgrenze, sondern erst nach dem Verbringen der Ware ins Zollgebiet erfolgen.",
+ "quelle": "beide",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Die Post CH AG steht im Verzeichnis der Eingaben und der Ergebnisbericht schreibt ihr mehrere Anmerkungen zu einzelnen Artikeln zu. Die Anträge sind präzisierend und technisch, ohne Gesamtposition; sie berühren das Kerngeschäft nicht grundlegend, daher zustimmung_mit_aenderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4070,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 535
+}

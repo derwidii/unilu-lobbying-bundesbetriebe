@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "Variante 1 (Umsetzung der Vorlage und beider Varianten, Tabelle 1)",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "DAK-Förderung auf 60% erhöhen",
+  "zinslose Darlehen zur Überbrückung",
+  "zeitliche Staffelung der Förderung"
+ ],
+ "beleg_zitat": "o davon auf 60%: SPS, CFS, DB, fenaco, Hupac, LITRA, railCare, SBB, SZU, VöV, VAP, ASTAG, IG KV",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Die SBB steht im Teilnehmerverzeichnis und der Ergebnisbericht ordnet sie Variante 1 zu und schreibt ihr Forderungen zu (DAK-Förderung auf 60%, Darlehen, Staffelung, Pauschalen). Das sind Anträge zur Finanzierung ihres Kerngeschäfts und mehr Mittel als in der Vorlage, daher grundlegende Vorbehalte. Die beiden Briefe stammen vom Kanton Zug bzw. von Travail.Suisse/AIHK, nicht von der SBB.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9924,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 568
+}

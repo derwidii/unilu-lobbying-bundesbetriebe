@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Zugestimmt (zielgruppenspezifische Werbung inklusive der vorgesehenen Einschränkungen)",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "zügige Inkraftsetzung der Revision",
+  "keine Verbreitungspflicht für zielgruppenspezifische Werbung (Art. 51a)"
+ ],
+ "beleg_zitat": "die Stossrichtung sowie die vorgeschlagenen Eckpunkte des Revisionsvorhabens ausdrücklich unterstützt werden.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Swisscom (Schweiz) AG unterstützt die Vorlage im Brief ausdrücklich und stellt keine materiellen Änderungsanträge, sondern fordert nur eine rasche Inkraftsetzung. Der Ergebnisbericht führt Swisscom unter den Zustimmenden und bei Art. 51a. Die Vorlage regelt die Verbreitung durch Fernmeldedienstanbieterinnen und betrifft Swisscom direkt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8980,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 488
+}

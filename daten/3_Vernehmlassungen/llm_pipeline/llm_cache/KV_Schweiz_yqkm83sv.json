@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Standortmassnahmen für Fachkräfte",
+  "Szenarien zu Auswirkungen vor parlamentarischer Phase",
+  "Rechtssicherheit/Klärung Beziehung zur EU"
+ ],
+ "beleg_zitat": "Die Teilnahme an der OECD Steuerreform für grosse multinationale Unternehmen und die vom Bundesrat vorgeschlagenen Gesetzesänderungen sind zu begrüssen.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der Brief wurde von der plattform gemeinsam mit dem KV Schweiz (CEO unterzeichnet, c/o KV Schweiz) verfasst und begrüsst die Vorlage samt Verfassungsänderung und Übergangsbestimmungen. Die Forderungen (Standortmassnahmen, Informationen) sind ergänzend und berühren keine Kernelemente der Vorlage.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4642,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 469
+}

@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "Verschiedene Teilnehmer unterstützen die Revision des VVG zwar grundsätzlich, den vorliegenden Entwurf lehnen sie allerdings ab beziehungsweise sie fordern eine Beschränkung auf jene Revisionspunkte, wie sie das Parlament 2013 definiert habe",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Keine zusätzlichen vorvertraglichen Informationspflichten",
+  "Änderung der Vertragsbedingungen weiterhin ermöglichen",
+  "Regulierungsfolgenabschätzung / Kosten-Nutzen-Analyse"
+ ],
+ "beleg_zitat": "economiesuisse unterstützt diese Stossrichtung, lehnt aber zu weitgehende Anpassungen sowie Einschränkungen in der Vertragsautonomie mit Nachdruck ab.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse hat einen eigenen Brief eingereicht und unterstützt die Stossrichtung, lehnt aber zentrale Neuerungen (Informationspflichten, Einschränkung der Vertragsfreiheit bei AVB-Änderungen) mit Nachdruck ab und fordert eine Beschränkung auf den Rückweisungsauftrag. Das sind Kernelemente der Vorlage, daher grundlegende Vorbehalte; als Wirtschaftsdachverband nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8357,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 636
+}

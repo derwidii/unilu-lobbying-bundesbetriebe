@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "lehnt die Vorlage als Ganzes ab",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Verzicht auf die Vorlage",
+  "Plattformfirmen als Arbeitgeber einstufen",
+  "Schutz der orts-, berufs- und branchenüblichen Löhne"
+ ],
+ "beleg_zitat": "Travail.Suisse ist deshalb dezidiert der Ansicht, dass die Vorlage abzulehnen ist.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Travail.Suisse hat einen eigenen Brief eingereicht und lehnt die Vorlage entschieden als Ganzes ab, verlangt den Verzicht darauf. Der Ergebnisbericht führt Travail.Suisse unter den Teilnehmenden auf, die die Vorlage als Ganzes ablehnen. Als Arbeitnehmendenverband ist Travail.Suisse indirekt betroffen und argumentiert mit Sozialschutz und Lohnschutz.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10253,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 474
+}

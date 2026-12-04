@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "lehnen den Entwurf ab, aber befürworten einen alternativen Vorschlag zur Förderung der familienergänzenden Kinderbetreuung",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Anreizsystem gemäss Nationalratsvorlage aufnehmen",
+  "Paritätische Finanzierung durch Arbeitgeber und Bund, ohne Arbeitnehmende",
+  "Keine zeitliche Befristung der Programmvereinbarungen"
+ ],
+ "beleg_zitat": "Au regard des douze principes chers à Travail.Suisse, le projet de la CSEC-E n’est pas satisfaisant.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Travail.Suisse findet den Entwurf der WBK-S nicht zufriedenstellend und verlangt wesentliche Änderungen (Anreizsystem, Finanzierung, keine Befristung). Der Ergebnisbericht ordnet sie den Ablehnenden mit Alternativvorschlag zu, der Brief akzeptiert die Betreuungszulage aber unter wichtigen Änderungen, daher grundlegende Vorbehalte.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9316,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 548
+}

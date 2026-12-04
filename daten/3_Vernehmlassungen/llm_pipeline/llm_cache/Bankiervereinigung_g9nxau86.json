@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "stimmen der Vorlage mit Vorbehalten zu",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Register als verlässliche Quelle für Finanzintermediäre (Richtigkeitsvermutung)",
+  "Eingrenzung des Registerzugriffs und Ausnahme vom Öffentlichkeitsgesetz",
+  "Überarbeitung der Diskrepanzmeldungen"
+ ],
+ "beleg_zitat": "Grundsätzlich unterstützen wir die Einführung eines zentralen Registers für wirtschaftlich Berechtigte. Allerdings besteht wesentlicher Nachbesserungsbedarf in zentralen Punkten",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBVg unterstützt das Register im Grundsatz, verlangt aber wesentliche Änderungen an Kernelementen (Registerzugang, Diskrepanzmeldungen, Richtigkeitsvermutung), die zudem ihre Mitglieder als Finanzintermediäre direkt betreffen. Der Ergebnisbericht ordnet sie unter «Zustimmung mit Vorbehalten» ein; nach Codebuch trifft grundlegende_vorbehalte zu.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9139,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 566
+}

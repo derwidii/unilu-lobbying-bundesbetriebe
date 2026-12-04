@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Ablehnung der Helmpflicht auf E-Bikes (Mitfahrende, Lenkende, Jugendliche)",
+  "Rechtsfigur betrieblich-technische Aufsicht und klare Haftung beim automatisierten Fahren",
+  "Maximale Bearbeitungszeit und eine Kontaktperson im Bewilligungsverfahren"
+ ],
+ "beleg_zitat": "Die Schweizerische Post lehnt den Vorschlag ab, dass künftig auch auf Motorfahrrädern mitgeführte Personen einen Helm tragen müssen",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Post hat zwei Briefe eingereicht, beide vom Akteur. Sie lehnt die Helmpflicht für E-Bikes ab, die ein Kernelement der E-Bike-Sicherheitsmassnahmen der Vorlage ist, und stimmt dem automatisierten Fahren grundsätzlich mit Präzisierungen zu. Der Ergebnisbericht führt sie bei den Zustimmungen zum automatisierten Fahren auf. Betroffen ist sie nur als Flottenbetreiberin (PostAuto, Pilotprojekte).",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 16363,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 583
+}

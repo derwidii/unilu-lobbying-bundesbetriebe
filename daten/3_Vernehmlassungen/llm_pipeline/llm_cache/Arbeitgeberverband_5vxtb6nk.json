@@ -1,0 +1,20 @@
+{
+ "teilnahme": "teilnahme_ohne_inhalt",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Arbeitgeberverband steht in einer Liste im Anhang, deren Überschrift nur «Liste» lautet; es ist unklar, ob es sich um Teilnehmende handelt, aber die Auflistung deutet darauf hin. Es findet sich weder ein Brief noch eine inhaltliche Aussage im Ergebnisbericht. Die Vorlage betrifft ihn als Verband der Arbeitgeber nur indirekt.",
+ "konfidenz": "tief",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 591,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 350
+}

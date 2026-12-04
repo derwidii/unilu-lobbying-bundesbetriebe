@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Anmerkungen zu einzelnen Punkten",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Pflicht der Post zur Minimierung der Auswirkungen in die Verordnung aufnehmen",
+  "Post- und Zahlungsverkehr der Krisenorganisationen in die Priorisierung aufnehmen",
+  "Regelmässiger Kommunikationsrhythmus gegenüber der Bevölkerung"
+ ],
+ "beleg_zitat": "Der sgv ist mit der Vorlage einverstanden. Die in der Verordnung festgelegte Priorisierung und Vorgehensweise ist zielführend.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der sgv unterstützt die Vorlage und verlangt nur punktuelle Ergänzungen (Minimierungspflicht, Krisenorganisationen, Kommunikation), die kein Kernelement berühren. Als Wirtschaftsdachverband ist er nur indirekt betroffen; der Brief stammt vom sgv.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3318,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 491
+}

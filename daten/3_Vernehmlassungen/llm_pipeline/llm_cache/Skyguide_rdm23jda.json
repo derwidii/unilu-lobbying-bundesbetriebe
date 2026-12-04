@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "begrüssen die Vorlage grundsätzlich, äussern aber Änderungswünsche",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Finanzhilfe bis 70 % der anrechenbaren Kosten",
+  "Teilauszahlung bei Zwischenzielen",
+  "Anhörung der Betreiber vor Meldung der Emissionen (Art. 4)"
+ ],
+ "beleg_zitat": "Skyguide unterstutzt die Stossrichtung der Verordnung, insbesondere im Flinblick auf die beabsichtigte Forderung.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Skyguide unterstützt die Stossrichtung und verlangt punktuelle Änderungen (Präzisierungen, Förderhöhe 70 %, Auszahlungsmodalitäten). Die Förderhöhe betrifft Skyguide nur als Unternehmen unter vielen, nicht als Kerngeschäft; der Ergebnisbericht ordnet sie den Akteuren zu, die grundsätzlich begrüssen mit Änderungswünschen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6389,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 509
+}

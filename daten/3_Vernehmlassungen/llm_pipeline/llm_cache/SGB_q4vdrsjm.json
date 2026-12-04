@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Anteil Agglomerationsprogramme am NAF von 12-15 Prozent",
+  "Frist von 20 Jahren für Umsetzung der Pläne",
+  "Fachorganisationen zwingend beiziehen (Art. 10 Abs. 1)"
+ ],
+ "beleg_zitat": "Der SGB hatte im Jahr 2018 zum Bundesbeschluss Velo die Ja-Parole beschlossen und unterstützt auf dieser Basis die vom Bundesrat mit dieser Vernehmlassung vorgeschlagene gesetzliche Umsetzung grundsätzlich.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGB unterstützt die Vorlage grundsätzlich, verlangt aber deutlich mehr Mittel (Erhöhung NAF-Anteil mit Änderung des MinVG) und eine verbindliche Umsetzungsfrist, was über die Vorlage hinausgeht (Kriterium c). Der Brief stammt vom SGB.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2119,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 514
+}

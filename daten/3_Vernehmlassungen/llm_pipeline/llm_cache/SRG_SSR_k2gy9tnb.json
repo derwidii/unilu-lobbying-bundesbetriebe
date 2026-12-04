@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "keine_gesamtbeurteilung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [],
+ "beleg_zitat": "Wir gehen deshalb davon aus, dass Art. 9 Abs. 4 E-BZG als Vervollständigung der bestehenden Regeln zu verstehen ist",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SRG äussert sich nur zu Art. 9 Abs. 4 (Notfallradio) und hält fest, die Bestimmung ändere die bestehenden Regeln inhaltlich nicht. Sie stellt keinen materiellen Antrag und äussert keine erkennbare Haltung zur Gesamtvorlage. Der Brief stammt von der SRG selbst.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3434,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 378
+}

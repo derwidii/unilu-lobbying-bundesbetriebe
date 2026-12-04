@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Banken sollen wertstabile Zahlungsmittel ohne Tochtergesellschaft herausgeben dürfen",
+  "Zahlungstoken nicht dem FIDLEG unterstellen",
+  "Umfassende Regulierungsfolgenabschätzung mit Stresstests"
+ ],
+ "beleg_zitat": "Folglich müssen Ban- ken – wie unter der europäischen Markets in Crypto-Assets Regulation – die Möglichkeit haben, wertstabile kryptobasierte Zahlungsmittel herauszugeben, ohne dafür eine Tochter- gesellschaft",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBVg unterstützt die Stossrichtung, verlangt aber, dass Banken Stablecoins direkt ohne Auslagerung in ein Zahlungsmittelinstitut herausgeben dürfen. Das betrifft ein Kernelement der Vorlage (Vorbehalt der Ausgabe für Zahlungsmittelinstitute) und das Kerngeschäft der Banken. Zudem verlangt sie eine umfassende Regulierungsfolgenabschätzung und die Abspaltung themenfremder Teile.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6228,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 579
+}

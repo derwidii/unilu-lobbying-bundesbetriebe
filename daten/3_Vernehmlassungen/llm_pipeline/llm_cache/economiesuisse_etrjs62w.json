@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Acht stimmen der Vorlage zu, äussern jedoch einige Vorbehalte",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Verantwortlichkeiten in StFV klarer zuteilen",
+  "Beratung durch zuständige Vollzugsbehörde statt kantonale",
+  "Prozess zur Beratungssicherung in Abs. 4"
+ ],
+ "beleg_zitat": "Allerdings sind die Verantwortlichkeiten in der Verordnung zwingend klarer zuzuteilen",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse begrüsst die StFV-Revision im Grundsatz und verlangt nur präzisierende Änderungen zu Art. 11a bzw. Abs. 4. Kernelement oder eigenes Kerngeschäft sind nicht wesentlich berührt, daher Zustimmung mit Änderungen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3267,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 443
+}

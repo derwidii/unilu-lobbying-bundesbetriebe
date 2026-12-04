@@ -1,0 +1,25 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Verpflichtungskredit nicht in Tranchen freigeben",
+  "Keine Kürzung der Mittel für die zweite Bestellperiode"
+ ],
+ "beleg_zitat": "Nach Ansicht von Travail.Suisse, aber auch der Fédération romande des consommateurs (FRC), ist die Zurückhaltung des Bundes bei der Budgetplanung in Anbetracht der Jahresrechnungen übertrieben",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt Travail.Suisse Kritik an Artikel 2 des Bundesbeschlusses zu (Tranchenfreigabe, Kürzung für 2020–2021). Das ist ein Kernelement der Vorlage, das abgelehnt wird, während der Verpflichtungskredit selbst begrüsst wird. Daher grundlegende Vorbehalte (Kriterium a).",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1445,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 488
+}

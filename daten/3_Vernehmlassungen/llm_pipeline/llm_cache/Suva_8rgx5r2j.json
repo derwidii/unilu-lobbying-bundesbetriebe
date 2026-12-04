@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "keine_gesamtbeurteilung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Die Suva wird im Ergebnisbericht in Fussnoten (264, 681) zusammen mit santésuisse bzw. SVV bei einzelnen Bestimmungen genannt, also hat sie sich geäussert. Der Inhalt ist aus den Auszügen nicht erkennbar, daher keine Gesamtbeurteilung. Die Vorlage betrifft sie als Datenbearbeiterin wie viele andere, also indirekt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2306,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 354
+}

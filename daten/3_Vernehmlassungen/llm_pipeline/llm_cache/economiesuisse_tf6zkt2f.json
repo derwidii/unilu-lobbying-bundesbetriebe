@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "lehnen den Entwurf klar ab oder stehen ihm sehr kritisch gegenüber",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Ausführliche Überarbeitung des Entwurfs",
+  "Swiss Finishes ersatzlos streichen",
+  "Längere Übergangsfristen bis 1. Juli 2023"
+ ],
+ "beleg_zitat": "Der vorliegende Entwurf wird von der Wirtschaft geschlossen und klar abgelehnt.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse hat einen eigenen Brief eingereicht und lehnt den Entwurf klar ab; der Ergebnisbericht führt den Verband unter den Organisationen, die den Entwurf klar ablehnen oder sehr kritisch sehen. Als Dachverband der Wirtschaft ist er als Branchenvertreter nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 11201,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 431
+}

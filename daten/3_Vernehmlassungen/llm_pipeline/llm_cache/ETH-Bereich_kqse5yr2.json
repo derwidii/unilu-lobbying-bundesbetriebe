@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Art. 7a Abs. 1 und 2 EnV streichen",
+  "Schwellenwerte nationales Interesse (Art. 8) erhöhen",
+  "Forschungsanlagen von Beglaubigungspflicht (HKSV) ausnehmen"
+ ],
+ "beleg_zitat": "Wir beantragen daher, Art. 7a Abs. 1 und 2 nicht einzufügen.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Die Eawag (ETH-Bereich) lehnt mit eigenem Brief die neuen Art. 7a und die tiefen Schwellenwerte in Art. 8 EnV ab, was Kernelemente der Wasserkraft-Änderungen betrifft. Der PSI-Brief ist nur eine Weiterleitung der Eröffnungsmail ohne Inhalt; der Handelskammer-Brief stammt von einem anderen Absender. Der Ergebnisbericht schreibt zudem PSI und Eawag Anliegen zu.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8118,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 509
+}

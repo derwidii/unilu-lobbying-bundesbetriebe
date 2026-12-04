@@ -1,0 +1,20 @@
+{
+ "teilnahme": "verzicht",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "direkt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "die PostFinance AG sowie der Schweizerische Städteverband haben explizit auf eine Stel- lungnahme verzichtet",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt PostFinance AG, die zum Akteur Post zählt, unter jenen, die ausdrücklich auf eine Stellungnahme verzichtet haben. Es gibt keinen Brief und keine inhaltlichen Aussagen. Die Vorlage (Eigenmittelverordnung für Banken) betrifft PostFinance als Bank direkt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1457,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 365
+}

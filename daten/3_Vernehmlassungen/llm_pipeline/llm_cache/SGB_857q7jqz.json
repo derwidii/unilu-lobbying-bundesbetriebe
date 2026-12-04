@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Produkte- und Lieferantenmix stets ausweisen",
+  "Höhere Schwellenwerte für nationales Interesse Wasserkraft",
+  "Biotopschutz in Art. 10 erweitern"
+ ],
+ "beleg_zitat": "Deutlich höhere Werte verlangen auch AR, GL, SGB, VSA sowie die EAWAG.",
+ "quelle": "beide",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGB mehrere Anträge zu: Begrüssung der vollen Deklarationspflicht, höhere Schwellenwerte, Erweiterung von Art. 10 und Ausweisung beider Mixe. Diese verlangen deutlich mehr als die Vorlage, eine Gesamtbeurteilung fehlt. Der SGB ist ein Vergleichsakteur und nur indirekt betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5145,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 472
+}

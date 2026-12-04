@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Ablehnung",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Verzicht auf die Reform wegen Mindereinnahmen",
+  "Keine Abschaffung der Umsatzabgabe",
+  "Keine Verlängerung der TBTF-Ausnahmeregelung"
+ ],
+ "beleg_zitat": "Die SP, Travail.Suisse und SGB halten die Mindereinnahmen aufgrund der aktuellen finanzi- ellen Situation nicht für tragbar.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht ordnet Travail.Suisse ausdrücklich den Teilnehmenden zu, welche die Reform primär aus finanzpolitischen Gründen ablehnen. Zudem lehnt Travail.Suisse die Abschaffung der Umsatzabgabe und die TBTF-Ausnahmen ab. Als Dachverband der Arbeitnehmenden ist er nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4972,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 462
+}

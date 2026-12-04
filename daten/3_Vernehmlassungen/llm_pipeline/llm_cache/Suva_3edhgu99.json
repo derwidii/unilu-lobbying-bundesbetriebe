@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Ärzte der Versicherungsmedizin explizit von Definition Gesundheitsfachperson ausnehmen",
+  "Unfall- und Militärversicherung im Entwurf berücksichtigen",
+  "Kostenloses EPD für UVG- und MVG-Versicherte (Art. 3c)"
+ ],
+ "beleg_zitat": "Gemäss SUVA, MV und MTK berücksichtigt der Erlassentwurf die Sozialversicherungen ungenügend. Konkret fehlen Regelungen zur Unfall- und Militärversicherung.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der Ergebnisbericht schreibt der Suva inhaltliche Anträge zu (Ausschluss der Versicherungsmediziner aus der Definition der Gesundheitsfachperson, Berücksichtigung von UVG/MVG). Diese betreffen ihr Kerngeschäft als Sozialversicherer (inkl. Sanktions- und Datenerfassungspflichten), daher grundlegende Vorbehalte. Brief 2 stammt von der Suva-Abteilung Militärversicherung und ist korrekt zugeordnet, Brief 1 (FoDa) und Brief 2 (FRC) stammen von anderen Absendern.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10627,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 601
+}

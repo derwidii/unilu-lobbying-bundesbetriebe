@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Die 5 Gewerkschaften lehnen hingegen eine Revision strikt ab (KV, SYNA, Travail.Suisse, Unia, SGB)",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Verzicht auf die Revision",
+  "Keine Aufweichung des Sonntagsarbeitsverbots per Verordnung",
+  "Mehr Ressourcen für Kontrollen"
+ ],
+ "beleg_zitat": "Die 5 Gewerkschaften lehnen hingegen eine Revision strikt ab (KV, SYNA, Travail.Suisse, Unia, SGB).",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Der Ergebnisbericht nennt den SGB ausdrücklich unter den Gewerkschaften, die die Revision strikt ablehnen, und schreibt ihm Argumente zu. Der zugeordnete Brief stammt vom SIT (Genf), nicht vom SGB; er erwähnt den SGB nur. Die Position stützt sich daher allein auf den Ergebnisbericht.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7635,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 497
+}

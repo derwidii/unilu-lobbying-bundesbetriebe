@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [],
+ "beleg_zitat": "Auch die SNB befürwortet den Vorschlag. Ihres Erachtens stellt die Umtauschfrist im internationalen Vergleich eine Ausnahme dar, die korrigiert werden sollte",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Der Ergebnisbericht schreibt der SNB die Befürwortung der Aufhebung der Umtauschfrist und die Zustimmung zur Ausnahme von der Ersatzpflicht zu. Brief 1 ist das Verzeichnis der Stellungnahmen, Brief 2 stammt von Agora bzw. Fondssuisse und nicht von der SNB.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10633,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 384
+}

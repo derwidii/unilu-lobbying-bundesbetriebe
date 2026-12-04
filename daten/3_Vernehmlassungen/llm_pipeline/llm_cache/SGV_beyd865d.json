@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Streichung der Entschädigungsbestimmungen (Art. 5–8)",
+  "Entschädigung mindestens auf Status-quo-Niveau",
+  "Streichung Art. 10"
+ ],
+ "beleg_zitat": "Der sgv lehnt den Verordnungsentwurf ab.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der Gewerbeverband hat einen eigenen Brief eingereicht und lehnt den Verordnungsentwurf ausdrücklich ab. Der Fokus liegt auf der Entschädigung der Mitwirkungspflichtigen (KMU-Interessen) durch Pauschalen. Er ist als Dachverband nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10358,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 375
+}

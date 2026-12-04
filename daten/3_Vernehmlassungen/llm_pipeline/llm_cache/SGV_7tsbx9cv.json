@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Ablehnung",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Verordnung insgesamt ablehnen",
+  "Solarien-Minderjährigenverbot streichen, Gerätetypen spezifizieren",
+  "Laserpointer-Abschnitt streichen"
+ ],
+ "beleg_zitat": "Der Schweizerische Gewerbeverband lehnt die Vorlage insgesamt ab. Sie widerspricht dem Gesetz und ist unverhältnismässig.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 1 stammt vom SGV selbst und lehnt die Verordnung insgesamt ab; der Ergebnisbericht ordnet den SGV ebenfalls unter «Ablehnung» ein. Brief 2 stammt von der AWMP (c/o SGV), einer anderen Organisation, und zählt nicht. Als Dachverband der KMU ist der SGV nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10948,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 444
+}

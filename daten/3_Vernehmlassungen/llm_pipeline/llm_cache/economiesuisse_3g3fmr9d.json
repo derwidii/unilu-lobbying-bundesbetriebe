@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "Zustimmung mit Vorbehalt",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Gesamtwirtschaftliche Lösung für alle Konzernobergesellschaften und Fremdfinanzierungsinstrumente",
+  "Ausdehnung auf Versicherer",
+  "Rasche Inkraftsetzung ohne Verzögerung"
+ ],
+ "beleg_zitat": "economiesuisse unterstützt diese Vorlage.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse unterstützt die Vorlage, verlangt aber deutlich mehr als vorgeschlagen: eine neue gesamtwirtschaftliche Konzeption des Beteiligungsabzugs für alle Branchen und Finanzierungsinstrumente sowie die Einbeziehung der Versicherer (Kriterium c). Der Ergebnisbericht ordnet sie unter «Zustimmung mit Vorbehalt» ein. Der Verband ist als Dachverband nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10800,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 492
+}

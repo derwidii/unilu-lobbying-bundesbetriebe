@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Zustimmende Stellungnahmen",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "eignerpolitisch_organisatorisch",
+ "kernforderungen": [
+  "Präzisierung «in vergleichbarer Höhe entlöhntes Personal»"
+ ],
+ "beleg_zitat": "Skyguide AG weist darauf hin, dass die Umschreibung «in vergleichbarer Höhe entlöhntes Personal» zu Unsicherheiten in der Anwendung führen könne und daher zu präzisieren sei",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt Skyguide unter den zustimmenden Stellungnahmen: Die Deckelung bei einer Million Franken sei angemessen. Der einzige Antrag ist eine präzisierende Änderung der Definition des Personenkreises, die weder ein Kernelement noch das Kerngeschäft berührt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4777,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 436
+}

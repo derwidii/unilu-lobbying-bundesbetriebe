@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Drei Spitzenverbände der Wirtschaft (Economiesuisse, SGB, sgv) lehnen die Vorlage ab",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Ablehnung der Vorlage",
+  "Keine digitale/hybride Zustellung in der Grundversorgung",
+  "Abschaffung des Briefmonopols"
+ ],
+ "beleg_zitat": "economiesuisse lehnt die Vorlage deshalb ab.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse hat einen eigenen Brief eingereicht und lehnt die Vorlage als Ganzes ab (fehlende Rechtsgrundlage, kein Marktversagen, Vorwegnahme politischer Grundsatzdiskussionen). Der Ergebnisbericht ordnet sie ebenfalls den Ablehnenden zu. Als Wirtschaftsdachverband ist sie nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8769,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 446
+}

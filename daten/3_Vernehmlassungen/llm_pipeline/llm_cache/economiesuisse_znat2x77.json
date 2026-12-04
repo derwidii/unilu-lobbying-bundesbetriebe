@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Wahlfreiheit bei Systemwahl für Schweizer Unternehmen",
+  "Keine Tariferhöhungen bei der LSVA",
+  "Zulassungskriterien für EETS-Anbieter prinzipiell, wettbewerbsneutral"
+ ],
+ "beleg_zitat": "Wir begrüssen es in diesem Sinne, dass mittels Änderung der SVAV nun auch die Abfertigung des Schwerverkehrs auf der Strasse vereinfacht werden soll.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 1 stammt von economiesuisse und stimmt der Vorlage zu, mit punktuellen Anliegen (Wahlfreiheit, keine Tariferhöhung), die kein Kernelement berühren. Brief 2 (Einladungsmail der EZV, Fragebögen von VöV und ATE) stammt von anderen Absendern, die Zuordnung ist daher nur teilweise korrekt. Die Fragebögen von IG Detailhandel im Brief 1 sind ebenfalls fremd.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 11401,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 520
+}

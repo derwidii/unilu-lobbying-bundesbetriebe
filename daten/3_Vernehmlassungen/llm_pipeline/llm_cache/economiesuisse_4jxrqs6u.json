@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Harmonisierung mit EU-Zulassung für Pflanzenschutzmittel auch bei Neuzulassungen",
+  "Milchzulage auf 5.5 Rappen erhöhen",
+  "Keine Direktauszahlung der Verkäsungszulage"
+ ],
+ "beleg_zitat": "Von einer Änderung der bisherigen Systems der Auszahlung der Verkäsungszulage an die Milchverarbeiter lehnen wir ab, da sie neben Umset- zungsproblemen auch die Stabilität im Milchmarkt unnötig gefährden könnte.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse hat einen eigenen Brief eingereicht und steht im Teilnehmerverzeichnis. Sie lehnt die Direktauszahlung der Verkäsungszulage (Kernelement) ab und verlangt mehr als die Vorlage (höhere Milchzulage, EU-Harmonisierung auch bei Neuzulassungen). Daher grundlegende Vorbehalte; als Dachverband der Wirtschaft nur indirekt betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6195,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 560
+}

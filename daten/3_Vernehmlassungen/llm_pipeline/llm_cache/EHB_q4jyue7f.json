@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "keine_gesamtbeurteilung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "eignerpolitisch_organisatorisch",
+ "kernforderungen": [
+  "Art. 3 V-HFKG: Gesuch nicht an Eigner WBF, Interessenkonflikt vermeiden",
+  "Formulierung «Träger der Hochschulen oder andere Institutionen des Hochschulbereichs»"
+ ],
+ "beleg_zitat": "EHB meint, dass im Falle des EHB und der ETH ein Interessenkonflikt entstehen könnte, da der Eigner (WBF) ein Gesuch an sich selber richten würde",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem EHB eine Bemerkung zu Art. 3 zu und er steht im Teilnehmerverzeichnis. Er beantragt nur eine punktuelle Textänderung ohne erkennbare Haltung zur Vorlage insgesamt. Eine Gesamtbeurteilung fehlt daher.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1535,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 473
+}

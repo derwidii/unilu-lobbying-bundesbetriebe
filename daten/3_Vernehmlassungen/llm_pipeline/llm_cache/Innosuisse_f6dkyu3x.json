@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "befürwortend",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "direkt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Pour Innosuisse, les nombreux avantages que le paquet apportera à la coopération entre la Suisse et l'UE ainsi que la sécurité juridique et la sécurité de planification générales sont prioritaires, c'est pourquoi elle salue l'ensemble du paquet.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der erste Brief stammt von Innosuisse und begrüsst das Gesamtpaket ohne Anträge, insbesondere die Teilnahme an den EU-Forschungsprogrammen. Der Ergebnisbericht zählt Innosuisse zu den Befürwortern der Horizon-Teilnahme. Die übrigen Briefteile (IG Agrarstandort, IG Detailhandel) stammen von anderen Absendern, daher ist die Zuordnung nur teilweise korrekt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9958,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 456
+}

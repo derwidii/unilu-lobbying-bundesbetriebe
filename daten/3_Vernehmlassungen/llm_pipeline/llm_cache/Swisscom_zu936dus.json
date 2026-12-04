@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Teilweise (generelle Zielsetzungen); Teilweise (Zielsetzung des neuen Artikels); Ja (Öffnung des öV-Vertriebs für Mobilitätsvermittler)",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht ordnet Swisscom bei den generellen Zielsetzungen und beim neuen Artikel den Teilweise-Antworten zu, bei der Öffnung des öV-Vertriebs aber den Ja-Antworten. Konkrete Anträge sind nicht ersichtlich, ein Kernelement oder das Kerngeschäft wird nicht erkennbar berührt; daher zustimmung_mit_aenderungen. Swisscom ist nur als Mobilitäts- bzw. Datenanbieterin indirekt betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3573,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 460
+}

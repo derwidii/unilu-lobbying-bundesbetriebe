@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Streichung Art. 4 Abs. 2 Bst. a und b",
+  "Anhörung betroffener TU bei Ausschreibungsplanung",
+  "Begründung von Vergabeentscheiden"
+ ],
+ "beleg_zitat": "PostAuto AG hingegen beantragt die Streichung von Buchstaben a und b, da die beiden Buchstaben c und d alle Möglichkeiten abdecken",
+ "quelle": "beide",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "PostAuto AG (Post-Untereinheit) steht im Teilnehmerverzeichnis, und der Ergebnisbericht schreibt ihr viele Anträge zu. Die TU unterstützen grundsätzlich die Vorschläge und verlangen punktuelle Präzisierungen. Einwände bei der Personendatenbearbeitung und andere Anträge berühren das Kerngeschäft nicht wesentlich, daher zustimmung_mit_aenderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4406,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 478
+}

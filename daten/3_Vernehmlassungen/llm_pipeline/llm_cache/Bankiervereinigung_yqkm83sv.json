@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "One-Stop-Shop mit einer einzigen subjektiven Steuerpflicht",
+  "Verteilung der Ergänzungssteuer nach interkantonaler Steuerausscheidung",
+  "Mehreinnahmen für Standortattraktivität einsetzen"
+ ],
+ "beleg_zitat": "Die Bankiervereinigung unterstützt die Vorlage nach Massgabe der zuvor erläuterten Grundsätze.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBVg trägt die Vorlage als insgesamt ausgewogen mit und stellt punktuelle Anträge zu Vollzug, Verteilmechanismus und technischen Punkten. Diese berühren weder ein Kernelement der Vorlage noch ihr Kerngeschäft im Sinne des Codebuchs, daher zustimmung_mit_aenderungen. Als Branchenverband ist sie von der Vorlage eher indirekt betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10691,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 473
+}

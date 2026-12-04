@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "stimmen der Vorlage im Grundsatz zu, haben aber Änderungswünsche",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Höherer Betrag als 15 Franken pro EPD",
+  "Finanzhilfe nicht nur an Anzahl eröffneter EPD knüpfen, auch an angeschlossene GFP",
+  "Auszahlung nicht von bereits erfolgten kantonalen Zahlungen abhängig machen"
+ ],
+ "beleg_zitat": "Die Post begrüsst die Absicht des Bun- desrats, den Zeitraum bis zum Inkrafttreten der geplanten umfassenden Gesetzesrevision mit- tels Finanzhilfen − als einmalige Zwischenfinanzierung − zu überbrücken.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt der Post Zustimmung im Grundsatz mit Änderungswünschen zu. Sie verlangt einen höheren Betrag pro EPD und eine Ausweitung der Bemessungsgrundlage, also mehr Mittel als vorgesehen. Da die Post als Betreiberin der Stammgemeinschaft axsana nur indirekt betroffen ist, bleibt die Einstufung als Vorbehalt nach Kriterium c eher unsicher.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5265,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 624
+}

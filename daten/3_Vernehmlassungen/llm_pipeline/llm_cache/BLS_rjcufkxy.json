@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Investitionsbeiträge BLS Netz auf rund CHF 800 Mio. erhöhen",
+  "Gesamtzahlungsrahmen entsprechend erhöhen"
+ ],
+ "beleg_zitat": "Wir können den vorliegend vorgeschlagenen Zahlungsrahmen aktuell so nicht unterstützen.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die BLS Netz AG (Untereinheit der BLS AG) lehnt den Zahlungsrahmen bei den Investitionen als zu tief ab und verlangt höhere Mittel (ca. 800 statt 693 Mio.). Das betrifft ihre Finanzierung direkt und geht über die Vorlage hinaus, daher grundlegende Vorbehalte. Die Betriebsabgeltungen begrüsst sie.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2947,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 466
+}

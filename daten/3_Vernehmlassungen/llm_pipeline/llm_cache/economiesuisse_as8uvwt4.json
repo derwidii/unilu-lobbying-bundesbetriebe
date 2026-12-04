@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "Verbände und Interessengruppen: breite Unterstützung mit diversen Anmerkungen",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Harmonisierung der Meldeverfahren, praktikable Ausnahmen von der Meldepflicht",
+  "Verzicht auf Bestimmungen ohne Rechtsgrundlage im ISG (Cyberstrategie, Steuerungsausschuss)",
+  "Übergangsfrist von mindestens einem Jahr"
+ ],
+ "beleg_zitat": "Die Ausführungsbestimmungen in der Vernehmlassungsvorlage gehen nun sogar noch über das Gesetz hinaus. Folgende Anpassungen für praxistaugliche Meldeprozesse sind unverzichtbar:",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse unterstützt die Meldepflicht im Grundsatz, bezeichnet aber zahlreiche Anpassungen als unverzichtbar. Sie beanstandet, dass die Regelungen zu Cyberstrategie und Steuerungsausschuss (Art. 2-5) keine Gesetzesgrundlage haben und verlangt Verzicht darauf. Zudem fordert sie eine Übergangsfrist und die Harmonisierung der Meldeverfahren. Das betrifft Kernelemente der Vorlage, daher grundlegende Vorbehalte (Kriterium a).",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9970,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 625
+}

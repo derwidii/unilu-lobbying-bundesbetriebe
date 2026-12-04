@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Ausnahmen und Einsatz von Notstromgruppen ermöglichen",
+  "Referenzmenge als Mehrjahresschnitt mit Spar- und Wachstumskorrektur",
+  "Multi-Site-Lösung und präventive Abschaltungen gegen Entschädigung prüfen"
+ ],
+ "beleg_zitat": "Economiesuisse und der Schweizerische Arbeitgeberverband (SAV) erachten die Anwendbarkeit sowie die Überprüfbarkeit der Verordnung als problematisch, begrüssen jedoch, dass sowohl Haushalte als auch Unternehmen einen Beitrag zur Bewältigung einer Mangellage leisten sollen.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt economiesuisse zahlreiche Anträge zu den Verordnungen zu. Sie begrüssen den Grundsatz und verlangen vor allem punktuelle Anpassungen (Referenzmenge, Ausnahmen, Notstrom). Als Wirtschaftsdachverband ist economiesuisse nur indirekt betroffen; die Anträge berühren weder ein Kernelement noch ein Kerngeschäft des Verbands.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4741,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 593
+}

@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Schutz von Berufs-, Geschäfts- und Fabrikationsgeheimnissen beibehalten (Art. 57r Abs. 2 RVOG)",
+  "Öffnungsklausel für Bundesrat ersatzlos streichen"
+ ],
+ "beleg_zitat": "Der Schweizerische Gewerbeverband sgv unterstützt die Vorlage und stellt mit Blick auf den Schutz von Geschäftsgeheimnissen der Unternehmen und den Ermessensspielraum des Bun- desrates folgende Anträge:",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 2 stammt vom Schweizerischen Gewerbeverband und unterstützt die Vorlage mit punktuellen Änderungsanträgen, die weder Kernelement noch Kerngeschäft des Verbands betreffen. Brief 1 stammt vom Schweizerischen Gemeindeverband (ebenfalls SGV) und ist falsch zugeordnet.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3198,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 502
+}

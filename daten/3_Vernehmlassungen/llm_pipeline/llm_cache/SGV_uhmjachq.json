@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Der Schweizerische Gewerbeverband sgv unterstützt die Vorlage. Ihr liegt ein marktwirtschaftlicher Ansatz zugrunde. Die am Markt beste Lösung soll sich durchsetzen.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 2 stammt vom Schweizerischen Gewerbeverband sgv und unterstützt die Vorlage ohne Anträge; der Ergebnisbericht nennt den sgv unter den Dachverbänden, die die Aufgabenteilung befürworten. Brief 1 stammt vom Schweizerischen Gemeindeverband (ebenfalls SGV) und ist falsch zugeordnet; die Zuordnung ist daher nur teilweise korrekt. Im Ergebnisbericht werden dem Gewerbeverband Aussagen zugeschrieben, die tatsächlich vom Gemeindeverband stammen (Klärung Datenübermittlung, Wahlfreiheit), die Gesamtposition bleibt Zustimmung.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7713,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 528
+}

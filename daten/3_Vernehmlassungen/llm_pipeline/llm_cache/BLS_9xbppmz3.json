@@ -1,0 +1,25 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Zusatznutzen gering bei Annahme der Volksinitiativen",
+  "Keine Doppelspurigkeiten mit Aktionsplan und Verordnungsänderungen"
+ ],
+ "beleg_zitat": "so erachtet die BLS AG den Zusatznutzen des vorliegenden Entwurfs \"Bundesgesetz über die Verminderung der Risiken durch den Einsatz von Pestiziden\" als gering und nicht notwendig.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der erste Brief stammt von der BLS AG (BLS Netz AG) und steht im Verzeichnis der Stellungnahmen. Er stellt den Nutzen der Vorlage bei Annahme der Initiativen infrage und fordert die Vermeidung von Doppelspurigkeiten, was ein Kernelement betrifft. Der zweite Brief von einer Privatperson ist falsch zugeordnet.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4605,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 487
+}

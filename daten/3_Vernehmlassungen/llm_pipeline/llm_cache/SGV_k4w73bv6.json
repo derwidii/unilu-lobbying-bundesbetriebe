@@ -1,0 +1,25 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Ablehnung kollektiver Rechtsschutz (Verbandsklage, Gruppenvergleich)",
+  "Ablehnung Anwaltsgeheimnis für Unternehmensjuristen"
+ ],
+ "beleg_zitat": "",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt den SGV in der Gruppe, die die Änderungen im kollektiven Rechtsschutz generell ablehnt (Fussnote 91, FER, SGV, VSEI, VSI). Das ist ein Kernelement der Vorlage. Zudem unterstützt er die Prozesskostenänderungen. Es liegt kein eigener Brief vor, die Zuordnung der Fussnoten ist teils unsicher.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5752,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 427
+}

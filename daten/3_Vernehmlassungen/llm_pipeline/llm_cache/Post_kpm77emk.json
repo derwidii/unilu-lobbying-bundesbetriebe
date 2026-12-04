@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "mit den Grundzügen der Vorlage im Wesentlichen einverstanden",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Bund soll verfügbare Mittel/finanziellen Spielraum ausschöpfen",
+  "hälftige Mitfinanzierung bei sehr guter Bewertung nicht unterschreiten",
+  "Anschluss an VöV-Stellungnahme"
+ ],
+ "beleg_zitat": "PostAuto unterstützt die Stellungnahme des Verbandes öffentlicher Verkehr (VöV).",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt PostAuto (Teil der Post) als Teilnehmerin, die der VöV-Stellungnahme folgt und mit den Grundzügen einverstanden ist. Sie verlangt, dass der Bund die Mittel ausschöpft und die hälftige Mitfinanzierung nicht ungenutzt lässt; das ist mehr als die Vorlage und betrifft die Finanzierung von Verkehrsprojekten, die PostAuto direkt berühren.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4886,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 532
+}

@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Verzicht auf die Revisionen bis zum rechtskräftigen Urteil im Verfahren vor dem Bundesverwaltungsgericht",
+  "Keine Erhöhung der zulässigen Dosis bei Erdbeben von 1 auf 100 mSv"
+ ],
+ "beleg_zitat": "Der SGB schliesst sich den Stellungnahmen der Umweltverbände und der SP an, die den Bundesrat auffordern, auf die geplanten Revisionen zu verzichten, bis ein rechtskräftiges Urteil zum hängigen Verfahren vorliegt.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 2 stammt vom SGB und fordert den Verzicht auf die geplanten Revisionen bis zum Gerichtsurteil, das ist eine Ablehnung der Vorlage als Ganzes. Brief 1 ist das Teilnehmerverzeichnis des BFE und kein Brief des SGB, daher ist die Zuordnung nur teilweise korrekt. Der SGB ist als Gewerkschaftsdachverband nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7718,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 536
+}

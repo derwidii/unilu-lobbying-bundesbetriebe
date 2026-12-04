@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Zustimmung (Übersicht der Rückmeldungen: Economiesuisse unter den zustimmenden Dachverbänden)",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Inkrafttreten erst nach Abstimmung mit den Gesetzesänderungen (TBTF-Paket)",
+  "Keine zusätzlichen Eigenmittelanforderungen ohne internationale Abstimmung (kein Swiss Finish)",
+  "Umfassende Regulierungsfolgenabschätzung und Gesamtschau"
+ ],
+ "beleg_zitat": "In diesem Sinn lehnt economiesuisse die weitgehenden Massnahmen der Eigenmittelverordnung klar ab.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse lehnt die Änderung der Eigenmittelverordnung im Brief klar ab, obwohl sie das Ziel der Stabilität unterstützt. Der Ergebnisbericht zählt sie bei der Zustimmung zum Ziel auf, kritisiert aber an anderer Stelle ihre Haltung; massgebend ist der Brief. Die Vorlage betrifft den Verband nur indirekt als Wirtschaftsdachverband.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8940,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 542
+}

@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Erweiterung des Zugriffs auf spezialisierte Dienstleistende"
+ ],
+ "beleg_zitat": "",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt die SGH mehrfach (Fussnoten 9, 47, 48) und führt sie im Verzeichnis der Eingaben; sie befürwortet offenbar die Erweiterung des Zugangs auf spezialisierte Dienstleistende (insb. SGH). Das sind punktuelle Anträge ohne Berührung eines Kernelements, daher Zustimmung mit Änderungen; der genaue Inhalt ist mangels Brief nur teilweise erkennbar.",
+ "konfidenz": "tief",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2542,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 401
+}

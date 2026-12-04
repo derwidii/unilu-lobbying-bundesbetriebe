@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Akteur erscheint nur in einer Liste, die als Verzeichnis der Vernehmlassungsadressaten bzw. -teilnehmenden überschrieben ist, ohne klaren Beleg für eine Teilnahme. Weder der Ergebnisbericht noch ein Brief enthalten eine Aussage von ihm. Die Vorlage betrifft die Unfallversicherung (Ersatzkasse UVG) und den Gewerbeverband nur indirekt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 639,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 349
+}

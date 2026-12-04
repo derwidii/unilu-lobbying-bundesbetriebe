@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Benchmark-Ergebnisse veröffentlichen",
+  "Wettbewerbsneutralität bei Innovationsbeiträgen",
+  "Diskriminierungsfreier Zugang zur Vertriebsinfrastruktur"
+ ],
+ "beleg_zitat": "Wir stimmen den meisten vorgeschlagenen Anpassungen zu, da sie der Umsetzung der verabschiedeten Revision des Personenbeförderungsgesetzes dienen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse stimmt den meisten Anpassungen zu und stellt punktuelle Anträge (Veröffentlichung Benchmark, Wettbewerbsneutralität, offener Vertrieb). Die grundsätzlichen Anmerkungen zu Ausschreibungen und Deregulierung betreffen kein Kernelement der Vorlage, und economiesuisse ist als Dachverband nicht direkt betroffen. Der Ergebnisbericht bestätigt die mehrheitliche Unterstützung.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7847,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 506
+}

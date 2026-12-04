@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "lehnen die Vorlage ab",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Ablehnung der FDV-Revision",
+  "Marschhalt und runder Tisch mit Bund, Kantonen, Energiewirtschaft und Telekom-Branche",
+  "Energieversorger sollen Hauptrolle bei Härtung übernehmen"
+ ],
+ "beleg_zitat": "economiesuisse lehnt die vorgeschlagenen Anpassungen an der Fernmeldeverordnung ab",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse hat einen eigenen Brief eingereicht und lehnt die Revision als Ganzes ab; der Ergebnisbericht nennt sie ebenfalls unter den Ablehnenden. Als Dachverband der Wirtschaft ist sie nur indirekt betroffen, der Schwerpunkt liegt auf Umsetzbarkeit, Rechtsgrundlage und Kosten der Vorlage.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9080,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 464
+}

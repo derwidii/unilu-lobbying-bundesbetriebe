@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "VBO-Änderung ablehnen",
+  "VVEA-Deponieerweiterung unterstützen",
+  "abgeschlossene Deponien einbeziehen"
+ ],
+ "beleg_zitat": "economiesuisse lehnt die Änderung der Verbandsbeschwerdeverordnung ab, da sie das Risiko birgt, politische Ziele zu gefährden und das Verbandsbeschwerderecht zu beeinträchtigen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse lehnt die VBO-Revision, eines der beiden Kernelemente des Pakets, ab, unterstützt aber die VVEA-Änderungen mit Präzisierungen. Das Paket wird daher nicht als Ganzes abgelehnt, es bestehen aber grundlegende Vorbehalte (Kriterium a).",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4894,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 440
+}

@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Streichung Art. 10a Abs. 4, 10e Abs. 2-3, 10f Abs. 2 und 4 E-FDV",
+  "Übergangsfrist von mindestens 12 Monaten",
+  "Überprüfung der Frequenz- und Richtfunkgebühren"
+ ],
+ "beleg_zitat": "Verschiedene der vorgeschlagenen Änderungen stellen schwerwiegende und nicht verhältnismässige Eingriffe in die Wirtschafts- und Eigentumsfreiheit der Fernmeldedienstanbieterinnen dar",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 1 stammt von Salt Mobile SA, Brief 2 von der Digitalen Gesellschaft und ist falsch zugeordnet. Salt lehnt mehrere Kernbestimmungen (Roaming, Qualitätsinformation, offenes Internet) ab und verlangt deren Streichung. Das betrifft ihr Kerngeschäft als Mobilfunkanbieterin direkt, die Vorlage als Ganzes lehnt sie aber nicht ab.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 13214,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 547
+}

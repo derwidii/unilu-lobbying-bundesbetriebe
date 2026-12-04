@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Nein zum Gegenentwurf und zur Gletscher-Initiative",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Ablehnung des direkten Gegenentwurfs",
+  "Kein Netto-Null-Ziel in der Verfassung",
+  "Keine Technologieverbote"
+ ],
+ "beleg_zitat": "Entsprechend lehnt der sgv den direkten Gegenvorschlag ab.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGV hat einen eigenen Brief eingereicht und lehnt den direkten Gegenentwurf als Ganzes ab. Der Ergebnisbericht ordnet ihn der Gruppe «Nein zum Gegenentwurf und zur Gletscher-Initiative» zu. Als Wirtschaftsdachverband ist er von der Klimavorlage nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6583,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 423
+}

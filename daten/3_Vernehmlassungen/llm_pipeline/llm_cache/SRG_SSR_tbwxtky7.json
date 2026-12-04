@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Bisherige Regelung Art. 11a Abs. 1 PBV beibehalten (Schwelle CHF 2.-)",
+  "Ausnahme für Televoting, TED und Wettbewerbe in TV-Sendungen"
+ ],
+ "beleg_zitat": "Die SRG beantragt daher, die bisherige Regelung von Art. 11a Abs. 1 PBV beizubehalten und Dienste bis zu einer Grundgebühr von CHF 2.- pro Anruf auszunehmen",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SRG äussert sich in einem eigenen Brief nur zu Art. 11a PBV (Preisbekanntgabe bei Televoting) und beantragt eine Ausnahme. Das betrifft nur eine Detailbestimmung und weder Kernelement der Vorlage noch Auftrag oder Finanzierung der SRG wesentlich, daher punktuelle Änderung ohne Gesamtablehnung.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3977,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 490
+}

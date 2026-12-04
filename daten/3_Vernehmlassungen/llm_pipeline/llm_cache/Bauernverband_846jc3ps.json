@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "direkt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Der zugeordnete Brief stammt von der Fédération suisse des producteurs de céréales (FSPC), nicht vom Schweizer Bauernverband; er erwähnt den SBV (USP) nur, indem er dessen Stellungnahme unterstützt. Ein Ergebnisbericht liegt nicht vor, daher ist keine Teilnahme des SBV belegt. Die Vorlage betrifft die Landwirtschaft und damit den SBV direkt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1488,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 342
+}

@@ -1,0 +1,20 @@
+{
+ "teilnahme": "teilnahme_ohne_inhalt",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "keine",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Die Bankiervereinigung erscheint in der Liste der Vernehmlassungsteilnehmer, aber im Fliesstext und in den Briefen findet sich keine inhaltliche Aussage von ihr. Die Vorlage zu Netzzugang und Fahrplan im Eisenbahnbereich betrifft sie nicht. Die Eintragung \"SBV\" im Verzeichnis ist zudem möglicherweise nicht eindeutig zuordenbar.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1047,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 357
+}

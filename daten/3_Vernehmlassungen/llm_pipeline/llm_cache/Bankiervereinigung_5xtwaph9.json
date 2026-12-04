@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Berichterstattung klimabedingte Risiken auf Wesentliches beschränken",
+  "Keine Rückschlüsse auf einzelne Beaufsichtigte"
+ ],
+ "beleg_zitat": "Wir unterstützen die vorgesehene Bestimmung in der CO2-Verordnung zur Berichterstattung über klimabedingte finanzielle Risiken durch die FINMA und die SNB.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBVg unterstützt die beiden Bestimmungen (Art. 129a und Art. 16a CO2-V) und schliesst sich economiesuisse an. Es werden keine materiellen Anträge gestellt, nur Präzisierungen zur Berichterstattung; der Ergebnisbericht bestätigt die Begrüssung.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2902,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 427
+}

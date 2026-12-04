@@ -1,0 +1,20 @@
+{
+ "teilnahme": "verzicht",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "keine",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "nous n'avons pas de commentaire sur le projet d'ordonnance, qui ne concerne pas directement notre établissement",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "compenswiss hat per E-Mail mitgeteilt, keine Bemerkungen zum Verordnungsentwurf zu haben, da er das Institut nicht direkt betreffe. Das ist ein Verzicht, auch wenn der Ergebnisbericht compenswiss unter den Rückmeldungen aufführt. Die Bankenverordnung regelt weder Tätigkeit noch Finanzierung von compenswiss.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2774,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 366
+}

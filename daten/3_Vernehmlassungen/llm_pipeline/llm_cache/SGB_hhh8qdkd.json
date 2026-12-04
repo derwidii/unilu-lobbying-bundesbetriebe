@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Der Schweizerische Gewerkschaftsbund (SGB) ist mit den vorgeschlagenen Aktualisierungen und Nachführungen auf Verordnungsebene einverstanden.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der SGB-Brief stimmt der Verordnungsänderung ohne Anträge zu und begrüsst die Präzisierung von Art. 14 MVV; das Verzeichnis bestätigt die Zustimmung. Der zweite Text (swissPersona) stammt von einem anderen Absender, daher ist die Zuordnung nur teilweise korrekt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1610,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 374
+}

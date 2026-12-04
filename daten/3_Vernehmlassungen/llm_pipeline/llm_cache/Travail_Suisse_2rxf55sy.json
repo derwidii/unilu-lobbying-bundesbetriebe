@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Travail.Suisse soutient cette modification légale.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Travail.Suisse hat einen eigenen Brief eingereicht und wird im Ergebnisbericht bei Art. 20 SBBG, Art. 26b, SVAG-Änderung und Senkung des Deckungsbeitrags als Unterstützer genannt. Es wird kein materieller Änderungsantrag erkennbar, nur eine Sorge zur Parlamentshürde bei Darlehen. Als Dachverband der Arbeitnehmenden ist Travail.Suisse nur indirekt betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5308,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 372
+}

@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Requisition und militärischer Betrieb (Art. 80, 81 MG) einschränken",
+  "Betriebskontinuität und Resilienz (Art. 95 MG)",
+  "Schutz militärischer Fernmeldeanlagen (Art. 100a MG)"
+ ],
+ "beleg_zitat": "Swisscom, SWITCH, SUISSE-DIGITAL, ASUT, ISSS, Sunrise SA, Salt Mobile SA und SWICO äussern sich mehrheitlich zur Ausweitung der Requisitionsmassnahmen nach Art. 80 MG",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Salt steht in der Teilnehmerliste und der Bericht schreibt ihr (in Aufzählung) Äusserungen zu Requisition, militärischem Betrieb und Resilienz zu. Die genaue Haltung ist nur indirekt erkennbar; die Bestimmungen betreffen das Kerngeschäft eines Telekomanbieters, daher grundlegende Vorbehalte mit Unsicherheit.",
+ "konfidenz": "tief",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2200,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 537
+}

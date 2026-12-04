@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "begrüsst",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [],
+ "beleg_zitat": "Wir unterstützen die Vorlage vollumfänglich, da sie bestehende Wettbewerbsnachteile des Finanzplatzes Schweiz beseitigt und damit zur Stärkung des Standorts beiträgt.",
+ "quelle": "beide",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht zählt economiesuisse zu den Befürwortern der Vorlage. Der im Material enthaltene Brief von economiesuisse (14.09.2016) unterstützt die Vorlage vollumfänglich, ohne Anträge. Das Tool hat keinen Brief zugeordnet, der Text liegt aber im Auszug vor.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4656,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 389
+}

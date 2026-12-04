@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Administrative Erleichterungen für Unternehmen mit hohem Substanzabzug",
+  "Vereinfachte Dokumentation bei mutmasslich keiner Ergänzungssteuer"
+ ],
+ "beleg_zitat": "Es wäre daher zu begrüssen, wenn dieser Umstand in der Vorlage Berücksichtigung finden würde und Unternehmungen mit qualifizierender Substanz und Personalaufwand in der Schweiz von erleichterten administrativen Bedingungen profitieren könnten.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 2 stammt von der SBB AG und beantragt nur administrative Erleichterungen, was punktuell ist und weder Kernelement der Vorlage noch das Kerngeschäft der SBB berührt. Brief 1 ist das Teilnehmerverzeichnis der ESTV und kein Brief der SBB, daher ist die Zuordnung nur teilweise korrekt. Die Vorlage betrifft die SBB als grosses Unternehmen wie viele andere, also indirekt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3868,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 526
+}

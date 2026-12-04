@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "eRezept zwingend über EPD",
+  "Pflicht zur qualifizierten elektronischen Signatur (QES)",
+  "zentrale Datenbank nicht durch den Bund betreiben"
+ ],
+ "beleg_zitat": "Post begrüsst die Änderungen, insbesondere das eRezept und den elektronischen Medikationsplan und die Pflicht dazu.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt der Post mehrere Aussagen zu: Sie begrüsst die Vorlage und stellt punktuelle Anträge (QES, eRezept über EPD, Betrieb der Datenbank nicht durch den Bund). Diese berühren weder Kernelement der Vorlage noch Kerngeschäft der Post wesentlich, daher Zustimmung mit Änderungen. Die Vorlage betrifft die Post nur indirekt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4857,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 476
+}

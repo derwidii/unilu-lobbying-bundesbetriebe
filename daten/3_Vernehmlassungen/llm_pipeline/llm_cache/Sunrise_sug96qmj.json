@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Ablehnung der VREG-Revision",
+  "Beibehaltung der privatwirtschaftlichen Branchenlösung (Swico)",
+  "Geringerer administrativer Aufwand und Kosten"
+ ],
+ "beleg_zitat": "Daher lehnt Sunrise den Vernehmlassungsentwurf zur Revision der Verordnung über die Rückgabe, die Rücknahme und die Entsorgung elektrischer und elektronischer Geräte (VREG; SR 814.620) ab.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Sunrise (Brief 1, inkl. Anhang mit Sunrise-Signatur) lehnt die VREG-Revision ausdrücklich ab; UPC (Brief 2, zu Sunrise gehörend gemäss Akteurdefinition) lehnt sie ebenfalls ab. Beide Briefe stammen vom Akteur bzw. dessen Einheit UPC. Der Ergebnisbericht erwähnt den Akteur nicht im Fliesstext, aber das Verzeichnis führt Sunrise und UPC.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9978,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 525
+}

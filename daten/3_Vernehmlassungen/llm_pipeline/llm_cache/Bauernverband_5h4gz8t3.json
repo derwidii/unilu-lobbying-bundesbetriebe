@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Rücksicht der Wildtierkorridore auf landwirtschaftliche Bewirtschaftung",
+  "Erleichterte Regulierung von Grossraubtieren",
+  "Wildschaden- und Herdenschutzmassnahmen"
+ ],
+ "beleg_zitat": "Mehrere Stellungnahmen von nationalen Organisationen sind deckungsgleich mit der Stellungnahme von Pro Natura oder vom Schweizer Bauernverband SBV oder folgen diesen sinngemäss.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht behandelt die SBV-Stellungnahme als Referenz für gleichgesinnte Landwirtschaftsorganisationen, der SBV hat sich also inhaltlich geäussert. Der Inhalt ist nur bruchstückhaft erkennbar (u.a. Rücksicht auf die Landwirtschaft bei den Korridoren); die Einstufung als grundlegende Vorbehalte beruht auf der Betroffenheit der Landwirtschaft bei Wolf, Herdenschutz und Wildschäden und ist daher unsicher.",
+ "konfidenz": "tief",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3339,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 579
+}

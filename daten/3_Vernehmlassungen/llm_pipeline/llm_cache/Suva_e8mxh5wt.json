@@ -1,0 +1,20 @@
+{
+ "teilnahme": "verzicht",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "Offiziell auf eine Stellungnahme verzichtet haben die Kantone GL, SG, SH, SZ und UR sowie der Schweizerische Arbeitgeberverband, die Konferenz der kantonalen Gesundheitsdirektorinnen und – direktoren, die Vereinigung der Kantonsapotheker und die SUVA.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt die SUVA ausdrücklich unter jenen, die offiziell auf eine Stellungnahme verzichtet haben. Ein Brief liegt nicht vor. Die Vorlage betrifft die Suva nur als allgemeine Arbeitgeberin bzw. Versicherin, also indirekt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1618,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 424
+}

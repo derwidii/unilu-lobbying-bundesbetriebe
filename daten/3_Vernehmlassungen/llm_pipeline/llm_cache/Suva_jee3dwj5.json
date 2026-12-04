@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Überführung Art. 40b ins EpG unterstützen"
+ ],
+ "beleg_zitat": "Die Suva begrüsst, dass die Bestimmung zum Schutz von besonders gefährdeten Arbeitnehmerinnen und Arbeitnehmer (Art. 40b VE-EpG) aus dem Covid-19- Gesetz ins EpG überführt wird.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Suva äussert sich nur zu Art. 40b und begrüsst dessen Überführung ins EpG, ohne Änderungsanträge. Das Formular kreuzt «teilweise einverstanden» an, inhaltlich liegt aber nur Unterstützung vor, daher Zustimmung. Der Ergebnisbericht nennt die Suva unter den Unterstützenden.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8020,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 435
+}

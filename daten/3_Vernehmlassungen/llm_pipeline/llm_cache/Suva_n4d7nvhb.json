@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "begrüssen die vorgeschlagene Revision",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "direkt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Centre Patronal, EIT.swiss, FER, HotellerieSuisse, KMU-Forum, SAV, SFF, sgv, suissepro, Suva, SVP, Travail.Suisse, VSE, ARTISET, INSOS und YOUVITA begrüssen die vorgeschla- gene Revision.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Der Ergebnisbericht nennt die Suva in der Aufzählung jener, die die Revision begrüssen, und das Verzeichnis führt sie als Teilnehmerin. Die beiden Briefe stammen von den Kantonen St.Gallen und Zürich und erwähnen die Suva nur. Es sind keine Änderungsanträge der Suva erkennbar, daher Zustimmung. Die Suva ist als Unfallversicherer und Aufsichtsstelle direkt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9199,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 485
+}

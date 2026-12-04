@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Befristeter Sondersatz",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "CVCI, Centre Patronal, SBV, SGB, Stadt Bern, TCS befürworten eine befristete Verlängerung der Geltungsdauer des Sondersatzes bis am 31. Dezember 2035.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt den SGB in der Aufzählung der Befürworter einer befristeten Verlängerung, was der Vorlage entspricht. Es sind keine weiteren Anträge erkennbar, daher Zustimmung.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2141,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 361
+}

@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Pro",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Geltung in allen Gemeinden mit Zweitwohnungsanteil über 20 %",
+  "Minderheitsantrag Art. 11 Abs. 3bis ablehnen",
+  "Präzisierung Art. 11 Abs. 4 (Ausserhalb der Bauzonen nach RPG)"
+ ],
+ "beleg_zitat": "Aus all diesen obengenannten Gründen unterstützt der sgv die Umsetzung der Pa.lv. Candinas und somit die massvolle Anpassung und Flexibilisierung des Zweitwohnungsgesetzes.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der sgv unterstützt die Vorlage und lehnt den Minderheitsantrag ab; er verlangt nur eine Präzisierung in Art. 11 Abs. 4, die kein Kernelement betrifft. Brief 1 stammt vom sgv; Brief 2 enthält zunächst die Verzichtsmail der KBNL (anderer Absender), danach folgt aber ein Textteil des SGV (vermutlich Gemeindeverband).",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8221,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 524
+}

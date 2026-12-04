@@ -1,0 +1,25 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Telekomnetzbetreiber/IKT von der Kontingentierung ausnehmen",
+  "Funktionieren der Telekommunikation in allen Eskalationsphasen sicherstellen"
+ ],
+ "beleg_zitat": "müssen die Telekomnetzbetreiber resp. die Betreiber der IKT von der Kontingentierung ausgenommen werden.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Swisscom (Schweiz) AG hat eine eigene Stellungnahme eingereicht und steht im Teilnehmerverzeichnis. Sie verlangt die Ausnahme der Telekomnetzbetreiber von der Kontingentierung und lehnt den Weg über die Kontingentierung ohne Ausnahme ab. Das betrifft ihr Kerngeschäft (Netzbetrieb) wesentlich.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5482,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 461
+}

@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Andere Gliederung der Artikel",
+  "Pauschaler Prämienzuschlag von 5% statt Datengrundlagen",
+  "Kostendeckungsgrad von 80% und Prämienprozess vereinfachen"
+ ],
+ "beleg_zitat": "Die Suva/Militärversicherung schlägt aufgrund des kleinen Bestandes der freiwillig Versicherten (1‘500 Personen) und der hohen Volatilität der Versicherungsleistungen eine Vereinfa- chung mit einem pauschalierten Prämienzuschlag von 5% auf der Prämie für Leistungen bei Krankheit vor.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt der Suva/Militärversicherung inhaltliche Anträge zu (Gliederung, pauschaler Zuschlag, Vereinfachung des Verfahrens, Zweifel am 80%-Kostendeckungsgrad). Diese sind eher präzisierend bzw. verfahrenstechnisch; die Stossrichtung wird nicht abgelehnt. Die Kritik am Kostendeckungsgrad ist allerdings nicht ganz unerheblich, daher mittlere Konfidenz.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3347,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 589
+}

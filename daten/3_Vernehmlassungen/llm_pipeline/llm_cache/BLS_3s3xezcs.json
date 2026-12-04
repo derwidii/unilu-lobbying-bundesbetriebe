@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Die Tabelle im Ergebnisbericht führt eingeladene, antwortende und verzichtende Organisationen auf, aber die Spaltenzuordnung der BLS AG (nur ein x) ist im Auszug nicht eindeutig. Es gibt weder einen Brief noch eine inhaltliche Aussage; die Zeile ist am ehesten als Adressat zu werten, daher keine Teilnahme. Die Vorlage betrifft die BLS nur indirekt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1245,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 349
+}

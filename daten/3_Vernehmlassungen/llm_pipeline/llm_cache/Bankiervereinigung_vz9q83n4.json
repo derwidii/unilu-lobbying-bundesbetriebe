@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Vollständige Abschaffung der Stempelabgaben"
+ ],
+ "beleg_zitat": "In diesem Sinne begrüssen wir die Umsetzung der Motion Abate als einen Teilschritt auf dem Weg der vollständigen Abschaffung der Stempelabgaben.",
+ "quelle": "beide",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Die SBVg hat laut Ergebnisbericht inhaltlich Stellung genommen; der Text ihres Schreibens im Auszug zeigt, dass sie die Vorlage als Teilschritt zur Abschaffung der Stempelabgaben begrüsst, ohne materielle Anträge. Der Brief wurde nicht automatisch zugeordnet, ist aber im Material enthalten.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5208,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 400
+}

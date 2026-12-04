@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Zugang der Unfall- und Militärversicherung zu eRezepten gewährleisten"
+ ],
+ "beleg_zitat": "Suva verlangt, dass der Zugang zu eRezepten für die Unfallversicherung und die Militärversicherung gewährleistet bleibt.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt der Suva Zustimmung zur Digitalisierung, zum eRezept und zu den CDS Tools zu sowie einen punktuellen Antrag zum Zugang zu eRezepten. Dieser berührt kein Kernelement der Vorlage und ist eine präzisierende Änderung; die Suva ist nur als Versicherer betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4527,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 413
+}

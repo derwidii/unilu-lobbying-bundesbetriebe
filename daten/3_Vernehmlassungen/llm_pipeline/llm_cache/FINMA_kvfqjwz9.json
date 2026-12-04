@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "direkt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Der einzige zugeordnete Brief stammt von economiesuisse und ist an die FINMA (als Kopie-Adressatin) gerichtet; die FINMA selbst äussert sich nicht. Im Ergebnisbericht werden der FINMA keine Aussagen zugeschrieben, sie wird nur als Aufsichtsbehörde erwähnt. Die Vorlage regelt die Bankenaufsicht und betrifft die FINMA direkt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5647,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 339
+}

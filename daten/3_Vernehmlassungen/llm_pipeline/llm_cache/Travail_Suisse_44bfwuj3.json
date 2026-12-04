@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Sozialpartner in Verwaltungskommission der SVA abbilden",
+  "Datenaustausch über allgemeine Finanzierung Art. 12a SFV, Übergangsfrist",
+  "Rentnerlastigkeit nicht starr bei 70 Prozent festlegen"
+ ],
+ "beleg_zitat": "Travail.Suisse begrüsst die Modernisierung der Aufsicht in der 1. Säule und die Optimierung in der 2. Säule.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Travail.Suisse hat einen eigenen Brief eingereicht und begrüsst die Vorlage grundsätzlich. Die Anträge sind punktuell und präzisierend, sie betreffen weder Kernelemente noch das Kerngeschäft des Verbands. Der Ergebnisbericht ordnet den Verband den Dachverbänden zu, die grundsätzlich befürworten.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6867,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 464
+}

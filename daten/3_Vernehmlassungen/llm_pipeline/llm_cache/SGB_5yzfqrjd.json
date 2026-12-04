@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Der Kanton TI, Swissmem, die FDP, SMT und der SGB betonen, wie wichtig es sei, die Gleichwertig- keit der Gesetzgebungen in der EU und in der CH ohne Verzug herzustellen",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGB zu, die THG-Änderungen insgesamt und ohne Vorbehalte nachvollziehen zu können, und er betont die rasche Herstellung der Gleichwertigkeit mit EU-Recht. Es sind keine Anträge ersichtlich. Die Aussagen beziehen sich nur auf den THG-Teil, weshalb die Konfidenz mittel ist.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2043,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 424
+}

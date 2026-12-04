@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Tarifobergrenzen im Gesetz beibehalten",
+  "Kostendeckungsprinzip und Zielfunktion der LSVA nicht ändern",
+  "Kann- durch Muss-Formulierung ersetzen"
+ ],
+ "beleg_zitat": "Eine Änderung des geltenden Kostendeckungsprinzips und eine Streichung der Tarifobergrenzen lehnen wir entschieden ab.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse ist mit der Einbindung elektrischer LKW in die LSVA grundsätzlich einverstanden, lehnt aber die Streichung der Tarifobergrenzen und Änderungen am Kostendeckungsprinzip und an der Zielfunktion entschieden ab. Dies sind Kernelemente der Vorlage, daher grundlegende Vorbehalte. Der Brief stammt vom Akteur selbst.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7633,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 465
+}

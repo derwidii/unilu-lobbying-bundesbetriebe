@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "weitgehende Zustimmung",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Systematischer Abbau nicht mehr benötigter nationaler Vorschriften",
+  "Einheitliche Anlaufstelle für alle Anträge (grenzüberschreitend und Binnenverkehr)",
+  "Kosten-Nutzen-Abwägung bei Ausweitung auf nicht-interoperablen Bereich"
+ ],
+ "beleg_zitat": "Der Schweizerische Gewerbeverband sgv unterstützt die generelle Stossrichtung der Harmonisie- rung im grenzüberquerenden Eisenbahnverkehr",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der sgv (Brief 2) unterstützt die Vorlage und stellt punktuelle Forderungen zur Deregulierung und Verfahrensvereinfachung, die weder Kernelement noch sein Kerngeschäft berühren. Der Ergebnisbericht ordnet ihn der «weitgehenden Zustimmung» zu. Brief 1 stammt vom Kanton Zürich und ist falsch zugeordnet.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6977,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 518
+}

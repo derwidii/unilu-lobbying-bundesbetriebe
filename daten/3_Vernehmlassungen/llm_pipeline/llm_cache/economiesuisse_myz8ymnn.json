@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "klare gesetzliche Grundlage mit Zweckbindung für jede Datenerhebung",
+  "kein Mehraufwand für Datenlieferanten",
+  "Konkretisierung der technischen Umsetzung im ambulanten Bereich"
+ ],
+ "beleg_zitat": "economiesuisse begrüsst die Revision des KVG (Sicherstellung des Prinzips der einmaligen Erhebung der Daten).",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt economiesuisse eine inhaltliche Stellungnahme zu: Sie begrüsst die Revision und verlangt präzisierende Anforderungen (Zweckbindung, Konkretisierung, kein Mehraufwand). Diese berühren weder ein Kernelement noch ein Kerngeschäft, daher Zustimmung mit Änderungen. Es liegt kein Brief vor.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2879,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 475
+}

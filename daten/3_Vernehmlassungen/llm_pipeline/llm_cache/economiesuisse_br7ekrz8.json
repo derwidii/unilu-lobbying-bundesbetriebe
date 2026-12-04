@@ -1,0 +1,20 @@
+{
+ "teilnahme": "teilnahme_ohne_inhalt",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "economiesuisse steht im Verzeichnis der Vernehmlassungsteilnehmer, der Ergebnisbericht schreibt dem Verband aber keine Aussagen zu. Der SVP-Brief stammt von einer anderen Absenderin. Vom economiesuisse-Formular ist nur das Deckblatt mit den Absenderangaben vorhanden, ohne inhaltliche Aussagen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5248,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 330
+}

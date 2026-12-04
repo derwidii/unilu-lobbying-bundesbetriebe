@@ -1,0 +1,25 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Datenaustausch bei Ergänzungsleistungen ablehnen",
+  "Begriff Arbeitsmarktfähigkeit problematisch"
+ ],
+ "beleg_zitat": "Nach Ansicht von TravailSuisse dürfte es den Willen, mehr auf das Potenzial der inländischen Arbeitskräfte zu setzen, kaum beeinflussen, wenn beim Bezug von Ergänzungsleistungen die Aufenthaltsbewilligung (Ausweis B) und die Kurzaufenthaltsbewilligung (Ausweis L) in Frage gestellt wird.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt TravailSuisse Aussagen zu: Ablehnung des Datenaustauschs bei Ergänzungsleistungen (Umsetzung von Art. 97 Abs. 3-4 nAuG, ein vom Parlament beschlossenes Element) und Kritik am Begriff der Arbeitsmarktfähigkeit, bei grundsätzlicher Begrüssung der Meldepflicht. Keine Gesamtablehnung, aber Ablehnung eines Kernelements; Gesamtposition nur indirekt erkennbar.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4550,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 603
+}

@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "BM nicht als einziger Weg zu leistungsstarken Fachkräften darstellen",
+  "Anrechnung BM1-Leistungen in BM2",
+  "Koordination der Kantone bei Zulassungsverfahren"
+ ],
+ "beleg_zitat": "sgv unterstützt die Reform der Berufsmaturität. Sowohl die BMV als auch der RLP-BM finden, abgese- hen von einzelnen Artikeln, die Zustimmung des sgv.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem sgv ausdrücklich Unterstützung der Reform mit punktuellen Änderungsanträgen zu. Diese berühren weder ein Kernelement der Vorlage noch Kerngeschäft oder Finanzierung des Verbands. Der sgv ist als Dachverband der Wirtschaft nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4890,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 470
+}

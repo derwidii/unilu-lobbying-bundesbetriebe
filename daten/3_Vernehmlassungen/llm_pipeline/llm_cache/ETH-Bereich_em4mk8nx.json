@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Warnung der Nutzenden bei Verstössen gegen Art. 13 (Art. 14)",
+  "Anonyme Abfragen an Basis- und Vertrauensregister ohne Log-Spuren",
+  "Sicherheit und Privatsphäre der Nutzenden stärken"
+ ],
+ "beleg_zitat": "Les propositions dans les articles 14 et 27 visent à améliorer la sécurité d'utilisation de l'eID ainsi que la préservation de la vie privée des utilisateurs de l'infrastructure de confiance.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die EPFL (Institution im ETH-Bereich) hat das Antwortformular ausgefüllt und ist mehrheitlich einverstanden. Sie stellt punktuelle Anträge zu Art. 14 und 27 zu Sicherheit und Datenschutz, die weder Kerngeschäft noch Finanzierung der EPFL berühren. Daher zustimmung_mit_aenderungen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6327,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 506
+}

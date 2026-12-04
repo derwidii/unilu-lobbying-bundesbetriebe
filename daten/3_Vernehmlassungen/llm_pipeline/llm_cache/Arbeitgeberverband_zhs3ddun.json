@@ -1,0 +1,20 @@
+{
+ "teilnahme": "teilnahme_ohne_inhalt",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Arbeitgeberverband erscheint im Anhang-Verzeichnis (Liste mit Adresse und E-Mail), das Material enthält aber keine inhaltliche Aussage und keinen Brief. Die Überschrift 'Anhang: Liste' ist nicht eindeutig als Teilnehmerverzeichnis erkennbar, die Adressangaben sprechen aber eher für Teilnehmende; daher teilnahme_ohne_inhalt.",
+ "konfidenz": "tief",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 681,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 350
+}

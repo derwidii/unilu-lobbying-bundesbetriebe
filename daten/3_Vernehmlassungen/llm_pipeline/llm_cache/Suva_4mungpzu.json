@@ -1,0 +1,20 @@
+{
+ "teilnahme": "verzicht",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Verzicht auf materielle Stellungnahme",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "Wir haben keine Bemerkungen zu den revidierten Verordnungen. Wir verzichten daher auf eine Stellungnahme.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der Ergebnisbericht nennt die SUVA unter den elf Parteien, die ausdrücklich auf eine Stellungnahme verzichtet haben, und die E-Mail des Suva-Generalsekretärs bestätigt dies. Die weiteren Teile des zugeordneten Briefs stammen von der Berner Fachhochschule und von Kyburz und zählen nicht.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8808,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 377
+}

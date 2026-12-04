@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "Teilnehmer, die der Vorlage vorbehaltlos zustimmen",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Sitzungen von 2 auf 4 erhöhen",
+  "Bei PAVK/Ulcus/Amputation von 4 auf 6–8 Sitzungen",
+  "Zügige Umsetzung"
+ ],
+ "beleg_zitat": "fordert der SGB deshalb die Erhöhung der maximalen Anzahl der pro Kalenderjahr übernommenen Sitzungen von zwei auf vier",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der SGB unterstützt die Vorlage (Podologen-Zulassung, Spitalkostenbeitrag), verlangt aber mehr übernommene Sitzungen als vorgesehen (Kriterium c). Der Ergebnisbericht führt ihn unter vorbehaltloser Zustimmung, doch massgebend ist das Codebuch. Der Brief-Text enthält neben dem SGB-Brief auch fremde Stellungnahmen (SGDV, [Name entfernt]), daher teilweise korrekt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10841,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 529
+}

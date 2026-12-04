@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Grundlegende Neukonzeption der Verordnung",
+  "Mindestbesteuerung für alle Unternehmen, keine Senkung höherer Steuersätze",
+  "Bundesanteil 50%, gleichmässige Verteilung auf Kantone statt Verursacherprinzip"
+ ],
+ "beleg_zitat": "Travail.Suisse lehnt den Inhalt der Verordnung ab und fordert eine grundlegende Neukonzeption.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Travail.Suisse lehnt laut Ergebnisbericht den Inhalt der Verordnung ab und verlangt eine Neukonzeption. Es lehnt das Verursacherprinzip als Kernelement ab und fordert deutlich mehr (Ausdehnung auf alle Unternehmen, höherer Bundesanteil). Da der Verweis auf die OECD-Mustervorschriften nicht ausdrücklich abgelehnt wird, gilt dies als grundlegende Vorbehalte statt Ablehnung als Ganzes. Der Brief stammt von Travail.Suisse.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4667,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 544
+}

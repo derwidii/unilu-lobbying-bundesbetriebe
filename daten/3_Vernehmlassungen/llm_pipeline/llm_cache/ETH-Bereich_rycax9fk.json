@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Konzepterstellung nach integraler Einzugsgebietsplanung",
+  "Monitoring auf Einzugsgebietsebene im Konzept",
+  "Negativplanung: Ausschluss schützenswerter Gewässer"
+ ],
+ "beleg_zitat": "Im Grundsatz begrüsst sie daher das Vorhaben des Bundesrates, erneuerbare Energiequellen zu stärken.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Die Eawag (Institution des ETH-Bereichs) hat eine eigene Stellungnahme eingereicht (im Brief Nr. 2 enthalten, der sonst von Regiogrid stammt). Sie begrüsst das Vorhaben im Grundsatz und stellt punktuelle Anträge zu Art. 9a, die weder ein Kernelement noch ihr Kerngeschäft wesentlich berühren. Brief 1 (usic) und der Regiogrid-Teil stammen von anderen Absendern.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9715,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 498
+}

@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Geltungsbereich Art. 2 weiter fassen (Gesamtlösung versorgungsrelevanter öV)",
+  "Flankierende Massnahmen zur Nachfragesteuerung aufnehmen",
+  "Priorität Schienengüterverkehr rechtlich klarstellen"
+ ],
+ "beleg_zitat": "Die SBB begrüsst ausdrücklich, dass mit dem vorliegenden Verordnungsentwurf für den öffentlichen Verkehr inkl. Güterverkehr (öV) im Falle einer Strommangellage eine effektive Lösung gefunden werden konnte.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Die SBB begrüsst die Verordnung, verlangt aber einen weiteren Geltungsbereich, flankierende Massnahmen und eine Priorisierung des Güterverkehrs. Das betrifft ihr Kerngeschäft (Systemführung, Betrieb) und geht über die Vorlage hinaus, daher grundlegende Vorbehalte. Der erste Brief stammt von der SBB, der zweite (Schifffahrtsgesellschaft Lugano) von einem anderen Absender.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10343,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 582
+}

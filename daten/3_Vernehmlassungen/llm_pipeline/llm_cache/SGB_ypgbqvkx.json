@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "Unterstützung der Vorlage (Dachverbände der Wirtschaft: SAV, SGB und Travail.Suisse unterstützen die Vorlage); SGB: Vorlage geht nicht weit genug",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Verlängerung auf 98 statt 56 Tage",
+  "Streichung der Voraussetzung der Wiederaufnahme der Erwerbstätigkeit",
+  "Lösungen für längere oder erneute Hospitalisierung (bezahlter Betreuungsurlaub)"
+ ],
+ "beleg_zitat": "Die vorgeschlagene Dauer von 56 Tagen ist willkürlich aufgrund einer Statistik gewählt. Wir sind der Meinung, dass die Verlängerung mindestens der Dauer der bisherigen Mutterschaftsentschädigung entsprechen muss, also 98 Tage.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGB begrüsst die Vorlage als wichtigen Zwischenschritt, verlangt aber deutlich mehr als vorgesehen (98 statt 56 Tage, weitere Lückenschliessung wie Betreuungsurlaub). Das entspricht Kriterium c. Die beiden Briefe sind die deutsche und französische Fassung derselben Stellungnahme des SGB.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5472,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 617
+}

@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Senkung der nationalen Gebühren",
+  "Wiedereinführung der Recherche internationaler Art",
+  "Unterstützung der Änderungsvorschläge von INGRES"
+ ],
+ "beleg_zitat": "economiesuisse unterstützt die Vorlage und erachtet die Verordnung eine gelungene Präzisierung der gesetzlichen Grundlage",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse unterstützt die Vorlage ausdrücklich und fordert nur punktuelle Änderungen (niedrigere Gebühren, Recherche internationaler Art, Harmonisierung mit EPÜ/PCT gemäss INGRES). Als Dachverband ist sie nur indirekt betroffen, und diese Anträge berühren weder ein Kernelement der Vorlage noch ihr Kerngeschäft.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7896,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 444
+}

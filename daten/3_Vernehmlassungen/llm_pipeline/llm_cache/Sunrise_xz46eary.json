@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "HbbTV keine Verbreitungspflicht, aus übrigem publizistischen Angebot streichen",
+  "SRG muss Sportrechte zu kostenorientierten Bedingungen sublizenzieren",
+  "Verweis auf Anhang 2 UVEK-Verordnung streichen"
+ ],
+ "beleg_zitat": "Im Sinne von Art. 59 RTVG (sowie Art. 21 E-SRG-Konzession) ist UPC direkt von der neuen SRG-Konzession betroffen",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "UPC Schweiz GmbH (Sunrise inkl. UPC) hat einen eigenen Brief eingereicht, und der Ergebnisbericht schreibt ihr Forderungen zu. Sie verlangt, dass HbbTV keine Verbreitungspflicht begründet (Kerngeschäft als Verbreiterin), und fordert eine stärkere Kooperationspflicht im Sport, also mehr als die Vorlage vorsieht. Sie unterstützt zudem die Stellungnahme von Suissedigital.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8508,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 554
+}

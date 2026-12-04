@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Laufbahngestaltungskompetenz als Bildungsziel ergänzen",
+  "BSLB als kostenloses öffentliches Angebot mit Zusammenarbeit der Gymnasien",
+  "Neuformulierung Nachteilsausgleich für Chancengleichheit"
+ ],
+ "beleg_zitat": "Travail.Suisse unterstützt die Vorlage, insbesondere die Mindestdauer von vier Jahren, die Stärkung der BSLB und die Artikel zur Chancengerechtigkeit, Austausch und Mobilität und dem Einsatz für das Gemeinwohl.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt Travail.Suisse mehrfach Aussagen zu: Er unterstützt die Vorlage und bringt punktuelle Ergänzungen an (Laufbahnkompetenz, BSLB, Nachteilsausgleich), die weder Kernelemente der Vorlage noch den Auftrag des Verbands berühren. Das ergibt Zustimmung mit Änderungen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4794,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 531
+}

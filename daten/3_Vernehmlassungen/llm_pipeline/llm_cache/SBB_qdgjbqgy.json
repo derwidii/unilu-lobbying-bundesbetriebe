@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Transportunternehmen von Art. 81 Abs. 1 Bst. c MG ausnehmen",
+  "Krisenorganisation mit SBB als Systemführerin beibehalten",
+  "Requisitionen dürfen Bahnbetrieb nicht beeinträchtigen"
+ ],
+ "beleg_zitat": "Die SBB steht einigen Aspekten der Vorlage kritisch gegenüber, da die beantragte Änderung von Art.81 MG die bereits gut etablierte Krisenorganisation der Eisenbahn in Frage stellen würde.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBB hat einen eigenen Brief eingereicht und beantragt, Transportunternehmen von der Anordnung des militärischen Betriebs auszunehmen. Dies betrifft ihr Kerngeschäft (Bahnbetrieb, Krisenstruktur als Systemführerin), daher grundlegende Vorbehalte nach Kriterium b. Eine Gesamtablehnung liegt nicht vor.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4994,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 521
+}

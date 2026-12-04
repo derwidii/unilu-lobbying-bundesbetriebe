@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Steuerliche Ausgewogenheit zwischen Leibrentenquellen",
+  "Einheitliche Bestimmungen für Renten nach VVG, OR und ausländischen Verträgen"
+ ],
+ "beleg_zitat": "l’usam soutient le but de cette révision pour autant que l’équilibre fiscal entre les diverses sources de rentes soit recherché et que les dispositions soient uniformisées",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGV unterstützt die Vorlage grundsätzlich und fordert lediglich eine Vereinheitlichung der steuerlichen Behandlung der Rentenquellen. Das betrifft weder ein Kernelement der Vorlage noch das Kerngeschäft des Verbands, daher Zustimmung mit Änderungen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3290,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 427
+}

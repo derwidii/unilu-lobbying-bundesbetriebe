@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Der Brief stammt vom Regierungsrat des Kantons Uri und erwähnt das IGE nur im Zusammenhang mit begleiteten Patentrecherchen. Im Ergebnisbericht wird das IGE nur von anderen erwähnt (GR, LU, Handelskammer beider Basel) und tritt nicht als Teilnehmer auf. Die Vorlage betrifft das IGE höchstens indirekt über die Finanzierung von Patentrecherchen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2692,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 347
+}

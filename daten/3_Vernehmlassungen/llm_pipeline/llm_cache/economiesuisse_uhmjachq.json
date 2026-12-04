@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "E-ID im Behördenverkehr als gleichwertige Alternative zu Pass und IDK akzeptieren",
+  "Privatwirtschaftliche Lösung beibehalten, Interoperabilität sicherstellen",
+  "Flächendeckende Einführung ohne Ausschlusskriterien"
+ ],
+ "beleg_zitat": "Der Vorentwurf des Bundes sieht daher richtigerweise vor, dass die E-ID von verschiedenen Unternehmen und Organisationen herausgegeben werden können, die vom Bund dafür zertifiziert werden.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse unterstützt Konzept und Aufgabenteilung des Entwurfs und verlangt nur punktuelle Anpassungen wie die Akzeptanzpflicht der Behörden. Diese berühren weder ein Kernelement der Vorlage noch das Kerngeschäft des Verbands. Der Verband ist ein Vergleichsakteur und nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8807,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 498
+}

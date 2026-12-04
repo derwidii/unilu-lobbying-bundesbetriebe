@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Zustimmung",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Klärung von Begriffen und Rechtssicherheit (Art. 3 FIDLEV)",
+  "Beratung unter Abwesenden gemäss FIDLEG (Art. 15)",
+  "Praxistauglichere Übergangsbestimmungen und KMU-Erleichterungen"
+ ],
+ "beleg_zitat": "economiesuisse begrüsst, dass mit den Verordnungen Ausführungsbestimmungen zur Verbesserung des Kundenschutzes geschaffen und Vermögensverwalter individueller Kundenvermögen, Trustees sowie Edelmetallhändler einer prudentiellen Aufsicht unterstellt werden.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse reichte einen eigenen Brief ein, der die Vorlage begrüsst und zahlreiche präzisierende Änderungen verlangt. Als Dachverband der Wirtschaft ist er von den Finanzverordnungen nur indirekt betroffen, und die Anträge berühren weder Kernelemente der Vorlage noch sein Kerngeschäft. Der Ergebnisbericht ordnet ihn bei den zustimmenden Akteuren mit Bemerkungen und Vorbehalten ein.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9610,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 590
+}

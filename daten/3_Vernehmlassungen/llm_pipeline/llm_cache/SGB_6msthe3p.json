@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Datenschutz stärken (Art. 16bis/ter ergänzen)",
+  "Diskriminierungsfreier Zugang, Altersgrenze 18",
+  "Barrierefreiheit und klare Akzeptanzpflicht"
+ ],
+ "beleg_zitat": "Trotz dieser grundsätzlich wohlwollenden Zustimmung zur neuen Vorlage, erachten wir den Schutz der Persönlichkeit und der Personendaten im vorliegenden Gesetzesentwurf als noch unzureichend umgesetzt.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGB begrüsst die Vorlage ausdrücklich (staatliche E-ID, Vertrauensinfrastruktur) und verlangt Verbesserungen beim Datenschutz sowie punktuelle Änderungen einzelner Artikel. Diese betreffen weder ein Kernelement der Vorlage noch den Kernauftrag des SGB; daher Zustimmung mit Änderungen. Der Brief stammt vom SGB selbst.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6015,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 514
+}

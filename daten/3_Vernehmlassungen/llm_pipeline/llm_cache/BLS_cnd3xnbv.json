@@ -1,0 +1,28 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "Reformziele: Ja; Zielerreichung der Vorlage: Nein",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Entwicklungsmöglichkeiten und Substanzerhaltung der Transportunternehmen sichern",
+  "Mehr Anreize für Effizienz und unternehmerisches Handeln",
+  "Finanzielle Verbindlichkeit der Kantone über das Budgetjahr hinaus"
+ ],
+ "beleg_zitat": "Problematisch werden auch die fehlenden Entwicklungsmöglichkeiten gesehen, die eine Gefährdung der Substanzerhaltung der Transportunternehmen nach sich ziehen könnten (BLS).",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt der BLS konkrete Kritik zu. Sie unterstützt die Reformziele, verneint aber, dass die Vorlage diese erreicht, und verlangt mehr bei Anreizen, Finanzierung und Entwicklungsmöglichkeiten. Das betrifft ihr Kerngeschäft und ihre Finanzierung, und die Forderungen gehen über die Vorlage hinaus.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5264,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 571
+}

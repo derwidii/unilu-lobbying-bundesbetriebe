@@ -1,0 +1,20 @@
+{
+ "teilnahme": "verzicht",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "keine",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "Zwei Dachverbände (SGV, SSV) und eine Partei (SPS) haben explizit auf eine Stellungnahme verzichtet.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Der Ergebnisbericht nennt den Dachverband SGV als formellen Verzichter, was der Schweizerische Gewerbeverband (sgv/USAM) sein dürfte, da der Gemeindeverband als Dachverband separat geführt wird. Der Brief stammt vom Schweizerischen Gemeindeverband, also von einem anderen Absender, und die Verzeichniszeile betrifft ebenfalls den Gemeindeverband. Die Zuordnung des Kürzels SGV im Bericht ist daher mehrdeutig.",
+ "konfidenz": "tief",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2071,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 422
+}

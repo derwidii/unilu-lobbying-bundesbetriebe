@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "JA (Zielsetzungen); JA zur Variante AS 2035",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Variante AS 2035",
+  "ausreichende Trassenkapazitäten für Personen- und Güterverkehr",
+  "Berücksichtigung bestimmter Projekte (Brüttener Tunnel)"
+ ],
+ "beleg_zitat": "Weiter begründen einige Teilnehmende (u.a. Kanton ZH sowie SGV) ihre Wahl mit der Berücksichtigung bestimmter Projekte wie Brüttener Tunnel, Ausbau Bahnhof Zürich Stadelhofen",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt den SGV unter den Ja-Antworten zu den Zielsetzungen und zur Variante AS 2035. Er fordert ausreichende Trassenkapazitäten und eine differenzierte Betrachtung der Fahrzeitverkürzung, also punktuelle Anliegen ohne Ablehnung eines Kernelements. Ein Brief liegt nicht vor.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4819,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 521
+}

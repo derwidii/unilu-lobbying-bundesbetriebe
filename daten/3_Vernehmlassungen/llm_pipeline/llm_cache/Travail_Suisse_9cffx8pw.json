@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Autonome Umsetzung der EU-Sorgfaltspflichtenrichtlinie",
+  "Übernahme der ESRS und materielle Prüfung durch die Revisionsstelle",
+  "Vollständige statt partielle Umsetzung; Lohngleichheit im Gleichstellungsgesetz"
+ ],
+ "beleg_zitat": "Travail.Suisse soutient sur le fond l’avant-projet",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Travail.Suisse unterstützt den Vorentwurf im Grundsatz, verlangt aber deutlich mehr als die Vorlage, nämlich eine zweite Vorlage zur Umsetzung der EU-Sorgfaltspflichtenrichtlinie, die vollständige Umsetzung, die Übernahme der ESRS und eine materielle Prüfung. Das ist Kriterium c. Der Brief stammt vom Akteur selbst.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6988,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 478
+}

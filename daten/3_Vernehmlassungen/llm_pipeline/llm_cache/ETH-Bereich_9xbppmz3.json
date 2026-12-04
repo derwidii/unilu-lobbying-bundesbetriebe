@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "Zustimmung mit Alternativen",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Einhaltung der GSchV-Anforderungen bis 2035 als verbindliches Ziel",
+  "Akute und chronische Risiken reduzieren",
+  "Experten in Indikatorentwicklung einbeziehen"
+ ],
+ "beleg_zitat": "Die Eawag begrüsst die Einführung eines verbindlichen Absenkpfades mit quantifizierten Reduktionszielen für die Risiken beim Einsatz von Pestiziden.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Eawag (Institution des ETH-Bereichs) hat einen eigenen Brief eingereicht und begrüsst die Vorlage, verlangt aber ein weitergehendes Ziel (vollständige Einhaltung der GSchV bis 2035), was über die Vorlage hinausgeht. Der Ergebnisbericht ordnet sie unter «Zustimmung mit Alternativen» ein.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 11226,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 489
+}

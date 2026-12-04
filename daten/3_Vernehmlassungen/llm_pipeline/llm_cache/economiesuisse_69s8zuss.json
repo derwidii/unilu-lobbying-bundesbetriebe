@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Zustimmung mit Vorbehalt",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Aufhebung erst per 1. Januar 2026",
+  "Kopplung an Mindestanteil Elektrofahrzeuge bei Neuzulassungen",
+  "Planbarkeit des Aufhebungszeitpunkts"
+ ],
+ "beleg_zitat": "Die Aufhebung der Steuerbefreiung soll bis zum 1. Januar 2026 aufgeschoben werden.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse unterstützt die Aufhebung der Steuerbefreiung grundsätzlich und die Haushaltsbereinigung, verlangt aber einen Aufschub bis 2026 und allenfalls eine Kopplung an einen Marktanteil. Dies betrifft den Zeitpunkt, kein Kernelement, und nicht das Kerngeschäft des Verbands. Als Dachverband der Wirtschaft ist er nur indirekt betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5862,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 481
+}

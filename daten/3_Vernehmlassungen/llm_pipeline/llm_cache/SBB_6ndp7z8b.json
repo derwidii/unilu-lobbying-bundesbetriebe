@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Streichung des Satzes zu 2021 ohne Sonderabgeltungen",
+  "Ergänzung Art. 28 Abs. 1bis PBG (periodengerechte Verbuchung)",
+  "Ergänzung Botschaft: Bundesrat greift im Fernverkehr steuernd ein"
+ ],
+ "beleg_zitat": "Die SBB begrüsst daher die Botschaft und den breiten, zweckdienlichen Massnahmen- plan des Bundes.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 2 stammt von der SBB AG und begrüsst die Vorlage, stellt aber punktuelle Anträge zu Abgeltung, Verbuchung und Botschaftsergänzungen, die Kernelemente nicht grundlegend ändern. Brief 1 stammt von Travail.Suisse und erwähnt die SBB nur, daher falsch zugeordnet.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4920,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 470
+}

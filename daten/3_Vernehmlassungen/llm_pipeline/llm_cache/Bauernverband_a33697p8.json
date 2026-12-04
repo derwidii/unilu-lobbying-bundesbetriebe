@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "l’USP approuve l’amélioration des conditions-cadres visant à améliorer la sécurité et à garantir la conformité aux exigences internationales.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der Schweizer Bauernverband (USP) hat mit eigenem Brief vom 5. April 2018 die Präzisierungen begrüsst und keine Anträge gestellt. Brief 2 stammt vom Akteur, Brief 1 ist nur das Teilnehmerverzeichnis des BFE, daher teilweise korrekt zugeordnet.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6267,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 359
+}

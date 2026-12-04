@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Kein Swiss Finish",
+  "Sanktionensystem überarbeiten",
+  "Missbrauch des Auskunftsrechts verhindern"
+ ],
+ "beleg_zitat": "Eine Grosse Zahl von Teilnehmern übt Kritik am Sanktionensystem.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt economiesuisse in Fussnoten bei mehreren Kritikpunkten (Sanktionensystem, Swiss Finish, Auskunftsrecht), daher liegt eine inhaltliche Stellungnahme vor. Die Kritik am Sanktionensystem als Kernelement der Vorlage spricht für grundlegende Vorbehalte; ohne Brief ist die Einordnung unsicher.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4552,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 427
+}

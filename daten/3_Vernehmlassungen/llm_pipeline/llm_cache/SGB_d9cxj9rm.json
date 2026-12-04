@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "billigen die Änderungen grundsätzlich, formulieren jedoch Einwände gegen gewisse Artikel",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Art. 48 Abs. 4/5: Formulierung eng am CO2-Gesetz (Löschung nicht versteigerter Emissionsrechte)",
+  "Verteuerung des Flugverkehrs nicht zulasten des Personals"
+ ],
+ "beleg_zitat": "Der SGB beantragt eine Formulierung in der Verordnung, die sich eng am Gesetzestext ausrichtet.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGB reichte eine eigene Stellungnahme ein, begrüsst die Einbeziehung des Flugverkehrs und die Registerregeln und beantragt nur eine präzisierende Anpassung von Art. 48. Dies berührt weder ein Kernelement der Vorlage noch Kerngeschäft oder Finanzierung des SGB; der Ergebnisbericht ordnet ihn bei den grundsätzlich Zustimmenden mit Einwänden ein.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8445,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 524
+}

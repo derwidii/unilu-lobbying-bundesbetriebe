@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Die Suva erachtet die Änderungen als sinnvoll und hat diesbezüglich keine Kommentare oder Änderungswünsche anzubringen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Suva hat ein eigenes Schreiben eingereicht, in dem sie die Änderungen als sinnvoll bezeichnet und keine Änderungswünsche hat. Der Ergebnisbericht zählt sie zu den Unterstützenden. Als Anlegerin ist sie von der Bankenregulierung nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2826,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 356
+}

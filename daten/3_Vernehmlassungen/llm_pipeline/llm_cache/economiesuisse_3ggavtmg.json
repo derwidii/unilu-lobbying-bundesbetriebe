@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "MWST-Erhöhung von 1.5 Prozentpunkten ablehnen, max. 0.3–0.6 Punkte an strukturelle Massnahmen koppeln",
+  "Strukturelle Massnahmen statt Zusatzeinnahmen, Referenzalter über 65",
+  "Ausgleichsmassnahmen auf vier Jahrgänge beschränken"
+ ],
+ "beleg_zitat": "Eine Erhöhung der MWST um 1.5 Prozentpunkte zugunsten der AHV wird deshalb in jedem Fall abgelehnt.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse unterstützt die Ziele und die Angleichung des Referenzalters, lehnt aber die MWST-Erhöhung um 1.5 Prozentpunkte, das Kernelement der Zusatzfinanzierung, in jedem Fall ab und verlangt strukturelle Massnahmen. Das sind grundlegende Vorbehalte nach Kriterium a. Der Brief stammt vom Verband selbst.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10354,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 514
+}

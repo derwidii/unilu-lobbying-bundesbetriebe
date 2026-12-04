@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Schwellenwert für Stellenmeldepflicht mindestens 8% statt 5%",
+  "Informationssperre auf max. 3 Arbeitstage verkürzen",
+  "IT-basierte Meldung und Übergangsfrist von 9 Monaten"
+ ],
+ "beleg_zitat": "Der Schweizerische Arbeitgeberverband steht hinter der beschlossenen Umsetzung von Art. 121a BV, die zum einen das Anliegen der Masseneinwanderungsinitiative aufnimmt, ohne zum anderen die Personenfreizügigkeit und die Bilateralen Verträge mit der EU aufs Spiel zu setzen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SAV unterstützt die Umsetzung von Art. 121a BV und fordert vor allem praxisnahe, unbürokratische Anpassungen in der AVV (Schwellenwert, Informationssperre, Meldeform, Übergangsfrist). Diese Anträge sind präzisierend und betreffen weder ein Kernelement der Vorlage noch das Kerngeschäft des Verbands. Beide Briefe stammen vom SAV (Entwurf vom 26. Juli und Endfassung vom 5. September), er steht zudem im Verzeichnis der Eingaben.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 12681,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 605
+}

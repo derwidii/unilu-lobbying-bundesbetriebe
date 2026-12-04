@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Ablehnend",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Ablehnung der Vorlage",
+  "Regulierungskostenschätzung gemäss Bundesratsmethodik",
+  "Kosten nicht auf Grundstückseigentümer überwälzen"
+ ],
+ "beleg_zitat": "Der sgv lehnt die vorgeschlagenen Anpassungen ab.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGV hat einen eigenen Brief eingereicht und lehnt die Vorlage als Ganzes ab, u.a. wegen Kostenüberwälzung auf Grundeigentümer und fehlender Regulierungskostenschätzung. Der Ergebnisbericht führt ihn unter «Ablehnend».",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3605,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 384
+}

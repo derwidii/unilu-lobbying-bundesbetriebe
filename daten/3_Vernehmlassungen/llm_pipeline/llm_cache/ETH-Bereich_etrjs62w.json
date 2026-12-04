@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Geltungsbereich Standardmethode Wärmeverbünde auf Anergienetze ausweiten",
+  "Anergienetze bei messtechnischen Anforderungen und Systemgrenzen berücksichtigen"
+ ],
+ "beleg_zitat": "Der ETH-Rat schlägt vor, den Geltungsbereich der Standardmethode auf Niedertemperaturnetze mit dezentraler Wärmebereitstellung (Anergienetze) auszuweiten",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt den ETH-Rat unter denjenigen, die die Änderungen insgesamt begrüssen, und schreibt ihm punktuelle Anträge zum Geltungsbereich der Standardmethode zu. Diese berühren weder ein Kernelement der Vorlage noch das Kerngeschäft des ETH-Bereichs.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2299,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 476
+}

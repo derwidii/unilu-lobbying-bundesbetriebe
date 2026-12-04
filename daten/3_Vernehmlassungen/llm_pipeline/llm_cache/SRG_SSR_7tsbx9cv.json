@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Expressmeldung für kurzfristige Lasereinsätze",
+  "vereinfachtes Meldeverfahren (Anhang 3 Ziff. 2.3)",
+  "Aufzeichnungspflicht nicht ab 93 dB(A), Aufbewahrung 90 Tage"
+ ],
+ "beleg_zitat": "Die Integration der bestehenden Verordnung in die NISSG erscheint uns sinnvoll und wird nicht angezweifelt. Jedoch sehen wir die einhergehenden inhaltlichen Anpassungen als nicht in allen Punkten zielführend und praxisgerecht.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SRG SSR hat einen eigenen Brief eingereicht, unterstützt die Integration der SLV in die V-NISSG und verlangt punktuelle praxisbezogene Änderungen bei Meldefristen, Meldeumfang, Sachkunde und Aufzeichnung. Diese berühren als Veranstalterin und Arbeitgeberin weder ihren Auftrag noch ihre Finanzierung, daher Zustimmung mit Änderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7734,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 548
+}

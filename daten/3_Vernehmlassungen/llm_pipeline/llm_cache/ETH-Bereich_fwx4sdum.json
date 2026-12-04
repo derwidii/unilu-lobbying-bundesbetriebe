@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Brief 1 stammt von der Eidgenössischen Kommission für Lärmbekämpfung (EKLB), deren Präsident an der Empa tätig ist; es ist keine Stellungnahme der Institution. Brief 2 stammt von einer anderen Organisation (Zürich, Fachbereich Erneuerbare Energien & Klima), nicht vom ETH-Bereich. Der Ergebnisbericht erwähnt den Akteur nicht.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10179,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 339
+}

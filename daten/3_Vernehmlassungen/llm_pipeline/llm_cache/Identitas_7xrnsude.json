@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Meldepflicht Verendung beim Transporteur bzw. Eigentümer statt Schlachtbetrieb",
+  "Betreiber statt Eigentümer eines Informationssystems (Art. 20a)",
+  "Abschliessende Aufzählung der an Kantone weitergegebenen Daten (Art. 22)"
+ ],
+ "beleg_zitat": "Identitas AG unterstützt die vorgeschlagenen Anpassungen mehrheitlich.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Identitas AG als Betreiberin der TVD hat einen eigenen Brief eingereicht und steht im Teilnehmerverzeichnis. Sie unterstützt die Anpassungen mehrheitlich und beantragt nur punktuelle, präzisierende Änderungen, die weder Kernelemente noch ihren Auftrag grundlegend berühren.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4125,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 457
+}

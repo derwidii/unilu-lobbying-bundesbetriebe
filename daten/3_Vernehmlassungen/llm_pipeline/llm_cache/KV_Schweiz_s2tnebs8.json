@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Enges Monitoring bei Einführung",
+  "Einbettung in Gesamtstrategie Arbeitsmarkt",
+  "Erwerbsanreize für Frauen"
+ ],
+ "beleg_zitat": "KV Schweiz erachtet die Plafonierung der ÜL hingegen als angemessen, um weiterhin Erwerbsanreize zu schaffen.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt KV Schweiz mehrere Aussagen zu: Er begrüsst die ÜL und das Massnahmenpaket und regt Monitoring sowie eine Gesamtstrategie an. Die Anträge sind ergänzend und berühren weder ein Kernelement noch das Kerngeschäft des Verbands, daher Zustimmung mit Änderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4476,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 440
+}

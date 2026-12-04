@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "keine",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Im Ergebnisbericht erscheint nur die ETH Zürich (Teil des ETH-Bereichs) in Aufzählungen von Teilnehmenden mit Vorbehalten bzw. mit einem Antrag zu Massnahmen. Das Material enthält keinen Brief; die Zuschreibung betrifft aber ausdrücklich eine Institution des ETH-Bereichs, daher wäre eine Teilnahme denkbar. Sicherer ist jedoch die Einordnung unten.",
+ "konfidenz": "tief",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2427,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 355
+}

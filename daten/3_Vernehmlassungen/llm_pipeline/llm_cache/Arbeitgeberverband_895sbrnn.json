@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Der zugeordnete Brief ist das Einladungsschreiben der RK-S an die Adressaten, in dem die Mailadresse des Arbeitgeberverbands nur als Empfänger erscheint. Das Verzeichnis im Anhang enthält nur den Namen, ohne Hinweis auf eine Teilnahme, und der Ergebnisbericht erwähnt den Akteur nicht im Fliesstext. Eine Stellungnahme ist nicht belegt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2881,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 345
+}

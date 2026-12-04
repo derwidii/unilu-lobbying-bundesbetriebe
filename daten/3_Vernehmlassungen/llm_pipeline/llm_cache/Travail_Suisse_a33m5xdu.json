@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Sowohl der Arbeitgeberverband sie auch der Gewerkschaftsbund und Travail.Suisse be- grüssen die Vernehmlassungsvorlage des Bundesrats.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt Travail.Suisse die Begrüssung der Vorlage zu; die Vorlage beruht auf dem Sozialpartner-Kompromiss, den Travail.Suisse mitgetragen hat. Die Bedingung, dass die Rentenhöhe erhalten bleibt, ist in der Vorlage erfüllt, daher Zustimmung.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4923,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 392
+}

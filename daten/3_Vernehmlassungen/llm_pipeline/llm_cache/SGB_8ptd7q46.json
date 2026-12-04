@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Datenschutz sicherstellen",
+  "Verantwortung bei Leistungserbringern"
+ ],
+ "beleg_zitat": "SP und SGB betonen, dass die Leistungserbringer zu jedem Zeitpunkt die Verantwortung tragen müssen.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der SGB ist im Teilnehmerverzeichnis aufgeführt und der Ergebnisbericht schreibt ihm Aussagen zu: Er begrüsst eRezept und Medikationsplan und betont Datenschutz sowie die Verantwortung der Leistungserbringer. Materielle Anträge, die Kernelemente berühren, sind nicht erkennbar, daher Zustimmung. Ein Brief liegt nicht vor.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5173,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 423
+}

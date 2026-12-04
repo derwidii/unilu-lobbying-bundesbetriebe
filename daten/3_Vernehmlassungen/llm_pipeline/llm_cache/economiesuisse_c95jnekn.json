@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Verzicht auf die Revision der Lex Koller",
+  "Postulat Hodgers nur auf Verordnungsstufe umsetzen",
+  "Keine Wiederunterstellung der Betriebsstättegrundstücke"
+ ],
+ "beleg_zitat": "economiesuisse lehnt die Revision der Lex Koller – inklusive der zur Diskussion gestellten Erweiterungen - vollumfänglich ab.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse hat einen eigenen Brief eingereicht und lehnt die Revision vollumfänglich ab und verlangt den Verzicht darauf. Als Wirtschaftsdachverband (Vergleichsakteur) ist sie nur indirekt betroffen; der Ergebnisbericht führt sie ebenfalls unter den ablehnenden Organisationen auf.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10846,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 437
+}

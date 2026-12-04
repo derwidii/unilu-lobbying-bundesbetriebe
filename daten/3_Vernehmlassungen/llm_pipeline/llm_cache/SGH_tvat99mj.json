@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "begrüsste VLT, Stellungnahme eingereicht",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "keine",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "SBST und SGH erklären sich mit dem Text einverstanden.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt SGH unter den Organisationen, die eine Stellungnahme eingereicht haben, und hält fest, dass sie mit dem Text einverstanden ist. Es werden keine Anträge erwähnt. Das Kürzel SGH steht im Verzeichnis der Teilnehmenden, könnte aber eine andere Organisation meinen (z.B. Gesellschaft für Hotelkredit unwahrscheinlich bei Transplantation); die Zuordnung ist unsicher.",
+ "konfidenz": "tief",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2162,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 409
+}

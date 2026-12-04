@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Explizit abgelehnt wird die Vorlage von SP, SGB, FRC, SKS und Transparency International.",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "eignerpolitisch_organisatorisch",
+ "kernforderungen": [
+  "Unabhängigkeit der FINMA wahren",
+  "Kein administrativer Mehraufwand (Art. 6, 7)",
+  "Keine öffentliche Konsultation (Verpolitisierung)"
+ ],
+ "beleg_zitat": "Explizit abgelehnt wird die Vorlage von SP, SGB, FRC, SKS und Transparency International.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht zählt den SGB zu den Teilnehmenden und nennt ihn unter den Akteuren, die die Vorlage explizit ablehnen. Er kritisiert die Unabhängigkeit der FINMA, den administrativen Mehraufwand (Art. 6, 7) und die Verpolitisierung durch öffentliche Konsultationen (Art. 10). Als Gewerkschaftsdachverband ist er nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5032,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 497
+}

@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Kostenziel ablehnen",
+  "Kein Obligatorium für Erstberatungsstelle",
+  "WZW-Anpassung zurückweisen"
+ ],
+ "beleg_zitat": "Wir lehnen ein Kostenziel ab. Es kann nur mit zentralen Strukturen umgesetzt werden.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse hat einen eigenen Brief eingereicht und lehnt mit dem Kostenziel und der obligatorischen Erstberatungsstelle zwei Kernelemente der Vorlage ab, ebenso die WZW-Änderung. Die Vorlage wird aber nicht als Ganzes abgelehnt, daher grundlegende Vorbehalte. Die Vorlage betrifft den Verband nur indirekt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9514,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 436
+}

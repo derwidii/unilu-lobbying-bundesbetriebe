@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Ablehnung aller Verschärfungen und zusätzlichen administrativen Auflagen",
+  "Streichung der Bestimmungen zu Veranstaltungen mit Tieren (Art. 103a, 107a)",
+  "Küken vom Streichelzoo-Verbot ausnehmen"
+ ],
+ "beleg_zitat": "Der SBV lehnt alle Verschärfungen und zusätzlichen Auflagen ab.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 1 stammt vom Schweizer Bauernverband (Signatur [Namen entfernt]) und der Ergebnisbericht nennt den SBV unter den Ablehnenden der Veranstaltungsregelung, einem Kernelement der Vorlage, und der Fortbildungsregelung. Er lehnt die Vorlage nicht als Ganzes ab, sondern äussert sich nur zu Nutztierthemen und lehnt dort alle Verschärfungen ab, was Vorbehalte (a, b) ergibt. Brief 2 stammt vom Centre Patronal und enthält nur zufällig mitkopierte SBV-Passagen, die Zuordnung ist somit nur teilweise korrekt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 13394,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 578
+}

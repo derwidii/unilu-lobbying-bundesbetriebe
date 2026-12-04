@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Anlagerendite 3.5 % statt Senkung",
+  "Teuerungsrate 1.5 %",
+  "Parameter nicht alle fünf Jahre anpassen"
+ ],
+ "beleg_zitat": "Wir empfehlen deshalb, die Anlagerendite und die Teuerungsrate nicht wie vorgesehen zu senken.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse begrüsst die Streichung des Sicherheitszuschlags, lehnt aber die Senkung von Anlagerendite und Teuerungsrate ab, die das Kernelement der Revision (Anpassung der Parameter) bilden. Das ist eine Ablehnung eines Kernelements, daher grundlegende Vorbehalte. Der Brief stammt eindeutig vom Akteur.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4347,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 435
+}

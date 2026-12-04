@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Sanierungspflicht ARA erst ab 8'000 Einwohnern, kleine ARA befreien",
+  "Ablehnung der ChemRRV-Änderungen (Sprachanforderungen)",
+  "Kein Verbot fluortensidhaltiger Feuerlöschschäume"
+ ],
+ "beleg_zitat": "Der sgv lehnt die vorgeschlagenen Änderungen aus zwei Gründen ab.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 1 stammt vom Schweizerischen Gewerbeverband und lehnt die ChemRRV-Änderungen ab, fordert zudem Einschränkungen bei der GSchV. Brief 2 stammt vom Schweizerischen Gemeindeverband (ebenfalls SGV) und zählt nicht. Da ein Kernelement (ChemRRV-Änderungen) abgelehnt wird, ergeben sich grundlegende Vorbehalte.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4567,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 493
+}

@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Verzicht auf Budgetkürzung der Entwicklungszusammenarbeit",
+  "Klimafinanzierung neu und zusätzlich",
+  "Mehr wissenschaftliche Evidenz und Wissenschaftskooperationen"
+ ],
+ "beleg_zitat": "Gerne nehmen wir ergänzend zur Eingabe des ETH-Rates zum Entwurf der Botschaft zur Internationalen Zusammenarbeit 2025-2028 Stellung.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Die Adressliste führt ETH4D und den ETH-Rat als Teilnehmende auf. Brief 1 (suisse.ing) und der Teil von Prof. [Name entfernt] (UZH) stammen von anderen Absendern. Die Stellungnahme von NADEL und CSS der ETH Zürich ist eine Eingabe von Institutionseinheiten und ergänzt jene des ETH-Rats, die nicht vorliegt. Sie begrüsst den Bericht und stellt punktuelle Forderungen, ohne das Kerngeschäft zu berühren.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10485,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 546
+}

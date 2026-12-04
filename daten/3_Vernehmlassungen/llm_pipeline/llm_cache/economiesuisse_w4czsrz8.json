@@ -1,0 +1,20 @@
+{
+ "teilnahme": "verzicht",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "Die economiesuisse verzichtet ausdrücklich auf eine Stellungnahme, verweist jedoch auf die Antworten ihrer betroffenen Mitglieder, insbesondere diejenige von Swissmem.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht hält fest, dass economiesuisse ausdrücklich auf eine Stellungnahme verzichtet und auf Mitglieder verweist. Damit liegt ein Verzicht vor; die Vorlage betrifft den Verband nur indirekt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1533,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 359
+}

@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "Grundsätzliche Zustimmung",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Zahlungsrahmen deutlich nach oben korrigieren",
+  "Beratungsstelle mit zusätzlichen Mitteln, nicht aus KUOR-Beiträgen",
+  "Musikalische Bildung und Grafikdesign einbeziehen"
+ ],
+ "beleg_zitat": "Entsprechend ist es absolut prioritär, dass der Zahlungsrahmen nach der Vernehmlassung deutlich nach oben korrigiert wird.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGB begrüsst die Stossrichtung, verlangt aber ausdrücklich eine deutliche Erhöhung des Zahlungsrahmens sowie zusätzliche Mittel und Einbezug weiterer Bereiche. Das ist deutlich mehr als die Vorlage vorsieht (Kriterium c). Der Ergebnisbericht führt ihn unter «Grundsätzliche Zustimmung».",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9494,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 495
+}

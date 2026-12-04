@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "im Grundsatz begrüsst",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "rechtsformunabhängige Sanierungsmöglichkeiten",
+  "Kostenneutralität bei Eigenmittel- und Liquiditätsregulierung",
+  "Privilegierung von Forderungen eingrenzen"
+ ],
+ "beleg_zitat": "economiesuisse begrüsst die Modernisierung und Verbesserung dieses für den Wirtschafts- und Finanzplatz bedeutsamen Gesetzes. Wichtiger Anpassungsbedarf besteht jedoch in wenigen Punkten.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse hat einen eigenen Brief eingereicht und wird im Ergebnisbericht unter den Befürwortern im Grundsatz genannt. Die Anträge sind punktuell und betreffen weder Kernelemente der Vorlage noch Kerngeschäft oder Finanzierung des Verbands, daher Zustimmung mit Änderungen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7839,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 493
+}

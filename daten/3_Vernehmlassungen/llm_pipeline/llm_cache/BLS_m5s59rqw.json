@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "offenere Formulierung des Geltungsbereichs (Art. 2)",
+  "Ergänzung Nachfragesteuerung/flankierende Massnahmen",
+  "keine generelle Priorisierung des Güterverkehrs (Art. 4)"
+ ],
+ "beleg_zitat": "Um zu gewährleisten, dass der versorgungsrelevante öffentliche und Güterverkehr auch im Falle von Kapazitäts- und Angebotsreduktionen funktioniert, bedarf es einer offeneren Formulierung des Geltungsbereichs",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Der Ergebnisbericht schreibt der BLS AG eine inhaltliche Stellungnahme zu: Sie begrüsst die Verordnung, beantragt aber Präzisierungen und lehnt die generelle Güterverkehrspriorisierung in Art. 4 ab. Der zugeordnete Brief stammt vom SGB und nicht von der BLS. Die Anträge berühren zwar den Güterverkehr, sind aber insgesamt eher präzisierend, daher Zustimmung mit Änderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4592,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 549
+}

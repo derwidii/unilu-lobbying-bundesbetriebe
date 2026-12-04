@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Keine Finanzierung der Fördermassnahmen aus BIF-Reserven",
+  "Automatische Teuerungsanpassung der LSVA",
+  "LSVA-Pflicht auf Lieferwagen ab 2.5 t ausdehnen"
+ ],
+ "beleg_zitat": "BLS Cargo begrüsst die Vorlage und unterstützt die geplanten Massnahmen grundsätzlich, fordert aber in zu einigen Punkten Anpassungen und Ergänzungen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "BLS (BLS AG und BLS Cargo AG) unterstützt die Vorlage im Grundsatz, lehnt aber die Finanzierung der Fördermassnahmen aus BIF-Reserven ab, was die Bahnfinanzierung und das Kerngeschäft Schienengüterverkehr berührt. Zudem verlangt sie mehr als die Vorlage (automatische Teuerungsanpassung, Einbezug der Lieferwagen), und der Ergebnisbericht führt BLS bei der Teuerungsanpassung auf.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5124,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 548
+}

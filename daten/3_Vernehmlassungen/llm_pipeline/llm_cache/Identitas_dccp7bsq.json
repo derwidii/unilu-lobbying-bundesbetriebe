@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Registrierung Blinden-/Behinderten-/Rettungshunde in Hundedatenbank streichen oder überprüfen",
+  "Angabepflicht des Verkäufers auf alle Tierarten ausdehnen, Herkunftsland angeben"
+ ],
+ "beleg_zitat": "Die Bundesregelung zur Registrierung des Einsatzes von Blindenführ-, Behinderten- und Rettungs- hunden in der Hundedatenbank wird von vielen Seiten als nicht mehr notwendig bzw. überprüfungs- würdig erachtet",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt Identitas AG bei zwei Einzelpunkten (Hundedatenbank-Registrierung, Ausweitung der Angabepflicht). Beides sind punktuelle Änderungswünsche. Sie betreffen das Kerngeschäft (Betrieb der Tierverkehrsdatenbank) nicht wesentlich, ohne erkennbare Gesamtablehnung.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1860,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 523
+}

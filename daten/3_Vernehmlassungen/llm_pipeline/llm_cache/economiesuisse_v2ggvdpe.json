@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Fokus auf Kernaufgaben, Projektförderung nicht verdrängen",
+  "Pilotprogramme max. 10% der Fördersumme",
+  "Projekte ohne Schweizer Forschungspartner in Ausnahmefällen fördern"
+ ],
+ "beleg_zitat": "Wir sehen die Revision grundsätzlich als gelungen an, es sind vor allem Einzelpunkte, bei denen wir Handlungsbedarf sehen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse hat einen eigenen Brief eingereicht und begrüsst die Revision im Grundsatz. Die Anträge sind punktuell (Deckel Pilotprogramme, Cashbeitrag, Fristen) und betreffen weder ein Kernelement noch das Kerngeschäft des Verbands. Als Wirtschaftsdachverband ist er nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6659,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 473
+}

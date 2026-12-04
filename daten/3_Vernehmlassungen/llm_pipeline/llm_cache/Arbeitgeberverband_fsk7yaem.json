@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Mehrheitsantrag WAK-N unterstützen",
+  "Minderheitsanträge ablehnen",
+  "Gesundheitsschutz beibehalten"
+ ],
+ "beleg_zitat": "Der SAV begrüsst die Umsetzung der Parlamentarischen Initiative 16.442.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SAV hat eine eigene Stellungnahme eingereicht (Brief 1), in der er die Vorlage und den Mehrheitsantrag der WAK-N unterstützt und alle Minderheitsanträge ablehnt. Es werden keine materiellen Änderungen zur Vorlage verlangt. Der angehängte SP-Brief stammt von einem anderen Absender, ist aber für die Codierung unerheblich.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6379,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 409
+}

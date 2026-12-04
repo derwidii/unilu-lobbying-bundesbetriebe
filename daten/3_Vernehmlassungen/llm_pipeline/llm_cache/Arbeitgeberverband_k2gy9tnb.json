@@ -1,0 +1,20 @@
+{
+ "teilnahme": "verzicht",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "Da die Vorlage nicht unter die durch den Schweizerischen Arbeitgeberverband behandelten Themen fällt, resp. die Arbeitgeber nicht direkt betrifft, verzichten wir auf eine Stellungnahme.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der Brief stammt vom Schweizerischen Arbeitgeberverband und enthält einen ausdrücklichen Verzicht auf eine Stellungnahme. Der Verband steht zudem in der Liste im Anhang, inhaltlich äussert er sich aber nicht.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1230,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 364
+}

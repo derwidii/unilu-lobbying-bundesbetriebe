@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "Ja, aber",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Unterstützung touristischer Verkehr bis 31.12.2021 (Art. 28a PBG)",
+  "BLS-Fernverkehrslinien in Prüfung und Unterstützung einbeziehen",
+  "Rollende Landstrasse berücksichtigen, Kredit um CHF 5 Mio. aufstocken"
+ ],
+ "beleg_zitat": "Aus Gründen der Gleichbehandlung sind auch die BLS-Linien in die Analyse und allfällige Unterstützungsleistungen einzubeziehen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die BLS begrüsst das Paket im Grundsatz, verlangt aber eine verlängerte Unterstützungsperiode für den touristischen Verkehr (Schifffahrt) und die Einbeziehung ihrer Fernverkehrslinien, was ihr Kerngeschäft und ihre Finanzierung direkt betrifft. Zudem fordert sie mehr Mittel für die Rollende Landstrasse (über die Vorlage hinaus).",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7132,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 532
+}

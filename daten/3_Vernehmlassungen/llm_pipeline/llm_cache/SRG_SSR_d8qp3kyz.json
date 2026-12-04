@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Rundfunk (Signalzuführung und Verbreitung) von Einschränkungen ausnehmen",
+  "Gesamtes SRG-Onlineangebot in Art. 94a Abs. 3 ausnehmen",
+  "Gleichbehandlung aller Fernmeldedienste bei Einschränkungen"
+ ],
+ "beleg_zitat": "muss das gesamte Angebot der SRG explizit von einer Abschaltung durch die Mobilfunkkonzessionärinnen ausgenommen werden.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SRG begrüsst die Vorlage grundsätzlich, verlangt aber wesentliche Änderungen an Art. 94a Abs. 2 und 3, die ihren Leistungsauftrag (Rundfunkverbreitung, Onlineangebot) direkt betreffen. Damit ist Kriterium b erfüllt, auch wenn der Ergebnisbericht sie unter den grundsätzlich Zustimmenden aufführt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9405,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 511
+}

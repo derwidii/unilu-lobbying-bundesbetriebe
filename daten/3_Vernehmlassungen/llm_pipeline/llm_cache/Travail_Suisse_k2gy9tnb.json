@@ -1,0 +1,20 @@
+{
+ "teilnahme": "teilnahme_ohne_inhalt",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Travail.Suisse steht im Anhang «Liste», dessen Art (Teilnehmende oder Adressaten) die Überschrift nicht klar macht. Im Fliesstext des Ergebnisberichts gibt es keine Aussagen und es wurde kein Brief gefunden, daher ist keine inhaltliche Position belegt. Die Codierung als Teilnahme ohne Inhalt ist unsicher, da auch eine blosse Adressatenliste möglich ist.",
+ "konfidenz": "tief",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 704,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 353
+}

@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "begrüsst die Vorlage in der vernehmlassten Ausgestaltung",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Kantone zur Steuerneutralität bei der Höhe der Abzüge verpflichten",
+  "Wahlrecht effektive Kosten beibehalten",
+  "Aufkommensneutralität"
+ ],
+ "beleg_zitat": "Travail.Suisse peut donc soutenir ce projet car il permet de remédier à l’inégalité fiscale qui touche certaines formes de travail.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Travail.Suisse unterstützt die Vorlage ausdrücklich und der Ergebnisbericht nennt sie unter denen, die sie in der vernehmlassten Form begrüssen. Sie verlangt nur eine Bedingung zur Steuerneutralität bei den Kantonen, die kein Kernelement oder Kerngeschäft berührt. Als Arbeitnehmendenverband ist sie nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6991,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 479
+}

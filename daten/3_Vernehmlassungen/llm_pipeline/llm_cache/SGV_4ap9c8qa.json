@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "begrüssen die Vorlage im Grundsatz",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Der sgv befürwortet die Vorlage.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 2 stammt vom Schweizerischen Gewerbeverband und befürwortet die Vorlage ohne Anträge; Brief 1 stammt vom Schweizerischen Gemeindeverband (ebenfalls SGV) und ist falsch zugeordnet. Der Ergebnisbericht nennt SGV-USAM unter denen, die die Vorlage im Grundsatz begrüssen. Zusätzliche Forderungen im Bericht (Einbezug in Hochbreitbandstrategie) könnten teils dem Gemeindeverband gehören, die Gesamtposition bleibt Zustimmung.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8235,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 431
+}

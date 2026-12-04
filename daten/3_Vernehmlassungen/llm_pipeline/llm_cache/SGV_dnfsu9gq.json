@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "keine_gesamtbeurteilung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Materielle Aussagen und Anträge zur Vorlage",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht führt den SGV unter den Verbänden (Wirtschaft) in der Rubrik «Materielle Aussagen und Anträge zur Vorlage», also hat er sich inhaltlich geäussert. Der Inhalt seiner Aussagen ist im Material nicht erkennbar, daher keine Gesamtbeurteilung und keine Kernforderungen. Es liegt kein Brief vor.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1879,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 365
+}

@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "Contra",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Keine Reduktion der Indexierung der BIF-Einlage",
+  "Keine Umwandlung bedingt rückzahlbarer Darlehen in Beteiligungen",
+  "Ablehnung der Änderung des Subventionsgesetzes"
+ ],
+ "beleg_zitat": "",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht führt die SBB in der Tabelle in der Spalte Contra bei den Änderungen von Eisenbahngesetz und BIF-Gesetz (Darlehen, Indexierung) sowie beim Subventionsgesetz. Diese Punkte betreffen direkt Finanzierung und Kerngeschäft der SBB, nicht aber die Vorlage als Ganzes, daher grundlegende Vorbehalte. Die genauen Forderungen sind aus dem Material nur abgeleitet.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1953,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 469
+}

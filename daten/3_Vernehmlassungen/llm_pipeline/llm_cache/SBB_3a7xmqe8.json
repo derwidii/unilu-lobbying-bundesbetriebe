@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Zustimmend",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Zugriff der Transportpolizei auf FADO in Art. 18a Abs. 3 BPI",
+  "Alternativ spätere Berücksichtigung in der Verordnung nach Art. 18a Abs. 5 BPI"
+ ],
+ "beleg_zitat": "regen wir an, dass die Transportpolizei (TPO) in der Liste gemäss Art. 18a Abs. 3 des Bundesgesetzes über die polizeilichen Informationssysteme des Bundes (BPI) aufgenommen wird.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBB wird im Ergebnisbericht unter den grundsätzlich Zustimmenden geführt und beantragt im Brief den Zugriff der Transportpolizei auf FADO. Dieser Antrag betrifft weder ein Kernelement der Vorlage noch das Kerngeschäft der SBB (Bahnverkehr) wesentlich, daher punktuelle Änderung.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4058,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 493
+}

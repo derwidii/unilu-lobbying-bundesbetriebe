@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Präzisere Definition von «erhöht» und «wichtige medizinische Güter»",
+  "Sozialpartner frühzeitig anhören (Art. 6c)",
+  "Gesetzliche Grundlage für Testanordnung durch Arbeitgeber"
+ ],
+ "beleg_zitat": "Die Arbeitgeber werden durch das EpG in die Verantwortung genommen. Sie sollten aber auch mit Kompetenzen ausgestattet werden, beispielsweise mit der Kompetenz, im Betrieb ein Testen",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SAV kreuzt «teilweise einverstanden» an, begrüsst die Stossrichtung, verlangt aber Präzisierungen und zusätzliche Regelungen (Testkompetenz der Arbeitgeber, Anhörung der Sozialpartner), also mehr als die Vorlage. Das spricht für grundlegende Vorbehalte nach Kriterium c.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6910,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 509
+}

@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Ja (Stossrichtung MODIG)",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Travail.Suisse: Le développement d’une infrastructure de données par les pouvoirs publics réduit le risque que différents fournisseurs de mobilité développent en parallèle différentes infrastructures",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Travail.Suisse wird im Ergebnisbericht als Teilnehmerin geführt und stimmt der Stossrichtung sowie den Fragen 1 bis 3 mit Ja zu. Die Verzeichniszeilen enthalten nur zustimmende Bemerkungen, keine materiellen Anträge. Ein Brief liegt nicht vor.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5829,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 396
+}

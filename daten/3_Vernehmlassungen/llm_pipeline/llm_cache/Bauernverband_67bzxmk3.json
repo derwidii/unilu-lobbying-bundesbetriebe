@@ -1,0 +1,28 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Realersatz für enteignete Landwirte vorrangig",
+  "höhere Entschädigung für Kulturland (Illiquidität, Deckungsbeitrag)",
+  "Streichung der Vorteilsanrechnung und volle Parteientschädigung"
+ ],
+ "beleg_zitat": "Damit wir diese Revision unterstützen, bedarf es aber grundlegende, materielle Anpassungen. Ansonsten empfehlen wir die Revision zur Ablehnung.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SBV lehnt die Vorlage nicht ab, verlangt aber grundlegende materielle Anpassungen (Realersatz, bessere Entschädigung von Kulturland) und damit deutlich mehr als die Vorlage. Dies betrifft die Kerninteressen der vertretenen Landwirte als Grundeigentümer. Der Brief stammt vom SBV.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6616,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 495
+}

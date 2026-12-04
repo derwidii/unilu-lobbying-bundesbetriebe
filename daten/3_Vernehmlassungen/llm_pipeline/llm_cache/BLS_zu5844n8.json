@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Art. 28 Abs. 3: Zugriff auf öffentliche Grundbuchdaten für weitere Personen ohne Interessennachweis",
+  "Art. 6 Abs. 3 Bst. f und Art. 28 Abs. 1: ursprüngliche Formulierung «Aufgrund besonderer Vereinbarungen» belassen",
+  "Art. 29: Vereinbarungen statt kantonale Verfügungen"
+ ],
+ "beleg_zitat": "Die vorliegende Vernehmlassungsgrundlage zur Änderung der Grundbuchverordnung berücksichtigt jedoch die Bedürfnisse unserer Branche nicht ausreichend, weshalb wir gemäss Artikel 2 Änderungsanträge stellen.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die BLS Netz AG (BLS-Gruppe) hat eine eigene Stellungnahme eingereicht, begrüsst die Modernisierung und stellt punktuelle Änderungsanträge zum Datenzugang. Diese berühren weder ein Kernelement der Vorlage noch das Kerngeschäft der Bahn; als Grundeigentümerin ist sie nur indirekt betroffen. Beide Briefe sind identisch (Duplikat).",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4862,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 601
+}

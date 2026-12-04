@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Begriff Sozialversicherungsnummer statt AHV-Nummer",
+  "Berechtigung auch für private Unternehmen",
+  "Art. 153d Bst. b streichen"
+ ],
+ "beleg_zitat": "Es kann also festgehalten werden, dass die Suva im Grundsatz die geplante Änderung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (Systematische Verwendung der AHV-Nummer durch Behörden) begrüsst.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Suva begrüsst die Vorlage im Grundsatz und stellt punktuelle Anträge (Terminologie, private Unternehmen, Streichung Art. 153d Bst. b). Diese berühren weder ein Kernelement der Vorlage noch Kerngeschäft oder Finanzierung der Suva wesentlich; die Suva ist bereits durch das UVG zur Verwendung berechtigt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6175,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 489
+}

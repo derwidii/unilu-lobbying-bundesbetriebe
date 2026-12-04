@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Verzicht auf Erweiterung der Grundversorgung im Zahlungsverkehr um digitale Dienstleistungen",
+  "Marktversagen nachweisen, sonst kein Staatseingriff",
+  "Leistungsausbau nur auf parlamentarischem Weg"
+ ],
+ "beleg_zitat": "Die SBVg lehnt eine Erweiterung des Grundversorgungsauftrags im Zahlungsverkehr um digitale Dienstleistungen ab.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBVg lehnt mit eigenem Brief die Erweiterung der Grundversorgung im Zahlungsverkehr ab, ein Kernelement der Vorlage, äussert sich aber nicht zur Vorlage als Ganzes. Daher grundlegende Vorbehalte nach Kriterium a. Betroffen ist sie als Bankenverband indirekt, da die Post PostFinance betreibt und Konkurrenz im Zahlungsverkehr besteht.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4643,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 509
+}

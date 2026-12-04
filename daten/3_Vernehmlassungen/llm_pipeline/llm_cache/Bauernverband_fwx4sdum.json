@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Anpassung der Methan-Emissionsfaktoren (GWP100) strikt ablehnen, zusätzlich GWP* berechnen",
+  "Pflanzenkohle in der Landwirtschaft vor Baumaterialien priorisieren",
+  "Bekämpfungsmassnahmen gegen Neophyten parallel zum Inverkehrbringungsverbot"
+ ],
+ "beleg_zitat": "Eine Anpassung der Emissionsfaktoren ist strikt abzulehnen. Wir beantragen eine zusätzliche Berechnung nach GWP*, um die Klimawirkung von kurzlebigen Treibhausgasen besser abbilden zu können.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SBV äussert sich in einem eigenen Brief und begrüsst Pflanzenkohle und das Neophytenverbot, lehnt aber die Anpassung der Methan-Klimawirkung in der CO2-Verordnung entschieden ab. Dies ist ein Kernelement der Revision und betrifft zugleich die Landwirtschaft direkt, daher grundlegende Vorbehalte.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6479,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 565
+}

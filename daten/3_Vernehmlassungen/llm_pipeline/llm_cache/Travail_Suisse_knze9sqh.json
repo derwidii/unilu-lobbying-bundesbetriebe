@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Harmonisierung mit UNO-BRK, Pflicht zu angemessenen Vorkehrungen",
+  "Nachfolgeregelung für barrierefreien öV",
+  "Konkrete Massnahmen für Arbeitsmarkt, Anpassung IVG"
+ ],
+ "beleg_zitat": "Der erarbeitete Gesetzesentwurf wird die Realität von Menschen mit Behinderungen voraussichtlich jedoch wenig verändern.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Travail.Suisse begrüsst die Revision und die Ausweitung auf private Arbeitsverhältnisse, bezeichnet die Vorlage aber als zu wenig konkret und kosmetisch. Sie verlangt deutlich mehr (angemessene Vorkehrungen, objektivrechtliche Pflichten, öV-Nachfolgeregelung, IVG-Anpassung) und eine andere Ausgestaltung des Diskriminierungsschutzes. Der Brief stammt vom Akteur.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9885,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 525
+}

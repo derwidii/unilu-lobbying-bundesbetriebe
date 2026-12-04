@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Mit dem Revisionsvorhaben grundsätzlich einverstanden",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Krisenversorgung in städtischen Agglomerationen durch regionale Veranstalter sicherstellen"
+ ],
+ "beleg_zitat": "Die SRG gibt zu bedenken, dass durch den vorgeschlagenen Wegfall der regionalen Leistungsaufträge in den städtischen Agglomerationen in Bezug auf die Versorgung in Krisen und Katastrophensituationen auf regionaler Ebene eine Ungleichbehandlung zu den ländlichen Regionen",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Der Ergebnisbericht schreibt der SRG grundsätzliche Zustimmung mit einer Anregung zur Krisenversorgung zu, die weder Kernelement der Vorlage noch das Kerngeschäft der SRG wesentlich berührt. Die beiden Briefe stammen von kantonalen Regierungen (Conseil d'Etat), nicht von der SRG.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3285,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 513
+}

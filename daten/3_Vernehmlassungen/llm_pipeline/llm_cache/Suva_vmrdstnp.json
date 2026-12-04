@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Einredemöglichkeiten der Versicherer im direkten Forderungsrecht streichen (Art. 60a)",
+  "Einredeausschluss in Art. 59 auch auf nicht obligatorische Versicherungen ausdehnen",
+  "Regressausschluss-Klauseln der Haftpflichtversicherer lösen"
+ ],
+ "beleg_zitat": "Aus Sicht der Suva müssten zudem die Einredemöglichkeiten der Versicherer entfallen.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt der Suva mehrere Aussagen zu: Sie begrüsst die Systematik und das direkte Forderungsrecht. Sie verlangt aber deutlich weitergehende Regelungen bei Art. 59/60a, um Regressansprüche der Sozialversicherer zu sichern, was ihr Kerngeschäft und ihre Finanzierung betrifft und über die Vorlage hinausgeht. Ein Brief liegt nicht vor.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5011,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 534
+}

@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "positiv zur Zielsetzung, aber gewisse Aspekte nicht ausgereift bzw. problematisch (punktueller Anpassungsbedarf)",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Auflösung des Konflikts zwischen Schweigepflicht (Art. 33 ATSG) und Meldepflicht nach Art. 31 TJPG"
+ ],
+ "beleg_zitat": "SUVA weist darauf hin, dass sie der Schweigepflicht gemäss Art. 33 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) unterstehe.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht führt die SUVA unter den Teilnehmenden und schreibt ihr eine inhaltliche Aussage zu. Sie begrüsst die Zielsetzung und verlangt punktuellen Anpassungsbedarf (Klärung der Schweigepflicht), der weder ein Kernelement der Vorlage noch ihr Kerngeschäft wesentlich berührt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3695,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 533
+}

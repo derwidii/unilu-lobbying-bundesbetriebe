@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Neue Technologien zur Kapazitätssteigerung prüfen und fördern",
+  "Keine Tarif- und Trassenpreiserhöhungen",
+  "Klare Regelung der Folgekostenfinanzierung"
+ ],
+ "beleg_zitat": "Zudem wird auch an dieser Stelle darauf hingewiesen, dass die Verantwortung für die Finanzierung der Folgekosten klar geregelt werden müsse (u.a. Kanton UR, Post, SBB).",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt der Post mehrere Aussagen zu: Sie begrüsst die Güterexpresstrassen, fordert Förderung neuer Technologien, lehnt Tarif- und Trassenpreiserhöhungen ab und verlangt Klarheit bei den Folgekosten. Sie unterstützt die Stossrichtung und stellt punktuelle Anträge, die ihr Kerngeschäft nicht wesentlich berühren. Die Post steht zudem im Teilnehmerverzeichnis.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4289,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 534
+}

@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Zügige Umsetzung",
+  "Dynamischer Verweis auf TBTF-Instrumente"
+ ],
+ "beleg_zitat": "Die Schweizerische Bankiervereinigung unterstützt die Vorlage voll und ganz.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBVg hat einen eigenen Brief eingereicht und unterstützt die Vorlage voll und ganz. Sie äussert nur eine Auslegungsbemerkung (dynamischer Verweis), keinen materiellen Änderungsantrag. Die Vorlage betrifft die Banken direkt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3615,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 353
+}

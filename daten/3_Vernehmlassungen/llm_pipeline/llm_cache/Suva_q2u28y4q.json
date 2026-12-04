@@ -1,0 +1,20 @@
+{
+ "teilnahme": "verzicht",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "Wir haben keine Anmerkungen zu den Änderungen anzubringen und verzichten aus diesem Grunde auf eine Stellungnahme.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Die Suva hat laut Ergebnisbericht und eigenem E-Mail des Generalsekretärs ausdrücklich auf eine Stellungnahme verzichtet. Der Rest des zugeordneten Materials ist die Stellungnahme der UBS, die nicht von der Suva stammt, daher ist die Briefzuordnung nur teilweise korrekt. Die Vorlage betrifft die Suva nur indirekt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7388,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 380
+}

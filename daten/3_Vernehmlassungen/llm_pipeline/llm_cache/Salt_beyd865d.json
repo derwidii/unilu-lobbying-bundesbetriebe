@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Entschädigung der MWP weiterhin nach effektivem Aufwand (GebV-ÜPF beibehalten)",
+  "Eventualiter jährlicher und rückwirkender Anpassungsmechanismus",
+  "Pauschale initial auf aktuellen Daten festlegen (mind. CHF 7 Mio.)"
+ ],
+ "beleg_zitat": "Wir fordern die Beibehaltung der Entschädigung der MWP nach effektivem Aufwand gemäss der aktuell geltenden Verordnung GebV-ÜPF und weisen den Entwurf der neuen Verordnung FV-ÜPF zurück.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Salt reichte eine eigene Stellungnahme ein und weist den Entwurf der FV-ÜPF zurück, da die Pauschalentschädigung der Mitwirkungspflichtigen nicht angemessen sei. Der Ergebnisbericht nennt Salt unter den MWP, die die Entschädigungsbestimmungen ablehnen. Als Mobilnetzbetreiberin ist Salt direkt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10668,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 527
+}

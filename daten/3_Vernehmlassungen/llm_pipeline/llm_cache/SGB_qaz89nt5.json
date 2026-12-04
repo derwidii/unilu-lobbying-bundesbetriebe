@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Drei Spitzenverbände der Wirtschaft (Economiesuisse, SGB, sgv) lehnen die Vorlage ab",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Verzicht auf vorgezogene VPG-Revision",
+  "Keine Senkung der Laufzeitvorgaben",
+  "Siedlungsbegriff nur bei schneller Internet-Erschliessung"
+ ],
+ "beleg_zitat": "Der Schweizerische Gewerkschaftsbund (SGB) lehnt eine vorgezogene VPG-Revision prinzipiell ab.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt den SGB unter den Verbänden, die eine Stellungnahme einreichten, und führt ihn bei den Spitzenverbänden auf, welche die Vorlage ablehnen. Er lehnt die vorgezogene Revision prinzipiell sowie die Senkung der Laufzeitvorgaben ab. Es liegt kein Brief vor, die Position stammt aus dem Ergebnisbericht.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4583,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 500
+}

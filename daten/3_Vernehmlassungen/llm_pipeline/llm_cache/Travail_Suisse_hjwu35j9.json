@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Ambitioniertere Reduktionsziele und Zwischenziele",
+  "Inlandanteil von mindestens 75 Prozent",
+  "Ablehnung der höheren Teilzweckbindung der CO2-Abgabe"
+ ],
+ "beleg_zitat": "Ambitioniertere Ziele und Zwischenziele werden von dem Kanton JU sowie Fastenaktion, Stadt Zürich, Städteverband, svu, swisscleantech, Travail.Suisse, UFS und Verein Klimaschutz Schweiz gefordert.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt Travail.Suisse mehrere Anträge zu: ambitioniertere Ziele, mindestens 75 Prozent Inlandanteil, 1,5-Grad-Ziel und Ablehnung der höheren Teilzweckbindung. Das geht deutlich über die Vorlage hinaus und betrifft Kernelemente (Reduktionsziele, Inlandanteil, Teilzweckbindung). Es gibt keine ausdrückliche Gesamtbeurteilung, daher eher mittlere Konfidenz.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5014,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 589
+}

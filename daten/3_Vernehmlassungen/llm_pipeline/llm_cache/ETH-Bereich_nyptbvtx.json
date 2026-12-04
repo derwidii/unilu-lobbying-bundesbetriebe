@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Grundsätzlich einverstanden (Einverstanden ohne spezifische Bemerkungen)",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Einheitlich strukturierte Daten",
+  "Harmonisierte nationale Datenbank",
+  "Gesetzliche Grundlage für nationalen Leitungskataster"
+ ],
+ "beleg_zitat": "Die Eawag begrüsst die Änderung des Geoinformationsgesetzes, dass künftig geologische Daten für die Planung im Untergrund zur Verfügung gestellt werden können.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Eawag als Institution des ETH-Bereichs hat einen eigenen Brief eingereicht, begrüsst die Vorlage und regt nur punktuelle Anliegen (Datenharmonisierung, Hinweis auf künftigen Leitungskataster) an. Diese berühren weder Kernelement noch Kerngeschäft oder Finanzierung wesentlich; der Ergebnisbericht führt Eawag unter den Einverstandenen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2762,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 499
+}

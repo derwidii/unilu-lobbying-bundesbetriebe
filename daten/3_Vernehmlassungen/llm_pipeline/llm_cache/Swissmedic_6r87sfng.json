@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "direkt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Swissmedic wird in den Auszügen nur als Adressatin der Regelungen und als zuständige Behörde erwähnt, der Ergebnisbericht schreibt ihr keine Stellungnahme zu. Brief 1 stammt vom Kanton Zürich, Brief 2 von vips (Adressat ist Swissmedic); beide stammen nicht von Swissmedic. Die Verordnung regelt Bewilligungen durch Swissmedic, daher ist die Betroffenheit direkt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 13999,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 354
+}

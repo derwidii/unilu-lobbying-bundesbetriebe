@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Art. 34a Abs. 3a: Höchststundenzahl 63 Std. streichen",
+  "Art. 34a Abs. 3f: keine Anordnung von Sonntagsarbeit im Betrieb",
+  "Flexibles Arbeiten ausserhalb des Betriebs auf Gesetzesstufe regeln"
+ ],
+ "beleg_zitat": "Die plattform Verbände unterstützen daher die Verordnungsrevision unter den genannten Einschränkungen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der Brief stammt von der plattform (c/o KV Schweiz), unterzeichnet vom CEO des KV Schweiz; der KV Schweiz steht zudem im Teilnehmerverzeichnis. Die Revision wird unterstützt, verlangt werden punktuelle Änderungen, die weder Kerngeschäft noch Finanzierung des Verbands berühren.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4150,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 464
+}

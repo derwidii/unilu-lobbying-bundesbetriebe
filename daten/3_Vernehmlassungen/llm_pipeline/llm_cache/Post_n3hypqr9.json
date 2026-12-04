@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "keine_gesamtbeurteilung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Keine grundsätzliche Haltung",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Kostenlose, technologie- und anbieterneutrale Schnittstelle (Art. 18)",
+  "Keine Konkurrenzierung durch weitere Dienstleistungen der Körperschaft (Art. 5)",
+  "Einbezug von Drittanbietern bei Digitalisierung (Art. 28)"
+ ],
+ "beleg_zitat": "Sie stellt kostenlos eine Schnittstellen für die technologie- und anbieterneutrale Anbindung von Fach- applikationen und Drittdienstleistern an die Plattform zur Verfügung.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Post CH AG hat einen eigenen Brief eingereicht und der Ergebnisbericht führt sie unter «keine grundsätzliche Haltung». Sie stellt konkrete Anträge zu Art. 5, 18 und 28, doch ihre Haltung zur Gesamtvorlage bleibt offen: Sie nimmt das Obligatorium «zur Kenntnis» und äussert keine klare Zustimmung oder Ablehnung. Weil sie materielle Anträge stellt, ist die Codierung fraglich (mindestens zustimmung_mit_aenderungen laut Codebuch), daher mittlere Konfidenz.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8320,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 603
+}

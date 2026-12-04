@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Subsidiarität zum eigenwirtschaftlichen Ausbau wahren",
+  "Glasfaserkabel explizit als passive Infrastruktur definieren",
+  "Fördervoraussetzung Baubewilligung (Art. 8 Abs. 1 lit. i) präzisieren"
+ ],
+ "beleg_zitat": "Mit gewissen Vorbehalten unterstützt Swisscom dabei grundsätzlich die zur Diskussion gestellten wesentlichen Eckwerte sowie die vorgeschlagene Ausgestaltung des Förderprogrammes gemäss dem VE-BBFG.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Swisscom (Schweiz) AG nimmt mit eigenem Brief Stellung, begrüsst den Entwurf grundsätzlich und verlangt punktuelle Präzisierungen und Optimierungen. Die sichtbaren Anträge berühren weder ein Kernelement der Vorlage noch das Kerngeschäft grundlegend. Ein Teil des Briefs ist gekürzt, daher nur mittlere Konfidenz.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6695,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 536
+}

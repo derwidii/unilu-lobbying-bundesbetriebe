@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "keine_gesamtbeurteilung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "technische Vorschläge, oftmals zu Detailfragen",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Streichung des Verweises auf von der SNB bekanntgegebenen Wechselkurs in Art. 44 Abs. 4 FIDLEV",
+  "Abstellen auf Wechselkurs einer relevanten Schweizer Bank"
+ ],
+ "beleg_zitat": "Das in Art. 44 Abs. 4 Satz 1 FIDLEV aufgeführte Tatbestandselement «der von der Schweizerischen Nationalbank bekanntgegebene Wechselkurs» ist folglich zu streichen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SNB äussert sich in eigenem Brief nur zu einer technischen Bestimmung (Art. 44 Abs. 4 FIDLEV), ohne Haltung zur Vorlage. Der Ergebnisbericht ordnet sie den Teilnehmenden mit technischen Vorschlägen zu. Der Antrag ist redaktionell-sachlich und berührt weder Kernelement noch Kerngeschäft der SNB.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4699,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 533
+}

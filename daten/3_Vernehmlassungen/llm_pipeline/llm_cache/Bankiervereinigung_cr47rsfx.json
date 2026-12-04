@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Keine Markteingriffe, marktbasierter Ansatz im Finanzmarkt",
+  "Transparenzregeln international koordiniert und proportional",
+  "OECD-Leitsätze und UNO-Leitprinzipien freiwillig belassen"
+ ],
+ "beleg_zitat": "Wir unterstützen, dass der Bund bei seiner Politik für Nachhaltigkeit im auf die Subsidiarität staatlichen Handelns sowie das Primat marktwirtschaftlicher Ansätze setzt.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBVg hat einen eigenen Brief eingereicht und unterstützt die Strategie im Grundsatz. Sie fordert nur präzisierende Anliegen (Proportionalität, internationale Koordination, Freiwilligkeit) und lehnt Markteingriffe ab, was keine Kernelemente der Vorlage berührt. Die Vorlage regelt die SBVg nicht direkt, sondern betrifft den Finanzsektor allgemein.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10090,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 503
+}

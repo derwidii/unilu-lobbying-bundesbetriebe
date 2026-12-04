@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "keine_gesamtbeurteilung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Jede Anlage individuell berechnen statt Pauschalfaktoren"
+ ],
+ "beleg_zitat": "Noch weiter geht Swisscom ES indem das Unternehmen darauf hinweist, dass letztlich jede Anlage individuell berechnet werden müsse.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Der Ergebnisbericht schreibt Swisscom Energy Solutions, einer Untereinheit von Swisscom, eine Aussage zur CO2-Verordnung zu, und sie steht im Verzeichnis der Eingegangenen Stellungnahmen. Der zugeordnete Brief ist nur eine Teilnehmerliste des Bundes und keine Eingabe von Swisscom. Die Aussage ist ein einzelner technischer Hinweis ohne erkennbare Gesamthaltung.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4322,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 457
+}

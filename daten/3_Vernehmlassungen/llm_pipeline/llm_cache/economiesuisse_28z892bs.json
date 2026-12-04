@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Grundsätzliche Zustimmung",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Klare Abgrenzung Assistenz- vs. Automatisierungssysteme",
+  "Internationale Kompatibilität / Abbau technischer Handelshemmnisse",
+  "Art. 6 streichen (MRA obsolet)"
+ ],
+ "beleg_zitat": "Insofern begrüssen wir die erwähnten Verordnungen, welche die neuen Bestimmungen im SVG konkretisieren.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse hat einen eigenen Brief mit Fragebogen eingereicht und begrüsst die Verordnungen grundsätzlich. Die Anträge sind punktuell (Abgrenzung, Terminologie, Importe, Prüfintervalle) und betreffen weder ein Kernelement der Vorlage noch einen eigenen gesetzlichen Auftrag. Der Ergebnisbericht führt den Verband bei der grundsätzlichen Zustimmung auf.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 11535,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 496
+}

@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Direkte Flexibilisierung des Wasserzinses nach 2019 statt Übergangslösung",
+  "Fixer Teil auf tiefer Basis (ca. 41 Fr./kWbr)",
+  "Alternativvariante nur für defizitäre Werke ablehnen"
+ ],
+ "beleg_zitat": "Eine Übergangslösung erachten wir diesbezüglich als unnötig und fordern stattdessen eine direkt einzuführende Flexibilisierung.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse begrüsst die Stossrichtung der Flexibilisierung, lehnt aber die Übergangslösung mit Absenkung auf 80 Fr./kWbr als Kernelement der Vorlage ab und verlangt weitergehend einen direkten Systemwechsel mit tiefem fixem Anteil. Der Ergebnisbericht bestätigt die Ablehnung des Vorschlags durch economiesuisse.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5421,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 505
+}

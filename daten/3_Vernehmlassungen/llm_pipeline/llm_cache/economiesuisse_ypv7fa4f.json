@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Ablehnung der Vorlage und aller Minderheitsanträge",
+  "Ausweitung der VITH auf Medizinprodukte umsetzen statt neue Pflichten"
+ ],
+ "beleg_zitat": "economiesuisse lehnt die parlamentarische Initiative 20.490 und den vorgeschlagenen neuen Artikel 57 des Heilmittelgesetzes (HMG) ab.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse hat einen eigenen Brief eingereicht und lehnt die Vorlage sowie alle Minderheitsanträge ab; der Ergebnisbericht bestätigt dies (lehnt alle Anträge ab). Hauptkritik sind administrativer Aufwand und Verwaltungskosten bei bestehenden Transparenzregeln.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7356,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 427
+}

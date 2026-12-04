@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Überschreitung der 25%-Obergrenze befristet zulässig",
+  "Gewichtung 20% für Pfandbriefe ablehnen",
+  "Bisherige Regeln für Wohnliegenschaften und Meldung beibehalten"
+ ],
+ "beleg_zitat": "economiesuisse hat grundsätzlich Verständnis für die Notwendigkeit einer Anpassung der Risikoverteilungsvorschriften für Banken",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse hat einen eigenen Brief eingereicht, der die Anpassung grundsätzlich akzeptiert, aber zahlreiche punktuelle Änderungen verlangt und die Verschärfungen als zu weitgehend kritisiert. Als Dachverband der Wirtschaft ist er nur indirekt betroffen, die Anträge betreffen weder sein Kerngeschäft noch ein Kernelement der Vorlage im Sinne des Codebuchs; die Stellungnahme der SBVg wird unterstützt. Die Abgrenzung zu grundlegenden Vorbehalten ist jedoch nicht ganz eindeutig.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4899,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 553
+}

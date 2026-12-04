@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "stimmt grundsätzlich zu, lehnt aber die Anwendung der Kapitalanforderungen auf die Stammhäuser der Grossbanken ab",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Kein Überschiessen der TLAC-Anforderungen auf Gruppenebene (Parent-Banken)",
+  "Gleiche Anforderungen für Schweizer Töchter der Grossbanken wie für D-SIBs",
+  "Regulierungsfolgenabschätzung ergänzen und vertiefen"
+ ],
+ "beleg_zitat": "economiesuisse unterstützt grundsätzlich die Revision der Eigenmittelverordnung.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse unterstützt die Revision grundsätzlich, lehnt aber die Anwendung der Gone-concern-Anforderungen auf die Stammhäuser (Art. 124 ERV) ab, ein Kernelement der Vorlage, und verlangt Gleichbehandlung der Grossbanken-Töchter. Der Brief stammt vom Akteur selbst und verweist für Details auf die SBVg.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8268,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 534
+}

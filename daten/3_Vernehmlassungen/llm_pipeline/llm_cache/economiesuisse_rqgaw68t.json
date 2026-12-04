@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "stimmen dem Vorhaben grundsätzlich zu",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "zeitliche Befristung und ausschliesslich Covid-19",
+  "strenge Verhältnismässigkeit, regionale statt flächendeckende Massnahmen",
+  "Kultur-/Medienmassnahmen (Art. 7/8) parlamentarisch beraten"
+ ],
+ "beleg_zitat": "economiesuisse kann das vorgeschlagene Gesetz dennoch im Grundsatz unterstützen. Dies aber unter den Bedingungen, dass dieses a) zeitlich klar befristet ist;",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse unterstützt das Gesetz im Grundsatz unter Bedingungen (Befristung, Verhältnismässigkeit) und stellt punktuelle Anträge, etwa zu Art. 7/8. Der Verband ist als Dachverband der Wirtschaft nur indirekt betroffen und die Anträge berühren kein Kernelement der Vorlage. Der Ergebnisbericht ordnet ihn den grundsätzlich Zustimmenden zu.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 11178,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 531
+}

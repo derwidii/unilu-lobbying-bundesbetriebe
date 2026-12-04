@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Roaming-Vorabsperrung (Art. 10a) ersetzen",
+  "Netzabschlusspunkt am Router-Ausgang belassen",
+  "Vollzugsfrist mind. 12 Monate"
+ ],
+ "beleg_zitat": "Aus unserer Sicht sind nicht alle Änderungsvorschläge im Kontext des Konsumentenschutzes verhältnismässig, technisch einfach umsetzbar und/oder in einem vertretbaren Rahmen finanzierbar.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 2 stammt von Sunrise Communications AG, Brief 1 von UPC Schweiz GmbH (nicht Sunrise, wenn auch im Projekt inkludiert). Sunrise beantragt wesentliche Änderungen an Bestimmungen, die ihr Kerngeschäft direkt betreffen (Roaming, Netzabschlusspunkt, Gebühren), lehnt die Vorlage aber nicht als Ganzes ab.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 14673,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 505
+}

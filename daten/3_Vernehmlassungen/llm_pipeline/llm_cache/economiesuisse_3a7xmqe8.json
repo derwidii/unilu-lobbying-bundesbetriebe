@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Zustimmend",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Möglichst effiziente und kostengünstige Umsetzung"
+ ],
+ "beleg_zitat": "Die Wirtschaft unterstützt den Entwurf des Bundesbeschlusses über die Genehmigung und Umsetzung der Notenaustausche zur Übernahme und Umsetzung der EU-Verordnung 2020/493.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse hat einen eigenen Brief eingereicht und unterstützt die Vorlage ohne materielle Anträge; sie erwartet lediglich eine effiziente, kostengünstige Umsetzung. Der Ergebnisbericht führt sie unter den Zustimmenden. Die Vorlage betrifft sie nur indirekt als Wirtschaftsverband.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3941,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 417
+}

@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Präzisierung, an wen sich die Pflicht zur Beschränkung von Streaming-Diensten richtet",
+  "Zweifel am Einsparpotenzial der Massnahmen"
+ ],
+ "beleg_zitat": "Zahlreiche Unternehmen aus der Telekommunikations- und IKT-Branche (darunter Sunrise, Microsoft, Salt) verlangen eine Präzisierung, an wen sich die Pflicht zur Beschränkung von Streaming-Diensten auf Standard Definition bezieht.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt Sunrise Aussagen zu: Zweifel am Einsparpotenzial und Forderung nach Präzisierung der Streaming-Pflicht. Das sind punktuelle Anträge, die das Kerngeschäft nicht wesentlich berühren; eine ausdrückliche Gesamthaltung fehlt, daher zustimmung_mit_aenderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2215,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 507
+}

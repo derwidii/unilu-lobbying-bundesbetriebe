@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Streichen von Bestimmungen ohne gesetzliche Grundlage",
+  "Verzicht auf zu detaillierte Vorschriften",
+  "Übergangsfrist von einem Jahr für Verzeichnisse"
+ ],
+ "beleg_zitat": "Wie der VUD ist die Suva generell der Ansicht, dass bei zahl- reichen Bestimmungen in der VDSG die gesetzliche Grundlage fehlt oder sie dem Willen des Gesetzgebers gar direkt widersprechen. Sie sind daher zu strei- chen.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Die Suva hat eine eigene Stellungnahme eingereicht (im Verzeichnis und im Ergebnisbericht genannt) und schliesst sich dem VUD an. Sie verlangt die Streichung zahlreicher Bestimmungen mangels gesetzlicher Grundlage und eine Übergangsfrist, was die Kernbestimmungen der Verordnung (Protokollierung, Verzeichnisse, Meldepflichten) betrifft. Der erste Brief (Sunrise UPC) stammt von einem anderen Absender, der zweite von der Suva.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8818,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 582
+}

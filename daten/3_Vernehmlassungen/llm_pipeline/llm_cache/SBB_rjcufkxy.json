@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Zahlungsrahmen für SBB auf 9.3 Mrd. CHF gemäss Offerte erhöhen",
+  "Zusätzliche Optionen Güterverkehr und Klimaschutz/Fotovoltaik (150 Mio. CHF)",
+  "Prüfung zeitlicher Erstreckung der Ausbauschritte"
+ ],
+ "beleg_zitat": "stellen wir – vorbehältlich konsensualer Ergebnisse aus den laufenden Workshops – den Antrag, die für die SBB vorgesehenen Mittel im Zahlungsrahmen 2025-2028 auf die in der Offerte vom 28. Februar 2023 begründete Höhe von 9.3 Mrd. CHF festzusetzen",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der Brief stammt von der SBB-Konzernleitung (CEO und VR-Präsidentin). Sie verlangt deutlich höhere Mittel für den Betrieb und Substanzerhalt der Infrastruktur, was ihre Finanzierung direkt betrifft und mehr als die Vorlage fordert. Die Vorlage lehnt sie nicht als Ganzes ab.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6738,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 589
+}

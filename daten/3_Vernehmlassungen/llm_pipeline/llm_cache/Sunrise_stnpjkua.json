@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Höhere Entschädigung (CHF 150 statt CHF 3) für Auskünfte",
+  "Entschädigung von Investitionen in Automatisierung",
+  "Änderungen an Art. 60, Reaktionszeiten und Pikettfristen streichen bzw. beibehalten"
+ ],
+ "beleg_zitat": "Viele dieser Änderungs- und Ergänzungsvorschläge sind aus Sicht Sunrise UPC nicht sachgerecht, unverhältnismässig und erhöhen die Systemkomplexität.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Sunrise reichte eine eigene Stellungnahme ein und beantwortete die Frage nach grundsätzlicher Zustimmung mit Nein. Sie kritisiert die Ausweitung über die 5G-Anpassung hinaus, die fehlende Entschädigung und die Kosten, was Kerngeschäft und Finanzierung direkt betrifft. Der Ergebnisbericht nennt Sunrise bei der Kritik an der Ausweitung der Überwachung und an den IP-Adress-Auskünften.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10571,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 544
+}

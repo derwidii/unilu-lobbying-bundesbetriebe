@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Adresse der Tierhaltung wieder Teil des Tierdetails",
+  "Übergangsbestimmung zur Erfassung lebender Tiere in der TVD verlängern",
+  "Geringer administrativer Aufwand und tiefe Kosten"
+ ],
+ "beleg_zitat": "Ferner wurde von der Identitas AG beantragt, die Übergangsbestimmung zur Erfassung von bereits lebenden Tieren in der TVD zu verlängern",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt Identitas AG Aussagen zu: Sie begrüsst den Ausbau der Tierverkehrskontrolle für Schafe und Ziegen grundsätzlich und stellt punktuelle Anträge zu Tierdetails und Übergangsfristen. Diese sind präzisierend und technisch, daher zustimmung_mit_aenderungen. Ein Brief liegt nicht vor.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2850,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 489
+}

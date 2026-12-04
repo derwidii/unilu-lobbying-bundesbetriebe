@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Kein weiterer Ausbau der SRG-Werbung",
+  "Keine Unterstützung der sda mangels Rechtsgrundlage",
+  "Zielgruppenspezifische Werbung bringt privaten Veranstaltern keinen Mehrwert"
+ ],
+ "beleg_zitat": "Verschiedentlich wurde gefordert, der SRG dürfe kein weiterer Ausbau im Werbebereich mehr erlaubt werden (VSP, Gewerbeverband, SVP,",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem Gewerbeverband mehrere Aussagen zu: Er lehnt einen weiteren Werbeausbau der SRG und die sda-Unterstützung ab (fehlende Rechtsgrundlage), begrüsst aber die Untertitelung. Damit werden zwei Kernelemente der Vorlage abgelehnt, ohne dass er die Vorlage als Ganzes ablehnt. Das ergibt grundlegende Vorbehalte. Ein eigener Brief liegt nicht vor.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3834,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 551
+}

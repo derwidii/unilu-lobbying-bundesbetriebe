@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Gesamtschweizerische Dachverbände der Wirtschaft: Kaum Unterstützung für die Vorlage",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Beibehaltung des Status quo (zwei Zutrittsausweise pro Parlamentarier)",
+  "Kein Register der Auftraggeber von Lobbying-Firmen",
+  "Ablehnung von Mehrheits- und Minderheitsvorschlag"
+ ],
+ "beleg_zitat": "Der SAV lehnt sowohl die von der Mehrheit der SPK-S ausgearbeitete Regelung sowie den Minderheitsantrag zur Umsetzung der Pa.Iv. Berberat ab.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SAV hat einen eigenen Brief eingereicht, in dem er die Mehrheitsvorlage und den Minderheitsantrag ablehnt und den Status quo verlangt. Der Ergebnisbericht ordnet ihn ebenfalls den Verbänden zu, die sich gegen eine neue Regelung aussprechen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4142,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 494
+}

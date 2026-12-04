@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "Ja (Stossrichtung eines verkehrsträgerübergreifenden MODIG); Transportunternehmen des öV",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Governance der Mobilitätsdaten-Anstalt überprüfen, Expertengruppe einsetzen",
+  "Kerndaten per Verordnung definieren, Erweiterung nur nach erneuter Vernehmlassung",
+  "Anschlusspflicht statt Freiwilligkeit der Datenbereitstellung (Gleichbehandlung)"
+ ],
+ "beleg_zitat": "Die Post begrüsst den Entwurf im Grundsatz, jedoch sind Anpassungen notwendig",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Post unterstützt die Stossrichtung des MODIG, verlangt aber wesentliche Änderungen an Governance der MDA, Kerndatendefinition und Freiwilligkeit (Anschlusspflicht). Diese betreffen direkt ihr Geschäft (PostAuto als Datenlieferantin, Logistik) und die Gleichbehandlung subventionierter Unternehmen, daher Kriterium b.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 11789,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 537
+}

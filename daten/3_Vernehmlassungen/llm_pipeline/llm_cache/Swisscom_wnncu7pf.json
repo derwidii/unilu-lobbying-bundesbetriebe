@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Streichung 'notwendig' in Art. 32h Abs. 1 VE-RPV",
+  "Streichung Art. 32h Abs. 2 (Interessenabwägung)",
+  "Zusätzlicher Regelungsbedarf bei Änderungen bestehender Mobilfunkanlagen"
+ ],
+ "beleg_zitat": "beantragt Swisscom deshalb, das vorgeschlagene Tatbestandselement \"notwendig\" in Art. 32h Abs. 1 VE-RPV ersatzlos zu streichen.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Swisscom (Schweiz) AG hat eine eigene Stellungnahme eingereicht und steht im Teilnehmerverzeichnis. Sie begrüsst Art. 24bis RPG, verlangt aber wesentliche Änderungen an Art. 32h VE-RPV (Mobilfunkanlagen), die ihr Kerngeschäft betreffen, sowie zusätzliche Regelungen zu bestehenden Anlagen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6804,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 539
+}

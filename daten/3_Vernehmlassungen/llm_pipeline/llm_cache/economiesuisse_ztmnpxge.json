@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Variante 1 bevorzugen",
+  "Nachhaltige Finanzierung unter Schuldenbremse aufzeigen",
+  "Bessere Datenbasis und einfache Umsetzung"
+ ],
+ "beleg_zitat": "economiesuisse unterstützt deshalb die Vorlage über die Einführung der Individualbesteuerung aufgrund der damit verbundenen Verbesserung der Erwerbsanreize.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse unterstützt die Individualbesteuerung wegen der besseren Erwerbsanreize und bevorzugt Variante 1. Die Anträge (Gegenfinanzierung, Datenbasis, administrative Umsetzung) sind punktuell und berühren weder ein Kernelement noch das Kerngeschäft des verbandes wesentlich.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8538,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 439
+}

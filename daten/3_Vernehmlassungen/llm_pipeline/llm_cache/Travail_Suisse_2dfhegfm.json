@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Gebrauchsmuster steuerlich restriktiv regeln (analog Patentbox)",
+  "Orientierung an Regelungen anderer Länder"
+ ],
+ "beleg_zitat": "Wir erachten es als notwendig die Anwendung des Gebrauchsmusters analog der Patentbox äusserst restriktiv zu regeln, damit kein Steuerschlupfloch entsteht",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Travail.Suisse äussert sich nicht explizit zum Patentgesetz, unterstützt aber die Änderung des Steuerharmonisierungsgesetzes und beantragt eine restriktive Anwendung des Gebrauchsmusters bei der Steuer. Das ist ein punktueller Antrag, der weder ein Kernelement der Vorlage noch das Kerngeschäft des Verbands berührt, daher zustimmung_mit_aenderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3121,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 477
+}

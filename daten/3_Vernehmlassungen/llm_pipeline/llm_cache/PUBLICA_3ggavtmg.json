@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Aufschubbeschränkung (Art. 13c BVG) streichen",
+  "Weiterführung der Vorsorge bis zur kassenspezifischen Eintrittsschwelle ermöglichen",
+  "Meldepflicht (Art. 8 Abs. 3 FZG) streichen"
+ ],
+ "beleg_zitat": "Dem Grundsatz nach begrüssen wird die vorgeschlagenen Änderungen und stellen erfreut fest, dass der reglementarische Spielraum der Vorsorgeeinrichtungen im Wesentlichen gewahrt werden soll.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "PUBLICA begrüsst die Vorlage im Grundsatz und beschränkt sich auf BVG/FZG-Bestimmungen, wo sie punktuelle Änderungen und Streichungen verlangt. Diese betreffen weder Kernelemente der Vorlage (Referenzalter, Zusatzfinanzierung) noch wesentlich Auftrag oder Finanzierung der Kasse, daher Zustimmung mit Änderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3284,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 531
+}

@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Reserven nur zweckgebundene und höchstens zu zwei Dritteln zur Defizitdeckung verwenden",
+  "Unterstützung des touristischen Verkehrs als Härtefallregelung",
+  "Reservenauflösung als Bedingung im Güterverkehr kritisch"
+ ],
+ "beleg_zitat": "Im Einklang mit der Branche lehnen wir jedoch die geforderte Kompensation der Ertragsausfälle durch bestehende PBG-Reserven in vollem Umfang ab und stützen die Forderungen des Verbandes öffentlicher Verkehr.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die BLS begrüsst die Vorlage grundsätzlich, verlangt aber wesentliche Änderungen bei der Reservenverwendung, die ihre Finanzierung direkt betrifft, sowie zusätzlich die Einbeziehung des touristischen Verkehrs (mehr als die Vorlage). Daher grundlegende Vorbehalte nach Kriterien b und c.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4048,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 537
+}

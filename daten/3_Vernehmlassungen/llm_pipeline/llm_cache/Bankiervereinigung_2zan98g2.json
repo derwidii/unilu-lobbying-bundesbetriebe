@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "Kritisch bzw. Ablehnung",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Keine Vollstreckungshilfe bei MWST-Forderungen",
+  "Beibehaltung von Art. 9 (Quellensteuerbefreiung)",
+  "Entkopplung von Vollstreckungshilfe und Quellensteuerbefreiung"
+ ],
+ "beleg_zitat": "Aus diesen Gründen kann die SBVg das Änderungsprotokoll vom 20. Oktober 2025 in der vorliegenden Form nicht unterstützen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBVg unterstützt die AIA-Anpassungen an den OECD-Standard, lehnt aber die Vollstreckungshilfe für MWST-Forderungen, ein Kernelement der Vorlage, als nicht akzeptabel ab und kann das Protokoll so nicht unterstützen. Dies ist keine Ablehnung der Vorlage als Ganzes, sondern Ablehnung eines Kernelements. Der Ergebnisbericht ordnet die SBVg der Kategorie «Kritisch bzw. Ablehnung» zu.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10003,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 539
+}

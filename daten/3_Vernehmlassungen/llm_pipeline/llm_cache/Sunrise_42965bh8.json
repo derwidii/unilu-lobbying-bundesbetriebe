@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "begrüssen die Zielsetzungen und die Stossrichtungen des Vorentwurfs",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Strafbestimmung Art. 74h streichen",
+  "Meldepflicht nur für Angriffe auf eigene Infrastruktur",
+  "Cybervorfall-Definition präzisieren (tatsächlich führt)"
+ ],
+ "beleg_zitat": "Art. 74h ist komplett zu streichen",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Sunrise UPC begrüsst die Vorlage im Grundsatz, verlangt aber die komplette Streichung der Strafbestimmung und eine Beschränkung der Meldepflicht für Internet Access Provider. Diese Anträge betreffen als Betreiberin kritischer Infrastruktur ihr Kerngeschäft und die Pflichten direkt, daher grundlegende Vorbehalte.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9240,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 460
+}

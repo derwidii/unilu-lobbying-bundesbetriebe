@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "keine proprietären Systeme, Abstimmung mit DigiSanté",
+  "Handschriftliche Rezepte in Ausnahmefällen",
+  "Tarifarische Abbildung digitaler Leistungen"
+ ],
+ "beleg_zitat": "Diese Zielsetzung begrüsst und unterstützt der sgv ausdrücklich.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der SGV hat eine eigene Stellungnahme eingereicht (Brief 1) und steht im Teilnehmerverzeichnis. Er unterstützt die Digitalisierung und die Stossrichtung und verlangt nur punktuelle Änderungen, die keine Kernelemente der Vorlage betreffen; zum elektronischen Medikationsplan positioniert er sich bewusst nicht abschliessend. Der Brief enthält auch Fremdtext (BAG-Begleitschreiben, Eingabe einer Patientenorganisation), daher nur teilweise korrekte Zuordnung.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 11606,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 495
+}

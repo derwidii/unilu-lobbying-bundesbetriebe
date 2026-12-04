@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "direkt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Die beiden zugeordneten Briefe stammen vom Schweizerischen Gewerbeverband und vom Verband der Edelmetallfabrikanten und -händler (ASFCMP), nicht von der FINMA. Im Ergebnisbericht wird die FINMA nur als Aufsichtsbehörde bzw. mit ihrer Verordnung (GwV-FINMA) erwähnt, und es werden ihr keine Aussagen zugeschrieben. Die Vorlage betrifft sie direkt als Aufsichtsbehörde.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9398,
+ "_cache_write_tokens": 4600,
+ "_cache_read_tokens": 0,
+ "_output_tokens": 369
+}

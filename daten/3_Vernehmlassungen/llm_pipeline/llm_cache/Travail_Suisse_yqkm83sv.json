@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Mindeststeuer für alle Unternehmen",
+  "Mehreinnahmen für Infrastruktur, Soziales und AHV statt Standortattraktivität",
+  "Keine Senkung der Einkommenssteuer"
+ ],
+ "beleg_zitat": "Travail.Suisse und SGB fordern, dass die Mindeststeuer für alle Unternehmen gilt",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Travail.Suisse hat eine eigene Stellungnahme eingereicht und kündigt an, die Vorlage allenfalls zu bekämpfen. Sie verlangt die Ausdehnung der Mindeststeuer auf alle Unternehmen und eine soziale Verwendung der Mehreinnahmen, was über die Vorlage hinausgeht und ein Kernelement (Geltungsbereich, Mittelverwendung) betrifft.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4600,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 468
+}

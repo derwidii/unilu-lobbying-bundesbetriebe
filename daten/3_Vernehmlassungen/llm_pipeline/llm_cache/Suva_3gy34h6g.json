@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "keine_gesamtbeurteilung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Kostenfolgen für Militärversicherung berücksichtigen"
+ ],
+ "beleg_zitat": "Führt aber die Ausweitung des Obligatoriums zu einer höheren Anzahl dienstwilliger Frauen, wie dies im erläuternden Bericht vermutet wird, sind finanzielle Auswirkungen auf die Militärversicherung zu erwarten.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Abteilung Militärversicherung der Suva äussert sich per Brief zu möglichen Kostenfolgen, stellt aber keinen materiellen Antrag und nimmt keine erkennbare Haltung zur Vorlage ein; sie bittet nur um Berücksichtigung der finanziellen Auswirkungen. Die Militärversicherung ist durch den Versicherungsschutz beim Orientierungstag direkt betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1417,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 461
+}

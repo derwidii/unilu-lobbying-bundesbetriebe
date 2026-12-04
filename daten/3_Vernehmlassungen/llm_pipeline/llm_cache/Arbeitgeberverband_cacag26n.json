@@ -1,0 +1,20 @@
+{
+ "teilnahme": "verzicht",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "keine",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "Da das Vernehmlassungsverfahren zum Verpflichtungskredit für die Abgeltung von Leistungen des regionalen Personenverkehrs für die Jahre 2026 – 2028 unsere Mitglieder nicht tangiert, verzichtet der Schweizerische Arbeitgeberverband auf eine Stellungnahme zu dieser Vernehmlassung.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der Brief stammt vom Schweizerischen Arbeitgeberverband und erklärt ausdrücklich den Verzicht auf eine Stellungnahme. Der Ergebnisbericht listet den SAV zwar unter den sich Äussernden, der Brief ist aber eindeutig ein Verzicht. Die Vorlage betrifft den Verband nicht.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4882,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 437
+}

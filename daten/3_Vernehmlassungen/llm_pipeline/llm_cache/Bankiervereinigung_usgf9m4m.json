@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Zuwarten mit Implementierung bis Klarheit in EU/USA/UK (Geleitzugverfahren)",
+  "Senkung der Risikogewichtszuschläge für vermietete Wohnliegenschaften",
+  "Aufhebung der institutsspezifischen Pillar-1-Ermessensspielräume der FINMA"
+ ],
+ "beleg_zitat": "Vor diesem Hintergrund unterstützen wir im Grundsatz das vorgesehene Paket, erwarten aber substanzielle Anpassungen und Klärungen in zentralen Punkten.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBVg unterstützt das Paket im Grundsatz, verlangt aber substanzielle Änderungen bei Kapitalanforderungen (Risikogewichte, Zeitpunkt der Inkraftsetzung, Wettbewerbsfähigkeit), die das Kerngeschäft ihrer Mitglieder direkt betreffen. Der Ergebnisbericht zählt sie zur grundsätzlichen Unterstützung; nach Codebuch ist es wegen Kriterium b dennoch grundlegende Vorbehalte.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8940,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 568
+}

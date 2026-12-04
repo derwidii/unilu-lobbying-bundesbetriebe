@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Unterstützung der Änderung der WACC-Methode",
+  "Tiefere Netzkosten für Konsumenten"
+ ],
+ "beleg_zitat": "Travail.Suisse, l’organisation faîtière indépendante des travailleurs et travailleuses, soutient la modification de la méthode de calcul du coût moyen pondéré du capital investi dans le réseau électrique.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Travail.Suisse unterstützt in ihrem Brief die Änderung der WACC-Methode, stellt keine materiellen Anträge und verzichtet auf technische Details. Der Ergebnisbericht nennt sie unter den Befürwortern der Methodenänderung und des TMR-Ansatzes. Beide Briefe sind identisch und stammen vom Akteur.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4177,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 417
+}

@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "lehnten ... die Vorlagen entschieden ab",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Rückweisung und umfassende Überarbeitung",
+  "Verhältnismässigkeit und gesetzeskonforme Kategorisierung",
+  "Keine Mehrbelastung der Unternehmen/KMU"
+ ],
+ "beleg_zitat": "economiesuisse lehnt die vorgeschlagenen Anpassungen an VÜPF und VD-ÜPF mit Nachdruck ab.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse lehnt in ihrem eigenen Brief beide Vorlagen mit Nachdruck ab und fordert Rückweisung und grundlegende Überarbeitung. Der Ergebnisbericht bestätigt, dass economiesuisse die Vorlagen entschieden ablehnte. Betroffen ist der Verband als Wirtschaftsdachverband nur indirekt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7456,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 454
+}

@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "keine_gesamtbeurteilung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Gegenseitige Anerkennung der Schweizer E-ID und ausländischer E-IDs"
+ ],
+ "beleg_zitat": "Die Mitte, GRI, Samsung, sgv-usam, SSR, Travail.Suisse und die Zürcher Handelskammer halten fest, dass es aufgrund der starken gesellschaftlichen und wirtschaftlichen Verflechtun- gen",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Travail.Suisse steht im Verzeichnis der Eingaben und wird im Ergebnisbericht in einer Aufzählung zu Art. 27 genannt (gegenseitige Anerkennung). Eine Gesamtbeurteilung ist im Material nicht erkennbar; ein Brief liegt nicht vor.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1530,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 437
+}

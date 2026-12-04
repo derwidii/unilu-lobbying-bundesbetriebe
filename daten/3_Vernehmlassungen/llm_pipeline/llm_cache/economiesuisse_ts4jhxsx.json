@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "lehnen den VE-BGeM grundsätzlich oder weitgehend ab",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Service public redimensionieren, Gebührengelder zurückfahren und neu verteilen",
+  "Fernsehprogramme ohne Leistungsauftrag vom Geltungsbereich ausnehmen",
+  "Keine zusätzlichen Werbeverbote und kein Ausbau der indirekten Medienförderung"
+ ],
+ "beleg_zitat": "economiesuisse ist der Ansicht, dass die Vernehmlassungsvorlage zum BGeM den Ansprüchen an ein schlankes, modernes Service public-Gesetz nicht genügt.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse hat einen eigenen Brief eingereicht und lehnt den Entwurf grundsätzlich ab. Der Ergebnisbericht nennt sie unter denen, die den VE-BGeM grundsätzlich oder weitgehend ablehnen. Als Dachverband der Wirtschaft ist sie nur indirekt betroffen, ihr Anliegen ist ordnungspolitisch-regulatorisch.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10332,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 525
+}

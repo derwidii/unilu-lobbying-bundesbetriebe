@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Biodiversitätsförderflächen vollständig anrechnen, keine strengeren Auflagen für die Landwirtschaft",
+  "Kein Sachplan ökologische Infrastruktur (Kantonshoheit)",
+  "Jagdgesetz-Artikel und Baukultur streichen"
+ ],
+ "beleg_zitat": "Wir können diesen Gegenvorschlag nur akzeptieren, wenn unsere Forderungen berücksichtigt und die Vorlage entsprechend angepasst wird.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 2 stammt vom Schweizer Bauernverband selbst; Brief 1 ist von der Junglandwirtekommission, einer Untereinheit des SBV, und inhaltlich identisch. Der SBV akzeptiert den Gegenvorschlag nur bei Anpassungen und lehnt mit dem Sachplan ein Kernelement als inakzeptabel ab. Zudem verlangt er Änderungen bei Anrechnung und Auflagen für Biodiversitätsflächen, die das Kerngeschäft der Landwirtschaft betreffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 12479,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 556
+}

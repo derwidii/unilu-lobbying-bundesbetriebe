@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "Insgesamt eher kritisch bis ablehnend",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Differenzierte Regulierung für nicht systemrelevante Institute in Verordnung verankern",
+  "Normenkonzept/Eckwerte durch Bundesrat festlegen",
+  "Art. 12 Abs. 1 (Selbstregulierung) streichen"
+ ],
+ "beleg_zitat": "stimmt der der Finmav nur zu, wenn beide Anliegen vollständig berücksichtigt werden.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGV hat einen eigenen Brief eingereicht und macht seine Zustimmung von zwei zusätzlichen Kernanliegen abhängig (differenzierte Regulierung, Normenkonzept), verlangt also deutlich mehr als die Vorlage und die Streichung von Bestimmungen. Der Ergebnisbericht ordnet ihn als eher kritisch bis ablehnend ein, eine Ablehnung als Ganzes liegt aber nicht vor. Der Verband ist als Dachverband der KMU nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9066,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 538
+}

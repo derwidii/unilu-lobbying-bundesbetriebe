@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Streichung Protokollierungspflicht (Art. 3)",
+  "Streichung Bearbeitungsreglemente (Art. 4, 5)",
+  "Streichung Meldepflicht Art. 32 Abs. 1 mangels gesetzlicher Grundlage"
+ ],
+ "beleg_zitat": "Die SNB unterstützt die allgemeine Stossrichtung des neuen Datenschutzgesetzes",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SNB unterstützt die Stossrichtung des nDSG, beantragt aber die Streichung zahlreicher Kernbestimmungen der Verordnung (Protokollierung, Bearbeitungsreglement, Meldepflicht) wegen fehlender gesetzlicher Grundlage. Das betrifft Kernelemente der Vorlage, deshalb grundlegende Vorbehalte. Die Betroffenheit ist als Datenbearbeiterin indirekt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 11360,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 490
+}

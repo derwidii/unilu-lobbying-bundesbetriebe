@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Bestehende Schwellenwerte beibehalten",
+  "Prinzipienbasierte Regulierung, kein Swiss Finish gegenüber EU",
+  "Comply or Explain beibehalten"
+ ],
+ "beleg_zitat": "Der Entwurf muss umfassend überarbeitet werden, um die internationale Kompatibilität zu gewährleisten, ohne die EU-Vorgaben unreflektiert zu übernehmen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse hat einen eigenen Brief eingereicht. Der Verband unterstützt eine Revision im Grundsatz, lehnt aber Kernelemente (Schwellenwerte, Aufhebung von Comply or Explain, enge EU-Orientierung, GV-Abstimmung) ab und verlangt eine umfassende Überarbeitung. Das entspricht grundlegenden Vorbehalten.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10170,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 463
+}

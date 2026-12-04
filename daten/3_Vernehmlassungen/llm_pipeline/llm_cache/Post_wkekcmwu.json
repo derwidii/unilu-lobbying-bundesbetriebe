@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Mass halten bei Kostenpflicht (Art. 30a) und Art. 35i",
+  "Umkehr der Beweislast bei Verwertung (Art. 30d)",
+  "Klärung Rückforderung vorgezogener Recyclingbeiträge (Art. 32ater)"
+ ],
+ "beleg_zitat": "Die Post schätzt die Stossrichtung des in die Vernehmlassung geschickten Vorentwurfs zur Stärkung der Schweizerischen Kreislaufwirtschaft grundsätzlich positiv ein",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Post unterstützt die Stossrichtung und stellt punktuelle, präzisierende Anträge (Mass halten, Differenzierung der Verwertung, Klärung Recyclingbeiträge). Diese berühren weder ein Kernelement der Vorlage noch das Kerngeschäft der Post wesentlich. Betroffen ist sie als Unternehmen (Printerzeugnisse, Logistik, Immobilien) wie viele andere.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10930,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 516
+}

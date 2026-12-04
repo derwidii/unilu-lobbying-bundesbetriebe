@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Keine finanzielle Heranziehung der Sozialversicherer (Art. 43 Abs. 5bis KVG)",
+  "Suva-Reha-Kliniken: UVG geht als lex specialis dem EPDG vor",
+  "Keine fixe Aufteilung der Finanzhilfen"
+ ],
+ "beleg_zitat": "Mit dem Verweis auf Art. 43 Abs. 5bis KVG ist die Konstellation möglich, dass er die Sozialversicherer bei Finanzierungslücken heranzieht. Dies lehnen wir ab.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Suva hat eine eigene Stellungnahme eingereicht und lehnt eine finanzielle Beteiligung der Sozialversicherer ab. Sie verlangt zudem, dass für ihre Reha-Kliniken das UVG dem EPDG vorgeht. Beides betrifft Finanzierung und Auftrag der Suva direkt, daher grundlegende Vorbehalte nach Kriterium b.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10615,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 510
+}

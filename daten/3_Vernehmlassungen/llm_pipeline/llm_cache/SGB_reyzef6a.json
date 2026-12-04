@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Prüfung der Aufnahme psychosozial bedingter Berufskrankheiten (Burnout, Stresskrankheiten)"
+ ],
+ "beleg_zitat": "Die SPS, der SGB, die SGARM und die FMH unterstützen die vorgesehenen Anpassungen, regen aber an, die Aufnahme von Berufskrankheiten, die einen psychosozialen Ursprung haben wie Burnout und andere Stresskrankheiten, in die Liste zu prüfen.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGB Unterstützung der Anpassungen zu, mit der Anregung, psychosoziale Erkrankungen zu prüfen. Das ist eine Ausweitung über die Vorlage hinaus (Kriterium c), allerdings nur als Prüfanregung, daher Zweifel zwischen Zustimmung mit Änderungen und Vorbehalten.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2193,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 502
+}

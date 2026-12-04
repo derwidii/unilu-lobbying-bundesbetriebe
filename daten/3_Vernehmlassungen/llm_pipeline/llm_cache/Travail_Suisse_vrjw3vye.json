@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "Vorbehaltlose Zustimmung zur Vorlage",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Verbot gemischter Kassen",
+  "Strafbestimmung (Minderheit II)",
+  "Transparenz auch im VVG-Bereich, falls kein Verbot"
+ ],
+ "beleg_zitat": "Auch Travail.Suisse vertritt den Standpunkt, eine Umsetzung der Vorlage stärke die Glaubwürdigkeit des Systems, da die hohen Löhne der Krankenkassenchefs weder wirtschaftlich noch moralisch zu rechtfertigen seien",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht ordnet Travail.Suisse der vorbehaltlosen Zustimmung zu. Gleichzeitig unterstützt der Verband die Minderheitsanträge (Strafbestimmung, Verbot gemischter Kassen, Transparenz im VVG-Bereich) und verlangt damit mehr als die Vorlage (Kriterium c). Nach Codebuch ergibt das grundlegende Vorbehalte.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4788,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 540
+}

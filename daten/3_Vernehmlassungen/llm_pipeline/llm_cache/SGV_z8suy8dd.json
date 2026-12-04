@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "keine_gesamtbeurteilung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Gemeinden und Gewerbe bei Information und Kommunikation besonders einbeziehen"
+ ],
+ "beleg_zitat": "SVP SO, SVP Olten-Gösgen, SGV und drei Einzelpersonen fordern, Gemeinden und andere betroffene Akteurinnen und Akteure bei Informations- und Kommunikationsmassnahmen besonders einzubeziehen",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGV eine Eingabe zu: Verzicht auf den Fragenkatalog und die Forderung, Gemeinden bei der Kommunikation einzubeziehen. Der Verzeichnis-Eintrag bestätigt die Teilnahme. Die beiden Briefe stammen vom Solothurner Gewerbeverband und vom Gemeindeverband, nicht vom Gewerbeverband. Eine klare Gesamthaltung ist nicht erkennbar, und die Forderung ist nur eine Anregung zur Kommunikation.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9812,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 527
+}

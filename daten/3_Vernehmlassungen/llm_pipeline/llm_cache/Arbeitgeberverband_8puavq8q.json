@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Wir begrüssen die angedachten Änderungen der Bundesstatistikverordnung und haben keine weiteren Inputs.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 1 ist die E-Mail des Schweizerischen Arbeitgeberverbands, der die Änderungen begrüsst und keine weiteren Inputs hat, also Zustimmung ohne Anträge. Brief 2 ist die Erratum-Mitteilung des BFS und stammt nicht vom Akteur.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3789,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 341
+}

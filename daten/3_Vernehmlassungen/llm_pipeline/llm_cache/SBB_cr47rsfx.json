@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Ziel Unternehmensverantwortung konkretisieren",
+  "Infrastruktur bei Klimarisiken erwähnen",
+  "Finanzierung Biodiversitätsmassnahmen klären"
+ ],
+ "beleg_zitat": "Die SBB unterstützt die Schwerpunktthemen und Stossrichtungen der Strategie.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBB unterstützt die Strategie ausdrücklich und stellt nur punktuelle Textergänzungsanträge (Unternehmensverantwortung, Klimarisiken). Der Hinweis auf die fehlende Finanzierung der Biodiversitätsmassnahmen in der Leistungsvereinbarung ist kein Antrag zur Vorlage, daher keine grundlegenden Vorbehalte.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7207,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 437
+}

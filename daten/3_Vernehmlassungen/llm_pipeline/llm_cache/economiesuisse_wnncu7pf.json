@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Art. 25a Abs. 4 streichen",
+  "Art. 25b: 102 Prozent und Kompensation über Kantonsgrenzen",
+  "Art. 25f Abs. 2 und Art. 32bis Abs. 2 anpassen bzw. streichen"
+ ],
+ "beleg_zitat": "Der vorliegende Entwurf der Verordnung durch die Verwaltung überschreitet an mehreren Stellen den Gesetzeswillen, was aus ordnungspolitischer Sicht inakzeptabel ist.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse unterstützt den Trennungsgrundsatz und einzelne Punkte, bezeichnet den Entwurf aber an mehreren Stellen als gesetzeswidrig. Sie verlangt Änderungen an Kernelementen der Verordnung: Stabilisierungsziel, Kompensation, Streichung von Art. 25a Abs. 4 und Art. 25c Abs. 5. Das sind mehr als punktuelle Anpassungen und ergibt grundlegende Vorbehalte nach Kriterium a.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10656,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 546
+}

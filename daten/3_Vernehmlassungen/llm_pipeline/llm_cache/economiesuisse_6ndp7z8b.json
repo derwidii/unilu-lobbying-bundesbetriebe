@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Rückzahlbare Darlehen statt Defizitdeckung",
+  "Keine Marktverzerrung und Gleichbehandlung im Güterverkehr",
+  "Schuldentilgung FinöV bis 2030 einhalten"
+ ],
+ "beleg_zitat": "economiesuisse befürwortet die finanzielle Unterstützung des öffentlichen Verkehrs und des Schienengüterverkehrs durch den Bund grundsätzlich.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Economiesuisse unterstützt die Stossrichtung, fordert aber Anpassungen bei den Instrumenten (Darlehen statt Defizitdeckung, Anreize, Marktneutralität). Als Dachverband ist sie nicht Gegenstand der Vorlage und nur indirekt betroffen; die Anträge berühren weder ihr Kerngeschäft noch ein Kernelement grundlegend.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5549,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 474
+}

@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Zugang der Vorsorgeeinrichtungen zu zentralen AHV-Registern",
+  "Ablehnung Präzisierung Aufgaben Experte/Auskunftspflicht oberstes Organ",
+  "Verzicht auf Einzug Aufsichtsabgabe durch Sicherheitsfonds"
+ ],
+ "beleg_zitat": "IZS und Publica beantragen, auf die Einführung der Bestimmung zu verzichten.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt Publica mehrere Aussagen zu: Sie lehnt Änderungen zu Aufgaben des Experten, Auskunftspflicht und Aufsichtsabgabe ab und fordert Registerzugang. Diese Anträge betreffen ihre Tätigkeit als Vorsorgeeinrichtung direkt und gehen teils über die Vorlage hinaus. Eine Gesamtbeurteilung ist nicht erkennbar, daher grundlegende Vorbehalte.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4608,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 540
+}

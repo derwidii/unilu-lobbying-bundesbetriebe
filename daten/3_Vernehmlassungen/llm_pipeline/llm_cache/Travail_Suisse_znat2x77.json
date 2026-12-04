@@ -1,0 +1,20 @@
+{
+ "teilnahme": "verzicht",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "Besten Dank für die Unterlagen. Wir verzichten auf die Stellungnahme.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Travail.Suisse (Präsident [Name entfernt]) teilte der EZV per E-Mail ausdrücklich mit, auf eine Stellungnahme zu verzichten. Die Fragebogen im zweiten Brief stammen von anderen Organisationen (Verband öV, ATE) und sind dem Akteur nicht zuzurechnen; der Ergebnisbericht erwähnt ihn nicht.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6020,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 360
+}

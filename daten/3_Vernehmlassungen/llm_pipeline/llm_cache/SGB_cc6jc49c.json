@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Keine Erhöhung der Altersgrenze für Helikopterpiloten",
+  "Keine Delegation von Flugsicherungsdiensten an ausländische Anbieter",
+  "Arbeitsbedingungen und Löhne schützen"
+ ],
+ "beleg_zitat": "Les associations s'opposent fermement à l'élévation de l'âge de retraite des pilotes d'hélicoptères.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGB hat einen eigenen Brief eingereicht. Er lehnt die Erhöhung des Pilotenalters (eines der Motionsthemen und Kernelement der Vorlage) und die Öffnung für ausländische Flugsicherungsanbieter ab. Er begrüsst aber Besitzstandsgarantie, Just Culture und die Transparenzausnahme, daher keine Ablehnung der Gesamtvorlage.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8473,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 469
+}

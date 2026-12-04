@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Keine Erhöhung der Liquiditätsanforderungen",
+  "Kalibrierung neu vornehmen",
+  "Schweiz-spezifische Voraussetzungen (kein PLB) berücksichtigen"
+ ],
+ "beleg_zitat": "Wir bitten Sie daher, den berechtigten Anliegen der Banken Rechnung zu tragen, auf die Schweiz- spezifischen Voraussetzungen besser Rücksicht zu nehmen und die Kalibrierung neu vorzunehmen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse unterstützt das Ziel der Stabilität, lehnt aber die Erhöhung der Liquiditätsanforderungen ab und verlangt eine Neukalibrierung, also eine grundlegende Änderung des Kernelements der Vorlage. Sie lehnt die Vorlage nicht als Ganzes ab und unterstützt die SBVg-Stellungnahme vollumfänglich. Betroffen ist sie nur indirekt, als Wirtschaftsdachverband.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9300,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 526
+}

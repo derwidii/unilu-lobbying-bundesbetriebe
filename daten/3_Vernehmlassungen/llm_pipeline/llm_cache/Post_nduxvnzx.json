@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Weniger Regulierungsdichte bei technischen Vorgaben",
+  "Service-Modelle (SaaS) in Anschubfinanzierung einbeziehen",
+  "Unterstützungslimitierung auf zwei Gemeinschaften pro Kanton aufheben"
+ ],
+ "beleg_zitat": "Die Post steht dem EPDG wie auch dem Ausführungsrecht positiv gegenüber und unterstützt das Vorhaben.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Post CH AG unterstützt das Ausführungsrecht ausdrücklich und verlangt Änderungen bei technischen Vorgaben, Identifikationsmitteln und Finanzhilfen. Als künftige Anbieterin ist sie betroffen, die Anträge berühren aber weder ein Kernelement der Vorlage noch ihr Kerngeschäft oder ihre Finanzierung wesentlich. Daher zustimmung_mit_aenderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10809,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 492
+}

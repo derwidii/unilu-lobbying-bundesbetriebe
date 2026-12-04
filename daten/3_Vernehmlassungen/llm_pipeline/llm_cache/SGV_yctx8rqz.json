@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Unterstützung der Präzisierungsvorschläge des VSG"
+ ],
+ "beleg_zitat": "Der sgv befürwortet die Revision und weist auf die Eingabe des Verbands der Schweizerischen Gasindustrie hin. Der sgv unterstützt die dort gemachten Präzisierungsvorschläge.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 2 stammt vom SGV und befürwortet die Revision, unterstützt aber die Präzisierungsvorschläge des Gasindustrieverbands. Diese sind punktuell, daher Zustimmung mit Änderungen. Brief 1 ist nur das Deckblatt des BFE mit der Liste der Stellungnahmen und stammt nicht vom SGV.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3336,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 426
+}

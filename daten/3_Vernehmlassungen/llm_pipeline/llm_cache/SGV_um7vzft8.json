@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "die SPS, der SSV und der SGV- USAM sind mit der Vorlage einverstanden, ohne detaillierter auf diese einzugehen oder weitergehend Stellung zu nehmen.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGV-USAM ausdrücklich die Zustimmung zur Vorlage ohne weitere Ausführungen zu. Der zugeordnete Brief stammt vom Schweizerischen Gemeindeverband (ebenfalls SGV), also von einem anderen Absender, und zählt nicht.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2368,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 374
+}

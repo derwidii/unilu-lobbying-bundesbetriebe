@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "lehnen den Entwurf klar ab oder stehen ihm sehr kritisch gegenüber",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Protokollierungspflicht und Bearbeitungsreglement (Art. 3, 4) ersatzlos streichen",
+  "Swiss Finish ablehnen, fehlende Gesetzesgrundlage",
+  "Umsetzungsfrist von mindestens einem Jahr"
+ ],
+ "beleg_zitat": "Der Schweizerische Gewerbeverband sgv lehnt die vorliegende Version ab und begründet das wie folgt:",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der sgv hat einen eigenen Brief eingereicht, in dem er die Vorlage ausdrücklich ablehnt. Der Ergebnisbericht führt ihn unter den Organisationen, die den Entwurf klar ablehnen oder sehr kritisch sehen. Als KMU-Dachverband ist er als Unternehmensvertreter indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 11161,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 471
+}

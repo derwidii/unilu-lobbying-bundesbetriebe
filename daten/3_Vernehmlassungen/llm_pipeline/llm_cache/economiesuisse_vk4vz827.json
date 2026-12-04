@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Technologieneutrale Begriffe (Wertrechte mit öffentlichem Glauben / Wertrechteregister)",
+  "Aussonderung bei Sammelverwahrung explizit zulassen",
+  "Schnittstelle zum Bucheffektengesetz klären"
+ ],
+ "beleg_zitat": "economiesuisse begrüsst die gelungene Vorlage bzw. den Entwurf für einen zivilrechtlichen Rahmen für Token und andere DLT-Anwendungen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse hat einen eigenen Brief eingereicht, begrüsst die Vorlage und verlangt nur punktuelle, präzisierende Änderungen (Begriffe, Aussonderung, Schnittstelle BEG). Kernelemente werden nicht in Frage gestellt; als Wirtschaftsdachverband ist der Verband nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7502,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 465
+}

@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Eisenbahninfrastrukturen von der Kompensationspflicht ausnehmen"
+ ],
+ "beleg_zitat": "Die SBB beantragen, die Eisenbahninfrastrukturen von der Kompensationspflicht auszunehmen.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt den SBB den Antrag zu, die Eisenbahninfrastrukturen von der Kompensationspflicht auszunehmen; zudem stehen sie im Teilnehmerverzeichnis. Der Antrag betrifft den Kernbereich (Infrastrukturbau und Kosten) der SBB und einen Kernbestandteil der Vorlage (Kompensationsansatz), daher grundlegende Vorbehalte nach Kriterium b. Eine Gesamtbeurteilung fehlt im Material.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2353,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 468
+}

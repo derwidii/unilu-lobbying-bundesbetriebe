@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Nördlich Lägern rasch zurückstellen",
+  "Keine Verzögerungen und Kosten",
+  "Deutsche Einbindung nicht ausbauen"
+ ],
+ "beleg_zitat": "Die Festlegung der Standortgebiete in der 2. Etappe sowie die Festlegung der in der 3. Etappe weitergehend zu untersuchenden Standorte sind aus Sicht von economiesuisse nachvollziehbar.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "economiesuisse hat einen eigenen Brief eingereicht, der die Festlegungen nachvollziehbar findet und nur Effizienz, Zurückstellung von Nördlich Lägern und straffe Führung fordert. Der zweite zugeordnete Brief stammt vom Energieforum Nordwestschweiz und zählt nicht. Der Verband ist als Dachverband nur indirekt betroffen. Die Anträge berühren keine Kernelemente der Vorlage, daher zustimmung_mit_aenderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10752,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 507
+}

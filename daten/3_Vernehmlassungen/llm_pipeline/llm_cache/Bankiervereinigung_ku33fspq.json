@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Funktionale und personelle Trennung von Aufsicht und Regulierung in der FINMA",
+  "Differenzierte Regulierung mit De-Minimis-Ausnahmen",
+  "Streichung des öffentlichen Konsultationsprozesses bei Selbstregulierung (Art. 12 Abs. 1)"
+ ],
+ "beleg_zitat": "Aus Sicht der Branche ist das überragende Anliegen eine Trennung von Aufsichts- und Regulierungsfunktion der FINMA zu erreichen.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBVg begrüsst den Entwurf im Grundsatz, verlangt aber als überragendes Anliegen eine Trennung von Aufsicht und Regulierung in der FINMA, was deutlich mehr als die Vorlage ist und ein Kernelement (Regulierungsorganisation) betrifft. Zudem fordert sie Streichung von Art. 12 Abs. 1 und Genehmigung des Berichts durch den Bundesrat. Als Branchenverband der beaufsichtigten Banken ist sie von der Verordnung indirekt betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7387,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 573
+}

@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Pauschalentschädigung und Plafonierung ersatzlos streichen",
+  "Einzelfallentschädigung (Status quo) beibehalten",
+  "Sonderaufwendungen weiterhin nach Zeitaufwand entschädigen"
+ ],
+ "beleg_zitat": "lehnt Swisscom deshalb die vorliegende Vernehmlassungsvorlage bereits dem Grundsatz nach ab, soweit die Überwachungs- und Auskunftsleistungen der Mitwirkungspflichtigen neu im Rahmen einer Pauschalierungslösung",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Swisscom (Schweiz) AG lehnt die Vorlage im Brief dem Grundsatz nach ab, soweit sie Pauschalentschädigungen für Mitwirkungspflichtige vorsieht, und verlangt Streichung der entsprechenden Bestimmungen. Der Ergebnisbericht nennt Swisscom unter jenen, die die Entschädigungsbestimmungen ablehnen. Die Ablehnung ist an die Pauschallösung geknüpft, betrifft aber den Kern der Vorlage.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 11233,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 539
+}

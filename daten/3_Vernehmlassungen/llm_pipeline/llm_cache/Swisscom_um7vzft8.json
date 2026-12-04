@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Längere Umsetzungsfristen (+24 Monate)",
+  "Vorbehalt der technischen Machbarkeit in Art. 27/28/28a FDV",
+  "Länderspezifische Identifikatoren und Standards in der TAV statt Verordnung"
+ ],
+ "beleg_zitat": "Swisscom teilt die Einschätzung des Bundesrates, wonach der Erreichbarkeit der Notrufdienste besondere Beachtung geschenkt werden muss und sich für die Weiterentwicklung des Notrufzugangs entsprechende Anpassungen aufdrängen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Swisscom unterstützt die Vorlage und die Stossrichtung, beantragt aber punktuelle Anpassungen: längere Fristen, Vorbehalt der technischen Machbarkeit, Ergänzungen bei Identifikatoren. Diese berühren weder ein Kernelement der Vorlage noch grundlegend das Kerngeschäft. Der Ergebnisbericht nennt Swisscom unter den Befürwortern mit materiellen Anpassungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8765,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 540
+}

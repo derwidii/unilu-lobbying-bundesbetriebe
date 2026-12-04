@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Keine Erhöhung der Teilzweckbindung, vollständige Rückverteilung der CO2-Abgabe an die Bevölkerung",
+  "Mehr Ambition, öffentliche Investitionsprogramme und zusätzliche Massnahmen",
+  "Mieterschutz bei Förderung, EHS-Betreiber von Rückerstattung ausschliessen"
+ ],
+ "beleg_zitat": "Der SGB spricht sich deshalb nicht nur gegen die Erhöhung der Teilzweckbindung der CO2-Abgabe aus, sondern fordert vielmehr die endgültige Aufhebung dieser zweckfremden Mittelverwendung.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGB begrüsst die rasche neue Vorlage, lehnt aber die Erhöhung der Teilzweckbindung der CO2-Abgabe (Kernelement) ab und verlangt deutlich weitergehende Klimamassnahmen. Daher grundlegende Vorbehalte nach den Kriterien a und c. Der SGB ist als Gewerkschaftsbund nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10586,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 559
+}

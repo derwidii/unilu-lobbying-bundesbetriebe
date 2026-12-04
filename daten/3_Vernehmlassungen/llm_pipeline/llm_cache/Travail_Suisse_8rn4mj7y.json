@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Benchmark auch mit Arbeitsbedingungen und Arbeitssicherheit",
+  "Keine Öffnung der Vertriebsinfrastruktur für Dritte",
+  "Keine Veröffentlichung der Benchmark-Ergebnisse"
+ ],
+ "beleg_zitat": "Travail.Suisse soutient l'introduction d'un benchmark national, à condition qu'il soit réalisé de manière équitable et correcte.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Travail.Suisse hat einen eigenen Brief eingereicht und unterstützt die Vorlage im Wesentlichen (Ergebnisbericht: «unterstützen mehrheitlich»). Anträge zu Benchmark-Kriterien, Veröffentlichung und Vertriebsöffnung sind punktuell und betreffen keine Kernelemente der Vorlage. Als Dachverband der Arbeitnehmenden ist der Akteur nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8171,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 495
+}

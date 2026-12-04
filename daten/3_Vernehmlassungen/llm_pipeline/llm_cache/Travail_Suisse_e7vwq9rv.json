@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Verbundpartner in Governance einbinden",
+  "berufsorientierte Weiterbildung aufnehmen",
+  "Mitwirkungsrechte und Sozialpartner bei Personalverordnung"
+ ],
+ "beleg_zitat": "Grundsätzlich stehen wir dem Entwurf positiv gegenüber.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Travail.Suisse steht im Teilnehmerverzeichnis und hat einen eigenen Brief eingereicht. Er begrüsst den Entwurf grundsätzlich und beantragt punktuelle Präzisierungen (Anhörung der Verbundpartner, Weiterbildung, Zulassung, Mitwirkung, Sozialpartner), die keine Kernelemente berühren. Als Dachverband der Arbeitnehmenden ist er nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3214,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 459
+}

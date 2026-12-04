@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Reales Finanzwachstum von 3,4 %",
+  "Pilotprogramm für soziale Innovationen",
+  "Weiterbildung als Schwerpunkt"
+ ],
+ "beleg_zitat": "Ein Finanzwachstum über 2,5 % wird von folgenden Vernehmlassungsteilnehmenden gewünscht: FR, bikoa, ch++, SAJV, pusch und SDSN (real 3,5 %), GR (zwischen real 2,5 % und 3,5 %), Travail.Suisse und transfair (real 3,4 %)",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt Travail.Suisse Aussagen zu: Begrüssung der Weiterbildung, Kritik an der Finanzierung und Forderung nach realem Wachstum von 3,4 % sowie einem Pilotprogramm für soziale Innovationen. Dies geht deutlich über die Vorlage hinaus (Kriterium c). Kein Brief vorhanden, daher Ableitung nur aus dem Bericht.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3998,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 538
+}

@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Finanzierung der 13. AHV-Rente per 1.1.2026 sichern",
+  "Unterschied Kapital/Vermögen und Liquidität berücksichtigen",
+  "Jährliche Auszahlung erhöht Liquiditäts- und Gegenparteirisiko"
+ ],
+ "beleg_zitat": "eine Verzögerung der Finanzierung der 13. AHV-Rente über den 1. Januar 2026 hinaus würde nicht nur eine kürzere Lebensdauer des AHV-Fonds und eine Gefährdung seiner Rolle, sondern auch beträchtliche Ertragsreduktionen",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "compenswiss äussert sich in eigenem Brief aus Sicht der Vermögensverwaltung und verlangt die gesicherte Zusatzfinanzierung ab 2026 sowie Berücksichtigung der Liquiditätsrisiken bei jährlicher Auszahlung. Dies betrifft direkt Finanzierung und Kerngeschäft (Vermögensverwaltung des AHV-Fonds), ohne die Vorlage abzulehnen. Eine Kategorie im Ergebnisbericht fehlt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9680,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 581
+}

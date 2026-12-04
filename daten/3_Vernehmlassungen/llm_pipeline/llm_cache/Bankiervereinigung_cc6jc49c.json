@@ -1,0 +1,20 @@
+{
+ "teilnahme": "teilnahme_ohne_inhalt",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "keine",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Die SBVg wird im Ergebnisbericht in der Fussnote zu den teilnehmenden Dachverbänden der Wirtschaft aufgeführt und steht im Verzeichnis der Adressaten und Teilnehmenden. Es gibt aber keinen Brief und keine inhaltliche Aussage, die ihr zugeschrieben wird. Die Vorlage hat keinen erkennbaren Bezug zum Bankensektor.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1881,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 347
+}

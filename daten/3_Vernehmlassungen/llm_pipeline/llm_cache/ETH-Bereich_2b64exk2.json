@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Der Ergebnisbericht erwähnt den ETH-Bereich nicht. Brief 1 stammt vom Schweizerischen Gewerkschaftsbund und Brief 2 von der Eidgenössischen Kommission für nukleare Sicherheit; beide erwähnen ETH-Institutionen nur als Studienautoren. Eine Stellungnahme des ETH-Bereichs liegt nicht vor.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7334,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 326
+}

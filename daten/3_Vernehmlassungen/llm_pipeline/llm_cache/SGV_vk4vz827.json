@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Technologieneutralität statt Beschränkung auf DLT",
+  "Keine Bewilligungspflicht für DLT-Handelssysteme, nur freiwillig",
+  "Aussonderung für alle verwahrten Token"
+ ],
+ "beleg_zitat": "Die Vorlage verletzt die Technologieneutralität.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der sgv hat einen eigenen Brief eingereicht. Er begrüsst die Stossrichtung und die Konkursregeln, verlangt aber grundlegende Änderungen an Kernelementen: Technologieneutralität statt DLT-Beschränkung, Wertrecht-Konzept, freiwillige statt obligatorische Bewilligung und Verzicht auf Normendelegation. Der Brief enthält zusätzlich ein Schreiben von Bär & Karrer, das nicht vom sgv stammt, daher ist die Zuordnung nur teilweise korrekt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10710,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 480
+}

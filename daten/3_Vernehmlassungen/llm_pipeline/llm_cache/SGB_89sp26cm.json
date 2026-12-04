@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "stimmen dem Gesetzesentwurf vollumfänglich oder grundsätzlich zu",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Regulierung von Banken und Finanzplatz grundsätzlich überdenken"
+ ],
+ "beleg_zitat": "Bezüglich der im Bericht zur Bankenstabilität geplanten Änderungen fordert der SGB daher die Regulierung von Banken und Finanzplatz grundsätzlich zu überdenken.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt den SGB unter jenen, die dem Entwurf vollumfänglich oder grundsätzlich zustimmen. Seine Forderung zielt auf die Bankenregulierung allgemein (Bericht zur Bankenstabilität) und nicht auf ein Kernelement der Vorlage; daher Zustimmung mit Änderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2381,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 455
+}

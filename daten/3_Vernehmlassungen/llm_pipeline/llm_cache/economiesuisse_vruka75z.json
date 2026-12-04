@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Anschlussförderung alpine Photovoltaik (Spezialauktionen ab 2026)",
+  "KHV: nur Kernbrennstoffe für herabgesetzte Deckung massgebend",
+  "PV-Anlagen bis 600 W von Abnahme- und Vergütungspflicht ausnehmen"
+ ],
+ "beleg_zitat": "Generell begrüssen wir die vorgeschlagenen Anpassungen und möchten aber gerne folgende Ergänzungen anregen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse hat einen eigenen Brief eingereicht und begrüsst die Vorlage generell. Die Anträge sind punktuell und berühren weder Kernelemente der Vorlage noch Kerngeschäft oder Finanzierung des Verbands. Daher zustimmung_mit_aenderungen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6815,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 454
+}

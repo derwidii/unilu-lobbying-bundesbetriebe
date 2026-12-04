@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "technische Vorschläge zu Detailfragen",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Reverse Solicitation (Art. 2 Abs. 2) weit auslegen",
+  "Ausnahme von Registrierungspflicht (Art. 31) auf alle ausländischen beaufsichtigten Finanzdienstleister ausweiten"
+ ],
+ "beleg_zitat": "Daher bedarf es unseres Erachtens der Ausweitung der Ausnahme für die Registrierungs- pflicht auf Kundenberater sämtlicher ausländischer beaufsichtigten Finanzdienstleister",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Suva hat einen eigenen Brief eingereicht, der sich als Grossanlegerin nur zu Art. 2 und Art. 31 FIDLEV äussert und punktuelle Änderungen verlangt. Das Kerngeschäft der Suva (Unfallversicherung) und die Kernelemente der Vorlage sind nicht berührt, daher zustimmung_mit_aenderungen. Der Ergebnisbericht ordnet sie den technischen Detailvorschlägen zu.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8584,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 544
+}

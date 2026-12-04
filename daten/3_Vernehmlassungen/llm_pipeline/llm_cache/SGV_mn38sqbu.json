@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Keine Mindeststandards für Informationssysteme durch Aufsichtsbehörde",
+  "Aufsicht nicht ins operative Geschäft",
+  "Statt IKS angemessene interne Kontrollen"
+ ],
+ "beleg_zitat": "Wir sind dezidiert der Ansicht, dass sich die Aufsichtsbehörde auf die Aufsicht der 1. Säule zu beschränken hat und dass es nicht angehen kann, dass sie sich vermehrt auch ins operative Geschäft der Durchführungsstellen einmischt.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der sgv begrüsst die Modernisierung grundsätzlich, lehnt aber zentrale Elemente ab: Mindeststandards für Informationssysteme durch die Aufsicht, die operative Ausrichtung, den IV-Vergleich und das IKS. Das betrifft Kernelemente der Vorlage und die Durchführungsstellen seiner Mitglieder (Verbandsausgleichskassen), daher grundlegende Vorbehalte.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6184,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 531
+}

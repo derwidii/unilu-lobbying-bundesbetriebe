@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Vollständige Entschädigung der Fernmeldedienstanbieterinnen (Art. 91)",
+  "Sperrtechnik (Domain-Namen) in Verordnung festlegen",
+  "Dreitägige Sperrfrist streichen"
+ ],
+ "beleg_zitat": "Die SVP, die GLP, Digitale Gesellschaft, Swico, Asut, Swisscom, UPC, Lausanne, Suissedigital und ISOC-CH lehnen eine Entschädigung unter Berücksichtigung des Äquivalenz- und des Kostendeckungsprinzips ab",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt UPC (Teil von Sunrise) Anträge zu Sperrfrist, Sperrmethode und vollständiger Entschädigung zu. Die Verordnungen zur Netzsperre regeln die Pflichten der Fernmeldedienstanbieterinnen direkt. Die Forderung nach voller Kostenentschädigung betrifft die Kosten des Akteurs wesentlich, daher grundlegende Vorbehalte (b).",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2800,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 557
+}

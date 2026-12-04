@@ -1,0 +1,20 @@
+{
+ "teilnahme": "verzicht",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Expliziter Verzicht auf Stellungnahme",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "Expliziter Verzicht auf Stellungnahme: SO, SZ, GL, ZG, Schweizerischer Arbeitgeberverband, Schweizerischer Gemeindeverband, SRG SSR.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht führt den Schweizerischen Arbeitgeberverband ausdrücklich unter den Teilnehmenden mit explizitem Verzicht auf Stellungnahme auf. Ein Brief liegt nicht vor, inhaltliche Aussagen fehlen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1542,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 381
+}

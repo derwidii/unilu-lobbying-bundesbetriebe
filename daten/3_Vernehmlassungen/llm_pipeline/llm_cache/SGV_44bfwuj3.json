@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Cybervorfälle nur dem NCSC melden, nicht dem BSV",
+  "Erweiterung der Datenerfassung im Informationssystem (Art. 141sexies Abs. 3)",
+  "Art. 17a BVV2 Abs. 3 schlank am Gesetz ausrichten"
+ ],
+ "beleg_zitat": "Wir beantragen, dass Beeinträchtigungen und bedeutende Einschränkungen der Funktionsfähigkeit der Systeme aufgrund von Cybervorfällen oder Sicherheitslücken dem Nationalen Zentrum für Cybersicher- heit (NCSC) und nicht dem BSV zu melden sind.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGV hat einen eigenen Brief mit punktuellen Bemerkungen und Änderungsanträgen zu AHVV und BVV2 eingereicht und der Ergebnisbericht ordnet ihn der Unterstützung im Grundsatz zu. Die Anträge sind präzisierend bzw. technisch und berühren weder ein Kernelement der Vorlage noch das Kerngeschäft des Verbands, daher Zustimmung mit Änderungen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7353,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 569
+}

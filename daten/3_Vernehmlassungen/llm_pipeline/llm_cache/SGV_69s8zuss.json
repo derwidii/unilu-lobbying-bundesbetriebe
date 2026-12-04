@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Zustimmung mit Vorbehalt",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Degressive Aufhebung der Befreiung (voller Satz erst ab 2028)",
+  "Keine Kürzung der Mineralölsteuer-Einlage in den NAF"
+ ],
+ "beleg_zitat": "Der Schweizerische Gewerbeverband sgv unterstützt die Unterstellung von Elektrofahrzeugen unter die Automobilsteuer unter der Bedingung einer degressiven Ausgestaltung der Befreiungsaufhebung",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der sgv unterstützt die Aufhebung der Steuerbefreiung im Grundsatz, verlangt aber eine degressive Ausgestaltung (Kernelement Zeitpunkt/Umsetzung nur gestuft). Das ist eine punktuelle Anpassung, die weder das Kerngeschäft des Verbandes noch ein Kernelement grundlegend ändert. Die Ablehnung der NAF-Kürzung ist nicht Gegenstand der Vorlage. Der Ergebnisbericht führt ihn unter Zustimmung mit Vorbehalt (und teils auch Zustimmung).",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6773,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 556
+}

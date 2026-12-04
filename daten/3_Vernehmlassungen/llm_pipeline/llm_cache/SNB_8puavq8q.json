@@ -1,0 +1,25 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Keine Unterstellung unter Art. 14a BStatG (Verknüpfungen)",
+  "Bereinigung und Plausibilisierung der Daten beibehalten"
+ ],
+ "beleg_zitat": "Die SNB lehnt eine Unterstellung unter Artikel 14a BStatG über Verknüpfungen ab.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt der SNB eine Ablehnung der Unterstellung unter Art. 14a BStatG zu und die Begrüssung der Bestimmung zur Datenbereinigung. Die Ablehnung betrifft ihre eigene Datenhoheit und ihren Auftrag direkt. Gesamthaltung nicht explizit, daher Einordnung unsicher.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1966,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 436
+}

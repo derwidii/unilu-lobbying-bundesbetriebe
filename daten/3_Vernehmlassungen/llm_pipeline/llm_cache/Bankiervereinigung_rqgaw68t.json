@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "Von den eingeladenen Organisationen haben die Schweizerische Bankiervereinigung sowie der Kaufmännische Verband Schweiz keine Stellungnahmen eingereicht.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht hält ausdrücklich fest, dass die Schweizerische Bankiervereinigung als eingeladene Organisation keine Stellungnahme eingereicht hat. Es liegt kein Brief vor; die Vorlage betrifft sie nur als Unternehmensverband indirekt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1570,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 364
+}

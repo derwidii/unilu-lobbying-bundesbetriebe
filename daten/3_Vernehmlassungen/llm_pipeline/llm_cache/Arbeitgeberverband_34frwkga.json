@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [],
+ "beleg_zitat": "Die Arbeitgeber unterstützen die Schaffung einer gesetzlichen Grundlage, um eine finanzielle Unterstützung der Stiftung EFA durch die Suva",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SAV hat einen eigenen Brief eingereicht und unterstützt die Vorlage ohne materielle Anträge; der Ergebnisbericht bestätigt die Unterstützung. Er ist als Arbeitgeber-Dachverband nur indirekt betroffen, die Finanzierung aus Überschüssen der Berufsunfallversicherung ist sein Anliegen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3913,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 372
+}

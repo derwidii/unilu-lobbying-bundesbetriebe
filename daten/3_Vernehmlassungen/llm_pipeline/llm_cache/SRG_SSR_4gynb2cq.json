@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "direkt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Die SRG SSR steht nur im Verzeichnis der eingeladenen Teilnehmenden (Adressatenliste), was keine Teilnahme belegt. Brief 1 stammt von Gare du Nord (Taskforce Culture), Brief 2 von Privatpersonen; beide erwähnen die SRG nur. Die Ergebnisbericht-Auszüge enthalten keine Aussage der SRG.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4986,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 324
+}

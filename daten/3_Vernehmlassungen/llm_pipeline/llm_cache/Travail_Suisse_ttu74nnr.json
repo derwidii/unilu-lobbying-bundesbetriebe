@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Die 5 Gewerkschaften lehnen hingegen eine Revision strikt ab (KV, SYNA, Travail.Suisse, Unia, SGB)",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Verzicht auf die Revision",
+  "Bei Weiterführung nur Luxusgeschäfte",
+  "Saisonalität als Kriterium und Anteil ausländischer Touristen auf 70% erhöhen"
+ ],
+ "beleg_zitat": "Die 5 Gewerkschaften lehnen hingegen eine Revision strikt ab (KV, SYNA, Travail.Suisse, Unia, SGB).",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt Travail.Suisse ausdrücklich unter den Gewerkschaften, die die Revision strikt ablehnen, und schreibt dem Verband weitere Argumente zu. Er steht zudem im Teilnehmerverzeichnis. Als Arbeitnehmerdachverband ist er von der Vorlage nur indirekt betroffen; sein Anliegen ist der Arbeitnehmerschutz.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4735,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 521
+}

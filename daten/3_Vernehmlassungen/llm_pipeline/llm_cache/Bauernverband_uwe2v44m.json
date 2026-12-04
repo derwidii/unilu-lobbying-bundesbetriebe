@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Umsetzung der Motion 18.4282 Français buchstabengetreu",
+  "Einzelfallprüfung der wirtschaftlichen Auswirkungen in allen Fällen"
+ ],
+ "beleg_zitat": "L’USP salue la révision partielle de la LCart, en particulier l’introduction du test SIEC, qui améliore de manière significative le contrôle des concentrations d’entreprises.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 2 stammt vom Schweizer Bauernverband (USP) und begrüsst die Revision, insbesondere den SIEC-Test, und verlangt eine punktuelle Präzisierung zur Motion 18.4282. Brief 1 ist nur die Teilnehmerliste des Ergebnisberichts und kein Brief des Akteurs. Die Vorlage betrifft den Verband als Produzentenorganisation nur indirekt, und der Antrag berührt weder ein Kernelement noch seinen Auftrag.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3341,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 493
+}

@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Kein Abbau der Witwenrenten, keine Streichung laufender Renten",
+  "Übergangsrente zivilstandsunabhängig, auch für Kinderlose, mindestens drei Jahre",
+  "Ergänzungsleistungen für Verwitwete ab 55 statt 58 Jahren"
+ ],
+ "beleg_zitat": "Travail.Suisse ist deshalb gegen den vorgeschlagenen Abbau der Witwenrenten.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Travail.Suisse begrüsst die Aufhebung der Geschlechterdiskriminierung und die Zivilstandsunabhängigkeit, lehnt aber den Leistungsabbau (Streichung von Witwenrenten und laufenden Renten) ab, was ein Kernelement der Vorlage betrifft. Zudem verlangt sie deutlich mehr (Übergangsrente für alle, drei Jahre, EL ab 55). Der Brief stammt vom Akteur selbst.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9996,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 514
+}

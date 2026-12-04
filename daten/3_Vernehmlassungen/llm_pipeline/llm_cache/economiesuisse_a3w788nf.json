@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Art. 22 Abs. 2 lit. b USG streichen",
+  "Kostentragung durch Gemeinwesen bei späterer Neubeurteilung nicht belasteter Standorte",
+  "Datenzugang in Art. 59bis einschränken"
+ ],
+ "beleg_zitat": "Der Beschleunigung der Altlastenbearbeitung kann economiesuisse grundsätzlich zustimmen, insbesondere angesichts dessen, dass dieser Prozess bereits seit Ende der 90er-Jahre im Gange ist.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse ist ein Wirtschaftsverband (kein Bundesbetrieb) und unterstützt die Stossrichtung der Vorlage in den Teilen Lärm, Altlasten und Informationssysteme. Sie stellt punktuelle Änderungsanträge; die Vorlage betrifft sie nur indirekt als Dachverband der Wirtschaft, daher keine grundlegenden Vorbehalte.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10739,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 507
+}

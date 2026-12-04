@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "stimmt im Grundsatz zu, macht aber Änderungsanträge (KEV, teils StromVV: unterstützt)",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Art. 71 Bst. a und d EnFV streichen (Höchstbeiträge Holzkraftwerke/Biogasanlagen)",
+  "Neuer Art. 54a KEV: Ausnahmen von der Konditionierungspflicht",
+  "Neuer Art. 56a KEV: Ausnahmen von der Bewilligungspflicht für Transporte"
+ ],
+ "beleg_zitat": "Wir beantragen daher, in Art. 71 (Höchstbeiträge) die Buchstaben a. und d. zu streichen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse unterstützt den IKT-Minimalstandard der StromVV, verlangt aber die Streichung der Höchstbeiträge für Holzkraftwerke und Biogasanlagen in der EnFV, die ein Kernelement dieser Teilrevision sind. Zudem fordert sie zusätzliche KEV-Regelungen, die nicht in der Vorlage standen. Der Brief stammt eindeutig vom Akteur.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8326,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 560
+}

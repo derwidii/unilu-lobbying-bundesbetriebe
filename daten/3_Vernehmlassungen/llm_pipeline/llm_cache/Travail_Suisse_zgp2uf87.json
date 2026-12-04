@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Pauschalabzug 17 % statt 10 % plus zusätzliche lohnmindernde Faktoren (max. 25 %)",
+  "Übergangsbestimmung: nur Neuberechnung des IV-Grads statt vollumfänglicher Neubeurteilung",
+  "Neuanmeldung auch bei abgelehnter Umschulung, aktive Information"
+ ],
+ "beleg_zitat": "Dennoch sind wir der Meinung, dass die Motion 22.3377 nur ungenügend umgesetzt wurde.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Travail.Suisse unterstützt den Pauschalabzug im Grundsatz, hält die Umsetzung aber für ungenügend und verlangt einen höheren Abzug (17 %) sowie weitere individuelle Faktoren, also eine Änderung am Kernelement der Vorlage und mehr als vorgesehen. Zudem fordert sie Änderungen an der Übergangsbestimmung. Der Brief stammt eindeutig von Travail.Suisse.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6946,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 539
+}

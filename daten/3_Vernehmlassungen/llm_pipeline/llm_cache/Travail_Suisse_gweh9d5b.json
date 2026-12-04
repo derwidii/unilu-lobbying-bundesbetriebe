@@ -1,0 +1,25 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Spezialgesetzliche Grundlage für AHVN-Nutzung durch paritätische Kontrollorgane",
+  "Einbezug des Datenschutzbeauftragten in der Weiterentwicklung"
+ ],
+ "beleg_zitat": "Wir unterstützen deshalb die Gesetzesänderung.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Travail.Suisse unterstützt die Vorlage ausdrücklich. Sie beantragt aber zusätzliche spezialgesetzliche Grundlagen für paritätische Kontrollorgane (Syna-Stellungnahme), also mehr als die Vorlage (Kriterium c). Das Kerngeschäft des Verbands ist davon kaum betroffen, Kriterium b entfällt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4093,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 427
+}

@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Gesellschaftlicher Nutzen und Umweltnutzen von Regulierungen nicht in den Hintergrund rücken"
+ ],
+ "beleg_zitat": "Travail.Suisse (Dachverband der Arbeitnehmenden) äussert sich kritisch, lehnt das UEG aber nicht explizit ab.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt Travail.Suisse eine kritische, aber nicht ablehnende Haltung zu; es gibt keinen Brief. Gegen die Entlastung spreche nichts, es wird nur die Befürchtung geäussert, der gesellschaftliche Nutzen und der Umweltnutzen könnten in den Hintergrund rücken, ohne konkrete materielle Anträge. Daher zustimmung_mit_aenderungen (unsichere Einordnung).",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1456,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 469
+}

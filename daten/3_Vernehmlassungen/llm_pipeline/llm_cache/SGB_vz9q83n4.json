@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Beschränkung der Steuerbefreiung auf italienische Gesellschaften",
+  "Art. 19 Abs. 2 StG anpassen",
+  "Kein Präjudiz für Abschaffung der Stempelabgaben"
+ ],
+ "beleg_zitat": "Der SGB spricht sich deshalb für eine Beschränkung auf die italienischen Gesellschaften aus. Art. 19 Abs. 2 StG muss entsprechend angepasst werden.",
+ "quelle": "beide",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der SGB unterstützt die Stossrichtung grundsätzlich, verlangt aber eine engere Fassung der subjektiven Steuerbefreiung (nur italienische Gesellschaften) und moniert die Mindereinnahmen. Die Steuerbefreiung in Art. 19 Abs. 2 ist das Kernelement der Vorlage, daher grundlegende Vorbehalte. Der Brief wurde nicht zugeordnet; die Position stammt aus dem Ergebnisbericht und dem Verzeichnis-Text.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4888,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 531
+}

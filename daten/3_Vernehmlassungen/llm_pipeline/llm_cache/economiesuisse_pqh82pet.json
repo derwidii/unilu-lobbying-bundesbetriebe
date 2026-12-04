@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Keine Höchstzahlen für Ärzte",
+  "Zulassungskompetenz bei den Kantonen belassen",
+  "Lockerung bzw. Aufhebung des Vertragszwangs, bedarfsabhängige Taxpunktwerte, Auktionsmodell"
+ ],
+ "beleg_zitat": "economiesuisse lehnt die Gesetzesänderung ab. Die Wirtschaft ist gegen Höchstzahlen für Ärztinnen und Ärzte.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse hat einen eigenen Brief eingereicht und lehnt die Vorlage als Ganzes ab; der Ergebnisbericht bestätigt dies. Als Wirtschaftsdachverband ist er von der Vorlage nur indirekt betroffen und argumentiert ordnungspolitisch (Regulierung der Zulassung).",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10254,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 444
+}

@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "Dachverbände: stimmt zu, nur wenn Entwicklungsperspektive einbezogen wird",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Entwicklungsperspektive einbeziehen",
+  "Entschädigung der am wenigsten entwickelten Länder",
+  "Regelung im AIG statt auf Verordnungsstufe"
+ ],
+ "beleg_zitat": "Travail Suisse stimmt der Vorlage nur zu, wenn auch eine Entwicklungsperspektive einbezogen werde.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt Travail.Suisse eine bedingte Zustimmung zu, die an eine Entwicklungsperspektive geknüpft ist, sowie die Forderung nach Entschädigung der am wenigsten entwickelten Länder. Das geht über die Vorlage hinaus (Kriterium c), daher grundlegende Vorbehalte. Die Vorlage betrifft Travail.Suisse nur als Dachverband der Arbeitnehmenden.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3357,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 517
+}

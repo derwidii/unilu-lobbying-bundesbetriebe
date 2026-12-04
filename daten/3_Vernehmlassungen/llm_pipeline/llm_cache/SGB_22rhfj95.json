@@ -1,0 +1,25 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "befürworten die Vorlage ausdrücklich",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Unterstellung der Beraterinnen und Berater unter GwG-Pflichten",
+  "wirksamere Bekämpfung der Geldwäscherei als im Parlamentsbeschluss"
+ ],
+ "beleg_zitat": "Drei Vernehmlassungsteilnehmende (GPS, SP und SGB) halten jedoch fest, dass die vom Parlament beschlossene Revision des GwG nicht ausreichend ist, um Geldwäscherei wirksam bekämpfen zu können.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht ordnet den SGB den ausdrücklichen Befürwortern zu, hält aber fest, dass er die Gesetzesrevision für unzureichend hält und die Unterstellung der Beraterinnen und Berater fordert. Das ist mehr als die Vorlage verlangt (Kriterium c), daher grundlegende Vorbehalte; die Einordnung ist wegen dünner Materiallage unsicher.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2928,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 526
+}

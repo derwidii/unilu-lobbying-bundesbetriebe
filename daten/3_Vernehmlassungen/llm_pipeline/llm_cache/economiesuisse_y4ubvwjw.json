@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Ja (Frage 1: Ziele); Änderungswünsche (Frage 2: Schwerpunkte); Ja (Frage 3: geografische Fokussierung)",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Strukturreformen bei der DEZA (Effizienz, Transparenz)",
+  "Zusammenarbeit mit Privatsektor und SIFEM ausbauen",
+  "Griffigere Formulierung der Ziele"
+ ],
+ "beleg_zitat": "Wir begrüssen insgesamt die in der Botschaft enthaltene Ausrichtung der Schweizer IZA und die für deren Umsetzung notwendigen Reformen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse hat einen eigenen Brief eingereicht und unterstützt Ziele, Schwerpunkte und geografische Fokussierung. Die Anliegen (griffigere Ziele, Privatsektor, Digitalisierung, DEZA-Strukturreformen) sind punktuell und berühren kein Kernelement der Vorlage.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10732,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 498
+}

@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "stimmen der Vorlage betreffend die Festlegung einer Entgeltobergrenze mit Einschränkungen zu",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Differenzierte, teils tiefere Obergrenzen je Unternehmen",
+  "Frauenanteil von 30% und Sprachvertretung gesetzlich verankern",
+  "Variabler Lohnanteil max. 50%, Eintrittsentschädigungen verbieten"
+ ],
+ "beleg_zitat": "Nach Ansicht von Travail.Suisse bedarf es zwar gesetzlich festgelegter Entgeltobergrenzen, diese müssten jedoch die jeweiligen Gegebenheiten der Unternehmen berücksichtigen und damit unterschiedlich hoch ausfallen.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt Travail.Suisse eine Zustimmung mit Einschränkungen zu. Sie verlangt differenzierte, teils tiefere Obergrenzen statt der einheitlichen Million (Kernelement) sowie zusätzliche Massnahmen wie Frauenquote, Sprachvorgaben und Limite für variable Entlöhnung (mehr als die Vorlage). Daher grundlegende Vorbehalte.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4883,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 609
+}

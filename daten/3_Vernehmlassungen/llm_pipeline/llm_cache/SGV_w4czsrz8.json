@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Konventionalstrafe 10%/100'000 CHF senken bzw. ablehnen",
+  "Keine Pflicht zur ausschliesslich elektronischen Rechnungsstellung",
+  "Keine ausnahmslose Haftung für Dritte"
+ ],
+ "beleg_zitat": "Der sgv lehnt die Bestimmung ab, dass Auftragnehmende auch für beigezogene Dritte wie Zuliefernde, Subunternehmende und Substituten haften.",
+ "quelle": "beide",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem sgv mehrere Aussagen zu einzelnen Bestimmungen zu (Konventionalstrafe, e-Rechnung, Haftung für Dritte), er begrüsst aber auch einzelne Neuerungen. Die Anträge betreffen punktuelle Vertragsbedingungen, keine Gesamtablehnung und kein Kernelement. Als Dachverband der KMU ist er als Anbieter indirekt betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4895,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 508
+}

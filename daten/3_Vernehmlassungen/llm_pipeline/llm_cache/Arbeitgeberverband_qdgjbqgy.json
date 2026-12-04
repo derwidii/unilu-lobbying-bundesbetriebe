@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Verschlechterte Sicherheitslage stärker berücksichtigen",
+  "Flexibilisierungen funktional umsetzen"
+ ],
+ "beleg_zitat": "In diesem Sinne begrüsst der Schweizerische Arbeitgeberverband die beabsichtigten Änderungen, insbesondere die Flexibilisierung des Ausbildungs- und Dienstleistungssystems",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SAV steht im Ergebnisbericht unter den Teilnehmenden und hat einen eigenen Brief eingereicht. Er begrüsst die Änderungen und äussert nur allgemeine Hinweise ohne materielle Anträge, die ein Kernelement oder sein Kerngeschäft berühren.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3113,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 411
+}

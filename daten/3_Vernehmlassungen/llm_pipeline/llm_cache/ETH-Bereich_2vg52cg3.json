@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "keine_gesamtbeurteilung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Berücksichtigung der früheren PSI-Stellungnahme vom 9.7.2025 in der KEV"
+ ],
+ "beleg_zitat": "verweist das PSI auf seine bereits im Rahmen des Mitwirkungsverfahrens am 9.7.2025 abgegebene Stellungnahme, welche sich im aktuellen Verordnungsentwurf nicht widerspiegelt.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Das PSI als Institution des ETH-Bereichs hat sich zur KEV-Revision geäussert und steht im Teilnehmerverzeichnis. Der Brief enthält keine konkreten Anträge und keine erkennbare Gesamthaltung, er verweist nur auf eine frühere, nicht vorliegende Stellungnahme. Die KEV regelt die Kernenergie, wovon das PSI direkt betroffen ist.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1190,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 467
+}

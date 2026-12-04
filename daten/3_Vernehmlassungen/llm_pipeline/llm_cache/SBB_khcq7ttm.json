@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Erhöhung des Verpflichtungskredits prüfen",
+  "Unterdeckung von 160 Mio. CHF im SBB Regionalverkehr berücksichtigen",
+  "Keine Finanzierung einer RPV-Erweiterung zu Lasten bestehender Angebote"
+ ],
+ "beleg_zitat": "die im Verpflichtungskredit vorgesehenen Mittel für die Deckung der ungedeckten Plankosten zurzeit nicht ausreichen werden.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBB unterstützt den Verpflichtungskredit grundsätzlich, verlangt aber wegen einer kumulierten Unterdeckung von 160 Mio. CHF, dass eine Erhöhung des Kredits geprüft wird. Das betrifft ihre Finanzierung im Regionalverkehr direkt und geht über die Vorlage hinaus, daher grundlegende Vorbehalte nach Kriterium b und c.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4625,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 512
+}

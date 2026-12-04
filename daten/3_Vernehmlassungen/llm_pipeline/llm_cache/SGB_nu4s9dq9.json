@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Von den Dachverbänden der Wirtschaft stimmt der SGB der Revision des Rechtsmittelwegs ausdrücklich zu.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGB Zustimmung zu mehreren Bestimmungen zu (Rechtsmittelweg, Verschiebung von Abstimmungen, technische Hilfsmittel, Abstimmungstermine) und führt ihn unter den Organisationen, die die Änderungen grundsätzlich begrüssen. Es werden keine materiellen Anträge genannt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4840,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 374
+}

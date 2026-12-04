@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Konsenslösung «Nur Ja heisst Ja»",
+  "Art. 187a ablehnen, Art. 189/190 neu fassen",
+  "Stealthing und Täuschung als neuen Tatbestand"
+ ],
+ "beleg_zitat": "Der SGB beantragt jedoch weitergehende als die vorgeschlagenen Lösungen: So braucht es zwingend einen Konsenstatbestand, eine sogenannte «Nur Ja heisst Ja»-Lösung",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der SGB begrüsst die Revision im Grundsatz, lehnt aber den neuen Art. 187a (Kernelement) ab und verlangt einen Konsenstatbestand sowie einen Täuschungstatbestand, also deutlich mehr als die Vorlage. Brief 1 stammt vom SGB; Brief 2 ist die Einladungs-E-Mail der RK-S und kein Brief des SGB.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 11010,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 498
+}

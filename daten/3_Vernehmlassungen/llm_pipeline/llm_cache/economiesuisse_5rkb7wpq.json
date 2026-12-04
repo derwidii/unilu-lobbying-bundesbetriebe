@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Einbettung in TBTF-Gesamtpaket",
+  "Prüfung von Alternativen zum Vollabzug",
+  "Umfassende Regulierungsfolgenabschätzung"
+ ],
+ "beleg_zitat": "Die Vorlage wird in der vorliegenden Form abgelehnt. Massnahme 15 ist unverhältnismässig und nicht international abgestimmt und würde den Finanzplatz Schweiz strukturell schwächen",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse hat einen eigenen Brief eingereicht und lehnt die Vorlage ausdrücklich ab (unverhältnismässiger Swiss Finish). Sie ist als Wirtschaftsdachverband nur indirekt betroffen, die Anliegen sind regulatorisch und wettbewerbsbezogen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10545,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 431
+}

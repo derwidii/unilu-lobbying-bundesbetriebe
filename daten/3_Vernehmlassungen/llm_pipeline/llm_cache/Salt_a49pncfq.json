@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "grundsätzlich einverstanden, aber Kommentare oder Anpassungsvorschläge",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Sicherheitsauflagen auf Festnetze ausdehnen",
+  "Art. 96g Abs. 1 streichen (Zertifizierungswahl den Anbieterinnen überlassen)",
+  "Übergangsfrist von mindestens 12 Monaten"
+ ],
+ "beleg_zitat": "Somit müssten die Sicherheitsauflagen zwingend auf die Festnetze ausgedehnt werden, um die gewünschte Wirkung erzielen zu können.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Salt begrüsst die Stossrichtung, verlangt aber die Ausdehnung auf Festnetze (mehr als die Vorlage) sowie die Streichung von Art. 96g Abs. 1 (Zertifizierungsvorgaben, Aufwand und Kosten als Mobilnetzbetreiberin) und lange Übergangsfristen. Dies berührt das Kerngeschäft direkt, daher grundlegende Vorbehalte, obwohl der Ergebnisbericht Salt als grundsätzlich einverstanden einordnet.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10272,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 582
+}

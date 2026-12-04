@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Zusatzversicherungs-Fehlanreize im Kostendämpfungspaket 2 angehen",
+  "Klarheit über Zulässigkeit des Globalbudgets",
+  "Umsetzung Motion Heim zur Lohntransparenz"
+ ],
+ "beleg_zitat": "Der Schweizerische Gewerkschaftsbund begrüsst sehr die explizit in die Verordnung aufgenommene Möglichkeit, Mindestfallzahlen als Auflage in Leistungsverträge aufzunehmen.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGB mehrere Aussagen zu: Er begrüsst Mindestfallzahlen, maximale Leistungsmengen und das Verbot unsachgemässer Anreizsysteme. Seine Forderungen betreffen ergänzende Punkte ausserhalb der Kernelemente der Vorlage und seines eigenen Kerngeschäfts, daher Zustimmung mit Änderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4709,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 521
+}

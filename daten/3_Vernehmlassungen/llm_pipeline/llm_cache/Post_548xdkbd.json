@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "zustimmend, aber mit Anpassungsvorschlägen und gewissen Vorbehalten (Unternehmen/Private)",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Anwendungsbereich von Art. 8 Abs. 4 präzisieren",
+  "Ausnahmeregelung für Post-Dienstleistungen (per Verordnung)",
+  "Klärung Konkurrenzsituation Bund–Drittanbieter"
+ ],
+ "beleg_zitat": "In diesem Sinne unterstützt die Schweizerische Post die Vorlage.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Post unterstützt die Vorlage und die zentrale Plattform, beantragt aber eine Präzisierung des Anwendungsbereichs von Art. 8 Abs. 4 und eine Ausnahme für sich. Dies ist ein punktueller Antrag, der weder ein Kernelement der Vorlage noch zwingend ihr Kerngeschäft wesentlich ändert, obwohl Umsatzrückgänge erwartet werden. Der Brief stammt von der Post selbst.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7025,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 517
+}

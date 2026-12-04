@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "grundsätzlich einverstanden, aber Kommentare oder Anpassungsvorschläge",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Schutz aller exponierten Endgeräte statt nur CPE",
+  "Zusätzliche Vorschriften für Management- und Steuersysteme",
+  "Erlass des zweiten Massnahmenpakets zur Stromversorgung"
+ ],
+ "beleg_zitat": "Die zum Schutz der unbefugten Manipulation von Fernmeldeanlagen vorgeschlagenen Sicherheits- massnahmen gehen aus Sicht der SRG zu wenig weit",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SRG begrüsst die Vorlage grundsätzlich, verlangt aber deutlich weitergehende Massnahmen (Schutz aller exponierten Endgeräte, zusätzliche Vorschriften für Steuersysteme), was Kriterium c erfüllt. Der Brief stammt von der SRG; die Vorlage betrifft sie als Nutzerin von Fernmeldeinfrastruktur nur indirekt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4838,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 524
+}

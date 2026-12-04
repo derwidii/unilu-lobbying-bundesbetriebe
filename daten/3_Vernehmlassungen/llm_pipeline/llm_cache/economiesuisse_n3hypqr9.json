@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "grundsätzlich begrüsst",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Prüfung privater Plattformbetreiber (Konzessionsmodell)",
+  "Banken und Versicherungen als Nutzer zulassen",
+  "GwG/goAML-Änderung aus der Vorlage herauslösen"
+ ],
+ "beleg_zitat": "economiesuisse sieht es als unabdinglich, dass die Option eines oder mehrerer privater Anbieter für die Plattform geprüft wird.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse begrüsst die Stossrichtung, hält die Vorlage aber für nicht ausgereift. Sie verlangt eine Prüfung privater Betreiber und stellt damit die vorgesehene Körperschaft als Trägerin der Plattform, ein Kernelement der Vorlage, in Frage. Ausserdem verlangt sie die Herauslösung der GwG-Änderung, mehr Datenschutz und die Zulassung von Banken und Versicherungen. Der Ergebnisbericht führt sie unter den grundsätzlich Zustimmenden.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9073,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 523
+}

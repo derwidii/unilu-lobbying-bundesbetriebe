@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Echte Technologieneutralität",
+  "Erweiterte Subsidiarität (Kann-Bestimmung, nur Downloadrate als Kriterium)",
+  "80 Mbit/s nur als best effort, keine Inanspruchnahme des Fonds"
+ ],
+ "beleg_zitat": "Salt kann eine Erweiterung der Grundversorgung mit einer höheren Internetgeschwindigkeit von 80 Mbit/s mit «best effort» als Alternativangebot zu den bestehenden und garantierten 10 Mbit/s mittragen",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Salt reichte einen eigenen Brief ein und kann die Erhöhung auf 80 Mbit/s nur unter Bedingungen unterstützen, sonst lehnt sie sie kategorisch ab. Die Forderungen nach echter Technologieneutralität, erweiterter Subsidiarität (statt Verbot) und «best effort» betreffen Kernelemente der Vorlage. Die Vorlage regelt zudem direkt die Grundversorgung, die Salt als Marktteilnehmerin betrifft.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10245,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 539
+}

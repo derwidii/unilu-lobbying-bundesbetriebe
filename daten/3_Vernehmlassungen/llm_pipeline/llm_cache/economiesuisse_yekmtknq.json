@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Institutionalisierter Prozess zur Klärung von Auslegungsfragen",
+  "Separates Inkraftsetzungsdatum für UTPR und Konsultation der Wirtschaft vor Inkraftsetzung",
+  "Wahlrecht bei der Zurechnung an interkantonale Betriebsstätten"
+ ],
+ "beleg_zitat": "economiesuisse unterstützt den vorliegenden Entwurf der Mindestbesteuerungsverordnung (MindStV) verbunden mit folgenden Kommentaren:",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 1 stammt von economiesuisse selbst und unterstützt den Entwurf mit Kommentaren und punktuellen Anträgen, die weder ein Kernelement der Vorlage noch das Kerngeschäft des Verbands berühren. Brief 2 stammt von der CVCI und ist daher falsch zugeordnet. Der Ergebnisbericht nennt economiesuisse in der Aufzählung der Teilnehmenden und bestätigt die Eingabe.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 12311,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 514
+}

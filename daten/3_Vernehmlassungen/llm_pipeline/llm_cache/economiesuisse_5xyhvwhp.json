@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "Ablehnung",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Ablehnung der NHG-Änderung zur Baukultur (Art. 17b E-NHG)",
+  "Eventualiter Geltungsbereich auf Bundesbauten beschränken",
+  "Gesetzliche Massnahmen für Streamingplattformen im Musikbereich"
+ ],
+ "beleg_zitat": "economiesuisse lehnt die vorgeschlagenen Änderungen im Natur- und Heimatschutzgesetz (NHG), welche die Baukultur betreffen, ab.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse äussert sich nur zu Baukultur und Musik, lehnt die NHG-Revision (Kernthema 4 der Vorlage) ab und fordert zusätzliche gesetzgeberische Massnahmen gegenüber Streamingplattformen. Die Vorlage als Ganzes wird nicht abgelehnt, daher grundlegende Vorbehalte nach Kriterium a und c.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8709,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 511
+}

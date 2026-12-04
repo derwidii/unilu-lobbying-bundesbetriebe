@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "befürwortet Stabilisierungsteil, lehnt einzelne Weiterentwicklungsteile ab; Unterstützung geknüpft an Massnahme 14 Lohnschutz",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Massnahme 14 Lohnschutz umsetzen",
+  "Garantien im Landverkehrsabkommen",
+  "Ablehnung des Stromabkommens"
+ ],
+ "beleg_zitat": "Die SP, der SGB und Travail.Suisse knüpfen ihre Unterstützung für das Paket Schweiz–EU (Bilaterale III) an die vorgeschlagene Massnahme 14 im Bereich Lohnschutz",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGB Aussagen zu: Befürwortung des Stabilisierungsteils, Ablehnung des Stromabkommens, Unterstützung nur bei Lohnschutz-Massnahme 14 und Garantien im Landverkehr. Die Ablehnung eines Weiterentwicklungsteils (Kernelement) und die geforderten zusätzlichen Garantien ergeben grundlegende Vorbehalte.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4816,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 569
+}

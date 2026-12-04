@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "begrüsst den Vorentwurf generell",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Gesetzliche Verankerung privater E-Wallets",
+  "Qualifizierte elektronische Signatur in E-ID-Prozess integrieren",
+  "Technologie frühzeitig der Wirtschaft mitteilen"
+ ],
+ "beleg_zitat": "L usam exige à cet égard d’inscrire dans la loi l'utilisation de portefeuilles électroniques proposés par des acteurs privés",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der sgv/usam begrüsst die Vorlage generell, verlangt aber die gesetzliche Verankerung privater Wallets (Kernelement staatliche Infrastruktur) und die Integration der qualifizierten Signatur, also deutlich mehr als die Vorlage. Das Kriterium a und c trifft damit zu, weshalb grundlegende Vorbehalte codiert werden, obwohl der Bericht von genereller Begrüssung spricht.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7835,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 495
+}

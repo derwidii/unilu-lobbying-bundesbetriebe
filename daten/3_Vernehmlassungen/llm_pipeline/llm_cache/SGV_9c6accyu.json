@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Ausweitung auf IV-Bereich",
+  "Betreuungspauschale",
+  "Höhe des Mindestbetrags nachvollziehbar machen"
+ ],
+ "beleg_zitat": "Der SSV und der SGV sind erfreut, dass der Bundesrat mit dieser Vorlage den Handlungsbe­darf im Bereich Betreuung im Alter anerkennt.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGV Aussagen zu: Er begrüsst die Vorlage, fordert aber die Ausweitung auf IV-Bezüger. Das SGV-Kürzel im Bericht steht in der Gruppe der Dachverbände der Gemeinden, Städte und Berggebiete, was eher dem Schweizerischen Gemeindeverband entspricht, nicht dem Gewerbeverband. Die Zuordnung ist daher unsicher. Die Anträge sind punktuell, die Haltung zustimmend mit Änderungen.",
+ "konfidenz": "tief",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4184,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 517
+}

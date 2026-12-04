@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Weitere",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Anzahl der Varianten bei Linienführung und Hub-Standorten begrenzen",
+  "Verhältnis Enteignung und Plangenehmigung klären (analog Eisenbahngesetz)",
+  "Rückbaupflicht auf Sicherheitsrisiko beschränken"
+ ],
+ "beleg_zitat": "Wir sind mit den Zielsetzungen der Vorlage grundsätzlich einverstanden.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Swisscom äussert sich als Aktionärin der Cargo sous terrain AG im eigenen Brief und unterstützt die Vorlage. Sie verlangt nur punktuelle Präzisierungen (Variantenbegrenzung, Rückbau, Enteignung), die weder ein Kernelement der Vorlage noch ihr Kerngeschäft berühren. Das Gesetz regelt nicht Swisscoms Tätigkeit, sondern betrifft sie nur über ihre Beteiligung.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9554,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 488
+}

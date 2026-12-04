@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "direkt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Die FINMA wird im Ergebnisbericht nur als Adressatin von Regelungen und Delegationsnormen erwähnt und erscheint nicht im Verzeichnis der Eingaben. Die beiden Briefe stammen vom Regierungsrat Zürich und von economiesuisse; economiesuisse nennt die FINMA nur als Mitadressatin. Die Vorlage regelt die Aufsicht der FINMA, daher direkte Betroffenheit.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10528,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 343
+}

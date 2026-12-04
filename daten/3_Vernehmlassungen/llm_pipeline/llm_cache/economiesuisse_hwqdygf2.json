@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "stimmt der Vorlage im Grundsatz zu, hat aber Änderungswünsche",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "leistungsorientierte Finanzhilfe statt nur pro eröffnetes Dossier",
+  "Gleichbehandlung aller Stammgemeinschaften",
+  "Anschlussfähigkeit an European Dataspace"
+ ],
+ "beleg_zitat": "Die Wirtschaft unterstützt die Revision grundsätzlich. Leider ist die Vorlage thematisch sehr beschränkt, da die umfassende Revision erst im Sommer geplant ist.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse unterstützt die Vorlage grundsätzlich und beantragt punktuelle Verbesserungen (leistungsorientierte Finanzierung, Gleichbehandlung der Stammgemeinschaften). Als Wirtschaftsverband ist er nur indirekt betroffen, die Anträge berühren weder ein Kernelement noch sein Kerngeschäft. Der beigefügte SAV-Verzicht stammt von einem anderen Absender, der Brief von economiesuisse ist korrekt zugeordnet.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9431,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 556
+}

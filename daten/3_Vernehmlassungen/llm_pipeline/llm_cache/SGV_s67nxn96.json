@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "Gegen die Revision oder überwiegend gegen die Revision",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Art. 70 Abs. 7 ersatzlos streichen",
+  "Kostenbelastung der Grundeigentümer überdenken",
+  "Öffentliche statt private Schutzräume fördern"
+ ],
+ "beleg_zitat": "Art. 70 Abs. 7 ist ersatzlos zu streichen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGV anerkennt die Notwendigkeit der Anpassung, hält aber die Kostenbelastung der Grundeigentümer für nicht hinnehmbar und verlangt die Streichung von Art. 70 Abs. 7, eines Kernelements der Vorlage. Der Ergebnisbericht zählt ihn zu den Teilnehmern, die überwiegend gegen die Revision sind; da er die Vorlage nicht als Ganzes ablehnt, gilt grundlegende_vorbehalte.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5857,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 474
+}

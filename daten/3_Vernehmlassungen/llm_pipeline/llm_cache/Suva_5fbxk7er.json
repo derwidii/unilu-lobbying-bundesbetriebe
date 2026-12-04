@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Art. 20quater E-IVV: Regelung zu Unfall/Rückfall überdenken, Lücke schliessen",
+  "Art. 22 Abs. 2 E-IVV: statt Lohnbuch Schweiz offizielle Datenquelle",
+  "Art. 21septies Abs. 5: Kürzung nur bei Invalidenrenten der UV"
+ ],
+ "beleg_zitat": "Die Suva stellt klar, dass die Kürzung nur bei Invalidenrenten der Unfallversicherung und nicht bei Hinterlassenenrenten möglich sei.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt der Suva mehrere Anmerkungen zu einzelnen Verordnungsartikeln zu (Art. 20quater, 21septies, 22 E-IVV). Es handelt sich um punktuelle, präzisierende Änderungswünsche ohne Ablehnung eines Kernelements; die Gesamthaltung ist nicht ausdrücklich genannt. Kein Brief vorhanden.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5077,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 531
+}

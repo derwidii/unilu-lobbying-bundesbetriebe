@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Grundsätzlich positiv, mit spezifischen Bemerkungen oder Änderungsvorschlägen",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Der Grossteil der Vernehmlassungsteilnehmer steht der Vorlage grundsätzlich positiv gegenüber, macht jedoch in den Stellungnahmen spezifische Bemerkungen oder Änderungsvorschläge dazu.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt Travail.Suisse unter den grundsätzlich positiven Teilnehmern mit spezifischen Bemerkungen; sie sehen mehr Klarheit und begrüssen die Bestimmungen zur Regulierungstätigkeit der FINMA. Materielle Anträge, die Kernelement oder Kerngeschäft berühren, sind nicht erkennbar; ein Brief liegt nicht vor.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3496,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 475
+}

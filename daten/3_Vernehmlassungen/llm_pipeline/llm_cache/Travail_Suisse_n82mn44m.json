@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Keine Senkung des Bundesbeitrags; Variante 1A (Lohnprozente +0,8%)",
+  "Einführung einer 13. IV-Rente",
+  "Rasche Zusatzfinanzierung ab 2026"
+ ],
+ "beleg_zitat": "Leider enthalten alle die Vorgabe, dass der Bundesbeitrag gesenkt werden soll. Aus Sicht von Travail.Suisse ist es falsch, den Bundesbeitrag zu senken.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Travail.Suisse begrüsst die rasche Umsetzung und die jährliche Auszahlung, lehnt aber die in allen Finanzierungsvarianten vorgesehene Senkung des Bundesbeitrags ab (Kernelement der Finanzierung) und verlangt zusätzlich eine 13. IV-Rente sowie die Einbeziehung der Rentenzuschläge, also mehr als die Vorlage. Daher grundlegende Vorbehalte (a und c). Als Arbeitnehmendenverband ist der Verband indirekt betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8535,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 551
+}

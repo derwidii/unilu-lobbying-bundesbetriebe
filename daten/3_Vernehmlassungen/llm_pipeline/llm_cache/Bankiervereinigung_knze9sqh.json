@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Wir begrüssen die Teilrevision des Behindertengleichstellungsgesetzes (BehiG) hinsichtlich der vorgeschlagenen Massnahmen zur Förderung der digitalen Barrierefreiheit von privaten Dienstleistungen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBVg unterstützt die Massnahmen zur digitalen Barrierefreiheit ohne materielle Anträge; die Stellungnahme beschränkt sich ausdrücklich auf diesen Teil und verweist für den Rest auf Arbeitgeber Banken. Der Brief stammt von der SBVg selbst, der Ergebnisbericht bestätigt die Haltung.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4746,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 412
+}

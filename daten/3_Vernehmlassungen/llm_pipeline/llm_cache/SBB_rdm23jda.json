@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Klärung Vorbildfunktion (Art. 10) und Scope 3",
+  "Finanzhilfen explizit auch für Schienenfahrzeuge",
+  "niederschwellige Anerkennung von NET"
+ ],
+ "beleg_zitat": "Die SBB unterstützt die Ziele der Verordnung und ist bereit, ihren Beitrag zur Erreichung dieser Ziele zu leisten.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBB unterstützt die Ziele der Verordnung und stellt punktuelle Anträge (Klärung Vorbildfunktion/Scope 3, Förderung Schienenfahrzeuge, tiefe Hürden bei NET). Diese berühren weder ein Kernelement der Vorlage noch Kerngeschäft oder Finanzierung wesentlich, daher Zustimmung mit Änderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4138,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 456
+}

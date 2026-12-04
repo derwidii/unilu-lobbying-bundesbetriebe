@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "begrüssen die Zielsetzungen und die Stossrichtungen des Vorentwurfs",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "direkt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "17 Unternehmen (Abraxas, Axpo, Flugha- fen ZH, Flughafen GE, Helvetia Versicherungen, Migros, die Post, Raiffeisen, Romande Energie, SBB, Salt, Sunrise, Suva, Swisscom, Swissgrid, Switch, TPG)",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt die SBB in der Aufzählung der Unternehmen, die die Zielsetzungen und Stossrichtung des Vorentwurfs begrüssen. Konkrete Anträge der SBB sind im Material nicht erkennbar, daher Zustimmung. Als Betreiberin kritischer Infrastruktur ist sie direkt betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1642,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 465
+}

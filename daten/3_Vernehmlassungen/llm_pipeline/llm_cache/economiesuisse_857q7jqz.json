@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Kein forcierter Smart-Meter-Roll-Out in 7 Jahren",
+  "Flexibilitätsregelung zurückstellen und im StromVG regeln",
+  "Verursachergerechte Netznutzungstarife"
+ ],
+ "beleg_zitat": "Einem flächendeckenden Roll-Out innerhalb von 7 Jahren stehen wir sehr kritisch gegenüber und können diesen nicht unterstützen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse hat einen eigenen Brief eingereicht und lehnt mehrere Kernelemente der Verordnungsänderungen ab, namentlich den forcierten Smart-Meter-Roll-Out, die Flexibilitätsregeln und die Eigenverbrauchstarife. Die Vorlage wird nicht als Ganzes abgelehnt, es bleiben aber grundlegende Vorbehalte. Als Dachverband der Wirtschaft ist economiesuisse nur indirekt betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9221,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 508
+}

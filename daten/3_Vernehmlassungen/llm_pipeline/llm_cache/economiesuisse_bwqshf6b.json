@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Variante 1 (vollständiger Schuldenabbau über künftige Überschüsse)",
+  "Variante 2 ablehnen",
+  "Kein Präjudiz für die Schuldenbremse"
+ ],
+ "beleg_zitat": "economiesuisse unterstützt vollumfänglich Variante 1 für den Abbau der Corona-Verschuldung.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse hat einen eigenen Brief samt Fragebogen eingereicht und unterstützt die Stossrichtung der Vorlage mit Fristverlängerung, bevorzugt aber Variante 1 und lehnt Variante 2 ab. Die Wahl zwischen zwei vom Bundesrat vorgeschlagenen Varianten ist kein Antrag über die Vorlage hinaus. Als Dachverband ist economiesuisse nur indirekt betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10730,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 466
+}

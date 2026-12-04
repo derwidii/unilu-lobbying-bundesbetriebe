@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "E-ID-Broker im Gesetz verankern",
+  "Staatliche Stellen auch als IdP zulassen",
+  "Weite Verbreitung und internationale Standards als Zweck"
+ ],
+ "beleg_zitat": "Wir begrüssen ausdrücklich die Stossrichtung und das im Vorentwurf (VE) zum E-ID- Gesetz realisierte Konzept.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Bankiervereinigung begrüsst die Stossrichtung ausdrücklich und stellt Präzisierungen sowie Anregungen (E-ID-Broker, staatliche IdP, Verbreitung). Diese berühren weder ein Kernelement der Vorlage noch ihr Kerngeschäft wesentlich; der Brief stammt vom Akteur.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6537,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 429
+}

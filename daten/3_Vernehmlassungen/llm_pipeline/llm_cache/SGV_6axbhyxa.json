@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Stellungnahme aus eigener Initiative",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Organisationen (ASO, SGV) stimmen generell den vorgesehenen Änderungen der beiden Verordnungen zu. Keine der zentralen Neuerungen wird abgelehnt.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGV (zusammen mit ASO) die generelle Zustimmung zu den Verordnungsänderungen zu, ohne materielle Anträge. Es liegt kein Brief vor. Die Kürzel-Zeile \"SGV Verband Schweizerischer Einwohnerdienste\" meint eine andere Organisation, die Zuordnung zum Gewerbeverband ist aber unsicher.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1027,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 427
+}

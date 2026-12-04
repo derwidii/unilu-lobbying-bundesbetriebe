@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "keine_gesamtbeurteilung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Kunststoffabfälle nach Anhang 4 VVEA in Zementwerken zulassen",
+  "Klare Vorgaben zu Finanzierung und Zielsetzungen"
+ ],
+ "beleg_zitat": "SGV und cemsuisse sind der Meinung, dass es den Schweizer Zementwerken aufgrund fehlender Vorgaben zur Finanzierung und zu den Zielsetzungen derzeit nicht möglich sei, die",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt den SGV im Verzeichnis der eingegangenen Stellungnahmen und schreibt ihm Aussagen zur Verwertung von Kunststoffabfällen in Zementwerken zu. Eine Gesamtbeurteilung ist aus dem Material nicht erkennbar, die Aussagen betreffen nur einzelne Bestimmungen der VVEA. Der Antrag ist materiell, aber ein Kernelement der Vorlage ist nicht erkennbar betroffen, daher bleibt die Gesamtposition offen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 957,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 538
+}

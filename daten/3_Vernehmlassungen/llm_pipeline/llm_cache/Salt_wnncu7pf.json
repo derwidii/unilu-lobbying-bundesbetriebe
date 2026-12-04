@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Art. 32h Abs. 2 RPV streichen",
+  "Art. 32h Abs. 1 auf Masten allgemein und neue Infrastrukturanlagen öffnen",
+  "Wort «Notwendige» streichen"
+ ],
+ "beleg_zitat": "Wir begrüssen die Anpassungen für Mobilfunkanlagen wie bereits die im Raumplanungsgesetz dafür geschaffenen rechtlichen Grundlagen.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Salt Mobile SA hat einen eigenen Brief eingereicht und steht im Teilnehmerverzeichnis. Sie begrüsst die Vorlage im Grundsatz, verlangt aber wesentliche Änderungen an Art. 32h RPV (Mobilfunkanlagen), der ihr Kerngeschäft direkt betrifft. Der folgende Brief des SBLV stammt von einem anderen Absender und wurde nicht berücksichtigt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6632,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 505
+}

@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "keine",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Akteur erscheint nur in einer Liste (Anhang 2: Liste) ohne erkennbare Kennzeichnung als Teilnehmende; der Ergebnisbericht erwähnt ihn im Fliesstext nicht, und es liegt kein Brief vor. Das Material belegt weder eine Teilnahme noch eine inhaltliche Aussage, und die Vorlage betrifft den Bauernverband nicht.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 798,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 331
+}

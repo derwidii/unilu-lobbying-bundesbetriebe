@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Alternative Wirtschaftsansätze (Suffizienz, Postwachstum) berücksichtigen",
+  "Ziel 12.8 stärker auf nachhaltige Lebensstile ausrichten",
+  "Aktionsplan mit Strategie vorlegen"
+ ],
+ "beleg_zitat": "Es wird bedauert, dass die Strategie ohne Entwurf des Aktionsplans in die Vernehmlassung geschickt wurde (u. a. BE, FR, glp, ETH-Rat).",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem ETH-Rat mehrere Aussagen zu (fehlender Aktionsplan, alternative Wirtschaftsansätze, Ziel 12.8); er steht auch im Verzeichnis. Die Anträge sind punktuell und berühren weder Kernelement noch Kerngeschäft des ETH-Bereichs, eine Gesamtposition ist nur indirekt erkennbar.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5008,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 511
+}

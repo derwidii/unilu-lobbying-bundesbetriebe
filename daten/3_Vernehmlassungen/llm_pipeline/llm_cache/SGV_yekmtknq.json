@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Strikt auf OECD-Mustervorschriften beschränken, keine Swiss Finish",
+  "KMU ausnehmen",
+  "Umsetzung nur, wenn andere Länder ebenfalls umsetzen"
+ ],
+ "beleg_zitat": "L’usam demande de reprendre au strict minimum les règles de l’imposition minimum de l’OCDE et de mettre en œuvre cette imposition minimale que si cela s’étend également dans les pays qui sont nos partenaires économiques",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der sgv lehnt die Mindestbesteuerung grundsätzlich ab, akzeptiert die Vorlage wegen des KMU-Ausschlusses, kritisiert aber die von den OECD-Vorschriften abweichenden Art. 4 und 6 und verlangt eine Umsetzung nur parallel zum Ausland. Das betrifft Kernelemente der Vorlage (Anwendungsbereich, Zeitpunkt), daher grundlegende Vorbehalte.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6351,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 507
+}

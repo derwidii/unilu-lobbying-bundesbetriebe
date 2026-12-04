@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Ausnahme wirtschaftliche Tragbarkeit streichen oder sehr eng auslegen",
+  "Ausnahme Sicherheit des Landes streichen oder sehr eng auslegen",
+  "Botschaft soll enges Verständnis festhalten"
+ ],
+ "beleg_zitat": "Der ETH-Rat möchte den Absatz ohne die Ausnahme bezüglich der wirtschaftlichen Tragbarkeit formulieren",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Der Ergebnisbericht schreibt dem ETH-Rat Aussagen zu: Er begrüsst die Grundzüge des Gegenentwurfs, lehnt ein Verbot ab, will aber die Ausnahmen für wirtschaftliche Tragbarkeit und Sicherheit streichen. Das betrifft Absatz 2 des Gegenentwurfs, ein Kernelement, daher grundlegende Vorbehalte. Der Brief stammt von den Akademien der Wissenschaften Schweiz, nicht vom ETH-Bereich.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10948,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 540
+}

@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Keine Pflicht zu separater Rechtseinheit für Banken (Art. 6)",
+  "Ausnahmen/Schwellen für kleine Beträge (unter 5000 CHF) und KMU",
+  "Tiefere Eigenmittel- und Whitepaper-Anforderungen für Kleine"
+ ],
+ "beleg_zitat": "L’usam estime que la révision de la LEFin doit être radicalement repensée pour éviter d'imposer un fardeau réglementaire supplémentaire aux PME de la finance, aux petites banques et aux émetteurs de cartes de crédit et de prépaiement.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 2 stammt vom Schweizerischen Gewerbeverband (usam) und verlangt, die Revision radikal zu überdenken, und lehnt die Pflicht zur separaten Rechtseinheit (Art. 6, ein Kernelement) als inakzeptabel ab, ohne die Vorlage insgesamt abzulehnen. Brief 1 stammt vom Schweizerischen Gemeindeverband (ebenfalls SGV) und ist falsch zugeordnet.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5782,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 551
+}

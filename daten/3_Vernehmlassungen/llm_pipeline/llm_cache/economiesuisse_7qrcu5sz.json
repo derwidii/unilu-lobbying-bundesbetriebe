@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Bewilligungspflicht für Vermögensverwaltungsaufträge und Anlagestrategien statt pro Transaktion",
+  "Bisherige Artikelnummerierung beibehalten",
+  "Art. 7 mit FIDLEG/FIDLEV abstimmen"
+ ],
+ "beleg_zitat": "economiesuisse unterstützt die Totalrevision der Verordnung über die Vermögensverwaltung im Rah- men einer Beistandschaft oder Vormundschaft (VBVV).",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse unterstützt die Totalrevision und sieht nur wenig Anpassungsbedarf. Die Anträge sind punktuell und technisch (Bewilligungspflicht, Nummerierung, Abstimmung mit FIDLEG) und berühren kein Kernelement der Vorlage. Der Verband ist nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4750,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 469
+}

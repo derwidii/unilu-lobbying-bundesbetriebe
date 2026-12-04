@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "begrüssen die Vorlage dem Grundsatze nach",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Banken ausdrücklich als Zugriffsberechtigte nennen (Art. 28 Abs. 2)",
+  "Kann-Bestimmung in Art. 28 Abs. 1 Bst. c zur Muss-Bestimmung machen",
+  "Zugangsmodalitäten per Vereinbarung nach EGBA-Muster statt kantonaler Regelung (Art. 29)"
+ ],
+ "beleg_zitat": "Wir begrüssen diese Entwicklung und schlagen im Sinne einer Präzisierung vor, dass auch Banken konkret als Zugriffsberechtigte genannt werden.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBVg begrüsst die Vorlage und der Ergebnisbericht führt sie unter denen, die die Vorlage dem Grundsatz nach begrüssen. Ihre Anträge (Banken nennen, Muss-Bestimmung, Vereinbarungen statt kantonaler Regelung) sind präzisierend und berühren kein Kernelement. Beide Briefe sind identisch und stammen von der SBVg.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9170,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 554
+}

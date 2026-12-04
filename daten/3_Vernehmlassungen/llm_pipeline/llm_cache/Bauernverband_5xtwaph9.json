@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Indirektes CO2-Ziel für Landwirtschaft (Art. 3, Sektor Übrige) streichen",
+  "Einschränkungen für Pflanzenkohle streichen",
+  "Keine administrativen Hürden bei Anpassungsprogrammen"
+ ],
+ "beleg_zitat": "Wir lehnen das indirekte CO2-Ziel für die Landwirtschaft im Bereich «Übrige» ab.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SBV hat eine eigene Stellungnahme eingereicht. Er lehnt das indirekte Sektorziel für die Landwirtschaft (Art. 3) ab, ein Kernelement der Vorlage, das zugleich sein Kerngeschäft berührt, und verlangt die Streichung der Pflanzenkohle-Einschränkungen. Andere Teile der Vorlage (Biogas, Anpassungsprogramme) begrüsst er.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3696,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 498
+}

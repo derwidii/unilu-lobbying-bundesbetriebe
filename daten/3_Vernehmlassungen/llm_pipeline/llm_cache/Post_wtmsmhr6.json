@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Variante 2: Verzicht auf Obergrenze von 8'000 Wagen je Anschlussgleis",
+  "Klarstellung: Paketterminals mit Kombiverkehr-Wechselbehältern ohne Obergrenze"
+ ],
+ "beleg_zitat": "Die Post unterstützt daher das neue GÜTG und dessen Umsetzung auf Verordnungsstufe, da die Bahn für einen ökologischen Transport der Briefe und Pakete eminent wichtig ist.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Post unterstützt die Vorlage und nimmt Stellung zu Art. 14/15 GÜTV, wo sie Variante 2 (ohne Obergrenze) bevorzugt. Das ist eine punktuelle Änderung bei der Bemessung der Beiträge, die weder ein Kernelement der Vorlage noch ihr Kerngeschäft wesentlich berührt; der Ergebnisbericht nennt sie unter den Befürwortern des Verzichts auf die Obergrenze.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5077,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 519
+}

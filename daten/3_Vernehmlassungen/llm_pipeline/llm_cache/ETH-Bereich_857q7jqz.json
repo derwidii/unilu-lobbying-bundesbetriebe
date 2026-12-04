@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Schwellenwert nationales Interesse Wasserkraft (Art. 8 EnV) höher ansetzen",
+  "Grossräumigere Planung und mehr Schutzgebiete beim Kleinwasserkraftausbau",
+  "Umweltauswirkungen in den Erläuterungen ergänzen"
+ ],
+ "beleg_zitat": "Die geringe Leistung, ab der ein Kraftwerk als nationales Interesse gilt, sehen wir jedoch seitens Eawag kritisch.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Eawag (Institution des ETH-Bereichs) und der ETH-Rat äussern sich inhaltlich. Die Eawag verlangt deutlich höhere Schwellenwerte für das nationale Interesse bei der Wasserkraft (Kernelement der EnV). Der ETH-Rat kritisiert zudem die Förderlastigkeit und die fehlende Versorgungssicherheit. Das sind grundlegende Vorbehalte, auch wenn die Vorlage nicht als Ganzes abgelehnt wird.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10542,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 541
+}

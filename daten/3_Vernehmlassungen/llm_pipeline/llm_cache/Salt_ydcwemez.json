@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Telekomnetze und Rechenzentren von Sofortkontingentierung bzw. Netzabschaltungen ausnehmen",
+  "Pflicht zur Beschränkung von Streaming-Diensten an Streaming-Betreiber richten",
+  "Begriff «Streaming-Dienste» präzisieren"
+ ],
+ "beleg_zitat": "Microsoft Schweiz, Salt Mobile SA und die Rechenzentrum Ostschweiz AG erachten es des Weiteren als notwendig, dass auch Rechenzentren von Sofortkontingentierungen ausgenommen werden.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt Salt ausdrücklich Aussagen zu: sie begrüsst die Etappierung grundsätzlich, verlangt aber Ausnahmen von der Kontingentierung und Netzabschaltung für Telekommunikationsnetze und Rechenzentren sowie Präzisierungen zu Streaming. Diese Anträge betreffen ihr Kerngeschäft, daher grundlegende Vorbehalte. Es liegt kein Brief vor, Salt steht aber im Teilnehmerverzeichnis.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4228,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 588
+}

@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Grundsätzliche Zustimmung",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "VSS-Norm 40 886 nur rechtlich gewichten, wenn überarbeitet",
+  "Verkehrsführung nicht stärker gewichten als Arbeitnehmendenschutz"
+ ],
+ "beleg_zitat": "Die Suva erachtet es als sinnvoll, dass der Stand der Technik durch die Verordnung mehr rechtliches Gewicht bekommt.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht ordnet die Suva der grundsätzlichen Zustimmung zu und schreibt ihr eine Stellungnahme zur VSS-Norm 40 886 zu. Der Antrag betrifft Baustellensicherheit (Fachwissen als Unfallversicherer), nicht Kernelement der Vorlage oder Finanzierung, daher punktuelle Änderung.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4943,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 474
+}

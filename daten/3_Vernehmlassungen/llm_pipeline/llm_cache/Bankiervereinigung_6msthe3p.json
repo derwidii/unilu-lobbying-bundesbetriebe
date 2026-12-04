@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Abstimmung mit GwG und ZertES (E-ID gleichgestellt mit persönlichem Erscheinen)",
+  "Anerkennung ausländischer E-ID und Interoperabilität",
+  "Haftungsnorm und Beizug von Experten bei Verordnung"
+ ],
+ "beleg_zitat": "Während wir die Vorlage im Wesentlichen unterstützen, möchten wir dennoch einzelne Verbesserungsvorschläge anbringen.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Bankiervereinigung begrüsst die E-ID und unterstützt die Vorlage im Wesentlichen, bringt aber punktuelle Verbesserungsvorschläge an (GwG, ZertES, Interoperabilität, Haftung, Datenschutz). Diese berühren weder ein Kernelement der Vorlage noch das Kerngeschäft der Banken wesentlich; die Vorlage betrifft sie als Anwenderin im Finanzsektor.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6324,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 493
+}

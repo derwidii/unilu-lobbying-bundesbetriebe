@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Abrufdienste generell vom Geltungsbereich des JSFVG ausnehmen",
+  "Ablehnung von Artikel 1 (Zweck nicht erreichbar)",
+  "Doppelspurigkeiten mit BGeM vermeiden"
+ ],
+ "beleg_zitat": "Asut, Salt, Sunrise, Swisscom und UPC fordern daher, Abrufdienste und somit auch deren Anbieterinnen generell vom Geltungsbereich des JSFVGs auszunehmen.",
+ "quelle": "beide",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt Sunrise mehrere Aussagen zu: Ablehnung von Art. 1 und die Forderung, Abrufdienste vom Geltungsbereich auszunehmen. Damit wird ein Kernelement (Regulierung der Abrufdienste) abgelehnt, das zugleich das Geschäft der Anbieterin betrifft, aber nicht die ganze Vorlage. Sunrise steht zudem im Teilnehmerverzeichnis.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4942,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 528
+}

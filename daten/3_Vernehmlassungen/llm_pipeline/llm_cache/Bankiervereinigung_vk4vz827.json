@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Technologieneutralität: «Wertrechte öffentlichen Glaubens» statt DLT-Wertrechte",
+  "Schnittstelle OR–BEG, Haftung nach Art. 69 FIDLEG",
+  "Befreiung von Ombudsstellen-Anschlusspflicht für institutionelle Kunden"
+ ],
+ "beleg_zitat": "wird von der Schweizer Bankenbranche insgesamt begrüsst.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBVg begrüsst die Vorlage und ihr Konzept (laut Ergebnisbericht auch die Einordnung als wertpapierähnliches Instrument), verlangt aber punktuelle, präzisierende Änderungen (Begriffe, Gültigkeitserfordernisse, Haftung, BEG-Schnittstelle, SchKG, FIDLEG). Diese betreffen weder ein Kernelement der Vorlage noch die Finanzierung der Bankiervereinigung wesentlich.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8226,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 501
+}

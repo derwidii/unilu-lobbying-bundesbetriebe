@@ -1,0 +1,20 @@
+{
+ "teilnahme": "verzicht",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "Wir haben keine Anmerkungen anzubringen und verzichten aus diesem Grunde auf eine Stellungnahme.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der Ergebnisbericht nennt die SUVA unter den Teilnehmenden, die auf eine materielle Stellungnahme verzichteten, und die E-Mail des Generalsekretärs der Suva bestätigt den Verzicht. Der zweite zugeordnete Brief stammt von CH++ und nicht von der Suva; die Zuordnung ist daher nur teilweise korrekt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5570,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 360
+}

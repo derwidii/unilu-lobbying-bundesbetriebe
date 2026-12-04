@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Befristung des Gesetzes auf 12 Jahre",
+  "Mindestalter für Bezug auf 62 Jahre erhöhen",
+  "Nachweis der Stellensuche beibehalten"
+ ],
+ "beleg_zitat": "Der SGV kritisiert die Vorlage, bezieht jedoch noch nicht definitiv Position. Er äussert grosse Bedenken, insbesondere aufgrund der jährlichen Kosten zwischen 200 und 350 Millio­ nen Franken.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGV Kritik und grosse Bedenken wegen der Kosten zu, dazu Anträge auf Befristung und Anhebung des Anspruchsalters (Kernelement Anspruchsvoraussetzungen). Er lehnt die Vorlage nicht ab, bezieht aber keine definitive Position; daher grundlegende Vorbehalte.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4750,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 486
+}

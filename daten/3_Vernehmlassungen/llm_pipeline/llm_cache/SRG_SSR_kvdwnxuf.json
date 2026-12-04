@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Grundsätzliche Zustimmung",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Ausdehnung der Investitionspflicht auf ausländische Fernsehveranstalter mit Werbefenstern",
+  "Digitalisierungsstrategie in der Kulturpolitik"
+ ],
+ "beleg_zitat": "Namentlich SRG SSR plädiert für eine Ausdehnung der Investitionspflicht auf ausländische Fernseh- veranstalter mit Werbefenstern in der Schweiz.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Die SRG SSR steht im Teilnehmerverzeichnis und der Ergebnisbericht ordnet sie in den Tabellen der grundsätzlichen Zustimmung zu. Sie fordert punktuelle Ergänzungen (Investitionspflicht für ausländische TV-Veranstalter, Digitalisierungsstrategie), die ihr Kerngeschäft nicht wesentlich berühren. Der zugeordnete Brief stammt von der Swissfilm Association und nicht von der SRG.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10976,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 517
+}

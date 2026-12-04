@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Freigabe des Verpflichtungskredits für vier Jahre auf einmal (Streichung Tranchen in Art. 2)",
+  "Kantonsquoten für vier Jahre festlegen",
+  "Kantonsquoten 12 Monate vor Beginn mitteilen"
+ ],
+ "beleg_zitat": "Aus der Sicht der Kantone, gewisser Unternehmen (SBB, PostAuto, Thurbo, SOB), gewisser Parteien (FDP, Grüne, SP) und der Gewerkschaften stellt diese Bestimmung die mit dem Verpflichtungskredit angestrebte Optimierung der Planung umgehend in Frage.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "PostAuto Schweiz (Teil der Post) äusserte sich einzeln und begrüsst den Verpflichtungskredit, lehnt aber die Tranchenfreigabe in Art. 2 ab und verlangt Kantonsquoten für vier Jahre. Das betrifft die Finanzierungs- und Planungssicherheit des Kerngeschäfts (RPV-Abgeltungen) wesentlich, daher grundlegende Vorbehalte nach Kriterium b.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4056,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 586
+}

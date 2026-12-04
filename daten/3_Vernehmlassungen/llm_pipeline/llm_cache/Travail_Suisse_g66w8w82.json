@@ -1,0 +1,20 @@
+{
+ "teilnahme": "verzicht",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "keine",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "Da bei diesem Thema kein unmittelbarer Zusammenhang zu Anliegen der Arbeitnehmenden besteht, verzichtet Travail.Suisse auf eine Stellungnahme.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Die E-Mail von Travail.Suisse im Brief teilt den ausdrücklichen Verzicht auf eine Stellungnahme mit. Der Ergebnisbericht führt Travail.Suisse unter den Verzichten. Die weiteren Teile des Briefs (RVT/IUMSP, ACSI) stammen von anderen Absendern.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6563,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 371
+}

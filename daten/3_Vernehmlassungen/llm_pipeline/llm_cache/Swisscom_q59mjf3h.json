@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Ersatzlose Streichung von Art. 16a E-TUG",
+  "Swisscom von Lohnobergrenze ausnehmen",
+  "Verweis auf VegüV und Aktienrecht"
+ ],
+ "beleg_zitat": "beantragt Swisscom, auf die Festlegung starrer spezialgesetzlicher Vergütungsobergrenzen gegenüber Swisscom zu verzichten und den im Vernehmlassungsentwurf der SPK-N neu vorgeschlagenen Art. 16a E-TUG ersatzlos zu streichen.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Swisscom AG hat mit Brief vom 28. Februar 2020 Stellung genommen und verlangt die ersatzlose Streichung des sie betreffenden Art. 16a E-TUG. Dies betrifft ihr Kerngeschäft und ein Kernelement (Obergrenze auch für Swisscom), ist aber keine Ablehnung der Vorlage als Ganzes. Die Briefe von Centre Patronal, [Name entfernt] und Swico stammen von anderen Absendern, daher ist die Zuordnung nur teilweise korrekt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 16561,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 578
+}

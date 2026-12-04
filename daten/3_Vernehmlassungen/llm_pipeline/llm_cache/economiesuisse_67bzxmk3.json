@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Verzicht auf Regelung nachbarrechtlicher Ansprüche (Lärm) und auf Art. 36e LFG",
+  "Wahlrecht der ESchK-Mitglieder bei der Exekutive statt allein beim BVGer",
+  "Alternative Organisationsformen zur Aufstockung der ESchK prüfen"
+ ],
+ "beleg_zitat": "stimmt economiesuisse der Teilrevision des EntG grundsätzlich zu.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse hat einen eigenen Brief eingereicht und stimmt der Vorlage grundsätzlich zu. Die Anträge (Lärm-Nachbarrecht, Wahlrecht) sind punktuell. Sie betreffen weder das Kernelement der Vorlage noch das Kerngeschäft des Verbands, daher zustimmung_mit_aenderungen. Die Vorlage betrifft den Verband nur indirekt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7743,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 478
+}

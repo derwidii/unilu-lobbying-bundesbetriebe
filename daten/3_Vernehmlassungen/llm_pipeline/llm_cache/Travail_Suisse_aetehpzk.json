@@ -1,0 +1,20 @@
+{
+ "teilnahme": "verzicht",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "Im Namen von Travail.Suisse teile ich Ihnen mit, dass wir auf die Teilnahme am Vernehmlassungsverfahren verzichten.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Travail.Suisse hat per E-Mail ausdrücklich auf eine Teilnahme verzichtet, was auch der Ergebnisbericht festhält. Der Brief des Kaufmännischen Verbands im selben Dokument stammt von einem anderen Absender, der Verzicht-Brief von Travail.Suisse ist korrekt zugeordnet.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4286,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 361
+}

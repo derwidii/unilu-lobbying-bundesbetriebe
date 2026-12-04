@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Dachverbände: stimmen der Vorlage zu",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [],
+ "beleg_zitat": "economiesuisse erachtet die geplante Änderung als wichtigen Schritt in die richtige Richtung und begrüsst die beabsichtige Anpassung des Verbandsbeschwerderechts.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse hat einen eigenen Brief eingereicht und begrüsst die Vorlage ohne materielle Anträge; der Ergebnisbericht führt sie unter den zustimmenden Dachverbänden. Die Vorlage betrifft sie als Wirtschaftsdachverband nur indirekt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7301,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 373
+}

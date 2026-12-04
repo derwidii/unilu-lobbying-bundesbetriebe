@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Verantwortlichkeiten der Tierschutzbeauftragten klarer abgrenzen",
+  "Keine Weisungsbefugnis gegenüber Versuchsleitern",
+  "Betäubungsmethoden für Panzerkrebse ausformulieren"
+ ],
+ "beleg_zitat": "Von verschiedenen Seiten befürchtet, dass die Verant- wortlichkeiten dieser neu eingeführten Funktion zu weitgehend bzw. nicht klar abgegrenzt seien und somit die Forschung behindert werden könnte",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der Ergebnisbericht schreibt EPFL und ETHZ (mehrere Institute, Abteilung SGU) Kritik an der neuen Funktion der Tierschutzbeauftragten zu, die ein Kernelement der Vorlage betrifft und die Forschung direkt berührt. Die Briefe stammen von ETH-Zürich-Angehörigen (Versuchsleitern, Instituten), teils persönlich, teils im Namen von ETH Zürich; die Zuordnung ist nur teilweise zuverlässig.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10115,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 568
+}

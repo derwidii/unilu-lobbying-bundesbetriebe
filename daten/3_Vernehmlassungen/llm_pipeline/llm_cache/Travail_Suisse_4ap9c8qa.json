@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Subsidiarität als Kann-Bestimmung statt Angebotsverbot",
+  "10-Mbit/s-Angebot zusätzlich beibehalten"
+ ],
+ "beleg_zitat": "Travail.Suisse fügt hinzu, dass nicht von Kunden der Grundversorgung mit bescheidenen Bedürfnissen verlangt werden könne, dass sie einen Dienst beziehen müssen, der über ihre Bedürfnisse hinausgehe und sie dafür mehr bezahlen müssten.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt Travail.Suisse unter jenen, die die Vorlage im Grundsatz begrüssen. Sie fordert punktuelle Änderungen (Kann-Bestimmung beim Subsidiaritätsprinzip), die weder ihr Kerngeschäft noch ein Kernelement wesentlich berühren.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4474,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 489
+}

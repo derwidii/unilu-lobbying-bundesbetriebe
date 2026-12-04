@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Verzicht auf Art. 2 Abs. 3 (Befreiung innovative Geschäftsmodelle)",
+  "Enge Definition professionelle Gegenpartei",
+  "Zusätzliche Ressourcen für neue Vermittleraufsicht"
+ ],
+ "beleg_zitat": "Die FINMA hat sich intensiv in die technischen Arbeiten eingebracht und unterstützt die Stossrichtung dieser Revision.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 2 stammt von der FINMA, Brief 1 vom Kanton St.Gallen (falsch zugeordnet). Die FINMA unterstützt die Stossrichtung, verlangt aber den Verzicht auf die Innovationsbefreiung (Kernelement der Vorlage, Aufsichtsauftrag), eine enge Definition der professionellen Gegenpartei sowie zusätzliche Ressourcen, was über punktuelle Änderungen hinausgeht.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9603,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 503
+}

@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "WSL in Liste beitragsberechtigter Institutionen aufnehmen",
+  "Bachelor-Abschlüsse einbeziehen",
+  "Praxis des Bundesverwaltungsgerichts ergänzend aufnehmen"
+ ],
+ "beleg_zitat": "Der ETH-Bereich unterstützt deshalb explizit die Gesetzesänderung des AIG, wie in der konkreten Vorlage der Ergänzung des Art. 30 Abs. 1, Bst. m vorgeschlagen wird.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der ETH-Rat unterstützt die Vorlage ausdrücklich und regt nur punktuelle Ergänzungen an (WSL in Fussnote, Bachelor-Abschlüsse, Auslegungshinweise). Diese berühren weder ein Kernelement noch Auftrag oder Finanzierung wesentlich; die Bachelor-Frage ist ein Wunsch, kein Kernantrag.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3683,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 492
+}

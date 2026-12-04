@@ -1,0 +1,20 @@
+{
+ "teilnahme": "verzicht",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "zugestimmt",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "direkt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "Von Seiten der Suva haben wir keine Anmerkungen oder Änderungswünsche zum Entwurf der PSA-Verordnung anzubringen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Suva teilt im Brief nur mit, sie habe keine Anmerkungen oder Änderungswünsche, was nach Codebuch ein Verzicht ist. Der Ergebnisbericht nennt sie unter den Verbänden, die der Vorlage zugestimmt haben.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2342,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 338
+}

@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Die Post wird im Ergebnisbericht nur vom SAV erwähnt, der beantragt, Brief- und Paketzentren der Post in die Liste aufzunehmen. Das ist keine Aussage der Post selbst; es liegt kein Brief und kein Teilnehmerverzeichnis-Eintrag vor. Die Revision des Arbeitsgesetzes betrifft die Post als Arbeitgeberin wie andere Unternehmen auch.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1461,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 342
+}

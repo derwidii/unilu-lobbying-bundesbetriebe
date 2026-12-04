@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Aus Sicht des Schweizer Bauernverbandes tragen die neuen Regelungen in der FDV dazu bei, die digitale Entwicklung zu unterstützen, indem sie minimale Sicherheitsstandards und -Massnahmen verpflichtend etablieren",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der Schweizer Bauernverband hat einen eigenen Brief eingereicht, in dem er die Vorlage ohne materielle Anträge begrüsst. Die Vorlage betrifft ihn nur als Nutzer digitaler Dienste und damit indirekt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2022,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 374
+}

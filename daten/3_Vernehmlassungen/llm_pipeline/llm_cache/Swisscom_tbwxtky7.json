@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Vollzugsfrist von mindestens 9 Monaten",
+  "Art. 29b E-FDV (Kostenorientierung Standortidentifikation) nicht anpassen",
+  "Art. 3 Abs. 2 E-FDV streichen; Art. 10a Abs. 4/5 neu formulieren"
+ ],
+ "beleg_zitat": "Aus diesen Gründen ersuchen wir den Bundesrat, zwischen der Publikation der neuen Vorgaben in der Amtlichen Sammlung des Bundesrechts (AS) und dem Zeitpunkt der Inkraftsetzung, eine Frist von mindestens neun Monaten vorzusehen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Swisscom (Schweiz) AG reicht eine ausführliche Stellungnahme mit zahlreichen materiellen Anträgen ein. Die Vorlage regelt direkt ihr Kerngeschäft. Anträge wie die Ablehnung der Kostenorientierung bei der Standortidentifikation (Art. 29b), Änderungen am Roaming und Kurznummern berühren Marktordnung und Finanzierung, daher grundlegende Vorbehalte (Kriterium b). Swisscom Directories schliesst sich an.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 12165,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 601
+}

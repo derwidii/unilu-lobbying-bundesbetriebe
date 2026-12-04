@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "direkt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Die beiden Briefe stammen von der 3 Plus Group AG und vom Regierungsrat des Kantons Aargau, nicht von der SRG SSR. Das Verzeichnis enthält nur Literaturverweise, und die Ergebnisbericht-Auszüge schreiben der SRG keine Stellungnahme zu. Die SRG ist Gegenstand der Konzession, daher direkt betroffen, aber das Material belegt keine Teilnahme.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6629,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 340
+}

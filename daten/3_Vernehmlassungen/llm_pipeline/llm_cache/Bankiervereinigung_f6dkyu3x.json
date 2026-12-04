@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "befürworten das Paket grundsätzlich",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Verbesserung Marktzugang EU-Finanzmarkt",
+  "Fortführung Finanzregulierungsdialog",
+  "Institutsspezifischer Ansatz / Äquivalenzverfahren"
+ ],
+ "beleg_zitat": "Wir begrüssen daher im Grundsatz das vorgeschlagene Paket des Bundesrats.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBVg begrüsst das Paket im Grundsatz und verweist für Details auf economiesuisse. Ihre Forderungen zum Finanzmarktzugang liegen ausserhalb der Vorlage, sind aber keine Änderungsanträge an der Vorlage; die Bankbranche ist nur indirekt betroffen. Der Ergebnisbericht ordnet sie den Befürwortern zu.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6760,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 449
+}

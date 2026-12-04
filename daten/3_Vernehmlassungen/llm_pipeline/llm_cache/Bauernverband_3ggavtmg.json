@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "MWST-Erhöhung um 1,5 Prozentpunkte unverhältnismässig, geringer ansetzen",
+  "Flexibilisierung der Kürzungssätze/Zuschläge nicht unterstützt",
+  "weitere Reformschritte rechtzeitig prüfen"
+ ],
+ "beleg_zitat": "erachten die vorgeschlagene Erhöhung um 1,5 Prozentpunkte aber als unverhältnismässig, da wir der Meinung sind, dass der abgedeckte Zeitrahmen für weitere Reformschritte genutzt werden sollte.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der Bauernverband steht im Teilnehmerverzeichnis. Brief 1 stammt von economiesuisse und ist falsch zugeordnet. Im gekürzten Textende finden sich aber Passagen aus dem SBV-Dokument (vn_sbv_avh21), die die Stellungnahme belegen. Der SBV begrüsst die MWST-Finanzierung grundsätzlich, lehnt aber die vorgeschlagene Erhöhung um 1,5 Prozentpunkte als unverhältnismässig ab und unterstützt die Flexibilisierungsmassnahme nicht. Das betrifft ein Kernelement der Vorlage (Zusatzfinanzierung).",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6557,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 625
+}

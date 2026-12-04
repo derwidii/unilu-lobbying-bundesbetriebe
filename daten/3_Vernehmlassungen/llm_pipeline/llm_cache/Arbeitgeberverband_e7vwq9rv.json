@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Verankerung der Einbindung der Organisationen der Arbeitswelt",
+  "Praxisorientierung statt Verakademisierung",
+  "Koordination EHB mit SBFI im Gesetz"
+ ],
+ "beleg_zitat": "Wir begrüssen die Schaffung einer zeitgemässen und rechtskonformen Grundlage für die EHB.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SAV begrüsst das Gesetz und die Akkreditierung und verlangt punktuelle Ergänzungen (Einbezug der Arbeitswelt, Koordination mit SBFI). Diese berühren weder ein Kernelement der Vorlage noch das Kerngeschäft des Verbands. Der Brief stammt vom SAV.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3875,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 414
+}

@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "eignerpolitisch_organisatorisch",
+ "kernforderungen": [
+  "Gebühren erhöhen oder Aufgaben reduzieren (Kostendeckung)",
+  "Klare Rollenteilung Bund/Verwaltungsrat (Art. 1, 9, 60)",
+  "Übergangsbestimmung zum Eigentum an der Infrastruktur (Art. 62)"
+ ],
+ "beleg_zitat": "Die im Anhang 2 formulierten Gebühren decken den Aufwand daher langfristig nicht und müssen erhöht, oder aber die Aufgaben reduziert werden.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Identitas AG hat eine eigene Stellungnahme eingereicht, die sich auf die sie direkt betreffende IdTVD-V konzentriert. Sie begrüsst die Zusammenführung der Verordnungen, verlangt aber wesentliche Änderungen bei Finanzierung (Gebühren), Governance/Aufsicht und Eigentum an der Infrastruktur, die ihr Kerngeschäft und ihre Finanzierung direkt betreffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7946,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 540
+}

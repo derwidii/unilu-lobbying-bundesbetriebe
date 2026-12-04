@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Altersverifikation: technologische Entwicklung berücksichtigen",
+  "Übernahme der Altersverifikation anderer Anbieter (Kaskadierung)",
+  "Inkrafttreten mit E-ID abstimmen"
+ ],
+ "beleg_zitat": "Die SRG ist grundsätzlich für eine Verstärkung des Jugendschutzes, weist indes darauf hin, dass die Jugendschutzbestimmun- gen mit Blick auf die Besonderheiten des Service public in einer künftigen RTVV-Revision differen- ziert anzupassen sind.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SRG unterstützt den Jugendschutz und die Verordnung im Grundsatz und beantragt punktuelle Präzisierungen (Art. 1, 7, 24). Ihre Fernseh- und üPA-Angebote sind vom Geltungsbereich des JSFVG ausgenommen, daher berühren die Anträge weder Kernelemente noch ihr Kerngeschäft wesentlich. Betroffen ist sie direkt als Anbieterin von Online-Angeboten.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7595,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 543
+}

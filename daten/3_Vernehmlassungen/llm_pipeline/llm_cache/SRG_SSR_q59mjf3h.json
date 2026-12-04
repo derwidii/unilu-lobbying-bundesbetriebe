@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "direkt",
+ "interessenbereich": "eignerpolitisch_organisatorisch",
+ "kernforderungen": [
+  "SRG nicht als bundesnaher Betrieb einstufen",
+  "Keine Lohnobergrenze im RTVG",
+  "Art. 35 Abs. 4 RTVG beibehalten und Verweise aktualisieren"
+ ],
+ "beleg_zitat": "Die SRG lehnt die Einstufung der SRG als bundesnaher Betrieb ab.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SRG hat mit eigenem Brief Stellung genommen und lehnt die Einstufung als bundesnaher Betrieb sowie die vorgeschlagene RTVG-Anpassung (Lohnobergrenze) ab. Sie sieht keinen Regulierungsbedarf; das ist eine Ablehnung der sie betreffenden Vorlage. Der Ergebnisbericht bestätigt dies.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10490,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 438
+}

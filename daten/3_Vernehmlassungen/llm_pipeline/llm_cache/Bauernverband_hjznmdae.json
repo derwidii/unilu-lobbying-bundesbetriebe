@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Keine Kompensation zulasten des Agrarbudgets",
+  "Auch kleinere Projekte berücksichtigen",
+  "Plattform AgroCleanTech einbinden"
+ ],
+ "beleg_zitat": "Der Schweizer Bauernverband unterstützt dementsprechend die Vorlage und insbesondere die Unterstützung von Projekten im Bereich Landwirtschaft.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SBV unterstützt die Vorlage ausdrücklich und stellt nur die Bedingung, dass der Kredit nicht zulasten des Agrarbudgets kompensiert wird, sowie punktuelle Wünsche zur Vergabe. Diese betreffen kein Kernelement der Vorlage; die Vorlage betrifft den Verband nur indirekt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2622,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 436
+}

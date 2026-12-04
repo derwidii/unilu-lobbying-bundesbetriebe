@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Bei den Versicherern unterstützt die Suva die Vorlage.",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [],
+ "beleg_zitat": "Die Suva begrüsst die geplante Verordnungsanpassung vorbehaltlos.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Suva reicht einen eigenen Brief ein und begrüsst die Vorlage vorbehaltlos; der Ergebnisbericht bestätigt die Unterstützung. Die Vorlage betrifft ihre freiwillige Unfallversicherung direkt, es werden keine materiellen Änderungsanträge gestellt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9162,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 348
+}

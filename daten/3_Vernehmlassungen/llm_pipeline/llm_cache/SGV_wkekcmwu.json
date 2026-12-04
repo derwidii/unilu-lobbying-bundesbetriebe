@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Minderheitsanträge bei Art. 10h (keine Planung, keine Plattformen des Bundes, keine Auslandbelastung)",
+  "Streichung Art. 30d Abs. 2 und 4 (Verwertungspflichten)",
+  "Streichung Art. 35i, 35j und Art. 49 (Markteingriffe)"
+ ],
+ "beleg_zitat": "Der von der Mehrheit eingebrachte Vorschlag geht viel zu weit und gibt dem Staat einen Planungsauftrag.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGV wird im Bericht als insgesamt positiv beurteilt, beantragt aber zahlreiche materielle Änderungen. Er lehnt Kernelemente der Vorlage ab (Berücksichtigung der Auslandbelastung, Bundesplattformen, Verwertungspflichten, Produktanforderungen, Bauvorgaben) und will in mehreren Punkten die Minderheitsanträge. Das ist mehr als punktuelle Änderungen und damit grundlegende Vorbehalte (Kriterium a). Betroffenheit ist indirekt, da der SGV KMU-Interessen vertritt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10936,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 574
+}

@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "begrüssen die Vorlage dem Grundsatze nach",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Kreis der Zugangsberechtigten erweitern (Art. 28 Abs. 3)",
+  "Keine Delegation der Zugangsmodalitäten an die Kantone (Art. 29)",
+  "Direkter Zugriff für alle Akteure im Hypothekargeschäft"
+ ],
+ "beleg_zitat": "Die damit im Entwurf vorgesehene Delegation des Bundes der Zugangsmodalitäten an die Kantone ist ein Rückschritt.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse begrüsst den Handlungsbedarf, verlangt aber eine Ausweitung des Zugangsberechtigtenkreises und den Verzicht auf die Delegation der Modalitäten an die Kantone (Art. 29), ein Kernelement der Vorlage. Das geht über die Vorlage hinaus und ist keine blosse Präzisierung. Beide Briefe sind identisch und stammen von economiesuisse.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8361,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 528
+}

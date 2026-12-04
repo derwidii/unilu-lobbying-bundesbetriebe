@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "begrüssen und unterstützen ausdrücklich die Gesetzesvorlage (materielle Stellungnahme)",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Sinngemässe Anwendung des BankG ersetzen: klar aufzählen, welche Regeln uneingeschränkt auch für neue Anbieter gelten",
+  "Keine Wettbewerbsverzerrung und keine Lücken im Geldwäschereidispositiv",
+  "Effiziente Marktaufsicht über neue Anbieter"
+ ],
+ "beleg_zitat": "Das Konzept der generell bloss „sinngemässen“ Anwendung der für Banken geltenden Regeln ist deshalb u.E. unzureichend.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBVg begrüsst die Vorlage im Grundsatz (laut Ergebnisbericht unterstützend), kritisiert aber das Kernkonzept der «sinngemässen Anwendung» des Bankengesetzes in Art. 1b als unzureichend und verlangt eine grundlegend andere Regelung. Dies betrifft ein Kernelement der Vorlage, daher grundlegende Vorbehalte nach Kriterium a.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7261,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 551
+}

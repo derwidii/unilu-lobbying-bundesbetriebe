@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "keine_gesamtbeurteilung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Contra (zu Art. 1 Abs. 10 E-VRV, fahrzeugähnliche Geräte)",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Definition fahrzeugähnliche Geräte (Art. 1 Abs. 10 E-VRV) abgelehnt"
+ ],
+ "beleg_zitat": "Contra: 8 AR, SG, agile, FUS, SBB, SBV, GLP, GRU",
+ "quelle": "beide",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt die SBB unter den Contra-Stimmen zu Art. 1 Abs. 10 E-VRV, und das Verzeichnis führt sie als Teilnehmerin. Zur Vorlage als Ganzes ist keine Haltung erkennbar, und ein konkreter Antrag der SBB ist nicht belegt. Die SBB sind von Verkehrsregeln nur indirekt betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1508,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 464
+}

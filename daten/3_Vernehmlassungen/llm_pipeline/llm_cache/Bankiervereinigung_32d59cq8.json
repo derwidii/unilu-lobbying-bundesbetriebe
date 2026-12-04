@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Berufs-, Geschäfts- und Fabrikationsgeheimnisse weiterhin als besonders schützenswerte Daten (Art. 57qbis)",
+  "Art. 57sbis Abs. 2 lit. a streichen",
+  "Beispiele und Verfahrensordnungen im erläuternden Bericht ergänzen"
+ ],
+ "beleg_zitat": "Der verfassungsrechtliche Schutzauftrag bleibt damit aus unserer Sicht nicht mehr gewahrt.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBVg äussert sich in eigenem Brief und verlangt, die Definition besonders schützenswerter Daten (Geschäftsgeheimnisse) beizubehalten, was ein Kernelement der Vorlage ändert. Sie lehnt die Vorlage nicht als Ganzes ab. Weitere Anliegen sind punktuell.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4400,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 477
+}

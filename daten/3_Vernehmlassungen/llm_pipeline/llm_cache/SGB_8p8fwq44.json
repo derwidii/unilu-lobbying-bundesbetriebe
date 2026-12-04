@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "BE, LU, UR, SZ, NW, GL, ZG, FR, SO, AR, AI, SG, VS, GE, JU, SAB, Städteverband, sbv, SGB, AG Berggebiet, AMS, HIKF, ETH-Rat, Fédération des Entreprises Romandes, FH Schweiz, HotellerieSuisse, PHLU, Swiss Fintech Innovations stimmen der Vorlage allgemein zu",
+ "quelle": "beide",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt den SGB unter jenen, die die Vorlage allgemein unterstützen, und unter jenen, die Start-up-Förderung und SNF-Reserven ausdrücklich begrüssen. Es werden keine Anträge oder Vorbehalte erwähnt. Ein Brief liegt nicht vor.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4316,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 457
+}

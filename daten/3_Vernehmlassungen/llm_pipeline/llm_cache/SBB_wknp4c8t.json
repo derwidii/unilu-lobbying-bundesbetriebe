@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "begrüsst",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Quartalsscharfe Kennzeichnung erst ab 2026",
+  "Massnahmen gegen HKN-Unterversorgung im Winter",
+  "Vorwärtskompatibilität mit EU-Vorgaben"
+ ],
+ "beleg_zitat": "Wir sehen die Saisonalisierung des HKN-Systems als richtige und notwendige Weiterentwicklung.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBB unterstützt die HKSV-Änderung zur quartalsweisen Stromkennzeichnung (Ergebnisbericht: begrüsst) und beantragt eine Übergangsfrist bis 2026 sowie Vorschläge zu HKN-Versorgung und EU-Kompatibilität. Die Anträge sind punktuell und berühren weder ein Kernelement der Vorlage noch das Kerngeschäft der SBB wesentlich; die SBB ist als Stromverbraucherin nur indirekt betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3349,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 496
+}

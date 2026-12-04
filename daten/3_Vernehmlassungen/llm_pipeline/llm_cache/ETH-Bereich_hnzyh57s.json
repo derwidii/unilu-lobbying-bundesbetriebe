@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Vollständige Assoziierung an Erasmus+ prioritär",
+  "Doppelte Förderung von Outgoing- und Incoming-Mobilität sichern"
+ ],
+ "beleg_zitat": "Wir begrüssen diese Flexibilität und unterstützen die vorliegende Verordnungsrevision.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der ETH-Rat unterstützt die Verordnungsrevision und betont die Erasmus+-Assoziierung sowie die Förderung der Incoming-Mobilität. Dies sind präzisierende Anliegen, die weder ein Kernelement der Vorlage noch das Kerngeschäft des ETH-Bereichs wesentlich berühren. Der Brief stammt vom ETH-Rat und wird im Ergebnisbericht als Unterstützer mit Änderungswünschen genannt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5730,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 449
+}

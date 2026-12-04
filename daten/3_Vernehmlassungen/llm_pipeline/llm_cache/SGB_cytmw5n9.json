@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "Zustimmung zum Entwurf, teilweise mit Vorbehalten",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Jährliche Überprüfung der Arzneimittelpreise",
+  "2017 mindestens zwei Drittel der Arzneimittel überprüfen",
+  "Ausdehnung des Beschwerderechts auf Versicherer, Konsumenten- und Patientenorganisationen"
+ ],
+ "beleg_zitat": "curafutura; santésuisse, SGB, acsi, frc und SKS sowie die Partei SPS fordern eine jährliche Überprüfung zur Vermeidung weiterer Rekurse.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGB Aussagen zu: Er befürwortet den Entwurf, fordert aber jährliche Preisüberprüfungen, eine Mindestquote überprüfter Arzneimittel und ein erweitertes Beschwerderecht. Das geht über die Vorlage hinaus (Kriterium c). Die zugeordneten Briefe sind Versandschreiben des BAG und stammen nicht vom SGB.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8499,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 555
+}

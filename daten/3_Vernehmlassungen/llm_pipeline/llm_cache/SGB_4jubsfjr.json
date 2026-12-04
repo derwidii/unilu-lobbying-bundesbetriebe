@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Mitwirkung der Sozialpartner explizit in Verordnung aufnehmen",
+  "Personalvertretungen in Arbeiten gemäss Art. 10-12 einbeziehen"
+ ],
+ "beleg_zitat": "Deshalb fordert der SGB, dass die Mitwirkung der Sozialpartner explizit in diese Verordnung aufgenommen wird.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGB ist mit der Stossrichtung einverstanden und unterstützt die Kernelemente (Geltung für alle Wasserversorger, kantonaler Vollzug). Er verlangt nur die explizite Mitwirkung der Sozialpartner, was weder ein Kernelement der Vorlage noch sein Kerngeschäft berührt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4115,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 420
+}

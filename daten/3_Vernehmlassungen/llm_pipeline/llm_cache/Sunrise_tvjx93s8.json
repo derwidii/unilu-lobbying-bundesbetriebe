@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Angebots- und Meistbegünstigungsverpflichtung für Verbreitung von Programmen mit zielgruppenspezifischer Werbung",
+  "Art. 51a neu als Art. 45 Abs. 1bis RTVV platzieren",
+  "Art. 44a (sda-Unterstützung) ersatzlos streichen"
+ ],
+ "beleg_zitat": "Es ist absehbar, dass mit der geplanten RTVV-Revision vor allem eine Lex SRG geschaffen wird, welche mit dem sehr hohen Marktanteil ihre Position auf dem Werbemarkt damit weiter festigen und stärken kann.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der Brief stammt von UPC Schweiz GmbH (Teil von Sunrise/UPC) und äussert sich inhaltlich. UPC kritisiert die Rahmenbedingungen der zielgruppenspezifischen Werbung, verlangt eine neue Bestimmung zur Verbreitung (betrifft ihr Kerngeschäft als Verbreiter) und die Streichung der sda-Unterstützung (ein Kernelement der Vorlage). Die Vorlage wird nicht als Ganzes abgelehnt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6350,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 590
+}

@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Auslandanrechnung nicht beim Ziel 2050",
+  "Inkraftsetzung Art. 10 KlG per 1.1.2025",
+  "Richtwerte für Abfallwirtschaft und weitere Treibhausgase, Massnahmen zu Finanzflüssen (Art. 9 KlG)"
+ ],
+ "beleg_zitat": "Cette affirmation est en contradiction avec l'art. 3, al. 1, let. b de la LCl et doit être corrigée.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Travail.Suisse hat einen eigenen Brief eingereicht und wird im Ergebnisbericht mehrfach genannt. Sie verlangt Korrekturen an Kernelementen (Auslandanrechnung, Priorität Emissionsverminderung) und deutlich mehr als die Vorlage (Richtwerte für Abfall und andere Gase, Umsetzung von Art. 9 KlG). Daher grundlegende Vorbehalte; der Brief enthält keine explizite Gesamtbeurteilung.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8619,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 541
+}

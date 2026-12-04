@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Steuerbefreiung nur, wenn neuartige Leistungen nicht zum Hauptzweck werden"
+ ],
+ "beleg_zitat": "Solange sie nur als Nebenzweck erfolgen, akzeptiert der SGB auch die leichte Ausweitung der zulässigen, steuerbefreiten Zwecke der Wohlfahrtfonds.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der SGB hat einen eigenen Brief eingereicht (Brief 1) und unterstützt die Revision, verlangt aber eine Konkretisierung, dass die Steuerbefreiung nur gilt, wenn die neuen Leistungen nicht zum Hauptzweck werden. Das ist ein präzisierender Antrag, der weder ein Kernelement noch das Kerngeschäft des SGB berührt. Brief 2 ist die Einladung der SGK-N und stammt nicht vom SGB.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7796,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 480
+}

@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Ablehnung beider Vorentwürfe",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Ablehnung beider Vorentwürfe, kein Abbau des Arbeitnehmerschutzes",
+  "Stärkung des Arbeitnehmerschutzes (Voranzeige Einsatzpläne, Pikett, Arbeit auf Abruf)",
+  "Referendum angedroht"
+ ],
+ "beleg_zitat": "Aus diesen Gründen lehnen wir die vorliegende Revision ohne Wenn und Aber ab.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGB lehnt in beiden Briefen (zwei Fassungen derselben Stellungnahme) die Revision ohne Wenn und Aber ab. Der Ergebnisbericht führt ihn unter «Ablehnung beider Vorentwürfe» und erwähnt die Referendumsdrohung. Als Dachverband der Arbeitnehmenden ist er nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 17048,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 474
+}

@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Teilrevision RTVG statt neues Gesetz",
+  "Must-carry-Pflicht restriktiv, nur für geförderte Angebote",
+  "Keine Jugendschutz- und Bekanntmachungspflichten für Verbreiter"
+ ],
+ "beleg_zitat": "Aus Sicht von Swisscom braucht es hierzu indessen nicht zwingend eine gesetzliche Neuordnung. Vielmehr könnten die entsprechenden Anpassungen auch im bestehenden RTVG erfolgen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Swisscom hält ein neues Gesetz für nicht notwendig und verlangt eine Teilrevision des RTVG. Zudem fordert sie wesentliche Änderungen bei Must-carry, Jugendschutz und Bekanntmachungspflichten, die ihr Kerngeschäft als Verbreiterin direkt betreffen. Der Brief stammt von Swisscom (Schweiz) AG und ist korrekt zugeordnet.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7552,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 516
+}

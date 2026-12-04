@@ -1,0 +1,20 @@
+{
+ "teilnahme": "verzicht",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "Economiesuisse verzichtet dabei ebenfalls auf eine Stellungnahme, da sie sich im Sinne der Gleichbehandlung aller Branchen nicht zu sektorspezifischen Aspekten der Bewirtschaf- tungsmassnahmen im Falle einer Strommangellage äussern.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht hält ausdrücklich fest, dass economiesuisse auf eine Stellungnahme zur Verordnung verzichtet. Der Hinweis zur FDV-Revision betrifft eine andere Vorlage und ist keine inhaltliche Stellungnahme zu dieser Verordnung. Die Vorlage betrifft Mobilfunkkonzessionärinnen direkt, economiesuisse nur indirekt als Dachverband.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1617,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 459
+}

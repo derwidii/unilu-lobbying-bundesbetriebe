@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Finanzierung ausschliesslich über befristete Mehrwertsteuererhöhung",
+  "Keine Erhöhung der Lohnbeiträge",
+  "Strukturelle Massnahmen wie Erhöhung des Referenzalters, Reform AHV 2030 vorziehen"
+ ],
+ "beleg_zitat": "Die Finanzierung der zusätzlichen Leistungen soll ausschliesslich über eine befristete Erhöhung der Mehrwertsteuer erfolgen",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse hat einen eigenen Brief eingereicht und lehnt gemäss Ergebnisbericht die vorgeschlagenen Finanzierungsmassnahmen ab, begrüsst aber die Verknüpfung von Umsetzung und Finanzierung sowie die Senkung des Bundesbeitrags. Die Finanzierung ist ein Kernelement der Vorlage, und die Forderung nach ausschliesslicher Mehrwertsteuerfinanzierung ist eine grundlegende Änderung, daher grundlegende Vorbehalte.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10470,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 534
+}

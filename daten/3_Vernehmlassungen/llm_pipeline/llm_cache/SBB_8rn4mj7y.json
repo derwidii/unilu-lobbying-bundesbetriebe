@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "Alle unterstützen grundsätzlich die Vorschläge des Bundesrats, schlagen jedoch teilweise Änderungen und Präzisierungen vor",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Definition Tariferleichterung und Entschädigung Fernverkehr (Art. 3, 46 ARPV)",
+  "Art. 79a VPB Datenschutz: Abs. 1 und 2 streichen, Profiling zulassen",
+  "Protokollierungspflicht nach Art. 4 Abs. 1 DSV statt umfassend"
+ ],
+ "beleg_zitat": "die SBB unterstützt die vorgeschlagenen Umsetzungsbestimmungen mehr- heitlich. Zu einzelnen Aspekten regen wir folgende Hinweise und Anpassungen an",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBB AG unterstützt die Vorlage mehrheitlich, verlangt aber wesentliche Änderungen bei Bestimmungen, die ihr Kerngeschäft und ihre Finanzierung direkt betreffen: Entschädigung der Fernverkehrs-Einnahmenausfälle durch Tariferleichterungen sowie Datenbearbeitung (Art. 79a VPB, Protokollierung mit 13 Mio. CHF Zusatzkosten). Der Ergebnisbericht nennt grundsätzliche Einwände zur Personendatenbearbeitung. Brief 2 stammt von der SBB Historic (Stiftung), ist aber als Untereinheit/nahestehend ebenfalls dem Akteur zuordenbar, zählt aber nicht entscheidend.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 14970,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 722
+}

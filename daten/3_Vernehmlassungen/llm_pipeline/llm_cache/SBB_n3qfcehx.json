@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "weitgehende Zustimmung",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Bewährte Schweizer Abläufe erhalten, Interoperabilität mit CH-Eigenschaften",
+  "Klarere Abgrenzung der Phasen und IOP/Nicht-IOP-Regeln",
+  "Regulierungsfolgenabschätzung zu Kosten, CH-Zulassung auf Grenzstrecken"
+ ],
+ "beleg_zitat": "begrüssen grundsätzlich die beantragten Anpassungen des EBG.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBB AG hat einen eigenen Brief eingereicht, begrüsst die EBG-Anpassungen grundsätzlich und verlangt präzisierende Änderungen (Klarheit, Kosten, Grenzverkehr). Der Ergebnisbericht ordnet sie unter «weitgehende Zustimmung» ein; die Anträge betreffen weder Kernelement noch wesentlich Auftrag oder Finanzierung.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8231,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 487
+}

@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Kein Swiss Finish, Angleichung an EU-Recht",
+  "Zielvereinbarungssystem erhalten, Übergangslösung für bisherige Teilnehmer",
+  "Verzicht auf sektorspezifische Richtwerte"
+ ],
+ "beleg_zitat": "Mit Erstaunen und grossem Unverständnis nehmen wir im Entwurf der CO2-Verordnung Kenntnis von fundamentalen Änderungen im Zielvereinbarungssystem.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse reichte eine eigene Stellungnahme ein. Sie lehnt das neue Zielvereinbarungssystem (ein Kernelement der Verordnung) als Paradigmenwechsel ab und fordert grundlegende Korrekturen sowie den Verzicht auf Sektorrichtwerte, lehnt die Vorlage aber nicht als Ganzes ab. Als Wirtschaftsdachverband ist sie nur indirekt betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9415,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 502
+}

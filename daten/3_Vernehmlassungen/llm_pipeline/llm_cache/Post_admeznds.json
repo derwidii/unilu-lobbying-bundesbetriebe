@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Art. 15c Abs. 5 LiqV: «oder» statt kumulativer Anrechnung von HQLA",
+  "Rz 186 FINMA-RS ersatzlos streichen (Begrenzung Einlagensicherung auf CHF 6 Mia.)",
+  "Rz 187.1*-187.3* streichen"
+ ],
+ "beleg_zitat": "Wir ersuchen Sie deshalb, Rz 186 ersatzlos zu streichen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "PostFinance AG hat eine eigene Stellungnahme eingereicht. Sie verlangt wesentliche Änderungen, die ihr Kerngeschäft (Einlagen, LCR-Berechnung, Liquiditätsanforderungen) direkt betreffen, vor allem bei der Anrechnung der Einlagensicherung. Eine Gesamtbeurteilung der Vorlage fehlt. Der Antrag zu Art. 15c Abs. 5 ist punktuell, die Anträge zum FINMA-Rundschreiben gehen darüber hinaus und betreffen die Kernaktivität.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6977,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 552
+}

@@ -1,0 +1,20 @@
+{
+ "teilnahme": "teilnahme_ohne_inhalt",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Der SBV steht im Verzeichnis der Vernehmlassungsteilnehmer, der Ergebnisbericht enthält aber keine inhaltlichen Aussagen von ihm. Der zugeordnete Brief stammt von economiesuisse; der Brief erwähnt zwar landwirtschaftlichen Strombedarf, ist aber nicht eindeutig dem SBV zuzuordnen (Mitte gekürzt), daher keine Stellungnahme des SBV belegt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6488,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 357
+}

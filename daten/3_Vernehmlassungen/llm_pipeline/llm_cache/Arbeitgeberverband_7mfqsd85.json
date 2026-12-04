@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Art. 7 lit. a: AHV-Anspruch bereits mit erstem Beitragsfranken bilanzieren",
+  "Art. 3 Abs. 2: Abweichungen vollständig benennen, nicht nur wesentliche"
+ ],
+ "beleg_zitat": "Aus Sicht der Arbeitgeber ist die Wahl der IPSAS als Rechnungslegungsstandard ausdrücklich zu begrüssen und die Umsetzung auf Stufe Verordnung zu weiten Teilen sehr gut gelungen.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SAV begrüsst die Wahl von IPSAS und die Umsetzung ausdrücklich und verlangt zwei präzisierende Änderungen (Bilanzierung der AHV-Renten, Vollständigkeit der Abweichungen). Diese berühren weder das Kerngeschäft des Verbands noch ein Kernelement der Vorlage grundlegend. Als Spitzenverband ist er nur indirekt betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6649,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 523
+}

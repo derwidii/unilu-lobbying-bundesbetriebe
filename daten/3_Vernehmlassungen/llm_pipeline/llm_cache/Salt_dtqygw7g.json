@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Ausnahme von der Alterskontrolle in Art. 1 bei Verträgen nur mit Volljährigen bzw. ohne 18+-Inhalte",
+  "Gleiche Pflichten auch für ausländische Anbieter",
+  "Inkraftsetzung mit e-ID abstimmen"
+ ],
+ "beleg_zitat": "Wir fordern somit eine verhältnismässige Umsetzung in der Verordnung (E-JSFVV), welche nicht über den Rahmen des Gesetzes (JSFVG) hinausgeht und insb. Anpassungen an Art. 1 der E-JSFVV betreffend die Alterskontrolle.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Salt reicht eine eigene Stellungnahme ein und kritisiert die generelle Alterskontrolle in Art. 1 (Kernelement) als unverhältnismässig, die ihr Abrufdienst-Geschäft direkt betrifft. Sie verlangt eine Ausnahmeregelung und gleiche Pflichten für ausländische Anbieter, lehnt die Vorlage aber nicht als Ganzes ab.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6533,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 564
+}

@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "gesetzliche Grundlage für Bestimmungen",
+  "Verzicht auf Swiss Finishes",
+  "risikobasierter Ansatz"
+ ],
+ "beleg_zitat": "",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt der Post mehrere Kritikpunkte zu: fehlende gesetzliche Grundlage, Swiss Finishes, Doppelspurigkeiten und mangelnder risikobasierter Ansatz. Das spricht für grundlegende Vorbehalte gegenüber zentralen Teilen des Verordnungsentwurfs. Ein Brief liegt nicht vor, daher ist die Einordnung weniger sicher.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4947,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 410
+}

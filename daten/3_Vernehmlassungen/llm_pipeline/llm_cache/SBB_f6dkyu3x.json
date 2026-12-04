@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Landverkehrsabkommen befürwortet",
+  "Mitwirkung der Interessengruppen kritisch",
+  "Dynamische Rechtsübernahme ohne Beurteilung erwähnt"
+ ],
+ "beleg_zitat": "66 Vernehmlassungsteilnehmende befürworten die Anpassungen im Landverkehr (u.a. ZH, GL, ZG, FR, SO, BS, BL, AR, AI, SG, GR, VD, VS, NE, JU, KdK, Die Mitte, Grüne, GLP, SP, SSV, SAB, economiesuisse, SAV, SBVg, SGB, SBB, VöV)",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Der Ergebnisbericht nennt die SBB unter den Befürwortern der Landverkehrsanpassungen und unter den Kritikern der Mitwirkung der Interessengruppen. Der zugeordnete Brief ist eine souveränistische Stellungnahme eines anderen Absenders, der die SBB nur erwähnt, und zählt daher nicht. Wegen der knappen Datenlage ist die Einordnung als Zustimmung mit Änderungen unsicher.",
+ "konfidenz": "tief",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9977,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 568
+}

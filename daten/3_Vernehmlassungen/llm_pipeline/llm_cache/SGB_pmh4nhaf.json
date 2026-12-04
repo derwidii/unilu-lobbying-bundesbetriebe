@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "eignerpolitisch_organisatorisch",
+ "kernforderungen": [
+  "PostFinance zu 100% im Eigentum der Post/des Bundes",
+  "keine (Teil-)Privatisierung",
+  "Kapitalisierungszusicherung des Bundes"
+ ],
+ "beleg_zitat": "ist die – grundsätzlich begrüssenswerte – Aufhebung von Art. 3 Abs. 3 POG an die Voraussetzung geknüpft, dass PostFinance zu 100% im Eigentum der Schweizerischen Post und damit indirekt des Bundes verbleibt.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGB Aussagen zu: Er begrüsst die Aufhebung des Kreditverbots nur unter der Bedingung vollständigen Bundeseigentums und ist skeptisch bezüglich der Wirksamkeit. Die Aufhebung ist das Kernelement der Vorlage, daher grundlegende Vorbehalte. Die Eigentumsbedingung steht im Zentrum, ist aber keine Ablehnung.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5167,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 536
+}

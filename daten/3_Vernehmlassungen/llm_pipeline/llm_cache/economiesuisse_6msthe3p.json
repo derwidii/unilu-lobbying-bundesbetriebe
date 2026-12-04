@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Technologieneutralität (kein Begriff «kryptographische Schlüssel»)",
+  "Kürzere Aufbewahrungsfristen",
+  "Internationale Interoperabilität und Vertretungsrechte juristischer Personen"
+ ],
+ "beleg_zitat": "economiesuisse unterstützt den Vorschlag des Bundesrates in wesentlichen Punkten. Es besteht nur geringfügiger Anpassungsbedarf.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse hat einen eigenen Brief eingereicht, der den Vorentwurf im Wesentlichen unterstützt und nur punktuelle Anpassungen verlangt (Technologieneutralität, Aufbewahrungsfristen, Interoperabilität). Diese berühren weder ein Kernelement der Vorlage noch ein Kerngeschäft des Verbands. Der Ergebnisbericht bestätigt die Forderungen zu Art. 11 und Art. 17.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6190,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 486
+}

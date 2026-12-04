@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Kunstgegenstände breit definieren, Margenbesteuerung als einziges Verfahren",
+  "Hospital-Definition nach KVG-Zulassung (Unterstützung FPV)",
+  "Art. 105 Umformulierung (Unterstützung FPV/CP)"
+ ],
+ "beleg_zitat": "L’usam est favorable aux modifications de l’OTVA, mais émet toutefois certaines réserves.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 2 stammt vom Schweizerischen Gewerbeverband (usam) und unterstützt die Revision mit punktuellen Vorbehalten; Brief 1 stammt vom Schweizerischen Gemeindeverband (ebenfalls SGV) und ist falsch zugeordnet. Der Ergebnisbericht schreibt dem sgv Anträge zu einzelnen Artikeln zu, die das Kerngeschäft des Verbands nicht berühren.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10264,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 485
+}

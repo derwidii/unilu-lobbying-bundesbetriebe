@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "begrüssen die Vorlage, beantragen jedoch teilweise materielle Anpassungen",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Pflichten an technische Machbarkeit knüpfen (Art. 27, 28, 28a)",
+  "Umsetzungsfrist 24 Monate ab Vorliegen der TAV",
+  "Koordinationspflicht Fehlanrufe (Art. 28a Abs. 3) anpassen oder streichen"
+ ],
+ "beleg_zitat": "Wir waren bereits involviert in Notruf-Workshops mit dem BAKOM und begrüssen die Neuerungen im Entwurf zur Fernmeldeverordnung betreffend Notrufe; es sind jedoch noch gewisse Anpassungen vorzunehmen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Salt begrüsst die Vorlage im Grundsatz, verlangt aber wesentliche Änderungen an Pflichten, die ihr Kerngeschäft als Fernmeldedienstanbieterin direkt betreffen (technische Machbarkeit, Streichung der Koordinationspflicht, längere Fristen). Das Kriterium b trifft zu, daher grundlegende Vorbehalte; der Ergebnisbericht ordnet Salt unter «begrüssen, beantragen jedoch materielle Anpassungen» ein.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8507,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 620
+}

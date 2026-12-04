@@ -1,0 +1,25 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Krediterhöhung von 2 % nicht akzeptiert",
+  "Keine Ausgabenerhöhung wegen Sparprogramm Landwirtschaft"
+ ],
+ "beleg_zitat": "In die- sem Sinne kann der SBV die nominell vorgesehene Krediterhöhung um 2 % für den Zeitraum von 2025 bis 2028 nicht akzeptieren.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der Brief stammt vom Schweizer Bauernverband (Brugg, sbv-usp.ch). Er lehnt die Krediterhöhung, ein Kernelement der Vorlage (Finanzmittel), ab, die Vorlage als Ganzes aber nicht.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2040,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 410
+}

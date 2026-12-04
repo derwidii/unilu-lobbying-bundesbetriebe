@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Rechenzentren systemkritischer Finanzmarktteilnehmer von Netzabschaltungen ausnehmen",
+  "Referenzmenge als Fünfjahresdurchschnitt",
+  "Einsatz von Notstromaggregaten ermöglichen"
+ ],
+ "beleg_zitat": "Zur Gewährleistung des Zahlungsverkehrs sollten spezifische Rechenzentren systemkritischer Finanzmarktteilnehmer von den Netzabschaltungen ausgenommen werden.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SNB hat einen eigenen Brief eingereicht und verlangt punktuelle Änderungen (Ausnahme für Rechenzentren, Referenzmenge, Stromaggregate), begrüsst aber Kontingenthandel und Multi-Site-Ansatz. Die Anträge berühren weder Kernelemente der Vorlage noch das Kerngeschäft der SNB direkt; sie ist nur als Betreiberin kritischer Infrastruktur betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6166,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 518
+}

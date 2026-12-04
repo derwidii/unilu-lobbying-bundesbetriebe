@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "begrüssen die Stossrichtung der Vorlage mit diversen Anpassungsanträgen",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Mehrkosten für Transportunternehmen in Botschaft transparent aufzeigen",
+  "Entschädigungsbedingungen für Transportunternehmen präzisieren",
+  "Kostenteilung bei Querungsbauwerken klären"
+ ],
+ "beleg_zitat": "Die SBB unterstützt die Stossrichtung der vorliegenden Revision des Natur- und Heimatschutzgesetzes (NHG), sieht jedoch bei einigen Punkten noch Klärungsbedarf wie folgt:",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBB unterstützt die Stossrichtung und beantragt nur Präzisierungen in der Botschaft (Kosten, Entschädigung, Kostenteilung), keine Änderungen am Gesetzestext oder an Kernelementen. Der Ergebnisbericht ordnet sie den Befürwortern mit Anpassungsanträgen zu; der Brief stammt von der SBB AG.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5590,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 521
+}

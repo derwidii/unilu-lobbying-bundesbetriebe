@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Eher ja",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht ordnet den Schweizerischen Gewerbeverband (sgv-usam) in der Kategorie «Eher ja» ein, womit er sich geäussert hat. Inhalte und Anträge fehlen im Material, daher wird zustimmung_mit_aenderungen als Näherung codiert. Der Verband ist von der Impfstrategie nur indirekt betroffen. Das Kürzel SGV im Verzeichnis meint den Gemeindeverband.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2276,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 371
+}

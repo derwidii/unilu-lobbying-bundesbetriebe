@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Inkraftsetzung parallel zur EU verschieben",
+  "Gruppeninterne und externe Finanzierung gleich behandeln",
+  "Regulierungsfolgenabschätzung vertiefen"
+ ],
+ "beleg_zitat": "In Anlehnung an den Basler Standard und die Regelung in der EU ist die gruppeninterne Finanzierung gleich wie die externe Finanzierung zu behandeln.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse unterstützt die SBVg-Stellungnahme und verlangt die Verschiebung der Inkraftsetzung sowie die Gleichbehandlung interner und externer Finanzierungen, was ein Kernelement der Vorlage (Ungleichbehandlung gruppeninterner Finanzierungen) betrifft. Dies geht über punktuelle Änderungen hinaus, daher grundlegende Vorbehalte. Als Wirtschaftsdachverband ist economiesuisse nur indirekt betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8894,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 507
+}

@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "vollumfänglich einverstanden",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "sowie der Schweizerische Gewerbeverband (sgv), der Schweizerische Gemeindeverband (SGV) und die SVP sind mit dem Vorentwurf vollumfänglich einver- standen.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Der Ergebnisbericht nennt den sgv unter jenen, die mit dem Vorentwurf vollumfänglich einverstanden sind. Der zugeordnete Brief stammt vom Schweizerischen Gemeindeverband (ebenfalls SGV), nicht vom Gewerbeverband. Der sgv fordert allerdings laut Bericht Lösungen für den Barzahlungsverkehr der KMU, was die Gesamtzustimmung nicht ändert.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3823,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 437
+}

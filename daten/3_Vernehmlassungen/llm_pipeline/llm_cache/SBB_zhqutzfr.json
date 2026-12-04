@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "keine_gesamtbeurteilung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Klarstellung in Botschaft: private Netze (SBB) von Cell Broadcast ausgeschlossen"
+ ],
+ "beleg_zitat": "Die SBB führt aus, dass es hilfreich wäre in der Botschaft klarzustellen, dass private Netzwerke wie das der SBB von der Handyalarmierung (Cell Broadcast) ausgeschlossen sind.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt der SBB eine Aussage zu, nämlich die Anregung zur Klarstellung in der Botschaft. Ein Antrag zur Substanz der Vorlage wird nicht gestellt und eine Haltung zur Vorlage ist nicht erkennbar, daher keine Gesamtbeurteilung. Die SBB steht zudem im Verzeichnis der Teilnehmenden.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1354,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 465
+}

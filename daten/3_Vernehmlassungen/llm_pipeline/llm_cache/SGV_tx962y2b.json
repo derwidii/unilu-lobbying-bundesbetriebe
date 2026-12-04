@@ -1,0 +1,25 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Stickstoffreduktion bis 2030 auf 10% statt 20% festlegen",
+  "Informationssystem muss echte Entlastung der Unternehmen bringen"
+ ],
+ "beleg_zitat": "L’usam maintient donc que la réduction de l’azote ne doit pas être fixé à 20% en 2030 (art. 10a, Ordonnance sur l’évaluation de la durabilité de l’agriculture).",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 1 stammt vom Schweizerischen Gemeindeverband (bzw. Städteverband, economiesuisse), nicht vom SGV; Brief 2 ist die Stellungnahme des Schweizerischen Gewerbeverbands. Er begrüsst das Paket, verlangt aber die Halbierung des Stickstoffreduktionsziels (10% statt 20%), was ein Kernelement der Vorlage grundlegend ändert.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7176,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 483
+}

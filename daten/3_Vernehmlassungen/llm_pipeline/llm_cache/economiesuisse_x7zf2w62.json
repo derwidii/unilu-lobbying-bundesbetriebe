@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "begrüssen die Einführung eines vereinfachten Vernichtungsverfahrens; beantragen gleichzeitig weitere punktuelle Anpassungen",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Mehr Informationen an Rechteinhaber nach Vernichtung",
+  "Haftungsbefreiung des Rechteinhabers bei fehlendem Widerspruch",
+  "Gebühren senken und Fristen im ordentlichen Verfahren angleichen"
+ ],
+ "beleg_zitat": "economiesuisse begrüsst die Einführung eines vereinfachten Verfahrens zur Vernichtung von Kleinstsendungen im Immaterialgüterrecht. Wir fordern aber punktuelle Anpassungen",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse begrüsst die Vorlage und verlangt nur punktuelle Anpassungen (Information, Haftung, Gebühren, Fristen), die kein Kernelement der Vorlage berühren. Als Dachverband der Wirtschaft ist sie nur indirekt betroffen, das Kerngeschäft ist nicht tangiert.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7890,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 524
+}

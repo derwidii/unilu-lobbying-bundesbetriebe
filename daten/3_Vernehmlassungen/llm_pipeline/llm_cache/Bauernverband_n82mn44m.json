@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Variante 2A zur Finanzierung",
+  "Befristung der Beitrags- und MWST-Erhöhung bis Ende 2029",
+  "Senkung Bundesbeitrag auf 18,7 Prozent unterstützt"
+ ],
+ "beleg_zitat": "Der SBV fordert aber, dass die Erhöhung der Beitragssätze und der Mehrwertsteuer zeitlich befristet wird, um den nötigen Druck für die Stabilisierung der AHV aufrecht zu erhalten.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der Brief stammt vom SBV und unterstützt Umsetzung und Finanzierung (Variante 2A, Senkung Bundesbeitrag). Einzig die Befristung wird verlangt, was weder Kernelement noch Kerngeschäft des SBV wesentlich berührt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1737,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 451
+}

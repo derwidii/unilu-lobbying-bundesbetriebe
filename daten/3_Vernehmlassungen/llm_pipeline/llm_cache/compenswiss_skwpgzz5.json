@@ -1,0 +1,25 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Scope 3 / Anlagen bei Anwendungsbereich berücksichtigen",
+  "Gesetzlichen Anlageauftrag (Sicherheit, Liquidität, Rendite) wahren"
+ ],
+ "beleg_zitat": "Falls die Anlagetätigkeit von compenswiss gemäss Entscheid des Bundesrates das Netto-Null-Ziel anstreben sollte, befürchten wir, nicht mehr in der Lage zu sein, unseren Auftrag gesetzeskonform erfüllen zu können.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "compenswiss äussert sich in einem eigenen Brief und warnt vor einem Normenkonflikt zwischen dem Netto-Null-Ziel für Anlagen (Scope 3) und dem gesetzlichen Anlageauftrag. Dies betrifft das Kerngeschäft direkt, daher grundlegende Vorbehalte (Kriterium b), ohne Ablehnung der Vorlage insgesamt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3848,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 521
+}

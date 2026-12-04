@@ -1,0 +1,20 @@
+{
+ "teilnahme": "verzicht",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "3 Organisationen haben ausdrücklich auf eine Stellungnahme verzichtet.4",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt den Schweizerischen Arbeitgeberverband in der Fussnote zu den Organisationen, die ausdrücklich auf eine Stellungnahme verzichtet haben. Zwar erscheint er im Verzeichnis der Eingaben, doch liegt keine inhaltliche Aussage vor. Betroffenheit ist nur indirekt, da er als Arbeitgeberverband kaum direkt vom SchKG betroffen ist.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1784,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 385
+}

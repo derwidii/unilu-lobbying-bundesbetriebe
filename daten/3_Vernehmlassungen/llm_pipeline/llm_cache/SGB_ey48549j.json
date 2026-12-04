@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Streichung Art. 52e VE-VAG (einseitige Vertragsanpassung)",
+  "Kein Eingriff in Rechte der Versicherten zugunsten des Versicherers",
+  "Berichterstattung zur Auszahlung der Rückversicherungsleistungen"
+ ],
+ "beleg_zitat": "Auch könne es nicht akzeptiert werden, dass zu Gunsten des Versicherungsunternehmens in die Rechte der Versicherten eingegriffen werde (SGB).",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGB Aussagen zu: Er unterstützt das Sanierungsrecht generell, verlangt aber die Streichung von Art. 52e und lehnt Eingriffe in Versichertenrechte ab. Dies betrifft ein Kernelement (Sanierungsrecht, einseitige Vertragsanpassung), daher grundlegende Vorbehalte. Ein Brief liegt nicht vor.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5065,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 517
+}

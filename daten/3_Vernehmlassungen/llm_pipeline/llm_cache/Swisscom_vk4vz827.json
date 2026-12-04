@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Optimierungen mit Blick auf die Botschaft",
+  "Verweis auf SBF-Stellungnahme"
+ ],
+ "beleg_zitat": "Swisscom die Vernehmlassungsvorlage in ihrer Gesamtheit wohlwollend aufnimmt, als begrüssenswert einstuft und die vorgeschlagene Stossrichtung ausdrücklich unterstützt.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Swisscom reicht eine eigene Stellungnahme ein, unterstützt die Vorlage ausdrücklich und vorbehaltlos und regt nur punktuelle Klarstellungen an. Sie schliesst sich der SBF-Stellungnahme an, die im Ergebnisbericht das Konzept ebenfalls befürwortet. Die Vorlage betrifft Swisscoms DLT-Geschäft direkt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7167,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 448
+}

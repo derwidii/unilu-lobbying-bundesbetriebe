@@ -1,0 +1,20 @@
+{
+ "teilnahme": "teilnahme_ohne_inhalt",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "ohne explizite Stellungnahme",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Swisscom wird im Ergebnisbericht beim Gesetz über die Überwachung des Post- und Fernmeldeverkehrs in der Spalte «ohne explizite Stellungnahme» aufgeführt und steht im Anhangsverzeichnis. Das Material enthält keine inhaltliche Aussage und keinen Brief. Die Vorlage betrifft Swisscom nur indirekt, da der Fernmeldeverkehr nur eine von sechs Gesetzesänderungen ist.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1558,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 382
+}

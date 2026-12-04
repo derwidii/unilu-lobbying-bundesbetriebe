@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "unterstützend mit Vorbehalt",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [],
+ "beleg_zitat": "15 unterstützend mit Vorbehalt (u. a. RKGK, GL, TI, Die Mitte, Schweizer Bauernverband SBV, Travail.Suisse, DSV, SMP)",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht ordnet den SBV beim Stromabkommen der Kategorie «unterstützend mit Vorbehalt» zu; der Inhalt der Vorbehalte ist im Material nicht erkennbar. Die Einstufung als grundlegende Vorbehalte ist daher unsicher, da sie nur auf dem Hinweis des Berichts und dem Gewicht des Pakets beruht. Der Bauernverband ist von den Abkommen (Landwirtschaft, Personenfreizügigkeit) indirekt bis direkt betroffen.",
+ "konfidenz": "tief",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1686,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 482
+}

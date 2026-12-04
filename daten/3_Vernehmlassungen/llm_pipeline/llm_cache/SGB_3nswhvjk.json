@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Übergangsrente mindestens 3 Jahre, bei längerer Ehe oder Alter 50+ bis 5 Jahre",
+  "Hinterlassenenrente für Eltern über das 25. Altersjahr des Kindes hinaus",
+  "Flankierende Massnahmen zur Erwerbsintegration, aktive Arbeitsvermittlung"
+ ],
+ "beleg_zitat": "Übergangsrente und Härtefallmassnahmen seien im Grundsatz begrüssenswert, ihre konkrete Ausgestaltung sei jedoch ungenügend. Kritisiert wird der Leistungsabbau zugunsten der Bundesfinanzen und die Streichung von laufenden Renten.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGB Zustimmung zur Beendigung der Diskriminierung zu, aber auch Kritik am Leistungsabbau, an der Streichung laufender Renten und an der Übergangsrente. Er verlangt deutlich mehr als die Vorlage (längere Übergangsrente, Weiterführung über 25 Jahre, flankierende Massnahmen) und lehnt Kernelemente des Abbaus ab, daher grundlegende Vorbehalte.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4764,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 615
+}

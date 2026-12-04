@@ -1,0 +1,25 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Pfandbriefgewichtung 0–10% statt 20%",
+  "Verzicht auf Verschärfung der Obergrenze zwischen inländisch systemrelevanten Banken"
+ ],
+ "beleg_zitat": "Gemäss PostFinance sei auf die Verschärfung der Obergrenze zwischen inländisch systemrelevanten Banken zu verzichten und die Thematik nach Klärung der Gone-Concern-Anforderungen für solche Institute wieder aufzunehmen.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "PostFinance AG (Untereinheit der Post) ist im Ergebnisbericht als Teilnehmerin aufgeführt und lehnt die Pfandbriefgewichtung von 20% sowie die Verschärfung der Obergrenze ab. Das betrifft als Bank direkt ihr Kerngeschäft und die Eigenmittelregulierung. Es liegt kein Brief vor, die Einstufung beruht auf dem Ergebnisbericht.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2573,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 521
+}

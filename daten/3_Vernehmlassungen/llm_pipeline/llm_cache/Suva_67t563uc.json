@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Anpassungen aus Sicht der Militärversicherung",
+  "Änderungen in Art. 17 (Rentenanpassung)"
+ ],
+ "beleg_zitat": "Die SUVA bringt vor, dass aus Sicht der Militärversicherung Anpassungsbedarf bei einigen Artikeln bestehe.",
+ "quelle": "beide",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt der Suva Zustimmung zu mehreren Bestimmungen zu (Art. 21, Datenaustausch, Art. 75a, Kompetenzdelegation). Das Verzeichnis nennt punktuelle Änderungswünsche, vor allem zur Militärversicherung und Art. 17. Diese berühren kein Kernelement der Vorlage und kaum das Kerngeschäft, daher Zustimmung mit Änderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4384,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 447
+}

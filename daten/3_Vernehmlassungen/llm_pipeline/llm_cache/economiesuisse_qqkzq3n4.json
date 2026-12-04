@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Variante B für Art. 42a und Art. 43 VE-FINMAG",
+  "Rechtssicherheit bei Art. 42c, Verweis auf Art. 42 streichen",
+  "Rechtsschutz und Prinzipien beim Kundenverfahren wahren"
+ ],
+ "beleg_zitat": "economiesuisse unterstützt grundsätzlich eine Revision des Finanzmarktaufsichtsgesetzes und die weiteren gleichzeitig anzupassenden Gesetze, dem RAG und dem NBG.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse unterstützt die Revision grundsätzlich und verlangt punktuelle Präzisierungen (Variante B, Klarstellung Art. 42c). Als Wirtschaftsdachverband ist er nur indirekt betroffen, und die Anträge berühren kein Kernelement im Sinne des Codebuchs. Der Brief stammt tatsächlich von economiesuisse.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7651,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 493
+}

@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Die zugeordneten Briefe stammen von der Medizinaltarif-Kommission UVG (MTK, Verzicht) und von pharmaSuisse bzw. dem Hebammenverband; die Suva erscheint nur im Cc bzw. als Empfängerin der Mitteilung. Der Ergebnisbericht erwähnt die Suva nicht. Damit liegt keine Teilnahme der Suva vor.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6876,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 326
+}

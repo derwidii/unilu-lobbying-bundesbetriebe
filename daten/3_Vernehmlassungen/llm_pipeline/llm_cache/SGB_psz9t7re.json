@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Künstlerische und gemeinnützige Tätigkeiten weiterhin dem Aufgabenbereich zurechenbar"
+ ],
+ "beleg_zitat": "Jedoch kritisiert der SGB die Änderung hinsichtlich des Aufgabenbe- reichs. Künstlerische oder gemeinnützige Tätigkeiten müssen weiterhin dem Aufgabenbereich zugerechnet werden können.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGB die Begrüssung der Umsetzung der EGMR-Rechtsprechung zu, mit einer punktuellen Kritik zum Aufgabenbereich. Das ist ein präzisierender Änderungswunsch, der kein Kernelement berührt; der SGB ist zudem nur indirekt betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1545,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 454
+}

@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Recht der Lehrkräfte auf Weiterbildung",
+  "Konkrete Massnahmen für Chancengleichheit",
+  "Stellen zum Abbau sozioökonomischer Ungleichheiten"
+ ],
+ "beleg_zitat": "Er unterstützt die Stossrichtungen des Projekts. Er begrüsst insbesondere die Artikel zur BSLB, zum Austausch und Mobilität, zur Chancengerechtigkeit sowie zur Weiterbildung der Lehrpersonen.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGB eine Unterstützung der Stossrichtung zu, mit Anschluss an die VPOD-Stellungnahme. Die Anträge (Weiterbildungsrecht, Massnahmen zur Chancengleichheit) sind präzisierend und berühren weder ein Kernelement noch das Kerngeschäft des SGB wesentlich. Daher Zustimmung mit Änderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4700,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 508
+}

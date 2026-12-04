@@ -1,0 +1,20 @@
+{
+ "teilnahme": "verzicht",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "Da diese Frage gemäss Arbeitsteilung mit economiesuisse – Verband der Schweizer Unternehmen – in dessen Zuständigkeitsbereich fällt, verzichten wir auf eine eigene Eingabe.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der Arbeitgeberverband hat per E-Mail ausdrücklich auf eine eigene Eingabe verzichtet und verweist auf economiesuisse. Der erste zugeordnete Brief stammt von der SP und gehört nicht zum Akteur; die Verzichts-E-Mail ist korrekt zugeordnet. Der Ergebnisbericht nennt den Verband nur in einer Fussnote zu Verzichten.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5582,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 417
+}

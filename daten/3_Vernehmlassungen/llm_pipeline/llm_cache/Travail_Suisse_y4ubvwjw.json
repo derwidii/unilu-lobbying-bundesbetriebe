@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "Änderungswünsche",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "APD-Quote von 0,5 Prozent des BNE",
+  "Keine Konditionalität der Migration in IZA-Abkommen",
+  "Mehr menschenwürdige Arbeit und soziale Belange beim Privatsektor"
+ ],
+ "beleg_zitat": "Travail.Suisse stimmt einer Reduktion der Anzahl Schwerpunktländer zu, erachtet den vorgeschlagenen Abbau jedoch als überstürzt.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt Travail.Suisse mehrere Aussagen zu: Kritik am Migrationsziel und an der Konditionalität, Ablehnung des raschen Abbaus von Schwerpunktländern und Forderung nach einer Aufstockung der Mittel (APD-Quote 0,5 Prozent). Das betrifft Kernelemente der Vorlage und verlangt mehr Mittel, daher grundlegende Vorbehalte. Ein Brief liegt nicht vor.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4885,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 538
+}

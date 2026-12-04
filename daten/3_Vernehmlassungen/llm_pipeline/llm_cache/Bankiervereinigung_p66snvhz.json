@@ -1,0 +1,25 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Titelzusätze «Professional Bachelor/Master» ablehnen",
+  "Enger Einbezug der OdA bei der Mindestverordnung (NDS HF)"
+ ],
+ "beleg_zitat": "Aus diesen Gründen lehnen die Banken in der Schweiz die Einführung der Titelzusätze ab.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBVg begrüsst Bezeichnungsrecht und Englisch als Prüfungssprache, lehnt aber die Titelzusätze, ein zentrales Element der Vorlage, ausdrücklich ab und äussert sich kritisch zur kurzfristig hinzugefügten NDS-HF-Flexibilisierung. Damit trifft Kriterium a zu. Der Brief stammt eindeutig von der SBVg.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2979,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 450
+}

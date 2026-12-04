@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Wirtschaft stärker gewichten",
+  "Kein Swiss finish bei Internalisierung externer Kosten",
+  "Stärkerer Einbezug der Wirtschaft"
+ ],
+ "beleg_zitat": "Bezüglich Wirtschaft wird teilweise bemängelt, dass die SNE 2030 der Wirtschaft nicht genügend Gewicht beimesse (u. a. FDP, SVP, economiesuisse, SGV, FRS, HandelCH, Hsuisse, METSUI, SFF, Swissmem)",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Der Ergebnisbericht schreibt economiesuisse mehrere Kritikpunkte zu: zu wenig Gewicht der Wirtschaft, Internalisierung externer Kosten nicht nur für Inlandprodukte, stärkerer Einbezug der Wirtschaft. Der Brief ist die gemeinsame Stellungnahme der Begleitgruppe (Pro Natura-Dokument), keine eigene Stellungnahme von economiesuisse. Die Einstufung als grundlegende Vorbehalte ist eine Einschätzung, da die Gesamthaltung nicht explizit belegt ist.",
+ "konfidenz": "tief",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9940,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 599
+}

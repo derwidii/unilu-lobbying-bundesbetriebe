@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Ausnahmeregelung Art. 1 Abs. 2 (integrierter ABU) beibehalten",
+  "Einbezug der betroffenen Akteure und der Berufsbildung präzisieren",
+  "Wegfall der ABU-Schlussprüfung ohne Präjudiz für Berufskenntnisse"
+ ],
+ "beleg_zitat": "Sie lehnen die Streichung der Ausnahmeregelung ab.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem sgv (mit SAV, BDS u.a.) die Ablehnung der Streichung der Ausnahmeregelung und die Forderung nach Einbezug der Akteure zu. Die Streichung ist ein Kernelement der Revision, daher grundlegende Vorbehalte. Der sgv begrüsst jedoch die Stärkung der Verbindlichkeit und lehnt die Vorlage nicht ganz ab.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5143,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 506
+}

@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Schweizweit einheitliche Zulassungsverfahren, Abschaffung der Aufnahmeprüfungen",
+  "Fremdsprachendiplome weiterhin durch den Bund anerkennen",
+  "Anrechnung von Leistungen aus nicht bestandener BM1 in der BM2"
+ ],
+ "beleg_zitat": "Um dem Grundsatz der Chancengleichheit Rechnung zu tragen, ist es für den SGB zwingend, dass die Kantone zu einer schweizweit einheitlichen Zulassungspraxis (Voraussetzungen und Verfahren) verpflichtet werden.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGB reichte eine eigene Stellungnahme ein. Er unterstützt die Ziele der Revision, bezeichnet sie aber als verpasste Chance und verlangt zwingend eine schweizweit einheitliche Zulassungspraxis ohne Aufnahmeprüfungen, also deutlich mehr als die Vorlage (Kriterium c). Der Bund als Eigner ist nicht betroffen, SGB ist ein Vergleichsakteur und indirekt betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10770,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 566
+}

@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "ETH-Rat, swissuniversities, KFMS, KSGR, actionuni, swissfaculty, FH SCHWEIZ, VSP, PBS, economiesu- isse, Travail.Suisse, SAVOIRSOCIAL, Camera di commercio und Fédération des Entreprises Romandes be- grüssen die Änderungen.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der ETH-Rat steht im Verzeichnis der eingegangenen Stellungnahmen und wird im Ergebnisbericht unter denen aufgeführt, die die Änderungen begrüssen. Anträge werden nicht genannt, daher Zustimmung. Die Vorlage betrifft den ETH-Bereich als Hochschulträger nur indirekt (Zulassung zu universitären Hochschulen).",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3306,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 452
+}

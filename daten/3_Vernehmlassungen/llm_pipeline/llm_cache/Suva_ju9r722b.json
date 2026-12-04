@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Die Kantone, die Mehrheit der Parteien und Verbände sowie auch diverse weitere Interessierte sprechen sich für die Vorlage aus",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Auch wenn dies nur einen Teil der Zivildienstleistenden betrifft, ist es aus unserer Sicht dennoch ein Schritt in die richtige Richtung.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Suva Militärversicherung (Untereinheit der Suva) äussert sich im Brief wohlwollend, ohne materielle Anträge. Der Ergebnisbericht führt die SUVA unter den Befürwortern der Vorlage. Die Militärversicherung versichert Zivilschutz- und Zivildienstangehörige, daher direkt betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2649,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 426
+}

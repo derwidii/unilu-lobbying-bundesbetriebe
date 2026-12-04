@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Gattungsunabhängige Medienförderung inkl. Printmedien",
+  "Geltungsbereich nicht auf elektronische Medien beschränken",
+  "Gleichbehandlung aller Medienanbieter"
+ ],
+ "beleg_zitat": "Digitale Medienförderung und insbesondere digitale Presseförderung funktioniert nicht ohne gleichzeitige Förderung der physischen Presse.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Post CH AG begrüsst die Ablösung des RTVG grundsätzlich, lehnt aber die Beschränkung auf elektronische Medien ab und verlangt eine umfassende, gattungsunabhängige Medienförderung. Das betrifft ein Kernelement der Vorlage und geht deutlich über sie hinaus; zudem ist die Post als Zeitungszustellerin direkt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3663,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 471
+}

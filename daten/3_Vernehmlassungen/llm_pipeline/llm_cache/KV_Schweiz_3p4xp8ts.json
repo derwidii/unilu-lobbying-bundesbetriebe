@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Keine Änderung der wöchentlichen Höchstarbeitszeit von 45 Stunden",
+  "Gesundheitsschutzmassnahmen bei Verzicht auf Arbeitszeiterfassung zwingend im Gesetz",
+  "Auswertung der Evaluation von Art. 73a/73b ArGV 1 abwarten"
+ ],
+ "beleg_zitat": "Die plattform sieht zur Zeit keinen Änderungsbedarf bei den Bestimmungen zum Verzicht auf die Arbeitszeiterfassung. Die Ergebnisse der Evaluation der Verordnungsänderung (Art. 73a und Art. 73 b ArGV 1, die 2019 erwartet werden, sollen abgewartet werden.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der Brief von labmed schweiz stammt von einem anderen Absender und zählt nicht. Die Stellungnahme der plattform für Angestelltenpolitik, der der KV Schweiz angehört (Kontakt @kfmv.ch), stützt die Flexibilisierung grundsätzlich. Sie verlangt aber, dass die wöchentliche Höchstarbeitszeit von 45 Stunden unverändert bleibt und der Gesundheitsschutz im Gesetz verankert wird. Das betrifft ein Kernelement der Vorlage (Wegfall der Höchstarbeitszeit) und geht über die Vorlage hinaus. Der Verband steht zudem im Verzeichnis der Eingaben.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7209,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 698
+}

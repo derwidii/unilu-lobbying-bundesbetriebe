@@ -1,0 +1,20 @@
+{
+ "teilnahme": "teilnahme_ohne_inhalt",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "keine",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Im Verzeichnis der Vernehmlassungsteilnehmer steht «Schweizerischer Bauernverband SBVg», offenbar der Schweizerische Bauernverband (Schreibweise leicht abweichend). Es gibt weder einen Brief noch inhaltliche Aussagen im Ergebnisbericht. Die Vorlage hat keinen erkennbaren Bezug zum Verband.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 952,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 334
+}

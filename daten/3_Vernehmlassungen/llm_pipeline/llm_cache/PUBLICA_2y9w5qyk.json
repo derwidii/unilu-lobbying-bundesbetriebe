@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "keine_gesamtbeurteilung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "keine klare Position bzw. neutrale Position",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "BWO darf Kompetenzen nach Art. 7 Abs. 5 erst nach Prüfung aller Gesuche wahrnehmen",
+  "Gleichbehandlung aller Gesuchstellenden",
+  "Sechsmonatsfrist in Art. 7 Abs. 3 massvoll erhöhen"
+ ],
+ "beleg_zitat": "Zu Sinn und Zweck des Gesetzes nehmen wir nicht Stellung und beschränken uns auf eine Bemerkung zu Artikel 7 Absatz 5 VE-Covid-19-Geschäftsmietegesetz",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "PUBLICA äussert sich nur zu Art. 7 Abs. 5 und der Frist in Abs. 3 und nimmt zu Sinn und Zweck des Gesetzes ausdrücklich nicht Stellung. Der Ergebnisbericht ordnet sie den neutralen Teilnehmenden zu. Die Anträge sind verfahrensbezogen. Sie berühren weder ein Kernelement noch das Kerngeschäft von PUBLICA, die als Vermieterin nur indirekt betroffen ist. Da die Anliegen materielle Anträge sind, könnte man auch zustimmung_mit_aenderungen codieren.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 12756,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 626
+}

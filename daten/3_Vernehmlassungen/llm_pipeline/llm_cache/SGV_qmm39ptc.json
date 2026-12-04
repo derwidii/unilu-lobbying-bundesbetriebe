@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Zurückweisende Positionen: Von den Gesamtschweizerischen Dachverbänden der Wirtschaft lehnt der SGV den Vorentwurf ab.",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Ablehnung der Vorlage",
+  "Kein Leistungsschutzrecht für Snippets",
+  "Kein Handlungsbedarf, da kein Marktversagen"
+ ],
+ "beleg_zitat": "Der Schweizerische Gewerbeverband sgv lehnt die Vorlage ab und nimmt wie folgt Stellung",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGV hat einen eigenen Brief eingereicht und lehnt die Vorlage als Ganzes ab, weil kein Marktversagen und kein Handlungsbedarf bestehe. Der Ergebnisbericht bestätigt dies ausdrücklich. Als Dachverband der KMU ist er nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7939,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 455
+}

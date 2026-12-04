@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Berufliche Laufbahnplanung als Ziel in Verordnung aufnehmen",
+  "Überprüfung der Verordnung alle 5 Jahre",
+  "Zeitnahe Evaluation nach Einführung"
+ ],
+ "beleg_zitat": "Travail.Suisse begrüsst die vorliegende Totalrevision der VMAB grundsätzlich und unterstützt sie.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Travail.Suisse unterstützt die Revision grundsätzlich. Sie verlangt aber zusätzlich das Ziel der Laufbahnplanung und kürzere Überprüfungsintervalle, also mehr als die Vorlage vorsieht. Das erfüllt Kriterium c. Das Kriterium ist knapp erfüllt, eine Einstufung als Zustimmung mit Änderungen wäre ebenfalls vertretbar.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4248,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 476
+}

@@ -1,0 +1,20 @@
+{
+ "teilnahme": "verzicht",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "verzichtet der SAV auf eine Stellungnahme zu dieser Vernehmlassung.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der Brief von economiesuisse stammt von einem anderen Absender, enthält aber am Ende eine E-Mail des SAV, in der dieser ausdrücklich auf eine Stellungnahme verzichtet, da economiesuisse das Dossier bearbeitet. Das Verzeichnis nennt den SAV ohne inhaltliche Aussage.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4954,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 339
+}

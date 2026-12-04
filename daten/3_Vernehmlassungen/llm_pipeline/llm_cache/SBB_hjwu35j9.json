@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Art. 37a: keine Befristung der Finanzhilfe",
+  "Art. 41a: Förderung auf Lokomotiven ausweiten",
+  "LSVA-Befreiung nur teilweise"
+ ],
+ "beleg_zitat": "Die SBB unterstützt die Stossrichtung der vorliegenden Revision und hat folgende Anliegen:",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBB unterstützt die Stossrichtung und beantragt punktuelle Änderungen: Streichung der Befristung bei Art. 37a, Erweiterung von Art. 41a auf Lokomotiven, teilweise LSVA-Befreiung und höhere Beiträge für Basisinfrastruktur. Diese betreffen weder Kernelemente der Vorlage noch den gesetzlichen Auftrag der SBB wesentlich, daher Zustimmung mit Änderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8791,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 462
+}

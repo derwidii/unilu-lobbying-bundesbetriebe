@@ -1,0 +1,20 @@
+{
+ "teilnahme": "verzicht",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "keine",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "compenswiss n'étant pas directement concerné par ce projet, nous n'avons pas de commentaire sur celui-ci.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "compenswiss hat per E-Mail mitgeteilt, vom Projekt nicht direkt betroffen zu sein und keine Bemerkungen zu haben; der Ergebnisbericht nennt compenswiss ausdrücklich unter den Verzichten. Die Vorlage regelt Bankeigenmittel und betrifft compenswiss nicht erkennbar.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2982,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 346
+}

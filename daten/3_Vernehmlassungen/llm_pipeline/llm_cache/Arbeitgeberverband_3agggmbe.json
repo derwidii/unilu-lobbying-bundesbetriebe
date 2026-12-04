@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "SBV und Schweizerischer Arbeitgeberverband merken an, dass die Unfallgefahr für die Arbeitnehmenden und die Verkehrsteilnehmenden durch die Revision stark reduziert würde.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SAV Aussagen zu, die die Revision stützen (Reduktion der Unfallgefahr, administrative Entlastung). Es sind keine Anträge des SAV erkennbar; er wird zu den Unterstützern gezählt. Als Dachverband der Arbeitgeber ist er nur indirekt betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2272,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 392
+}

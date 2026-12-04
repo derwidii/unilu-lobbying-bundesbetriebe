@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Interessenabwägung Schutz/Nutzen gleich gewichten, Vorrang per Bundesrat",
+  "Technologieneutral, auch PV und Netzausbau",
+  "Schwellenwerte senken, rollende Planung"
+ ],
+ "beleg_zitat": "Die Gewichtung des nationalen Interesses am Natur- und Heimatschutz sollte grundsätzlich gleich stark sein wie die Gewichtung des nationalen Interesses an der Nutzung von erneuerbaren Energien.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse unterstützt die Zielrichtung der Beschleunigung, verlangt aber deutlich mehr als die Vorlage (Interessenabwägung, Technologieneutralität, Netzausbau) und eine Änderung am Kernkonzept (Schwellenwerte, rollende Planung, einstufiges Verfahren). Der Brief stammt vom Akteur selbst; der Ergebnisbericht bestätigt Unterstützung und Zweifel an der Wirksamkeit.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9846,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 530
+}

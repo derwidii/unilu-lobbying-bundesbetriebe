@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Teilrevision zurückziehen und praxistaugliche Vorlage ausarbeiten",
+  "Streichung Art. 3 Bst. g (Geltungsbereich private Arbeitsverhältnisse)",
+  "Eventualiter Anpassung an das Gleichstellungsgesetz"
+ ],
+ "beleg_zitat": "Die Arbeitgeber empfehlen, die vorgeschlagene Teilrevision zurückzuziehen und eine praxistaugliche Vorlage auszuarbeiten, welche eine inklusive Arbeitswelt effektiv fördert.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SAV hat einen eigenen Brief eingereicht, in dem er trotz grundsätzlicher Unterstützung der Gleichstellung die Rücknahme der Teilrevision empfiehlt und die Streichung zentraler Artikel beantragt. Das ist eine Ablehnung der Vorlage als Ganzes. Der Verband ist als Arbeitgeberdachverband nur indirekt betroffen und kein Bundesbetrieb.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8279,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 516
+}

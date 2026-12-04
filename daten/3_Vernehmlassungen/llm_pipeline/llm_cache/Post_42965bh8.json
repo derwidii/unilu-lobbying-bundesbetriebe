@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "begrüssen die Zielsetzungen und die Stossrichtungen des Vorentwurfs",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Meldepflicht nur für mittel oder höher klassierte Vorfälle",
+  "Harmonisierung mit bestehenden Meldepflichten, zentrale Meldestelle",
+  "Art. 74i (Sanktionen) ersatzlos streichen"
+ ],
+ "beleg_zitat": "Vor dem Hintergrund der dargestellten Ausgangslage begrüssen wir die geplanten Ergänzungen zum Informationssicherheitsgesetz.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Post begrüsst die Vorlage und die Meldepflicht ausdrücklich und wird im Ergebnisbericht bei den Befürwortern aufgeführt. Ihre Anträge (Schwellenwert, Abstimmung mit anderen Meldepflichten, Streichung der Sanktion) sind präzisierend und betreffen weder ein Kernelement der Vorlage noch ihr Kerngeschäft, daher Zustimmung mit Änderungen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9416,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 527
+}

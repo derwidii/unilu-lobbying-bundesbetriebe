@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Plattformbesteuerung: Margenbesteuerung und fiktiver Vorsteuerabzug ermöglichen",
+  "Keine Schwächung der Saldosteuersatzmethode, Schwellenwerte erhöhen",
+  "Streichung der Frist bei Subventionen (Art. 29 Abs. 2)"
+ ],
+ "beleg_zitat": "L'usam exige une révision OTVA qui ne diminue pas l'attractivité de la dette fiscale nette au motif qu'il y a plus de simplifications.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der sgv begrüsst die Vereinfachungen grundsätzlich, kritisiert aber die Plattformbesteuerung, die Portalpflicht, die Subventionsfrist und die Wechselregelung bei der Saldosteuersatzmethode scharf. Er verlangt zudem höhere Schwellenwerte (mehr als die Vorlage), daher grundlegende Vorbehalte nach den Kriterien a und c. Der Brief stammt vom sgv.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8148,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 533
+}

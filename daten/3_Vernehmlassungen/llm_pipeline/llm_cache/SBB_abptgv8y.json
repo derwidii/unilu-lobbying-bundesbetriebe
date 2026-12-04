@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Verpflichtungskredit 4136 Mio. statt 3970 Mio. Franken",
+  "Freigabe des Kredits für vier Jahre auf einmal (Streichung Tranchen, Art. 2)",
+  "Kantonsquoten für vier Jahre früh mitteilen (Art. 30 Abs. 2 PBG)"
+ ],
+ "beleg_zitat": "Um die Finanzierung der 3G/4G-Mobilfunksignalverstärker nicht zu gefährden, fordern die SBB, die SOB und Thurbo sowie der Kanton Bern, der Schweizerische Städteverband (SSV), der Informations- dienst für den öffentlichen Verkehr (LITRA), der VCS und der WWF noch mehr Geld",
+ "quelle": "beide",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt der SBB mehrere Anträge zu: höheren Verpflichtungskredit, Ablehnung der Zweijahrestranchen und Änderungen von Art. 30 PBG sowie Art. 19 ARPV. Diese betreffen Finanzierung und Kerngeschäft der SBB (Abgeltungen im RPV) und verlangen mehr Mittel als vorgesehen. Das Prinzip des Verpflichtungskredits begrüsst sie vermutlich, daher grundlegende Vorbehalte statt Ablehnung.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4431,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 655
+}

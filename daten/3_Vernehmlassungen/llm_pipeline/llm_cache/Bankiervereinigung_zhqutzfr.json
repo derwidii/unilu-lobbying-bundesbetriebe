@@ -1,0 +1,20 @@
+{
+ "teilnahme": "teilnahme_ohne_inhalt",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Die SBVg erscheint im Anhang «Liste», dessen genaue Art (Adressaten oder Teilnehmende) aus der Überschrift nicht eindeutig hervorgeht. Es gibt weder Aussagen im Ergebnisbericht noch einen Brief, daher keine inhaltliche Position erkennbar. Die Vorlage betrifft die Bank als Betreiberin kritischer Infrastruktur nur indirekt.",
+ "konfidenz": "tief",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 501,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 342
+}

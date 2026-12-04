@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "keine_gesamtbeurteilung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "SP, SSV, Travail.Suisse und media Forti begrüssten die Bestimmungen zur Unabhängigkeit.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt Travail.Suisse mehrere zustimmende Aussagen zu einzelnen Artikeln zu (Unabhängigkeit, Online-Beiträge, Qualitätssicherung). Es werden keine Anträge und keine Gesamtbeurteilung erwähnt, daher keine_gesamtbeurteilung. Die Vorlage betrifft den Dachverband nur indirekt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2871,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 393
+}

@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Weitere Ausnahmetatbestände in Art. 5a E-BankV analog Art. 5 BankV",
+  "Verzicht auf Ausdehnung der GwG-Unterstellung (Art. 4 Abs. 1 lit. b E-GwV)",
+  "Beibehaltung Kriterium der Verfügungsmacht"
+ ],
+ "beleg_zitat": "Swisscom steht der Vernehmlassungsvorlage insgesamt wohlwollend gegenüber und be- grüsst die damit verfolgte Stossrichtung.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Swisscom begrüsst die Stossrichtung, verlangt aber wesentliche Änderungen bei der Bewilligungspflicht für IT-Outsourcing-Dienstleister (Art. 5a BankV) und beim GwG-Abgrenzungskriterium, die ihr Geschäft im Fintech-/DLT-Bereich direkt berühren. Der Brief 1 stammt von Swisscom, enthält aber ab der Mitte Passagen anderer Absender (Konkursämter), daher ist die Zuordnung teilweise korrekt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 11051,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 561
+}

@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Höherer Mindestanteil MINT-Fächer",
+  "Übergangsfrist von zwölf auf vier Jahre verkürzen",
+  "Neuer Artikel zur Erwachsenenmatur"
+ ],
+ "beleg_zitat": "Leider ist die Revision des Maturitätsanerkennungsreglements / -verordnung (MAR / MAV) zu wenig ambitioniert ausgefallen und ist die Zukunftsfähigkeit der gymnasialen Ausbildung nicht sichergestellt.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse unterstützt die Stossrichtung, verlangt aber eine deutlich weitergehende Revision (höherer MINT-Anteil, kürzere Übergangsfristen, zusätzlicher Artikel zur Erwachsenenmatur). Das entspricht Kriterium c (mehr als die Vorlage). Der Brief stammt von economiesuisse selbst.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10815,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 490
+}

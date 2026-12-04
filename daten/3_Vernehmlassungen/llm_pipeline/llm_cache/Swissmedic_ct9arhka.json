@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "direkt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Swissmedic wird im Ergebnisbericht nur im Zusammenhang mit der Forderung von ProCreaLab erwähnt, die Inspektoren von SAS und Swissmedic müssten eine adäquate Ausbildung ausweisen. Das ist eine Aussage anderer über Swissmedic; es gibt weder einen Brief noch einen Eintrag im Teilnehmerverzeichnis. Als Aufsichtsbehörde ist Swissmedic von der Verordnung direkt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1170,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 361
+}

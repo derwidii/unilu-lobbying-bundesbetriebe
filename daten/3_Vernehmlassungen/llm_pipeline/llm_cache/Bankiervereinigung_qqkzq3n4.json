@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Variante B für Art. 42a mit zusätzlichen Rechtsschutzgarantien",
+  "Art. 42c Abs. 1: Verweis auf Art. 42 streichen, Anwendungsbereich klären",
+  "Neue Abs. 3ter und 6 in Art. 43 (Synchronisierung, MoU)"
+ ],
+ "beleg_zitat": "Wir unterstützen im Grundsatz die Teilrevision des FINMAG, des RAG sowie des NBG.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBVg unterstützt die Vorlage im Grundsatz, verlangt aber wesentliche Ergänzungen bei Art. 42c (Informationsübermittlung) und bei Art. 42a nur mit zusätzlichen Garantien. Dies betrifft Kernelemente der Vorlage, nicht bloss technische Präzisierungen. Die Bankiervereinigung ist ein Branchenverband, dessen Mitglieder indirekt als Beaufsichtigte betroffen sind.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10250,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 518
+}

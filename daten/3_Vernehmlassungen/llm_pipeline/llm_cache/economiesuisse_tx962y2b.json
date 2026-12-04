@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Kein Verbot von Wirkstoffen mit erhöhtem Risikopotenzial, stattdessen Ersatz soweit möglich",
+  "Mehr Eigenverantwortung der Branchen- und Produzentenorganisationen",
+  "Keine Offenlegung firmeneigener Verkaufsdaten"
+ ],
+ "beleg_zitat": "In ihrer derzeitigen Form schiesst sie übers Ziel hinaus und wird nicht mehr vorbehaltslos von der Schweizer Wirtschaft getragen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse unterstützt das Ziel der Risikoreduktion um 50 Prozent, lehnt aber das Verbot von Wirkstoffen mit erhöhtem Risikopotenzial (Kernelement der Vorlage) ab und kritisiert, dass nur bestehende Instrumente ausgebaut werden. Das ist ein abgelehntes Kernelement, aber keine Ablehnung der Vorlage als Ganzes. Die Betroffenheit ist indirekt, da economiesuisse als Wirtschaftsdachverband nicht selbst Adressat ist.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8028,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 557
+}

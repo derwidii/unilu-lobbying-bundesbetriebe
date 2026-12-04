@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Art. 11a Abs. 5 E-NISV ersatzlos streichen",
+  "Schutz von Geschäftsgeheimnissen und kritischer Infrastruktur",
+  "Kantone zur Nutzung der BAKOM-Datenbank verpflichten"
+ ],
+ "beleg_zitat": "Sunrise begrüsst grundsätzlich die vorgeschlagene Revision der NISV.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Sunrise schickte einen eigenen Brief zur NISV-Revision und begrüsst diese grundsätzlich. Beantragt wird die Streichung der Veröffentlichung der Antennendaten (Art. 11a Abs. 5), eine punktuelle Änderung. Der Ergebnisbericht bestätigt die Forderung zusammen mit Salt, Swisscom und asut.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4940,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 444
+}

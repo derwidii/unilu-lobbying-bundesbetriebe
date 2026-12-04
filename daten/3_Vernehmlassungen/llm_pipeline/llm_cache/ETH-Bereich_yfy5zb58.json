@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Attribute Alter, Wert, Zustand als MUSS-Bestandteil",
+  "Zusatzattribut zur Datengüte",
+  "Harmonisierung mit den Kantonen"
+ ],
+ "beleg_zitat": "Wir gehen deshalb mit der paritätischen Arbeitsgruppe einig, dass der Status Quo keine zukunftsweisende Option ist.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Eawag als Institution des ETH-Bereichs unterstützt die Stossrichtung und den zweistufigen Ansatz. Sie verlangt jedoch ergänzende Attribute (Alter, Wert, Zustand) als MUSS-Bestandteil und damit mehr als die Vorlage vorsieht (Kriterium c). Der Brief stammt von der Eawag und ist korrekt zugeordnet.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5067,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 455
+}

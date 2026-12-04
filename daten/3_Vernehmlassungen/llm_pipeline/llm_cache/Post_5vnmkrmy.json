@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "Ja, aber",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Artikel zu Grundsätzen und Zielen des Gesetzes",
+  "Berücksichtigung der Unternehmensinteressen im Gesetz",
+  "Klärung der Rolle staatsnaher Betriebe"
+ ],
+ "beleg_zitat": "Mehrere Eingaben plädieren dafür, im Gesetz einen Artikel über „Grundsätze und Ziele des Gesetzes“ einzufügen (analog zu Art. 2 Abs. 2 Gütertransportgesetz, GüTG).",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Post CH AG steht im Teilnehmerverzeichnis und wird im Ergebnisbericht bei der Forderung nach einem Zweckartikel genannt. Bei Frage 1 und 2 wird sie als Ja eingestuft, bei Frage 3 als «Ja, aber». Der geforderte Zweckartikel geht über die Vorlage hinaus (Kriterium c), daher grundlegende Vorbehalte. Das ist aber unsicher, da die Post nur Mitunterzeichnerin einer Forderung ist und kein Brief vorliegt.",
+ "konfidenz": "tief",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4657,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 572
+}

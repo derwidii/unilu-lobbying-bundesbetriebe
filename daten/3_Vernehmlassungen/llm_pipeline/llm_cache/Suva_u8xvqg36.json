@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Zugang zu Informationen aus dem Melde- bzw. Anmeldeverfahren für die Suva",
+  "Klärung, wie die Informationen den involvierten Stellen zugänglich gemacht werden"
+ ],
+ "beleg_zitat": "Die Suva begrüsst die vorgesehene Meldepflicht für Hersteller und Inverkehrbringer von Nanomaterialien.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt der Suva Aussagen zu: Sie begrüsst die Meldepflichten für Nanomaterialien und verlangt Klarheit beim Informationszugang für ihre Aufsichtsaufgabe. Das ist Unterstützung mit einem punktuellen, präzisierenden Anliegen. Die Vorlage betrifft die Suva als Aufsichtsstelle für den Arbeitnehmerschutz nur am Rande.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4403,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 485
+}

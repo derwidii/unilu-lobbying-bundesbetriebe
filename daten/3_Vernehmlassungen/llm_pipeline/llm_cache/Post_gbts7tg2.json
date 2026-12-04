@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "ZAZ-Konto-Obligatorium für registrierte ausländische Lieferanten",
+  "Erleichterter Steuererlass bei Nichteinbringlichkeit",
+  "Übergangsfrist für IT-Anpassungen"
+ ],
+ "beleg_zitat": "Das mit dieser neuen Regelung auf die Post überwälzte finanzielle Problem bedarf zwingend mitigierender Massnahmen.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Die Post (Post CH AG) äussert sich in eigener Stellungnahme und bemängelt Art. 4a E-MWSTV, der ihr ein massives Inkassoproblem als Zollschuldnerin und Grundversorgerin bringt; sie verlangt zwingend mildernde Massnahmen, was ihr Kerngeschäft und ihre Finanzen direkt betrifft. Sonst ist sie mit der Vorlage einverstanden. Der erste Brief (FDK) stammt von einem anderen Absender, der zweite von Post CH AG, daher teilweise korrekte Zuordnung.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10498,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 536
+}

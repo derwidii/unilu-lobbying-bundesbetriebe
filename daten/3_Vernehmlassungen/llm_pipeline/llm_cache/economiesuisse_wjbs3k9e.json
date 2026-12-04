@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Weitere Massnahmen zur Senkung der Netzkosten",
+  "Verursachergerechte Netznutzungstarife",
+  "Beschleunigung der Bewilligungsverfahren"
+ ],
+ "beleg_zitat": "economiesuisse unterstützt aus den oben genannten Gründen die vorliegende Revision der Stromversorgungsverordnung.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse unterstützt die Revision ausdrücklich, begrüsst den TMR-Ansatz, die Abschaffung der Unter- und Obergrenzen und die Peergroup-Anpassung. Die zusätzlichen Hinweise zu Netzkosten sind keine materiellen Anträge zur Vorlage und werden als Anliegen ausserhalb der Vorlage genannt. Beide Briefe sind identisch und stammen von economiesuisse.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 14858,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 444
+}

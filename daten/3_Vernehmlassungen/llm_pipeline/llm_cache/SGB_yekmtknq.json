@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Höherer Bundesanteil an der Ergänzungssteuer"
+ ],
+ "beleg_zitat": "Aus Gründen der Praktikabilität, aber auch aus wirtschafts- und sozialpolitischen Gründen spricht sich der SGB nach wie vor für einen höheren Bundesanteil aus.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGB unterstützt das prozedurale Vorgehen und den Verweis auf die OECD-Mustervorschriften. Er verlangt einzig einen höheren Bundesanteil, was weder ein Kernelement der Vorlage noch Kerngeschäft oder Finanzierung des SGB betrifft. Damit liegt Zustimmung mit Änderungen vor.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4532,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 404
+}

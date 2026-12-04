@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Zahlungsverkehr-Erweiterung nur ohne hohe rechtliche Risiken für Post/PostFinance",
+  "Kreditkarten vom Anspruch ausnehmen",
+  "Umfassende Neubeurteilung des Systems Post in der PG-Revision"
+ ],
+ "beleg_zitat": "Die Post begrüsst die mit der Verordnungsänderung eingeschlagene Stossrichtung grundsätzlich.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Die Post (Brief Nr. 2, eigene Stellungnahme) begrüsst die Stossrichtung, verlangt aber wesentliche Änderungen bei der Erweiterung der Grundversorgung im Zahlungsverkehr und beim hybriden Zustellsystem, die ihr Kerngeschäft und ihre Finanzierung direkt berühren. Sie fordert zudem mehr als die Vorlage (umfassende Neubeurteilung im Rahmen der PG-Revision). Brief Nr. 1 stammt vom Kanton Jura und ist falsch zugeordnet.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10105,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 545
+}

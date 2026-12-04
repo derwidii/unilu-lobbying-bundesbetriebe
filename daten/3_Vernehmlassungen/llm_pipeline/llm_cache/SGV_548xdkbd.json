@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Befürworter aus der Wirtschaft ohne Änderungsvorschläge",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [],
+ "beleg_zitat": "Um dies zumindest einzudämmen, unterstützt und begrüsst der sgv das UEG.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 2 stammt vom sgv, der das UEG unterstützt und dazu keine Änderungsanträge stellt (die Forderung nach einer externen Prüfstelle betrifft die Regulierungsbremse). Der Ergebnisbericht führt den sgv unter den Befürwortern ohne Änderungsvorschläge. Brief 1 stammt von der SP Schweiz und ist falsch zugeordnet.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 11251,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 385
+}

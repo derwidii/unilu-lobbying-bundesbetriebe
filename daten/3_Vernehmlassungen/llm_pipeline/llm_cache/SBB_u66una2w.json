@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "stimmen der Vorlage grundsätzlich zu, haben aber Bemerkungen formuliert",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Risikobasierter Kostenteiler (Kostenteilermodell Bund) in WBV verankern",
+  "Gleisaushub auf Deponien Typ A zulassen",
+  "Einbezug der Bahnen bei Revision Vollzugshilfe"
+ ],
+ "beleg_zitat": "Diese Vorgaben gilt es in der WBV konsequent umzusetzen.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der SBB-Brief ist korrekt zugeordnet, der Textteil am Ende (Rückmeldungen zu VBBo, AltlV, VASA-Fonds) stammt aber offensichtlich von einem anderen Absender. Die SBB stimmt grundsätzlich zu, verlangt aber wesentliche Ergänzungen der WBV zum risikobasierten Kostenteiler, der ihre Finanzierung direkt betrifft, und geht damit über die Vorlage hinaus. Der Ergebnisbericht ordnet sie als grundsätzlich zustimmend mit Bemerkungen ein.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6787,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 570
+}

@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Mitteilungspflicht für Inverkehrbringen von Biozidprodukten ablehnen"
+ ],
+ "beleg_zitat": "Diese Mitteilungspflicht lehnen wir seitens des sgv ab, da sie ohne erkennbaren Nutzen eine administrative Mehrbelastung für alle betroffenen Betriebe sowie für die involvierten Amtsstellen zur Folge hätte.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der SGV lehnt die Mitteilungspflicht ab, die laut Vorlagenbeschreibung ein Kernelement der Revision ist; das ist grundlegende_vorbehalte (Kriterium a), keine Ablehnung der ganzen Vorlage. Der Brief enthält zuerst das SGV-Schreiben, danach folgt ein Deckblatt des Schweizer Bauernverbands (SBV), das nicht zum SGV gehört.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2884,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 485
+}

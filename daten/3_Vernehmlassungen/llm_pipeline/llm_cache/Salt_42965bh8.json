@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "begrüssen die Zielsetzungen und die Stossrichtungen des Vorentwurfs",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [],
+ "beleg_zitat": "17 Unternehmen (Abraxas, Axpo, Flugha- fen ZH, Flughafen GE, Helvetia Versicherungen, Migros, die Post, Raiffeisen, Romande Energie, SBB, Salt, Sunrise, Suva, Swisscom, Swissgrid, Switch, TPG)",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht führt Salt unter den Unternehmen auf, die die Zielsetzungen und die Stossrichtung des Vorentwurfs begrüssen. Konkrete Anträge von Salt sind im Material nicht erkennbar, daher Zustimmung. Als Telekommunikationsanbieter und potenzielle Betreiberin kritischer Infrastruktur ist Salt direkt betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1638,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 475
+}

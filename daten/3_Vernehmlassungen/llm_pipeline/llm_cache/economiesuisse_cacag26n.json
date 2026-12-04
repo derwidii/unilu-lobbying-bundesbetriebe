@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Verbindliche Effizienzmassnahmen und Senkung der Vollkosten pro Personenkilometer",
+  "Beitrag des RPV an Haushaltsbereinigung (höherer Eigenfinanzierungsgrad)",
+  "Entflechtung der Verbundsaufgabe RPV"
+ ],
+ "beleg_zitat": "economiesuisse befürwortet den vorgeschlagenen Verpflichtungskredit grundsätzlich. Eine stetige Finanzierung des RPV ist für die Schweiz eine lohnende Investition.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse befürwortet den Kredit grundsätzlich und verlangt ergänzende Effizienz- und Sparmassnahmen sowie langfristig eine Entflechtung. Der Kredit selbst wird nicht gekürzt oder abgelehnt, und economiesuisse ist als Dachverband nicht direkt betroffen; die Anträge sind daher präzisierend bzw. ergänzend. Der Brief stammt klar vom Akteur.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7183,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 511
+}

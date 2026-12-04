@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Kein Vorrang des nationalen Interesses Windenergie vor Zivilluftfahrt",
+  "Ausgewogene Interessenabwägung bei Windparks",
+  "Windparks als Luftfahrthindernisse nach VIL erfassen"
+ ],
+ "beleg_zitat": "Die Kapazität von skyguide bezüglich Flugsicherungsdienstleistungen und somit der Flugverkehr generell könnten dadurch erheblich eingeschränkt werden",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Skyguide hat einen eigenen Brief eingereicht und wird im Ergebnisbericht genannt. Sie warnt, der tiefe Schwellenwert von 10 GWh und der Vorrang des nationalen Interesses Windenergie könnten die Flugsicherung (Kerngeschäft) beeinträchtigen, und fordert eine ausgewogene Abwägung. Die automatische Zuordnung ist nur teilweise korrekt, da der zweite Teil des Briefs von Swisscom Energy Solutions stammt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7429,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 531
+}

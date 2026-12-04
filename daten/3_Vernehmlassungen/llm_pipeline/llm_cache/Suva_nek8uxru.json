@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Monitoring des Unfallgeschehens fortsetzen",
+  "Evaluation der Verordnung nach Inkrafttreten"
+ ],
+ "beleg_zitat": "Die Suva begrüsst die Anpassungen der Sportförderungsverordnung und teilt die Ansicht, dass die vorgesehenen Änderungen im Sinne des fairen und sicheren Sports sind.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Suva hat einen eigenen Brief eingereicht, der die Vorlage begrüsst und nur Hinweise zu Monitoring und Evaluation enthält, ohne materielle Anträge. Der Ergebnisbericht bestätigt die Zustimmung. Die Verordnung betrifft die Suva als Unfallversicherer nur indirekt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3775,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 423
+}

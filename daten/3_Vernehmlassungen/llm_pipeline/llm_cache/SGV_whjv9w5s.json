@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Weiterbildung als Schwerpunkt begrüsst",
+  "Teuerung berücksichtigen",
+  "Zusammenarbeit mit privaten Anbietern verstärken"
+ ],
+ "beleg_zitat": "sgv merkt an, dass wenn die Finanzmittel schon knapp zu drohen werden, Bund und Kantone angehalten sind, verstärkt die Zusammenarbeit mit privaten Anbietern zu suchen.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem sgv mehrere Aussagen zu: Er begrüsst die Stossrichtung und den Schwerpunkt Weiterbildung, bewertet die Finanzierung als nachvollziehbar bzw. mit Vorbehalt und weist auf die Teuerung hin. Die Anliegen sind punktuell und betreffen nicht das Kerngeschäft, daher zustimmung_mit_aenderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4744,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 488
+}

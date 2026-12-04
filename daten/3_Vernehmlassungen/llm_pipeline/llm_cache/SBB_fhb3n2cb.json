@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Fluchtwege- und Bauvorgaben (Art. 34, 38 StarkstromV) nicht aufheben",
+  "ESTI als Dienststelle des UVEK statt Electrosuisse",
+  "Speicherregelung Art. 2 Abs. 3 StromVV streichen"
+ ],
+ "beleg_zitat": "Von der Aufhebung der Bestimmungen über Fluchtwege in Innenraumanlagen ist aus sicherheitstechnischen Gründen abzusehen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBB nehmen mit eigenem Brief Stellung, ohne die Vorlage als Ganzes zu beurteilen. Sie beantragen aber wesentliche Änderungen: Beibehaltung der Sicherheitsvorschriften für ihre Bahnareale, Streichung der Speicherregelung und organisatorische Verselbständigung des ESTI. Das berührt ihr Kerngeschäft als Netzbetreiberin und Infrastrukturbetreiberin direkt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7230,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 522
+}

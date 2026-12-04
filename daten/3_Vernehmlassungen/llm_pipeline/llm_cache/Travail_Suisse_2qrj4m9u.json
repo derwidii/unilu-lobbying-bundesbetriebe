@@ -1,0 +1,20 @@
+{
+ "teilnahme": "verzicht",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "Travail.Suisse, l’organisation faîtière indépendante des travailleurs et travailleuses, souhaite s’abstenir de commentaires au sujet de cette révision en raison des priorités de nos fédérations.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Travail.Suisse hat per E-Mail ausdrücklich auf eine Stellungnahme verzichtet. Der zweite Teil des Briefs (Genossenschaft WeitWandern) stammt von einem anderen Absender und zählt nicht, daher ist die Zuordnung nur teilweise korrekt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6554,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 365
+}

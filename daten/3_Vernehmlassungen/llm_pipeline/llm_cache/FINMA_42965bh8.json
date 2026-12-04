@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "direkt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Die FINMA wird im Ergebnisbericht nur von anderen erwähnt (Swiss Banking, Raiffeisen, SwissICT, Post verweisen auf die FINMA-Meldepflicht). Brief 1 stammt vom Regierungsrat des Kantons Uri, Brief 2 von der ISSS; beide erwähnen die FINMA nur. Die Vorlage betrifft die FINMA als Aufsichtsbehörde mit eigener Meldepflicht direkt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9650,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 352
+}

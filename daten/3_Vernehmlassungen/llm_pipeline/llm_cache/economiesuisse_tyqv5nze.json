@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Bestehende Radiokonzessionen bis 2028 verlängern",
+  "Keine direkte Medienförderung, wenn überhaupt indirekte",
+  "Keine grundlegende Neuordnung der Radiolandschaft jetzt"
+ ],
+ "beleg_zitat": "Unter diesen Umständen halten wir eine grundlegend neue Marktordnung und Subventionslogik im Radiobereich für verfrüht und sprechen uns dafür aus, die bestehenden Radiokonzessionen bis 2028 zu verlängern.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse hat einen eigenen Brief eingereicht, der die Vorlage wegen Grundsatzkritik (verfrühte Neuordnung, Ablehnung direkter Medienförderung) als Ganzes zurückweist. Der Ergebnisbericht bestätigt die Ablehnung direkter Medienförderung. Als Dachverband der Wirtschaft (inkl. Mitglied VSP) ist economiesuisse nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4045,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 509
+}

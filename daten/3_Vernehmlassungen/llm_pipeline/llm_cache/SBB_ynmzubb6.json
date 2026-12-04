@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "Zustimmung (Frage 1 Fahrzeugdimensionen; SBB in Zustimmungsliste), bei Frage 2 unter Ablehnung",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Kein Swiss Finish: nur EU-konforme Massnahmen, Mehrlänge Wasserstoffbehälter ablehnen",
+  "Erleichterungen für Lieferwagen (LSVA, Ruhezeit) ablehnen",
+  "Dimensionen weiterhin auf Gesetzesstufe, Kompetenzdelegation Art. 9 Abs. 2bis ablehnen"
+ ],
+ "beleg_zitat": "Solche Erleichterungen für den Strassengüterverkehr widersprechen den Vorgaben zur Verlagerungspolitik auf Stufe Verfassung und Gesetz und wir lehnen diese entsprechend ab.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBB (SBB Cargo/Public Affairs) unterstützt die EU-Übernahme grundsätzlich, lehnt aber Kernelemente der Vorlage ab (Lieferwagen-Erleichterungen mit LSVA-Ausnahme, Kompetenzdelegation für Dimensionen, Mehrlänge für Wasserstoff). Diese berühren Kerngeschäft (Verlagerung, Schienengüterverkehr) und Finanzierung (BIF via LSVA), daher grundlegende Vorbehalte ohne Gesamtablehnung.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 11166,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 680
+}

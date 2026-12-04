@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Zugangsberechtigungsstufe B zwingend für LKCH-Daten",
+  "Organisationsmodell A",
+  "Harmonisierungs- und Koordinationsauftrag des Bundes weit verstehen"
+ ],
+ "beleg_zitat": "Swisscom will die Leitungskatasterdaten des LKCH zwingend der Zugangs- berechtigungsstufe B zugewiesen haben.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Swisscom unterstützt im Brief die Stossrichtung, verlangt laut Ergebnisbericht aber zwingend die Zugangsberechtigungsstufe B für ihre Leitungsdaten (als Betreiberin kritischer Infrastruktur). Dies betrifft ihr Kerngeschäft und ist wesentlich, daher grundlegende Vorbehalte nach Kriterium b. Der Brief stammt von Swisscom AG.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10916,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 469
+}

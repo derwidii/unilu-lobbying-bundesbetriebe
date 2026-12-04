@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Förderung Nachtzüge ermöglichen (Rom, Barcelona)",
+  "Klarstellung zu Gesuchen, Bearbeitung und Priorisierung",
+  "Speicherdauer CO2 100 Jahre"
+ ],
+ "beleg_zitat": "Die SBB weist darauf hin, dass sie ihr Nachtzugangebot ausbauen möchte, solche Ver- bindungen nach Rom und Barcelona ohne Förderung jedoch nicht möglich seien.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt der SBB Aussagen zu: Sie begrüsst die neue Förderung des grenzüberschreitenden Personenverkehrs, fordert Klarstellungen und schlägt 100 Jahre Speicherdauer vor. Es handelt sich um punktuelle, präzisierende Anträge ohne grundlegende Ablehnung eines Kernelements, daher Zustimmung mit Änderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2907,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 502
+}

@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Kostenlose ordentliche BAZG-Leistungen und Entlastung der Wirtschaft",
+  "Einfuhrsteuer direkt durch ESTV erheben",
+  "Verordnungsentwürfe (Datenschutz) dem Parlament vorlegen"
+ ],
+ "beleg_zitat": "Unter dem Vorbehalt der Aufnahme seiner konkreten Anträge (siehe I. und die Forderung, auch die Verordnungsentwürfe – insb. in Sachen Datenschutz – dem Parlament vorzulegen), stimmt der sgv der Revision zu.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der sgv stimmt der Revision unter ausdrücklichem Vorbehalt eines umfangreichen Forderungskatalogs zu. Dieser verlangt Änderungen an Kernelementen (Gebührenfreiheit, Einfuhrsteuererhebung durch ESTV, AEO, Fristen) und deutlich mehr als die Vorlage (Konsultativgremium, Parlamentsvorlage der Verordnungen). Der Brief stammt eindeutig vom sgv.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10847,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 560
+}

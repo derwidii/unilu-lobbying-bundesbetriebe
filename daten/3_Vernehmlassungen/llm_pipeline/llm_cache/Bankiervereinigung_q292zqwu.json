@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Überschreitung der 25%-Obergrenze temporär weiterhin zulassen",
+  "Gewichtung von 20% für Pfandbriefe ablehnen (0–10%)",
+  "Bisherige Regeln zu Wohnliegenschaften und risikomindernden Massnahmen beibehalten"
+ ],
+ "beleg_zitat": "Allerdings führen die Neuerungen zu deutlichen Verschärfungen der Risikoverteilungsvorschriften und haben potentiell sehr weitreichende Auswirkungen auf Banken.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBVg versteht die Anpassung grundsätzlich, verlangt aber zahlreiche wesentliche Änderungen (Kapitalbasis, Obergrenzen, Pfandbriefgewichtung, Wohnliegenschaften), die das Kerngeschäft ihrer Mitglieder direkt betreffen. Das ist mehr als punktuelle Präzisierung, die Vorlage wird aber nicht als Ganzes abgelehnt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8406,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 528
+}

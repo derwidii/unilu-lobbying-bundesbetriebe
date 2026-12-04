@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "lehnen die Vorlage ab",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Ablehnung der FDV-Änderung wegen fehlender gesetzlicher Grundlage",
+  "Entschädigung der Zusatzkosten",
+  "Runder Tisch mit allen Beteiligten"
+ ],
+ "beleg_zitat": "Sunrise lehnt die vorgeschlagene Änderung der FDV zur Härtung der Mobilfunknetze gegen Störungen der Stromversorgung ab.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 2 ist die Stellungnahme von Sunrise GmbH und lehnt die Vorlage insgesamt ab. Der Ergebnisbericht nennt Sunrise unter denen, die die Vorlage ablehnen. Brief 1 ist nur das Deckblatt mit der Teilnehmerliste des BAKOM und stammt nicht von Sunrise, daher teilweise korrekt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 11761,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 455
+}

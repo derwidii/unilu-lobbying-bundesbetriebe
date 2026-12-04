@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Umsetzungshandlungen durch EZV statt Post",
+  "Abgeltung der Aufwände bei Umsetzung durch Post",
+  "Vereinbarkeit mit Weltpostvertrag prüfen"
+ ],
+ "beleg_zitat": "Der geplante Artikel 79a MWSTG birgt nicht kalkulierbare Kosten- und Haftungsrisiken, welche nicht auf die Post und die übrigen Zollanmelder überwälzt werden dürfen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Post begrüsst die Plattformbesteuerung im Grundsatz, lehnt aber die administrativen Massnahmen (Art. 79a) ab, da sie nicht mit dem Weltpostvertrag vereinbar sind und der Post Kosten, Haftung und Vollzugsaufgaben in der Postverzollung aufbürden. Das betrifft ihr Kerngeschäft und ihre Kosten direkt, daher grundlegende Vorbehalte (Kriterium b).",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9655,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 517
+}

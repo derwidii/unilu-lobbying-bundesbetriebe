@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "externe unabhängige Wirkungsanalyse der Stiftung",
+  "Erhöhung erst nach positivem Wirkungsnachweis",
+  "Erhöhung maximal 50 Prozent"
+ ],
+ "beleg_zitat": "Dieses Ansinnen lehnt der Schweizerische Gewerbeverband sgv dezidiert ab.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 2 stammt vom Schweizerischen Gewerbeverband und lehnt die Verdoppelung des Beitrags dezidiert ab. Brief 1 stammt vom Schweizerischen Gemeindeverband (ebenfalls SGV) und ist falsch zugeordnet. Der Gewerbeverband steht zudem im Verzeichnis der Organisationen mit Stellungnahme.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5856,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 420
+}

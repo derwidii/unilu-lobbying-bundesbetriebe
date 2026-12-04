@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "unterstützen die Revision des Arbeitsgesetzes (unter Vorbehalt verschiedener Änderungsvorschläge), lehnen aber die Verankerung der Telearbeit im Obligationenrecht ab",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Telearbeit nicht im Obligationenrecht verankern (Art. 354a–362 E-OR streichen)",
+  "Streichung Recht auf Nichterreichbarkeit",
+  "Geltungsbereich weniger einschränken"
+ ],
+ "beleg_zitat": "Der Schweizerische Gewerbeverband sgv unterstützt die Revision des Arbeitsgesetzes und die Ausdehnung der maximalen Zeitspanne für die Tages- und Abendarbeit auf 17 Stunden, lehnt aber die Verankerung der Telearbeit im Obligationenrecht ab.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der sgv stützt die ArG-Revision, lehnt aber die OR-Änderungen, ein Kernelement der Vorlage, vollständig ab und verlangt Streichung des Rechts auf Nichterreichbarkeit. Da ein Kernelement abgelehnt wird, gilt dies als grundlegende Vorbehalte (Kriterium a).",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7901,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 578
+}

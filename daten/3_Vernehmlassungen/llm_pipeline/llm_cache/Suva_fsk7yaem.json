@@ -1,0 +1,20 @@
+{
+ "teilnahme": "verzicht",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "Wir haben keine Anmerkungen zur Änderung anzubringen und verzichten aus diesem Grunde auf eine Stellungnahme.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Suva hat laut Brief des Generalsekretärs und laut Ergebnisbericht ausdrücklich auf eine Stellungnahme verzichtet. Die Vorlage betrifft sie nur als Arbeitgeberin bzw. Unfallversicherer am Rande, daher indirekt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2244,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 334
+}

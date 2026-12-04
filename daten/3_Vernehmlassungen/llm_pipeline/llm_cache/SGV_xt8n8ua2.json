@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Ablehnung des Unterhaltsvermächtnisses",
+  "Erleichterung der Unternehmensnachfolge"
+ ],
+ "beleg_zitat": "Die Übertragung von Unternehmen oder anderer Vermögen, die eine Gesamtheit bilden, wird erleichtert. Das ist gut für die Wirtschaft.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGV Zustimmung zur Verkleinerung der Pflichtteile und zur erleichterten Unternehmensübertragung zu. Das Unterhaltsvermächtnis wird abgelehnt; dies betrifft eine einzelne Bestimmung und weder ein Kernelement noch das Kerngeschäft des Verbands, daher Zustimmung mit Änderungen. Die Fussnoten sind nicht eindeutig zuordenbar, daher mittlere Konfidenz.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5894,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 480
+}

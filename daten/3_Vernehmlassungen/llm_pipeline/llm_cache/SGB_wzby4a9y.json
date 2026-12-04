@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Pro (Geoinformationsgesetz, Subventionsgesetz, Tabaksteuergesetz, Eisenbahn-/BIF-Gesetz); BÜPF: ohne explizite Stellungnahme/Contra-Spalte",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Neue Analysemöglichkeiten in Art. 7 und 8 BÜPF in separate Vorlage auslagern",
+  "Schwächung von Service public und Sozialwerken ablehnen"
+ ],
+ "beleg_zitat": "Der SGB verlangt, dass diese neuen Möglichkeiten in Art. 7 und 8 BÜPF in eine separate Vorlage ausgeliedert werden.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der erste Brief stammt vom SGB und stimmt den Änderungen in vier Gesetzen zu, mit einem Vorbehalt beim BÜPF (Auslagerung der Datenanalyse). Das ist ein punktueller Antrag, der weder Kernelement der Vorlage noch das Kerngeschäft des SGB berührt. Die übrigen Briefe (Städteverband, Cadastre Suisse, Kanton Schaffhausen) stammen von anderen Absendern, daher ist die Zuordnung nur teilweise korrekt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10249,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 596
+}

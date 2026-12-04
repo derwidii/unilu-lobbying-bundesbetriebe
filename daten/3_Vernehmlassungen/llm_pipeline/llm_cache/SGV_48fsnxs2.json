@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Keine Erhöhung der CO2-Abgabe auf 240 Franken",
+  "Befreiung von der CO2-Abgabe für alle Unternehmen",
+  "Flexible Aufteilung Inland/Ausland statt fixem Inlandziel"
+ ],
+ "beleg_zitat": "Der sgv stimmt der Ratifizierung des Übereinkommens von Paris und der Verknüpfung der Emissions- handelssysteme zu. Zur Revision des CO2-Gesetzes hat der sgv mehrere Vorbehalte.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGV stimmt Paris und der Verknüpfung zu, stellt aber zum CO2-Gesetz mehrere Vorbehalte. Er lehnt die Verdoppelung der CO2-Abgabe, das Inlandziel, die Befreiungskriterien und Technologieverbote ab, was Kernelemente der Vorlage betrifft. Zustimmung zum CO2-Gesetz nur, wenn alle Vorbehalte kumulativ erfüllt sind.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10937,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 524
+}

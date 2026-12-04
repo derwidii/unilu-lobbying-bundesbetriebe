@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "ablehnend",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Ablehnung der Gebührensenkung",
+  "Erhalt von Standorten und Stellen bei der SRG"
+ ],
+ "beleg_zitat": "Der Schweizerische Gewerkschaftsbund und Travail Suisse hingegen befürchten einen Standort- und Stellenabbau, eine Reduktion des publizistischen Angebots und dessen Qualität.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt den SGB ausdrücklich unter den ablehnenden Wirtschaftsverbänden und schreibt ihm die Befürchtung von Standort- und Stellenabbau sowie Qualitätsverlust zu. Ein Brief liegt nicht vor. Der SGB ist als Arbeitnehmerdachverband nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1397,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 441
+}

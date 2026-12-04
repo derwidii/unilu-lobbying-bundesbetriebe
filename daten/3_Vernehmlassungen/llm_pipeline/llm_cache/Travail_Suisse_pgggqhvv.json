@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "GAV-Bedingungen auch für Agenturpersonal",
+  "Dichtekriterium-Schwelle auf 10'000/12'000 senken",
+  "Regelmässigkeit des Planungsdialogs konkretisieren"
+ ],
+ "beleg_zitat": "Die Gewerkschaften (syndicom, SGB, transfair, Travail Suisse) und die SP verlangen, dass auch von Agenturpersonal erbrachte Postdienstleistungen zu den Bedingungen des Gesamtarbeitsvertrags (GAV) erbracht werden müssen",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt Travail.Suisse mehrere inhaltliche Anträge zu (GAV für Agenturpersonal, tiefere Schwelle beim Dichtekriterium, Einbezug der Sozialpartner) sowie Zweifel an der Verbesserung für ländliche Regionen. Die Anträge gehen über die Vorlage hinaus (Kriterium c), und die Arbeitsbedingungen sind Kerninteresse eines Arbeitnehmendenverbands (b). Die Gesamthaltung ist nur indirekt belegt, daher mittlere Konfidenz.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4467,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 613
+}

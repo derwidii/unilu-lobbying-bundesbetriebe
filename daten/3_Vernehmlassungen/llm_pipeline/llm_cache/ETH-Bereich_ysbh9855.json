@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Subventionen: gesetzliche Definition statt Vermutung",
+  "Forschungsbeiträge ausdrücklich nennen",
+  "Verzicht auf Ausweitung der Bezugsteuer bei B2B"
+ ],
+ "beleg_zitat": "Swissuniversities und ETH-Rat bemängeln, der Ansatz greife für den Bildungs- und Forschungsbereich zu kurz. Auch «Forschungsbeiträge» sollten ausdrücklich genannt werden.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der ETH-Rat steht im Verzeichnis der Eingaben und der Ergebnisbericht schreibt ihm Ablehnung der Subventionsvermutung und Kritik an der B2B-Bezugsteuer zu. Die Forderung nach einer Fiktion und nach Nennung der Forschungsbeiträge betrifft die Finanzierung des ETH-Bereichs wesentlich und geht über die Vorlage hinaus. Daher grundlegende Vorbehalte.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4244,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 540
+}

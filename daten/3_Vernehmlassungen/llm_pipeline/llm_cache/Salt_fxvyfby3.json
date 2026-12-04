@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Abrufdienste vom Geltungsbereich des JSFVG ausnehmen",
+  "Artikel 1 ablehnen (Zweck nicht erreichbar)",
+  "Doppelspurigkeiten mit BGeM vermeiden"
+ ],
+ "beleg_zitat": "Asut, Salt, Sunrise, Swisscom und UPC fordern daher, Abrufdienste und somit auch deren Anbieterinnen generell vom Geltungsbereich des JSFVGs auszunehmen.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt Salt ausdrücklich Aussagen zu: Unterstützung des Ziels, aber Zweifel an der Wirksamkeit, Ablehnung von Art. 1 und Forderung, Abrufdienste vom Geltungsbereich auszunehmen. Das betrifft ein Kernelement der Vorlage (Regulierung von Abrufdiensten) und das Geschäft von Salt als Anbieterin, daher grundlegende Vorbehalte.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4878,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 532
+}

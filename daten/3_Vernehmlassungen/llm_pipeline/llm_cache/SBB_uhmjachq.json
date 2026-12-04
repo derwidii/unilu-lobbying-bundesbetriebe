@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Verzicht auf Gebühr für Datenübermittlung (Art. 23)",
+  "Nutzung staatlicher Ausweisprozesse für E-ID-Onboarding",
+  "Regeln zur nationalen und internationalen Interoperabilität inkl. Roaming-Gebühr"
+ ],
+ "beleg_zitat": "Die SBB begrüsst die Schaffung eines E-ID-Gesetzes",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBB begrüsst das Gesetz und die Aufgabenteilung Staat/Markt, verlangt aber wesentlich mehr als die Vorlage (zentrale Akzeptanznorm, Interoperabilitätsregeln, Onboarding über Passstellen) sowie Gebührenverzicht, was über ihre Tochter SwissSign als IdP ihr Geschäft und ihre Kosten direkt berührt. Daher grundlegende Vorbehalte nach Kriterien b und c.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10021,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 508
+}

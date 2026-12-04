@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Zustimmung ohne Vorbehalte",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Der Schweizerische Gewerkschaftsbund (SGB) ist mit der formellen Anpassung von Artikel 95a UVV einverstanden.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGB stimmt der formellen Anpassung von Art. 95a UVV im eigenen Brief ohne Anträge zu; der Ergebnisbericht führt ihn unter «Zustimmung ohne Vorbehalte». Die Vorlage betrifft ihn nur indirekt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2081,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 351
+}

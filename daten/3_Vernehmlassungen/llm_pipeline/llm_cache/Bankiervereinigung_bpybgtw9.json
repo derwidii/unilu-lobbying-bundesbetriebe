@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Re-Kalibrierung des 90-Tages-Stressszenarios und der Innertages-Liquiditätsrisiken",
+  "Alle Anforderungen unter Pillar 2 ausgestalten",
+  "Höhere Anrechenbarkeit von Management Actions und SNB-Liquiditätshilfe"
+ ],
+ "beleg_zitat": "Wir unterstützen das Ziel des Regulierungsprojekts, wonach systemrelevante Banken über eine hinreichende Liquiditätsausstattung verfügen sollen",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBVg unterstützt das Ziel, verlangt aber substanzielle Anpassungen: Re-Kalibrierung der Kernparameter, Umgestaltung der Pillar-1/Pillar-2-Konzeption und längere Umsetzungsfristen. Damit betrifft sie Kernelemente der Vorlage und die Interessen ihrer systemrelevanten Mitglieder, die Vorlage geht nach ihr in manchen Dimensionen deutlich zu weit.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6393,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 536
+}

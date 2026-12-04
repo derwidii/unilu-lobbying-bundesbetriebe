@@ -1,0 +1,25 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Titelzusätze nur mit Anknüpfung an NQR Berufsbildung",
+  "Vorbehalte bei Flexibilisierung der NDS HF"
+ ],
+ "beleg_zitat": "SGB könnte nur der Variante mit der Anknüpfung der Titelzusätze an den NQR Berufsbildung zustimmen.",
+ "quelle": "beide",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGB Aussagen zu: Er unterstützt als einziger Dachverband die Titelzusätze (Kernelement der Vorlage) nicht wie vorgeschlagen, sondern nur in einer anderen Variante. Er teilt Vorbehalte zur NDS-Flexibilisierung und begrüsst Englisch als Prüfungssprache. Das ergibt grundlegende Vorbehalte wegen Kriterium a.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4457,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 467
+}

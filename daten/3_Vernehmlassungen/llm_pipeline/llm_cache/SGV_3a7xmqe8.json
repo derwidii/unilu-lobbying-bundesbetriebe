@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Zustimmend",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "SGV, VSED begrüssen, dass explizit die Einwohnerdienste aufgeführt werden.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht führt SGV unter den zustimmenden Organisationen und schreibt ihm die Begrüssung der Einwohnerdienste zu. Der Verzeichniseintrag 'SGV Schweizerischer Gemeindeverband' ist ein anderes Kürzel, aber die Zuordnung im Bericht lässt sich auf den Gewerbeverband beziehen. Es gibt keine materiellen Anträge.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2491,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 387
+}

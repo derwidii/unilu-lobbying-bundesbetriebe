@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Der einzige Brief stammt von der Stiftung kihz, einer rechtlich eigenständigen Stiftung der Universität Zürich und der ETH Zürich, nicht von der ETH Zürich oder dem ETH-Bereich als Institution. Der Ergebnisbericht enthält keine Erwähnung des Akteurs. Die Vorlage betrifft den ETH-Bereich höchstens indirekt als Arbeitgeber.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6341,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 334
+}

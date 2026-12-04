@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Art. 11a Abs. 5 E-NISV ersatzlos streichen",
+  "need-to-know-Prinzip: Zugriffe auf Informationssystem einschränken",
+  "Antennendatenbank modernisieren"
+ ],
+ "beleg_zitat": "Swisscom beantragt deshalb die ersatzlose Streichung des vorgeschlagenen Art. 11a Abs. 5 E-NISV.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Swisscom (Schweiz) AG begrüsst die Stossrichtung des neuen Art. 11a NISV, meldet aber grundlegende Vorbehalte gegen die Veröffentlichung der Antennendaten an und beantragt die Streichung von Abs. 5. Das betrifft Geschäftsgeheimnisse und Sicherheit ihrer Mobilfunknetze und damit ihr Kerngeschäft; der Ergebnisbericht bestätigt die Forderungen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6906,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 493
+}

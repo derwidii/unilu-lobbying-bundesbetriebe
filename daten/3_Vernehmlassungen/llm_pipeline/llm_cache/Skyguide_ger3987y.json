@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Einverstanden mit Bemerkungen/Einwänden",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Finanzielle Auswirkungen auf Flugsicherungs-/Flugwetterrechnung präzisieren",
+  "Transparente Darlegung der Kosten"
+ ],
+ "beleg_zitat": "Die Skyguide, die Aerosuisse, der Verband Schweizer Flugplätze, der Aero-Club und der Schweizer Hängegleiterverband machen geltend, dass nicht ersichtlich sei, welches die finanziellen Auswirkungen auf die Flugsicherungs-/Flugwetterrechnung sei.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht führt Skyguide unter «Einverstanden mit Bemerkungen/Einwänden» und schreibt ihr die Forderung nach transparenter Darlegung der finanziellen Auswirkungen zu. Dies ist eine präzisierende Forderung, die weder ein Kernelement der Vorlage noch die Finanzierung wesentlich berührt, daher Zustimmung mit Änderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2277,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 535
+}

@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "unterstützen grundsätzlich die Vorschläge des Bundesrats, regen jedoch Präzisierungen an",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Mindestmengen für alle Anschlussgleise unabhängig vom Investitionsvolumen",
+  "Modulare statt integrale DAK-Förderung",
+  "Bst. a–c in Art. 6 (diskriminierungsfreier Zugang) streichen"
+ ],
+ "beleg_zitat": "Die SBB ist mit dem Verordnungsentwurf weitgehend einverstanden, beantragt jedoch in einzelnen Punkten Änderungen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBB stimmt mehrheitlich zu, verlangt aber wesentliche Änderungen bei Bestimmungen, die ihr Kerngeschäft und ihre Finanzierung direkt berühren: Finanzierung der Anschlussvorrichtungen durch die Infrastrukturbetreiberin, Zugangsregeln im Schienengüterverkehr und DAK-Förderung. Das spricht für grundlegende Vorbehalte nach Kriterium b, auch wenn der Ergebnisbericht von Unterstützung mit Präzisierungen spricht.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10366,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 578
+}

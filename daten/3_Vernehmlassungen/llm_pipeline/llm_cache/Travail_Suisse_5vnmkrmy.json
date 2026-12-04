@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Verbindliche ökologische Vorgaben im Gesetz",
+  "Sozialverträgliche Umsetzung in der gesamten Transportkette",
+  "Beschleunigung der Verlagerung von der Strasse auf die Schiene"
+ ],
+ "beleg_zitat": "Mehrere Stimmen fordern auch Vorgaben in Bezug auf eine sozialverträgliche Umsetzung des Konzepts in allen Gliedern der Transportkette (u.a. SP, SGB/Travail.Suisse, SEV).",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt SGB/Travail.Suisse zu, dass sie von der zustimmenden Mehrheit ausgenommen sind, den Bedarf nicht abschliessend beurteilen können und verbindliche ökologische und sozialverträgliche Vorgaben im Gesetz fordern. Das ist mehr als die Vorlage vorsieht (Kriterium c), ohne eine Gesamtablehnung. Die Einordnung ist wegen fehlendem Brief mit Unsicherheit behaftet.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4311,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 555
+}

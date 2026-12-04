@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Keine Konkurrenzierung anderer BFI-Gelder",
+  "Verzicht auf Eigenleistungsvorgabe bei Art. 4 Abs. 2 Bst. d",
+  "Verlängerung der Fondslaufzeit prüfen"
+ ],
+ "beleg_zitat": "Der ETH-Rat unterstützt deshalb die vorgeschlagene Fonds-Lösung. Der Fonds ist eine klare Verbesserung gegenüber der aktuellen Situation.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der ETH-Rat unterstützt den Horizon-Fonds und verlangt nur punktuelle Anpassungen (Eigenleistungen, Laufzeit, keine Konkurrenzierung anderer BFI-Mittel). Diese berühren weder ein Kernelement der Vorlage noch den Auftrag des ETH-Bereichs wesentlich. Der Brief Nr. 1 enthält zunächst das Schreiben des ETH-Rats, dann aber auch den Text der Innosuisse, daher ist die Zuordnung nur teilweise korrekt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10372,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 531
+}

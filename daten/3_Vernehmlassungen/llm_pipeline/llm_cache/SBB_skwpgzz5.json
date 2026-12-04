@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Verzicht auf Swiss-Finish",
+  "Gesicherte Mittel für Scope-3-Reduktion (BIF-Kürzungen widersprechen KlG)",
+  "Regelmässige Abstimmung BAV, BAFU und SBB"
+ ],
+ "beleg_zitat": "Ohne gesicherte Mittel ist eine Reduktion der Scope-3-Emissionen für die SBB nicht realisierbar.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBB begrüsst die Bestimmungen zur Vorbildfunktion, weist aber darauf hin, dass die Scope-3-Ziele ohne gesicherte Finanzierung (BIF-Kürzungen) nicht erreichbar sind. Das betrifft ihre Finanzierung und ihr Kerngeschäft direkt, daher grundlegende Vorbehalte nach Kriterium b. Es liegt allerdings kein Ergebnisbericht vor, und die Forderung ist eher als Hinweis formuliert, daher mittlere Konfidenz.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2120,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 530
+}

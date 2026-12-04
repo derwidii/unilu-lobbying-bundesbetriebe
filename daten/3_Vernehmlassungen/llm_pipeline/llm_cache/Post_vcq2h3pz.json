@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Entschädigung für Postüberwachung mindestens verdoppeln (CHF 40 auf mind. 80)",
+  "Präzisierung Art. 11 Abs. 2 VÜPF (nur vorhandene Angaben)",
+  "Fristverlängerung Art. 8 VD-ÜPF auf sieben Arbeitstage"
+ ],
+ "beleg_zitat": "Einzig die Entschädigungen für die Postüberwachung sind nicht aufwandgerecht",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Post CH AG hat eine eigene Stellungnahme eingereicht (Ergebnisbericht: Post CH AG hat sich zu drei Verordnungen geäussert). Sie lehnt die Vorlage nicht ab, verlangt punktuelle Präzisierungen und höhere Entschädigung sowie Fristanpassung und schliesst sich ICTswitzerland an. Die Anträge betreffen weder ein Kernelement noch das Kerngeschäft wesentlich, daher zustimmung_mit_aenderungen mit leichter Unsicherheit.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9347,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 529
+}

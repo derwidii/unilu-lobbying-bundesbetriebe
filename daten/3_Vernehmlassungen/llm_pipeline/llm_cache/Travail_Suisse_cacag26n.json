@@ -1,0 +1,25 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Verpflichtungskredit auf 3849 Mio. Franken erhöhen",
+  "Teuerungsannahme 1,5 Prozent"
+ ],
+ "beleg_zitat": "Travail.Suisse recommande un crédit d'engagement selon les besoins des entreprises de transports d'un montant de 3'849 millions de francs.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Travail.Suisse hat einen eigenen Brief eingereicht, der den Kredit im Grundsatz billigt, aber eine Erhöhung um rund 350 Mio. Franken verlangt. Das ist deutlich mehr als die Vorlage (Kriterium c). Der Ergebnisbericht bestätigt die Forderung.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3953,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 413
+}

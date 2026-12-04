@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Nutzniesser-/Verursacherbestimmung (Art. 9) nicht auf Gesetzesstufe",
+  "Periodisches Ausholzen der Abflussquerschnitte weiter finanzieren",
+  "Unterhaltsbegriff/Subventionierung präzisieren"
+ ],
+ "beleg_zitat": "Verschiedene Stellungnehmende (AR, BE, BS, GE, NW, TG, TI, VS, ZH, beteiligte Gebäudeversicherungen, UR SiD, FKS, VKG, BLS) sind nicht einverstanden, dass das periodische Ausholzen der Abflussquerschnitte nicht mehr finanziert werde.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt der BLS mehrfach kritische Aussagen zu (Nutzniesser-/Schadenverursacherbestimmung, Unterhaltssubventionen, Ausholzen). Diese betreffen die Finanzierung von Schutzmassnahmen an der Bahninfrastruktur und damit das Kerngeschäft; ein Brief liegt nicht vor. Der Ergebnisbericht nennt BLS zweimal in Aufzählungen, einmal auch BLS Netz AG im Teilnehmerverzeichnis.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4782,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 620
+}

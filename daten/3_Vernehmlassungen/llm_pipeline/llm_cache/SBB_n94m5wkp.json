@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Ja: Vorbehaltlose Zustimmung",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Kostenübernahme der Mehrheit durch den Bund",
+  "Berücksichtigung bahnspezifischer Vorgaben (AB-EBV)",
+  "Keine 72h-Stromautonomie ohne Auftrag/Finanzierung durch BAV"
+ ],
+ "beleg_zitat": "Die SBB unterstützt die Einführung eines schweizweit einheitlichen Systems zur Ersetzung von Polycom.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBB unterstützt das MSK im Grundsatz und fordert vor allem Kostenklärung und Berücksichtigung bahnspezifischer Vorgaben. Es sind keine Kernelemente der Vorlage abgelehnt, und die Anträge sind punktuell. Der Ergebnisbericht führt sie unter vorbehaltloser Zustimmung, beim Rechtsteil unter «Ja, aber».",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9363,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 485
+}

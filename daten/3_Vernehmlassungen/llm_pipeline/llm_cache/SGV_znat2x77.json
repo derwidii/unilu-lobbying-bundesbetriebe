@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Zustimmung (Dachverband der Wirtschaft: ja)",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Verzicht auf LSVA-Tariferhöhungen",
+  "Verlässlichkeit des Totalindex gewährleisten",
+  "EETS für inländische Fahrzeuge erst nach Prüfung"
+ ],
+ "beleg_zitat": "Mit der Aufnahme der Bestimmungen wird die Interoperabilität erhöht. Die Erhebung der LSVA kann bei ausländischen Fahrzeugen besser und effizienter abgewickelt werden als bisher.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der Brief des Schweizerischen Gewerbeverbands (sgv) im Fragebogen stimmt allen Kernpunkten zu und stellt nur Bedingungen bzw. Hinweise; der Ergebnisbericht führt den SGV als zustimmend. Der erste Teil des zugeordneten Materials stammt vom Schweizerischen Gemeindeverband (ebenfalls SGV) und zählt nicht, daher teilweise korrekte Zuordnung.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6792,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 527
+}

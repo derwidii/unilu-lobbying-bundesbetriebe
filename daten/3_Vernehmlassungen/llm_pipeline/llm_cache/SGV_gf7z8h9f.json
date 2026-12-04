@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Begriff «Personen» statt «Menschen» in Art. 4 lit. a Ziff. 1",
+  "Anerkennung Schweizer Konformitätsbewertungsstellen sichern"
+ ],
+ "beleg_zitat": "Der Schweizerische Gewerbeverband sgv unterstützt den Verordnungsentwurf.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 2 stammt vom Schweizerischen Gewerbeverband und unterstützt den Entwurf mit punktuellen terminologischen Anliegen. Brief 1 stammt vom Schweizerischen Gemeindeverband (ebenfalls SGV) und ist eine falsche Zuordnung.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3149,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 391
+}

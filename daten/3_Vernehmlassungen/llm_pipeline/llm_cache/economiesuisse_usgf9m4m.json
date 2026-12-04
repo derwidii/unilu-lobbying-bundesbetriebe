@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Kein Swiss finish (Niederstwertprinzip bei zwei Jahren belassen)",
+  "Vorsorgeguthaben weiterhin anrechenbar",
+  "Exportkredite wie in der EU behandeln"
+ ],
+ "beleg_zitat": "Für die Anliegen im Detail verweisen wir auf die Stellungnahme der Schweizerischen Bankiervereinigung, die wir vollumfänglich unterstützen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Economiesuisse hat einen eigenen Brief eingereicht und unterstützt die SBVg-Stellungnahme. Der Ergebnisbericht zählt sie zu den Befürwortern im Grundsatz. Die Anträge (kein Swiss finish, Vorsorgeguthaben, Exportkredite) sind punktuell und betreffen weder ein Kernelement der Vorlage noch das Kerngeschäft des Verbands.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9228,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 468
+}

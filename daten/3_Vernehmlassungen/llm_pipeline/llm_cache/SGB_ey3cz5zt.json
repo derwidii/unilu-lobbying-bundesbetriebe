@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Kein Mobility Pricing im öffentlichen Verkehr",
+  "Pilotprojekte höchstens im motorisierten Individualverkehr mit Auflagen",
+  "Klima- und Umweltziele sowie Internalisierung externer Kosten einbeziehen"
+ ],
+ "beleg_zitat": "spricht sich der SGB explizit gegen \"Mobility-Pricing\" – im Sinne der Definition des Bundesrates – im öffentlichen Verkehr aus und lehnt konsequenterweise auch entsprechende Pilotprojekte ab.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGB lehnt Pilotprojekte im ÖV ab, was ein Kernelement der Vorlage betrifft (ÖV und MIV). Pilotprojekte im MIV hält er nur unter strengen Bedingungen für allenfalls vorstellbar, daher keine Gesamtablehnung, sondern grundlegende Vorbehalte.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4596,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 501
+}

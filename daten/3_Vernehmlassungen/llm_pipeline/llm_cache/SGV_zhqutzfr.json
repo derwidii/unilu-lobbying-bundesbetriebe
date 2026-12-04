@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Keine Übertragung der Sirenen-Zuständigkeit und -Kosten auf die Kantone",
+  "Sirenenfrage im Projekt «Entflechtung 27» regeln",
+  "Weiterbetrieb des IBBK bis zu einem gleichwertigen Nachfolgesystem"
+ ],
+ "beleg_zitat": "fordern einheitlich, dass die Frage der Sirenenzuständigkeit nicht vorgezogen, sondern im Rahmen des Projekts «Entflechtung 27» geregelt wird.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGV mehrere Aussagen zu: Er begrüsst die Stossrichtung und Cell Broadcast, lehnt aber die Sirenen-Kostenübertragung auf die Kantone ab und verlangt den Weiterbetrieb des IBBK. Die Ablehnung eines Kernelements der Vorlage führt zu grundlegenden Vorbehalten. Der Kernbereich des Gewerbeverbands ist nur indirekt betroffen, daher wird nur Kriterium a gewählt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4777,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 573
+}

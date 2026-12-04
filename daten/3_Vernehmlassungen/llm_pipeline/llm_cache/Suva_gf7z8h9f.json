@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Schweizer Akkreditierungsnummer in Kennzeichnung und Anerkennung schweizerischer Zertifizierungsstellen (Art. 5, 6)",
+  "Gültigkeitsdauer von Baumusterprüfbescheinigungen vor 20.1.2027 regeln",
+  "Sofortiges Inkraftsetzen bereits geltender EU-Bestimmungen"
+ ],
+ "beleg_zitat": "",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Suva begrüsst die gleichwertige Übernahme der EU-Maschinenverordnung. Sie verlangt aber zwingende Ergänzungen, damit schweizerisch akkreditierte Zertifizierungsstellen weiterhin Baumusterprüfbescheinigungen ausstellen können, was ihr Kerngeschäft als notifizierte Zertifizierungsstelle direkt berührt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6573,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 478
+}

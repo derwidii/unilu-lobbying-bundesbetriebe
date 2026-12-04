@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "begrüsst die vorgeschlagene Revision",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Wegleitung: Schnupperlehren klar ausgenommen",
+  "Arbeitsinspektorate prüfen Gesuche und erhalten Ressourcen"
+ ],
+ "beleg_zitat": "Travail.Suisse erachtet unter den vorgesehenen gesetzlichen Voraussetzungen die Möglich- keiten einer Ausnahmebewilligung für Betriebe ohne Bildungsbewilligung als vertretbar.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt Travail.Suisse Aussagen zu: Sie begrüsst die Revision und verlangt Klarstellungen in der Wegleitung sowie Ressourcen für die Arbeitsinspektorate. Das sind präzisierende Anträge, die weder ein Kernelement noch ein Kerngeschäft berühren, daher Zustimmung mit Änderungen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4142,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 489
+}

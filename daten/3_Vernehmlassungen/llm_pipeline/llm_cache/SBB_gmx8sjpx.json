@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Stellenmeldung per Inserat auf Internetplattform",
+  "Rückmeldung nur zu eingeladenen Kandidaten, quartalsweise",
+  "Übergangsfrist von 9 Monaten"
+ ],
+ "beleg_zitat": "Die SBB steht vollumfänglich hinter der beschlossenen Umsetzung von Art. 121a BV",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBB unterstützt die Umsetzung von Art. 121a BV ausdrücklich und stellt punktuelle, praxisbezogene Anträge zur AVV als Arbeitgeberin. Diese betreffen weder ein Kernelement der Vorlage noch das Kerngeschäft der SBB, daher zustimmung_mit_aenderungen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4882,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 425
+}

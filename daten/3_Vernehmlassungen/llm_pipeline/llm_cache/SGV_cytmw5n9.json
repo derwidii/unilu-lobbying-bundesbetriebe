@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Zustimmung zum Entwurf, teilweise mit Vorbehalten",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Bisherige Definition des therapeutischen Quervergleichs beibehalten",
+  "Keine Erhöhung der Preisabstände bei Generika (Art. 65c KVV)",
+  "Keine zusätzlichen Datenlieferungen (Art. 28 KVV)"
+ ],
+ "beleg_zitat": "Seitens des sgv stehen wir den vorgeschlagenen Verordnungsänderungen grundsätzlich positiv gegenüber.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der SGV unterstützt die Vorlage im Grundsatz und beantragt punktuelle Änderungen, etwa bei der TQV-Definition und den Generika-Preisabständen. Als Dachverband der KMU ist er nur indirekt betroffen; die Anträge berühren weder sein Kerngeschäft noch seine Finanzierung. Brief 1 ist das BAG-Eröffnungsschreiben und stammt nicht vom SGV, Brief 2 ist die Stellungnahme des SGV.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 11938,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 533
+}

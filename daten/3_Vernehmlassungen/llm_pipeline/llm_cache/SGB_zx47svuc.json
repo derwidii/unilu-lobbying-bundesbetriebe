@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Variante 2 beim GAV: keine Abweichung nach unten",
+  "Finanzierungsmodell über öffentliche Mittel",
+  "Minimale Personaldotation und mehr materielle Verbesserungen direkt im Gesetz"
+ ],
+ "beleg_zitat": "Der SGB spricht sich daher vehement gegen Variante 1 und für Variante 2 aus.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der SGB begrüsst das BGAP, lehnt aber die vom Bundesrat bevorzugte Variante 1 (GAV-Abweichung nach unten) vehement ab, was ein Kernelement betrifft. Zudem verlangt er deutlich mehr als die Vorlage (Finanzierung, Personaldotation). Der Brief enthält am Ende Text der ASPS (Spitex privée), die Zuordnung ist daher nur teilweise korrekt; der erste Teil stammt vom SGB.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10331,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 489
+}

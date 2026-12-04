@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Art. 70a-f: Finanzhilfen enger fassen, Kreditgeber einbeziehen",
+  "Streichung oder Abschwächung der Homeoffice-Pflicht (Art. 40b)",
+  "Anhörung der Branchenverbände (Art. 6c)"
+ ],
+ "beleg_zitat": "Der im Vernehmlassungsentwurf enthaltene Formulierungsvorschlag (Art. 70a-f EpG) geht in die richtige Richtung, jedoch ist mit nachfolgenden Anpassungen sicherzustellen",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBVg äussert sich in einem eigenen Brief und unterstützt eine Ex-ante-Regelung der Finanzhilfen im Grundsatz, verlangt aber punktuelle Anpassungen. Diese berühren weder ein Kernelement der Vorlage noch das Kerngeschäft der Bankiervereinigung wesentlich. Der Ergebnisbericht bestätigt ihre Positionen zu Finanzhilfen, Branchenanhörung und Homeoffice.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8446,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 538
+}

@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "begrüsst die Vernehmlassungsvorlage weitgehend, sieht aber zu einzelnen Themen Anpassungsbedarf",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Art. 31 AVO: lokale Zinskurven für ausländische Zweigniederlassungen beibehalten",
+  "Bestimmungen zur Versicherungsvermittlung (Art. 182a) vollständig streichen",
+  "FINMA nur in begründeten Fällen tiefere Anrechnungswerte (Art. 95)"
+ ],
+ "beleg_zitat": "Die Bestimmungen zur Versicherungsvermittlung vollständig zu streichen (Art. 182a VE-AVO)",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse begrüsst die Vorlage weitgehend, verlangt aber die vollständige Streichung der Bestimmungen zur Versicherungsvermittlung (Art. 182a), ein Kernelement der Revision, sowie die Ablehnung der verschärften Kapitalanforderungen. Das spricht für grundlegende Vorbehalte nach Kriterium a. Der Brief stammt eindeutig vom Verband.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9644,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 550
+}

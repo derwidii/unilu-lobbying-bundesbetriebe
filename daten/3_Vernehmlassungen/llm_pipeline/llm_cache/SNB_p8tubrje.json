@@ -1,0 +1,20 @@
+{
+ "teilnahme": "verzicht",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "Von den eingeladenen Teilnehmenden haben explizit auf eine materielle Stellungnahme verzichtet: Zwei Kantone (GL, VD), ein gesamtschweizerischer Wirtschaftsverband (SAV) und eine eingeladene Vertreterin interessierter Kreise (SNB)",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt die SNB ausdrücklich unter den Teilnehmenden, die auf eine materielle Stellungnahme verzichtet haben. Ein Brief liegt nicht vor. Die Vorlage (AIA-Standards) betrifft die SNB nur als Finanzmarktakteurin am Rand.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2569,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 413
+}

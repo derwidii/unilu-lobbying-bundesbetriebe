@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Vertretung der Transportunternehmen im Leitungsorgan",
+  "Aktiver Einbezug in Gefahrenliste und Art. 13",
+  "Inhaltliche Prüfung bei Aufsicht oder Verzicht"
+ ],
+ "beleg_zitat": "Transportunternehmen und Infrastrukturbetreiberinnen müssen in dem Leitungsgremium u.E. auch vertreten sein.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die BLS AG hat eine eigene Stellungnahme eingereicht und steht auch im Verzeichnis. Sie fordert artikelweise präzisierende Änderungen zu Einbezug und Information, ohne die Vorlage grundsätzlich in Frage zu stellen. Kernelemente oder Finanzierung sind nicht wesentlich berührt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2067,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 445
+}

@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "stimmen dem Gesetzesentwurf vollumfänglich oder grundsätzlich zu",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [],
+ "beleg_zitat": "Die Schweizerische Bankiervereinigung unterstützt die Vorlage des Bundesrates, welche eine Verlängerung der heutigen Ausnahme von der Verrechnungssteuer unverändert bis zum 31. Dezember 2031 vorsieht.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBVg unterstützt die Vorlage unverändert und stellt keine materiellen Anträge. Der Ergebnisbericht führt sie unter den Teilnehmenden, die dem Entwurf vollumfänglich oder grundsätzlich zustimmen. Als Verband der Banken ist sie von der Steuerausnahme für TBTF-Instrumente direkt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2513,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 435
+}

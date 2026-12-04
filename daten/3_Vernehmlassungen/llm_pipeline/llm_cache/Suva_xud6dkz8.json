@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Befürwortende (Ja)",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Verbände, Parteien und Organisationen: ACVS, AGRO, ARVAG, asa, ASTAG, AGVS, ACS, AUTOS, BFU, BUL, BFH, ECOSW, INFRA, IGDHS, KAPOW, KSSD, L-drive, MOTOS, FRS, PROV, PROM, PUSCH, SGB, SLV, SSV, SVLT, SIK, SPS, TCS, TS, SBV, VCS, LOHN, VSAA, VSBM, DTC, EFINS, FAKT, SUVA und ONEX.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht führt die SUVA bei den Befürwortenden zu Frage 1, 2, 3 und zum Fahrtschreiber auf. Es werden keine Bemerkungen oder Anträge der SUVA genannt, daher Zustimmung. Als Unfallversicherer ist sie von Fahrzeugvorschriften nur indirekt betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5463,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 533
+}

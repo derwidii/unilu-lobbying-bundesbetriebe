@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Keine Tachographen- und Bedienpflicht für E-Lieferwagen bis 4,25 t im Binnenverkehr",
+  "Keine Lizenzpflicht für Unternehmen mit E-Fahrzeugen über 2,5 t",
+  "Freiwilliger Tachographeneinbau nach EU-Standard ermöglichen"
+ ],
+ "beleg_zitat": "economiesuisse unterstützt daher die Stossrichtung des Bundesrates und erachtet die vorgeschlagenen Anpassungen als ausgewogen und zukunftsorientiert.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der Brief von economiesuisse (Brief 1, zweiter Teil) stammt vom Akteur und unterstützt die Stossrichtung, mit punktuellen Klarstellungen zu Tachograph und Lizenzpflicht. Diese berühren weder ein Kernelement noch das Kerngeschäft des Verbands. Der SVP-Brief im selben Dokument gehört nicht zum Akteur, daher ist die Zuordnung nur teilweise korrekt. Der Ergebnisbericht führt economiesuisse im Verzeichnis der Teilnehmenden.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6228,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 564
+}

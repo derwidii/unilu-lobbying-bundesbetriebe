@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "TI, FDP, SPS und SVP sowie Travail.Suisse, SWICO und HANDELSVERBAND.swiss begrüssen die vorgeschlagenen Massnahmen vollumfänglich.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt Travail.Suisse unter jenen, die die Plattformbesteuerung uneingeschränkt und die administrativen Massnahmen vollumfänglich begrüssen. Es sind keine Anträge oder Vorbehalte zugeschrieben, daher Zustimmung. Der Akteur steht zudem im Verzeichnis der eingegangenen Stellungnahmen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1873,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 407
+}

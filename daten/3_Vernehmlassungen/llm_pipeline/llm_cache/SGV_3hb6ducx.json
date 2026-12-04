@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Revision ablehnen",
+  "Teilkostenkonzept statt Vollkosten",
+  "Verhältnismässigkeit der Gebühren wahren"
+ ],
+ "beleg_zitat": "Damit lehnt der sgv die Revision der Verordnung ab.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der SGV lehnt die Revision im eigenen Brief (Nr. 2) und laut Ergebnisbericht ganzheitlich ab, mit Verweis auf Verhältnismässigkeit und Verursacherprinzip. Brief 1 ist das Inhaltsverzeichnis der Sammlung und keine Stellungnahme, die Zuordnung ist daher nur teilweise korrekt. Als Gewerbeverband ist er von der Gebührenerhebung indirekt über seine Mitglieder betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3460,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 429
+}

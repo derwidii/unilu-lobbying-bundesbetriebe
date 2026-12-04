@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Ablehnung des Gesetzesentwurfs wegen entschädigungsloser Datenenteignung",
+  "Nationales Interesse eng und abschliessend definieren",
+  "Regulierungsfolgenabschätzung und Alternativen (Schnittstellen, Lizenzierung) prüfen"
+ ],
+ "beleg_zitat": "Entsprechend lehnt economiesuisse den vorliegenden Gesetzesentwurf ab.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse lehnt den Entwurf im eigenen Brief und laut Ergebnisbericht als Ganzes ab, aus verfassungsrechtlichen, ordnungspolitischen und volkswirtschaftlichen Gründen. Als Wirtschaftsdachverband ist er von der Datenabgabepflicht der Privatwirtschaft nur indirekt betroffen, sein Anliegen ist regulatorisch.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4498,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 462
+}

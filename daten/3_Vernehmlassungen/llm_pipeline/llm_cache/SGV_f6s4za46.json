@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "Teilnehmer, welche die Vorlage, so wie vom Bundesrat vorgeschlagen, ablehnen, aber eine weitergehende Regulierung befürworten",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Verbot auch von Verfügbarkeits- und Konditionenparitätsklauseln",
+  "Verbot direkter und indirekter Durchsetzung",
+  "Gleichbehandlung aller Wettbewerbsparameter"
+ ],
+ "beleg_zitat": "Der sgv ungestützt die vorgeschlagene Änderung des UWG nur, wenn den untenstehenden Bemer- kungen Rechnung getragen wird",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 2 stammt vom SGV selbst, Brief 1 vom Gewerbeverband Basel-Stadt und ist ein anderer Absender. Der SGV unterstützt die Vorlage nur mit einer erheblichen Ausweitung des Verbots auf alle Paritätsklauseln. Der Ergebnisbericht ordnet ihn als Ablehnung der Vorlage in der vorgeschlagenen Form bei gleichzeitigem Wunsch nach weitergehender Regulierung ein. Das entspricht grundlegenden Vorbehalten nach Kriterium a und c.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10332,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 609
+}

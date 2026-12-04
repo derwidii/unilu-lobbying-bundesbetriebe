@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Gleichstellung BM mit gymnasialer Matur beim Zugang zu pädagogischen Hochschulen",
+  "Option «Technologie» für Kaufleute EFZ mit BM1",
+  "Gesamtschweizerische SBFI-Regelung für Fremdsprachendiplome"
+ ],
+ "beleg_zitat": "KV Schweiz beantragt eine Ergänzung von Abs. 1, welche festlegt, dass die Berufsmaturität die Lernenden befähigt, ein Studium an einer pädagogischen Hochschule (PH) zu absolvieren.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem KV Schweiz mehrere materielle Anträge zu, darunter den PH-Zugang (zusätzliche Regelung über die Vorlage hinaus) und die Option Technologie in der Lektionentafel für die kaufmännische Grundbildung, seinen Kernbereich. Eine Gesamtbeurteilung fehlt, die Anträge gehen aber über punktuelle Präzisierungen hinaus.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4763,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 565
+}

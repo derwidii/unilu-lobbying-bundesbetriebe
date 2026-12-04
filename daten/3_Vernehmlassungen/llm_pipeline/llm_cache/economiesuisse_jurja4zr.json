@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Begriff «elektronische Medien» ablehnen",
+  "Journalistische Basisorganisationen bei Aus- und Weiterbildung berücksichtigen",
+  "Nutzungsforschung: Betrieb von Mediapulse unterstützen"
+ ],
+ "beleg_zitat": "Vielfach kritisiert wurde jedoch der Begriff «elektronische Medien» (Aktion Medienfreiheit, BeO, canal alpha, economiesuisse,",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt economiesuisse Kritik am Begriff «elektronische Medien» zu, der eine Ausweitung des Geltungsbereichs und damit ein Kernelement der Vorlage betrifft. Zudem stellt economiesuisse Anträge zu Aus- und Weiterbildung und Nutzungsforschung. Es liegt kein Brief vor, daher ist die Einordnung nur aus dem Bericht abgeleitet.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3809,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 511
+}

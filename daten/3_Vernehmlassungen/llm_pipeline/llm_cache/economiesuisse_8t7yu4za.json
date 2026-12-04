@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Offset-Kompensation beibehalten",
+  "Prozess im geplanten Zeitraum abschliessen"
+ ],
+ "beleg_zitat": "Gestützt auf Eingaben von betroffenen Mitgliederorganisationen unterstützt economiesuisse den Planungsbeschluss.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse unterstützt den Planungsbeschluss ohne materielle Anträge; Offsets werden als wichtiges Element bezeichnet, was der Vorlage entspricht. Der Ergebnisbericht nennt economiesuisse bei Finanzvolumen und Offsets zustimmend.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3891,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 372
+}

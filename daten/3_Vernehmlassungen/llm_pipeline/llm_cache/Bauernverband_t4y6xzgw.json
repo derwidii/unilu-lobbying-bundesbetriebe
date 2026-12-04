@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Leerfahrzeit auf 90 Minuten statt 30 Minuten erhöhen",
+  "Art. 91a Abs. 3 VRV entsprechend anpassen"
+ ],
+ "beleg_zitat": "Der SBV sieht einzig bei der Begrenzung der Leerfahrzeit einen Anpassungsbedarf.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SBV hat einen eigenen Brief eingereicht, begrüsst die Ausnahmen für Tiertransporte und verderbliche Güter sowie das Inkrafttreten und verlangt nur eine punktuelle Änderung bei der Leerfahrzeit. Diese berührt kein Kernelement der Vorlage und nicht den gesetzlichen Auftrag des Verbands, daher Zustimmung mit Änderungen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5222,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 450
+}

@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Vorbehaltlose Zustimmung zur Vorlage",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Strafbestimmung (Minderheit II) aufnehmen",
+  "Verbot gemischter Kassen (Minderheit III)",
+  "Transparenz auf VVG-Bereich ausweiten (Minderheit IV)"
+ ],
+ "beleg_zitat": "Auch GE, VD, die EVP, die GRÜNEN, pro-salute.ch, der SGB und Travail.Suisse sprechen sich für die Aufnahme einer solchen Strafbestimmung in die Vorlage aus.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht führt den SGB unter vorbehaltloser Zustimmung. Er unterstützt zudem die Minderheitsanträge II, III und IV, die über den Entwurf hinausgehen. Diese sind aber nicht Teil der Vorlage der Kommissionsmehrheit und betreffen den SGB nicht in Kerngeschäft oder Finanzierung. Daher wird zustimmung_mit_aenderungen codiert, mit mittlerer Sicherheit, da die Minderheitsanträge auch als Kriterium c (mehr als die Vorlage) gelesen werden könnten.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4592,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 583
+}

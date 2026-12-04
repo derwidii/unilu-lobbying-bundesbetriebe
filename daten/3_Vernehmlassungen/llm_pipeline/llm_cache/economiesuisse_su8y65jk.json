@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Klare Unterstützung",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [],
+ "beleg_zitat": "Klare Unterstützung signalisieren die Wirtschaftsdachverbände Economiesuisse und SGV, FER sowie diverse Dachverbände spezifischer Industrien",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt economiesuisse unter den Teilnehmenden mit klarer Unterstützung der Vorlage und schreibt ihr zu, das Marktmodell als geeignet zu erachten und die volle Marktöffnung zu befürworten. Anträge werden keine genannt; als Stromkonsumentenvertreter ist die Vorlage nur indirekt relevant.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4610,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 392
+}

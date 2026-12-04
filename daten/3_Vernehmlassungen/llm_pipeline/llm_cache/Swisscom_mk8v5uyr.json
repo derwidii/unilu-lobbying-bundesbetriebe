@@ -1,0 +1,25 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Anschluss an asut-Stellungnahme und Änderungsanträge"
+ ],
+ "beleg_zitat": "Swisscom diesbezüglich vollumfänglich der Stellungnahme und den Änderungsanträgen des Branchenverbandes asut anschliesst.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Swisscom reicht eine eigene Stellungnahme ein und schliesst sich vollumfänglich asut an. Die asut-Haltung ist im Material nicht erkennbar. Die Vorlage betrifft Swisscom als Mitwirkungspflichtige direkt und der Ergebnisbericht nennt die Anbieterinnen unter den Kritikern (hohe Kosten, neue Mitwirkungspflichten). Die Codierung als grundlegende Vorbehalte ist deshalb eine Schätzung.",
+ "konfidenz": "tief",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4871,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 465
+}

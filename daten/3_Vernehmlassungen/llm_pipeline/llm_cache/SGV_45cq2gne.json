@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "stimmen der Vorlage gesamthaft zu, ohne sich im Detail zu äussern oder Anträge zu stellen",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Der sgv spricht sich für die Vorlagen aus, die weitgehend bereits beschlossene Zielsetzungen oder Massnahmen umsetzen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der sgv hat einen eigenen Brief eingereicht, in dem er die Vorlagen unterstützt und die Altlasten-Verordnung als verhältnis- und zweckmässig bezeichnet, ohne Anträge zu stellen. Der Ergebnisbericht bestätigt die gesamthafte Zustimmung ohne Anträge.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3425,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 402
+}

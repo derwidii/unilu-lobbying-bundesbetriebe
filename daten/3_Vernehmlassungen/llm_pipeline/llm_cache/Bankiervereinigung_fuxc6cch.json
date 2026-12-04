@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Verschärfungen bei Bewertung (Massnahme 18) ablehnen",
+  "AT1-Kapital: substanzielle Änderungen",
+  "Integrale Regulierungsfolgenabschätzung und Proportionalität"
+ ],
+ "beleg_zitat": "Mit speziellem Bezug auf die der laufenden Vernehmlassung zugrundeliegenden Massnahmen auf Verordnungsstufe lehnen wir die vorgesehenen Verschärfungen entschieden ab",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBVg unterstützt das Ziel der Systemstabilität, lehnt aber zentrale Verschärfungen der Verordnung (Bewertung, AT1, Liquiditätsinformation) entschieden ab und hält das Paket für überladen und unverhältnismässig. Damit sind Kernelemente der Vorlage betroffen, nicht eine Ablehnung als Ganzes. Der Ergebnisbericht zählt sie unter Zustimmung, beschreibt sie aber zugleich als äusserst kritisch.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8568,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 534
+}

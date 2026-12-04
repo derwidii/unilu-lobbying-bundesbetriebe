@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Keine Reduktion der Dauerausweise, Ausstellung durch Verwaltungsdelegation",
+  "Öffentliches Register mit Verhaltenskodex und Sanktionen",
+  "Keine Kategorien von Interessenvertretern"
+ ],
+ "beleg_zitat": "Die Reduktion der Anzahl Dauerausweise ist für die Schaffung von Transparenz gegenüber der Öffentlichkeit in keiner Weise ein taugliches Mittel.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "UPC Schweiz GmbH (Sunrise inkl. UPC) hat eine eigene Stellungnahme eingereicht. Sie begrüsst die Offenlegungspflicht, lehnt aber das Kernelement der Vorlage (Beschränkung auf einen Ausweis pro Ratsmitglied, Ausstellung durch Parlamentsmitglieder) ab und verlangt eine grundlegend andere Ausgestaltung.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3505,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 493
+}

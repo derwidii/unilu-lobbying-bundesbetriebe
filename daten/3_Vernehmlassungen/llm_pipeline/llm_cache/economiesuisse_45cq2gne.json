@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Flexibler Vollzug ohne administrativen Mehraufwand",
+  "Kein Swiss Finish bei ChemRRV",
+  "Realistische Übergangsfristen"
+ ],
+ "beleg_zitat": "Grundsätzlich unterstützt economiesuisse die vorgeschlagenen Änderungen",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse unterstützt die Änderungen grundsätzlich und stellt nur punktuelle Bedingungen (flexibler Vollzug, kein Swiss Finish, realistische Fristen). Diese berühren kein Kernelement; als Dachverband ist der Akteur nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1936,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 377
+}

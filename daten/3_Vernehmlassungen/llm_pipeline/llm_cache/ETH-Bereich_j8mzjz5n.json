@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Grenzwerte für alle 10 Wirkstoffe inkl. Deltamethrin, Foramsulfuron, Lambda-Cyhalothrin",
+  "Verfahren beschleunigen, maximaler Revisionszeitraum",
+  "Strengere Grenzwerte für Diflufenican"
+ ],
+ "beleg_zitat": "Wir beantragen daher, dass für alle 10 Wirkstoffe Grenzwerte festgelegt werden, also auch für die drei Wirkstoffe Deltamethrin, Foramsulfuron und Lambda-Cyhalothrin.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der erste Brief stammt von der Eawag (Teil des ETH-Bereichs) und begrüsst die Vorlage mit 'Eher Zustimmung', verlangt aber die Aufnahme von drei zusätzlichen Wirkstoffen, was deutlich mehr als die Vorlage ist und deren Kernelement (Stoffauswahl) betrifft. Die übrigen Briefe (FRC, SBV usw.) stammen von anderen Absendern, daher ist die Zuordnung nur teilweise korrekt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6787,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 577
+}

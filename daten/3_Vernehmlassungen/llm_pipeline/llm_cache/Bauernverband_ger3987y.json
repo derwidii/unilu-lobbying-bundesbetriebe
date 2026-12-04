@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Einverstanden",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Einverstanden: AR, JU, UR, SG, TI, OW, BS, AI, ZH, BL, GR, VD, NW, LU, Sozialdemokratische Partei der Schweiz SPS, Schweizer Bauernverband SBV",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht führt den SBV in der Kategorie «Einverstanden» und verzeichnet ihn als Teilnehmer. Es ist kein Brief vorhanden, und es sind keine Anträge erkennbar, daher Zustimmung. Betroffen ist der SBV nur indirekt, als Datennutzer.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2396,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 395
+}

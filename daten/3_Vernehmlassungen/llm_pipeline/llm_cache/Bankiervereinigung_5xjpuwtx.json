@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Zahlstellensteuer nur für inländische Zinsen, Wahlrecht nach Art. 20b mit Delegation an Dritte",
+  "Ablehnung Zahlstellensteuer/Teilmeldeverfahren auf ausländischen Zinsen, sonst vollständige Abschaffung",
+  "Reform mit schrittweiser Abschaffung der Stempelabgaben"
+ ],
+ "beleg_zitat": "Kritisch beurteilt die SBVg hingegen die konkrete Ausgestaltung der Verrechnungssteuerreform und das vorgeschlagene Zahlstellenmodell.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBVg unterstützt das Ziel der Kapitalmarktstärkung, lehnt aber das Zahlstellenmodell, ein Kernelement der Vorlage, in der vorgeschlagenen Form ab und verlangt grundlegende Änderungen. Zudem fordert sie mehr als die Vorlage (Abschaffung der Stempelabgaben) und betrifft die Reform die Banken als Zahlstellen direkt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9330,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 544
+}

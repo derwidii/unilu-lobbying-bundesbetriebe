@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Bundespatentgericht in den Instanzenzug einbinden",
+  "Ressourcen des IGE nicht über den deklarierten Mehraufwand hinaus aufstocken",
+  "Gebrauchsmuster mit deutlich tieferen Hürden und Kosten"
+ ],
+ "beleg_zitat": "Der Schweizerische Gewerbeverband sgv unterstützt die Vorlage mit Zusatzanträgen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der sgv unterstützt die Vorlage und die Vollprüfung, stellt aber Zusatzanträge zu Ressourcen, Gebrauchsmuster und Instanzenzug. Diese betreffen kein Kernelement im Sinne einer Ablehnung und nicht das Kerngeschäft des Verbands, daher Zustimmung mit Änderungen. Der Brief stammt vom sgv.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8268,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 457
+}

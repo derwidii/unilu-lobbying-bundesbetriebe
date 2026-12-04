@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Pro",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Aus Sicht der SGH ist anvisierte Gesetzesänderung für die Besitzerinnen und Besitzer von altrechtlichen Wohnungen",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SGH hat per E-Mail die Gesetzesänderung ausdrücklich befürwortet, ohne Anträge. Der Ergebnisbericht führt sie unter 'Pro'. Die Vorlage betrifft sie als Hotelkreditgeberin nur indirekt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3597,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 339
+}

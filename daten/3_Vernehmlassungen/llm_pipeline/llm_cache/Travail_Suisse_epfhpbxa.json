@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Klarere Definition der gleichwertigen Ausbildung, sonst nur Polizeiausbildung",
+  "Bewilligungsentzug bei Überschreiten des Observationsumfangs",
+  "Verwertungsverbot bei rechtswidrig gesammeltem Material"
+ ],
+ "beleg_zitat": "Travail.Suisse fordert eine klarere Definition der gleichwertigen Ausbildung, andernfalls solle ausschliesslich die Polizeiausbildung genügen.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt Travail.Suisse mehrere Aussagen zu; die Wirtschaftsverbände inkl. Travail.Suisse stehen der Vorlage im Grundsatz (eher) befürwortend gegenüber und wünschen teils restriktivere Regelungen. Die Anträge sind präzisierend und berühren weder ein Kernelement noch das Kerngeschäft des Verbands. Ein Brief liegt nicht vor.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4428,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 517
+}

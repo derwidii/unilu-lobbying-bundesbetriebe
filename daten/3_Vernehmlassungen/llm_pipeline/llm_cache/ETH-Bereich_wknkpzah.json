@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "keine",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Der Ergebnisbericht erwähnt den ETH-Bereich nicht. Die beiden Briefe stammen von ASMACT und der Ordine dei Medici del Cantone Ticino; die Namenssuche hat nur den Titel «ETH Zürich» in der Anrede von [Name entfernt] gefunden. Die Vorlage (KVG, Zulassung Leistungserbringer) hat keinen erkennbaren Bezug zum ETH-Bereich.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4780,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 341
+}

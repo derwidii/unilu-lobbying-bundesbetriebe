@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Anwendungsbereich nicht ausdehnen, kleine Banken (Aufsichtskategorien 4/5) ausnehmen",
+  "Comply-or-Explain beibehalten, Gleichwertigkeit anderer Standards anerkennen",
+  "Übergangsfrist auf 4 Jahre verlängern"
+ ],
+ "beleg_zitat": "Die mit dem Entwurf einhergehende und beabsichtigte Ausdehnung des Anwendungsbereichs erscheint für kleinere Unternehmen insgesamt und hierbei spezifisch auch für kleinere Institute der Aufsichtskategorien 4 und 5 unverhältnismässig.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBVg hat einen eigenen Brief eingereicht und steht im Verzeichnis. Sie lehnt die Ausdehnung des Anwendungsbereichs auf alle beaufsichtigten Banken (Kernelement der Vorlage) ab und verlangt die Beibehaltung von Comply-or-Explain, was ihre Mitglieder direkt betrifft. Die Vorlage lehnt sie aber nicht als Ganzes ab, daher grundlegende Vorbehalte.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10519,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 583
+}

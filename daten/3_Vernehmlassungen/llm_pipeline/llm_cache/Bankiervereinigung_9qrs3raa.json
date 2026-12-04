@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Kostenneutralität bei Eigenmittel- und Liquiditätsregulierung (LCR-Abflussrate 0%, Risikogewicht 10%)",
+  "Sanierungsrecht auch für Genossenschaften und öffentlich-rechtliche Banken",
+  "Privilegierung Art. 30c/37 einschränken, FINMA-Ermessen erweitern"
+ ],
+ "beleg_zitat": "Allerdings muss die Revision bezüglich Eigenmitteln und Liquidität kosten- neutral ausfallen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBVg unterstützt die Stossrichtung, verlangt aber kostenneutrale Ausgestaltung bei Eigenmitteln und Liquidität sowie eine Öffnung des auf Aktiengesellschaften zugeschnittenen Sanierungsrechts für andere Rechtsformen. Beides betrifft Kernelemente der Vorlage und die Kosten und Finanzierung der Mitgliedbanken, daher grundlegende Vorbehalte. Der Ergebnisbericht zählt sie zu den Befürwortern im Grundsatz.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10888,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 560
+}

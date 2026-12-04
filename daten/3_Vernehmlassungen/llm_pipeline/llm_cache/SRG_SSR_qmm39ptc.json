@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "unterstützt die Vorlage (Aufzählung der befürwortenden Akteure)",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Vergütungsanspruch auch für Vervielfältigung durch KI (Art. 37a Abs. 1 ergänzen)",
+  "Vergütungsschuld auch bei Delegation an Dritte (Art. 37a Abs. 4)",
+  "Variante 1 bei Art. 37a Abs. 2 / Art. 60a Abs. 2 bevorzugt"
+ ],
+ "beleg_zitat": "Die SRG begrüsst die Einführung eines Leistungsschutzrechtes für journalistische Veröffentlichungen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SRG SSR begrüsst die Vorlage im Grundsatz und der Ergebnisbericht führt sie unter den Unterstützenden. Sie verlangt aber eine Ausweitung des Vergütungsanspruchs auf KI-Vervielfältigungen und Drittnutzungen und damit deutlich mehr als die Vorlage (Kriterium c). Die Forderungen berühren zudem ihre Einnahmen als Medienunternehmen, ohne ein Kernelement abzulehnen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8748,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 572
+}

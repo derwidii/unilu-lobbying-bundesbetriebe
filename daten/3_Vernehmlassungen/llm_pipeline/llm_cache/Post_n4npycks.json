@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "Neutral",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Gesetzliche Grundlage für Zugriff der Post auf Adressdaten (Todesfall, Geburt, Heirat, Scheidung)",
+  "Kürzere Intervalle der Datenlieferungen",
+  "Prüfung der Post-Adressdaten als Basis des Informationssystems"
+ ],
+ "beleg_zitat": "Die Post regt vor diesem Hintergrund an, im Adressdienstgesetz eine gesetzliche Grundlage zu schaffen, um ihr einen Zugriff auf die Adressdaten, allenfalls beschränkt auf die Daten «Todesfall», «Geburt», «Heirat» und «Scheidung» zu gewähren.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Post CH AG hat eine eigene Stellungnahme eingereicht. Sie nimmt keine explizite Gesamtposition ein (Bericht: neutral), verlangt aber einen Datenzugriff, den die Vorlage nicht vorsieht, zur Sicherung der eigenwirtschaftlichen Finanzierung der Grundversorgung. Das ist mehr als die Vorlage und berührt Kerngeschäft bzw. Finanzierung.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7576,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 594
+}

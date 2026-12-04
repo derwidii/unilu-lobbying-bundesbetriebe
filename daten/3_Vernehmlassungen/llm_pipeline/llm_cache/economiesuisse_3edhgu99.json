@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "unterstützen grundsätzlich die Vorlage und äussern verschiedene Änderungswünsche",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Freie Wahl der Stammgemeinschaft, Gleichbehandlung kantonaler und anderer Stammgemeinschaften",
+  "Ausnahmen vom Obligatorium für Leistungserbringer",
+  "Ergänzung fehlender Bereiche: Sozialversicherungen, Sekundärnutzung, Onboarding-Finanzierung"
+ ],
+ "beleg_zitat": "Die Wirtschaft unterstützt die Revision grundsätzlich. Leider fehlen in der Vorlage wesentliche Bereiche.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse hat einen eigenen Brief eingereicht und unterstützt die Revision grundsätzlich. Sie verlangt aber wesentliche Ergänzungen (Sozialversicherungen, Sekundärnutzung, Onboarding-Finanzierung, freie Wahl der Stammgemeinschaft), was deutlich mehr als die Vorlage ist (Kriterium c).",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10680,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 539
+}

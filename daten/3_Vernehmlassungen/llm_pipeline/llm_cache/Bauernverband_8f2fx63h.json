@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Leistungsbeitrag ab 30 kW nicht senken",
+  "Einmalvergütung für Anlagen ohne Eigenverbrauch schon 2021",
+  "Keine lokalisierte Veröffentlichung der Anlagendaten"
+ ],
+ "beleg_zitat": "Der SBV begrüsst die leichte Anhebung der Vergütung der Anlagen, jedoch sind die Massnahmen kontraproduktiv, um grosse Anlagen, insbesondere auf Stall- und Scheunendächer, rentabel zu betreiben.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SBV hat einen eigenen Brief eingereicht und steht im Teilnehmerverzeichnis. Er unterstützt die Stossrichtung und begrüsst viele Änderungen, verlangt aber punktuelle Anpassungen (Leistungsbeitrag, Einmalvergütung, Datenveröffentlichung), die weder Kernelement der Vorlage noch sein Kerngeschäft grundlegend betreffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4963,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 520
+}

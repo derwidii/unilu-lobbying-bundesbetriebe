@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Art. 29 Abs. 1 lit. e und Art. 35a ff. VE-VPG ersatzlos streichen",
+  "Keine Aufnahme des digitalen Briefs in die Grundversorgung",
+  "Keine Quersubventionierung / Wettbewerbsverzerrung durch die Post"
+ ],
+ "beleg_zitat": "stellt Swisscom den Antrag, die vorgeschlagenen Bestimmungen (Art. 29 Abs. 1 lit. e i.V.m. Art. 35a ff. VE-VPG), welche die postalischen Grundversorgung um das digitale Angebot \"elektronische Sendungen über ein digitales Zustellsystem\" erweitern sollen, ersatzlos zu streichen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Swisscom (Schweiz) AG lehnt mit eigenem Brief die Aufnahme des digitalen Briefs in die Grundversorgung ab und beantragt die ersatzlose Streichung. Dieses Kernelement der Vorlage wird abgelehnt, die übrige Vorlage aber nicht behandelt, daher grundlegende Vorbehalte statt Ablehnung. Der Ergebnisbericht bestätigt dies.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7308,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 589
+}

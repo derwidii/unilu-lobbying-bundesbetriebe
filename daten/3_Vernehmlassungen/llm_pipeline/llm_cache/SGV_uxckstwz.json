@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Blockierung des Internetzugangs (Art. 79a) ablehnen oder strikt begrenzen",
+  "Gesetzliche Definition der elektronischen Dienstleistung",
+  "Geschäftsjahr als Steuerperiode beibehalten"
+ ],
+ "beleg_zitat": "Bien que l’usam souscrive globalement aux objectifs de la révision de la LTVA, elle formule plusieurs réserves et propositions ciblées",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der Schweizerische Gewerbeverband unterstützt die Ziele der Vorlage (Plattformbesteuerung, 55-%-Schwelle) und verlangt gezielte Änderungen. Die Netzsperren lehnt er klar ab, sie sind aber nicht das Kernelement der Vorlage, und der Verband ist als KMU-Dachverband nur indirekt betroffen. Daher zustimmung_mit_aenderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4603,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 487
+}

@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "lehnen die Vorlage ab",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Härtung auf max. 4 Stunden Batterie statt 72 Stunden",
+  "Elektrizitätswirtschaft stärker in die Pflicht nehmen (runder Tisch)",
+  "Art. 96h Abs. 3 streichen"
+ ],
+ "beleg_zitat": "Die vom Bundesrat geforderten Massnahmen hält Swisscom jedoch für überdimensioniert und technisch nur bedingt umsetzbar, zu teuer und wegen des Einsatzes von Dieselaggregaten auch nicht für nachhaltig.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der Ergebnisbericht nennt Swisscom unter den Mobilfunkkonzessionärinnen, die die Vorlage ablehnen. Brief 2 ist die Stellungnahme der Swisscom (Schweiz) AG und hält die Massnahmen für unverhältnismässig; Brief 1 ist nur die Teilnehmerliste des BAKOM und somit kein Brief des Akteurs.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10551,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 507
+}

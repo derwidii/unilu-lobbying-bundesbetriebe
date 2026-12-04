@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Digitalisierung des qualifizierten Zustellprozesses von Zahlungsbefehlen regeln",
+  "Zustellung von Betreibungsurkunden den gesetzlich genannten Zustellorganisationen vorbehalten",
+  "Zustellbescheinigung elektronisch ermöglichen (Art. 34 Abs. 2, Art. 64 ff. SchKG)"
+ ],
+ "beleg_zitat": "Im Gesetzesentwurf fehlt es somit derzeit an einer eindeutigen Rechtsgrundlage, die die elektronischen Leistungen im Betreibungswesen in ausreichendem Masse adressiert.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Die Post hat eine eigene Stellungnahme eingereicht (Brief 1, im Ergebnisbericht als «Die Post» geführt). Sie begrüsst die Stossrichtung, verlangt aber mehr als die Vorlage und wahrt ihre Rolle als Zustellorganisation, was ihr Kerngeschäft (Zustellung von Betreibungsurkunden) berührt. Der zweite Brief ([Name entfernt]) stammt von einer Privatperson und gehört nicht zur Post.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9069,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 584
+}

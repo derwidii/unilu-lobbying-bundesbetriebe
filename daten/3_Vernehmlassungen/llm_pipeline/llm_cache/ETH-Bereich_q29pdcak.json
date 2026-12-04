@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "strengere, spezifischere und verbindlichere Massnahmen im Verkehrssektor",
+  "Förderung alternativer Verkehrsmittel",
+  "Unterstützung synthetischer und biogener Treibstoffe (SAF)"
+ ],
+ "beleg_zitat": "Aufgrund der Entwicklung der Emissionen im Verkehrssektor fordert der ETH-Rat deutlich strengere, spezifischere und verbindlichere Massnahmen als dies in der Vorlage vorgesehen sei.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem ETH-Rat mehrere inhaltliche Aussagen zu. Er verlangt deutlich strengere Verkehrsmassnahmen als in der Vorlage und mehr Förderung von SAF, also mehr als die Vorlage (Kriterium c). Eine Gesamteinordnung fehlt, daher mittlere Konfidenz.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4005,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 508
+}

@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Gesamtschweizerische Dachverbände der Wirtschaft: Kaum Unterstützung für die Vorlage",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Status quo beibehalten",
+  "Keine Reduktion der Zutrittsausweise",
+  "Keine Kategorisierung der Interessenvertretungen"
+ ],
+ "beleg_zitat": "Die SBVg lehnt sowohl den Vorschlag der Mehrheit der SPK-S, als auch den Vorschlag der Minderheit der SPK-S zur Änderung des Parlamentsgesetzes und der Parlamentsverwaltungsverordnung ab.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Bankiervereinigung lehnt in ihrem Brief beide Vorschläge ab und verlangt die Beibehaltung des Status quo; der Ergebnisbericht ordnet sie ebenfalls den Verbänden zu, die sich gegen eine neue Regelung aussprechen. Die Vorlage betrifft sie nur als Interessenvertreterin, also indirekt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3384,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 498
+}

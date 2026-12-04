@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Unternehmen und Infrastrukturbetreiber begrüssten die Verordnung ebenfalls, brachten aber zum Teil spezifische Anliegen vor",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Einbezug von Wirtschaft, Wissenschaft und Zivilgesellschaft bei der NCS",
+  "Meldepflicht auf Vorfälle mit direkten Betriebsauswirkungen beschränken",
+  "Flexible Frist (mindestens 90 Tage) bei Schwachstellenbehebung"
+ ],
+ "beleg_zitat": "Wir verweisen auf die Stellungnahme unseres Branchenverbandes asut und unterstützen diese vollends.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Salt reichte einen eigenen Begleitbrief ein, der die asut-Stellungnahme vollständig übernimmt. Der Ergebnisbericht nennt Salt unter den Befürwortern und schreibt ihm punktuelle Präzisierungsanträge zu (Stakeholder-Einbezug, Meldepflicht, Fristen). Diese berühren weder ein Kernelement der Vorlage noch das Kerngeschäft wesentlich, daher zustimmung_mit_aenderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10542,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 571
+}

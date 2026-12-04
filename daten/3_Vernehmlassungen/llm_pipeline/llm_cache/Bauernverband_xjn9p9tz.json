@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Datenschutz und Anonymisierung im Antibiotika-Informationssystem (Art. 3)",
+  "Keine Nutzung für Direktzahlungen oder Marktsegmentierung",
+  "Verfügbarkeit von Firstline-Antibiotika"
+ ],
+ "beleg_zitat": "Der Einführung des Informationssystems Antibiotika in der Veterinärmedizin wird zugestimmt. Der Datenschutz ist in erweiterter Form sicherzustellen.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 2 stammt vom SBV selbst und unterstützt die Stossrichtung mit punktuellen Änderungswünschen (Datenschutz, Firstline-Antibiotika). Brief 1 stammt von AGORA, einer anderen Organisation, und gehört nicht zum SBV; die Zuordnung ist daher nur teilweise korrekt. Die Anträge betreffen weder ein Kernelement der Vorlage noch Auftrag oder Finanzierung des SBV wesentlich.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10728,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 523
+}

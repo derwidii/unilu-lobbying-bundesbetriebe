@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Kein obligatorischer Traktorfahrkurs und kein Lernfahrausweis für Kategorie G",
+  "Blaue Papierführerausweise weiterhin gültig",
+  "Ausnahmen in der CZV für Landwirte klarer fassen"
+ ],
+ "beleg_zitat": "Ein obligatorischer Traktorfahrkurs sowie ein Lernfahrausweis dürfen daher nicht eingeführt werden.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der SBV hat einen eigenen Brief (Brief 2) eingereicht und lehnt darin den obligatorischen Traktorfahrkurs für Kategorie G ab, ein Kernelement der Ausbildungsoptimierung, und fordert weitere wesentliche Änderungen. Brief 1 ist nur ein Verzeichnis der Dachverbände und kein eigener Brief des SBV, daher ist die Zuordnung nur teilweise korrekt. Die Vorlage betrifft die Landwirtschaft als Nutzer, nicht den Verband selbst, daher indirekt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7759,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 554
+}

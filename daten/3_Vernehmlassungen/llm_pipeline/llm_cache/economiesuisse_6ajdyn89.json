@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Zustimmung",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "«Gerechter Zugang» enger definieren",
+  "Schutz des geistigen Eigentums/TRIPS wahren",
+  "Keine Auswirkungen des Finanzierungsmechanismus auf Budgetbeschlüsse"
+ ],
+ "beleg_zitat": "economiesuisse unterstützt grundsätzlich die Anpassungen der Internationalen Gesundheitsvorschriften (IGV 2005).",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse unterstützt die Anpassungen grundsätzlich (Variante 1) und verlangt präzisierende Klarstellungen zu Art. 13 und Art. 44, die weder ein Kernelement der Vorlage noch das Kerngeschäft eines Bundesbetriebs berühren. Beide Briefe (Deutsch und Französisch) stammen von economiesuisse.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9143,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 458
+}

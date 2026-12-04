@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Kosten öffentlich finanzieren statt auf Mobilfunkpreise abwälzen",
+  "Kosten gegenüber dem Bund detailliert ausweisen",
+  "Massnahmen nicht frei wählbar, Koordination der Konzessionärinnen"
+ ],
+ "beleg_zitat": "Nicht einverstanden ist der SGB mit den vorgesehenen Finanzierungsmodalitäten.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGB unterstützt die Ziele der Verordnung, lehnt aber die Finanzierung über die Preise ab und verlangt eine öffentliche Abgeltung. Das ist ein Kernelement (Kostentragung) und geht über die Vorlage hinaus. Der Ergebnisbericht nennt ihn zudem unter den Kritikern der Dieselaggregate und der Kostenüberwälzung.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5536,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 467
+}

@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "befürworten die Anpassungen",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [],
+ "beleg_zitat": "Skyguide unterstützt die Vorlage.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Skyguide hat einen eigenen Brief eingereicht, unterstützt die Vorlage ohne materielle Anträge und betont Rechtssicherheit, Mitwirkung und SESAR-Teilnahme. Der Ergebnisbericht führt Skyguide unter den Befürwortern der Anpassungen im Luftverkehr.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5866,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 321
+}

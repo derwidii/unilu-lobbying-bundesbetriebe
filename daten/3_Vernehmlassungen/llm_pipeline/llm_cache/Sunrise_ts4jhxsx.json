@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Verbreitungspflicht nicht auf gekoppelte Dienste ausweiten (Art. 64 Abs. 2 streichen)",
+  "Jugendschutz-Beispielkatalog Art. 8 Abs. 2 streichen",
+  "Zeitversetztes Fernsehen: nur funktional notwendige gekoppelte Dienste"
+ ],
+ "beleg_zitat": "Für eine Öffnung dieser Pflicht besteht keine medienpolitische Rechtfertigung und sie steht im Widerspruch zu verfassungsrechtlich geschützten Rechten wie die Wirtschaftsfreiheit oder die Eigentumsgarantie.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 1 (Sunrise Communications AG) und Brief 2 (UPC Schweiz, gehört zu Sunrise) stammen vom Akteur; der Fragebogen von Sunshine Radio im Brief 1 ist ein fremder Absender. Sunrise verlangt wesentliche Änderungen bei der Verbreitungspflicht und beim Jugendschutz, die als Fernmelde- und Verbreitungsdienstanbieterin ihr Kerngeschäft direkt betreffen. UPC lehnt zudem die neue Behörde KOMEM ab.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 12567,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 616
+}

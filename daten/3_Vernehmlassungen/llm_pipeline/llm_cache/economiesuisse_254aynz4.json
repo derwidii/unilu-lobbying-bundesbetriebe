@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Einbezug aller Netzebenen inkl. Verteilnetz",
+  "Nationales Interesse für Anschlussleitungen und Netzverstärkungen",
+  "Gleich lange Spiesse für Produktionsanlagen und Netzinfrastruktur"
+ ],
+ "beleg_zitat": "economiesuisse unterstützt die vorliegende Revision. Diese ist aber nicht nur auf das Übertragungsnetz zu beschränken, sondern muss auch zwingend die Verteilnetzinfrastruktur umfassen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse begrüsst die Revision, verlangt aber zwingend die Ausdehnung auf das Verteilnetz und weitere Regelungen (Trafostationen, Standortgebundenheit, nationales Interesse für Anschlussleitungen), also deutlich mehr als die Vorlage (Kriterium c). Der Ergebnisbericht bestätigt die Forderung nach ergänzenden Massnahmen für das Verteilnetz.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10634,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 516
+}

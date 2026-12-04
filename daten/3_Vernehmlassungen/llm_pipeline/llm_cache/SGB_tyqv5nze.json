@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Versorgungsgebiete komplementärer Radios nach Agglomerationen gemäss RTVG statt Agglomerationskernen",
+  "Vernehmlassung sistieren und mit Angaben zu finanziellen Auswirkungen neu eröffnen",
+  "Sozialpartnerschaftliche Arbeitsbedingungen als Kriterium bei der Konzessionierung"
+ ],
+ "beleg_zitat": "Vor diesem Hintergrund kann der SGB der hiermit vorgelegten Revision der Radio- und Fernsehverordnung keineswegs vorbehaltlos zustimmen",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGB begrüsst die Stossrichtung (flächendeckende Gebiete, eine Konzession pro Gebiet), lehnt aber die Verkleinerung der Gebiete komplementärer Radios auf Agglomerationskerne ab und verlangt Sistierung und Neueröffnung mit Finanzangaben sowie Arbeitsbedingungen im Kriterienwettbewerb. Das ist mehr als die Vorlage und betrifft ein Kernelement, daher grundlegende Vorbehalte. Als Gewerkschaftsdachverband ist er nur indirekt betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8173,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 605
+}

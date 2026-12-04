@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Anhörung der Sozialpartner (Art. 6b Abs. 4)",
+  "Finanzhilfen für besonders gefährdete Arbeitnehmende",
+  "Keine Kontrollaufgaben für Personal des Personenverkehrs (Art. 41 Abs. 2)"
+ ],
+ "beleg_zitat": "Aus Sicht von Travail.Suisse fehlt die Erwähnung von Finanzhilfen für besonders gefährdete Arbeitnehmende, welche ihre Erwerbstätigkeit nicht durch organisatorische oder technische Massnahmen weiterhin durchführen können.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Travail.Suisse hat eine eigene Stellungnahme eingereicht und ist laut Formular nur teilweise einverstanden. Der Verband verlangt zusätzliche Regelungen (Finanzhilfen, Sozialpartner-Einbezug) und lehnt die Kontrollaufgaben des Transportpersonals ab; das geht über punktuelle Präzisierungen hinaus und entspricht Kriterium c.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10827,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 550
+}

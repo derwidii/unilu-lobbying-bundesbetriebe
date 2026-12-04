@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Die Suva begrüsst die vorgeschlagenen Änderungen vorbehaltlos.",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Die Suva und die Militärversicherung sind mit der neuen Regeiung zur Invaliditätsbemes­sung für teilerwerbstätige Versicherte einverstanden.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Suva hat einen eigenen Brief eingereicht, in dem sie der neuen Regelung zustimmt und keine Anmerkungen anbringt. Der Ergebnisbericht bestätigt, dass sie die Änderungen vorbehaltlos begrüsst. Die Vorlage betrifft die Suva als Unfallversicherer nur indirekt (Entlastung).",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2135,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 409
+}

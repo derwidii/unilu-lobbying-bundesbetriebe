@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Dauerhafte formalgesetzliche Grundlage für Erwerbsausfallentschädigung und AVIG-Abweichungen",
+  "Systematische Anhörungspflicht der Sozialpartner",
+  "Schutzpflicht für vulnerable Personen separat regeln"
+ ],
+ "beleg_zitat": "SGB bedauert zudem, dass keine dauerhafte formalgesetzliche Grundlage für bestimmte Massnahmen im Rahmen des VE-EpG geschaffen wurde",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGB mehrere Aussagen zur Arbeitswelt zu, er begrüsst Finanzhilfen und einzelne Artikel. Er verlangt aber zusätzliche dauerhafte Regelungen und die systematische Sozialpartneranhörung, also mehr als die Vorlage. Eine Gesamtbeurteilung fehlt, daher Einstufung als grundlegende Vorbehalte (Kriterium c) mit mittlerer Sicherheit.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4380,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 550
+}

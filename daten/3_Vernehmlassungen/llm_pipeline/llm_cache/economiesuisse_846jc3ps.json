@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "NZTG fundamental überarbeiten",
+  "Harmonisierung mit zukünftiger EU-Regulierung",
+  "Weniger restriktive Zulassung, keine Handelshemmnisse"
+ ],
+ "beleg_zitat": "Der vorliegende Entwurf ist jedoch viel zu restriktiv und verhindert de facto den Einsatz solcher Pflanzen in der Schweiz.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse unterstützt das eigene Spezialgesetz, kreuzt «Ja mit Vorbehalt» an und verlangt aber eine fundamentale Überarbeitung des als zu restriktiv bezeichneten Entwurfs sowie EU-Harmonisierung. Das betrifft das Kernelement der Vorlage (Zulassungsregelung), also grundlegende Vorbehalte. Der Brief stammt von economiesuisse; der angehängte EcoSolidar-Text ist ein fremder Brief, der nicht zählt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6245,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 509
+}

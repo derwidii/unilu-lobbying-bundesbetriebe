@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Art. 17j Abs. 5 anpassen: HQLA als Sicherheiten zulassen",
+  "Art. 53 Abs. 6 BVV 2: Pensionskassen als Pensionsgeberin im Repo-Markt"
+ ],
+ "beleg_zitat": "Als Pensionskasse unterstützen wir grundsätzlich diese Ziele. Wir beschränken uns in der vorliegenden Stellungnahme auf Artikel 17j Absatz 5",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "PUBLICA unterstützt die Ziele grundsätzlich und äussert sich nur zu Art. 17j Abs. 5 mit einem präzisierenden Antrag (HQLA als Sicherheiten) sowie einem Eventualantrag zur BVV 2. Dies berührt kein Kernelement der Vorlage; die Vorlage betrifft PUBLICA nur indirekt als Anlegerin.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4786,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 478
+}

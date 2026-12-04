@@ -1,0 +1,20 @@
+{
+ "teilnahme": "verzicht",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Expliziter Verzicht auf Stellungnahme",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "Expliziter Verzicht auf Stellungnahme: SO, SZ, GL, ZG, Schweizerischer Arbeitgeberverband, Schweizerischer Gemeindeverband, SRG SSR.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht führt die SRG SSR ausdrücklich unter «Expliziter Verzicht auf Stellungnahme». Sie steht zwar im Verzeichnis der Teilnehmenden, inhaltlich hat sie sich aber nicht geäussert. Die Vorlage betrifft sie nur als Datennutzerin, also indirekt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1628,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 406
+}

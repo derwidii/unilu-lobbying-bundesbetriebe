@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Frist Art. 17d Abs. 3 auf 3 Monate herabsetzen",
+  "Bei 12 Monaten Inkrafttreten 1.1.2025 oder 6 Monate Übergangsfrist",
+  "Streichung fluorierter Kältemittel aus Anhang 3 (Buchstabe j)"
+ ],
+ "beleg_zitat": "Die Besteuerungsfrist bei Fahrzeugen soll anstatt der geplanten Erhöhung von 6 auf 12 Monate auf 3 Monate herabgesetzt werden (Art. 17d Abs. 3 CO2-Verordnung).",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse hat einen eigenen Brief eingereicht und beantragt punktuelle Änderungen (Frist, fluorierte Kältemittel) ohne Ablehnung eines Kernelements der Vorlage. Als Dachverband ist sie weder in ihrem Kerngeschäft noch ihrer Finanzierung direkt betroffen; die Vorlage gilt grundsätzlich als unterstützt mit Änderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6615,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 540
+}

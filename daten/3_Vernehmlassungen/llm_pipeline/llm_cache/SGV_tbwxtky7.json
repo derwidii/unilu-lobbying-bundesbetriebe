@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Streichung überdimensionierter Regulierung (Art. 3 Abs. 2, 10c, 10e, 10f FDV)",
+  "Roaming-Sperre und Jugendschutz-Sperre bei Mehrwertdiensten streichen",
+  "Regulierungskosten für KMU/FDA vermeiden"
+ ],
+ "beleg_zitat": "Grundsätzlich befürwortet der sgv das vorgeschlagene Paket – es handelt sich schliesslich um den Nachvollzug der FMG-Revision. Dennoch hält der grösste Dachverband der Schweizer Wirtschaft viele der zur Vernehmlassung unterbreiteten Regelungen für überdimensioniert.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 2 stammt vom Schweizerischen Gewerbeverband, Brief 1 von der Solothurnischen Gebäudeversicherung (ebenfalls Kürzel SGV) und ist falsch zugeordnet. Der sgv befürwortet das Paket im Grundsatz, verlangt aber die Streichung zahlreicher Kernbestimmungen (Roaming, Qualitätsinformation, offenes Internet, Jugendschutz), was ein Kernelement betrifft. Als Dachverband ist er nur indirekt betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 14019,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 614
+}

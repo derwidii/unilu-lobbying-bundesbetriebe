@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Kompatibilität mit EU-REMIT, kein Swiss-Finish",
+  "Regelenergie und Endverbraucher von Meldepflicht ausnehmen",
+  "GATE-Anwendung auf Gasmarkt erst mit Gasversorgungsgesetz"
+ ],
+ "beleg_zitat": "economiesuisse begrüsst grundsätzlich die Vorlage und insbesondere die Absicht, auch für die Schweiz Transparenz und Aufsicht in den Energiegrosshandelsmärkten sicherzustellen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse begrüsst die Vorlage grundsätzlich und verlangt punktuelle Änderungen (Regelenergie, Endverbraucher, Aufsichtsabgabe, Strafbestimmungen, Gasmarkt). Diese berühren kein Kernelement der Vorlage und nicht das Kerngeschäft des Verbands als Dachverband. Der Verband steht im Teilnehmerverzeichnis und hat einen eigenen Brief eingereicht.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6687,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 528
+}

@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Lieferwagen in LSVA integrieren",
+  "Rabatte und Investitionsbeiträge verbindlich (Muss statt Kann)",
+  "Verzicht auf Verknüpfung Investitionsbeitrag mit durchschnittlicher Transportleistung"
+ ],
+ "beleg_zitat": "Die SBB unterstützt die Vorlage.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBB unterstützt die Vorlage, verlangt aber zusätzlich die Einbeziehung gewerbsmässig eingesetzter Lieferwagen in die LSVA und verbindliche Rabatte/Investitionsbeiträge, also mehr als die Vorlage (Kriterium c). Dies berührt zudem das Kerngeschäft von SBB Cargo (kombinierter Verkehr). Der Brief stammt von der SBB AG, der Ergebnisbericht nennt sie bei der Muss-Formulierung.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3188,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 483
+}

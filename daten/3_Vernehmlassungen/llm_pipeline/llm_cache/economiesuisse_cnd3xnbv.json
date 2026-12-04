@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "Reformziele: Nein (economiesuisse bei den Dachverbänden unter «Nein»); Reformbedarf: Ja",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Mehr Ausschreibungen statt Direktvergaben",
+  "Stärkere Gewichtung wirtschaftlicher Kriterien",
+  "Freie Gewinnverwendung bei Ausschreibung"
+ ],
+ "beleg_zitat": "Von den beiden Varianten der Vernehmlassungsvorlage erscheint die Variante «Teilentflechtung» insgesamt vielversprechender, jedoch kratzt auch diese nur an der Oberfläche.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse bejaht den Reformbedarf und bevorzugt die Variante Teilentflechtung, verlangt aber deutlich mehr als die Vorlage (Ausschreibungswettbewerb, wirtschaftliche Kriterien, weitere Entflechtung, Aufarbeitung der PostAuto-Affäre). Das entspricht Kriterium c. Als Dachverband der Wirtschaft ist der Verband nur indirekt betroffen und kein Bundesbetrieb.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8816,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 553
+}

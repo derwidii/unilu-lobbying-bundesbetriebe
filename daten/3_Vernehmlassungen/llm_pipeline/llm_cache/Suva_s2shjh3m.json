@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Befürwortende (Frage 1: Einverstanden mit der Änderung der SSV)",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Verzicht auf Ausnahmen von der Ausrüstungspflicht (Art. 29a Abs. 2 E-SSV)",
+  "Unfallprävention im Vordergrund"
+ ],
+ "beleg_zitat": "Assistenzsysteme reduzieren das Unfallrisiko und tragen zur Erhöhung der Verkehrssicherheit bei.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt der Suva eine Stellungnahme zu: Sie befürwortet die Vorlage (Frage 1), lehnt aber die Ausnahmen nach Art. 29a Abs. 2 ab, weil bei der Unfallprävention möglichst auf Ausnahmen verzichtet werden soll. Dies ist ein punktueller Änderungswunsch, der weder ein Kernelement der Vorlage noch das Kerngeschäft oder die Finanzierung der Suva berührt. Die Ausnahmen sind Teil der Vorlage, aber nicht deren Kern.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4973,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 547
+}

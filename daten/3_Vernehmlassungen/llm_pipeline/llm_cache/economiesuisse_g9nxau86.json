@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "stimmen der Vorlage mit Vorbehalten zu",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Anwendungsbereich des Registers eingrenzen, Doppelspurigkeiten vermeiden",
+  "Keine Strafbarkeit bei Fahrlässigkeit (Art. 41 Abs. 2)",
+  "Keine Ausweitung des GwG auf das Embargogesetz"
+ ],
+ "beleg_zitat": "economiesuisse unterstützt darüber hinaus die geplante Einführung eines Registers für wirtschaftlich Berechtigte in einem neuen TJPG im Grundsatz. In Bezug auf die folgenden Punkte sind jedoch Anpassungen notwendig:",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse unterstützt die Vorlage und das Register im Grundsatz und verlangt Anpassungen bei Terminologie, Strafbestimmungen, Anwendungsbereich, Zugang und Embargogesetz. Diese betreffen weder ein Kernelement der Vorlage noch direkt das Kerngeschäft des Verbands; daher zustimmung_mit_aenderungen, obwohl der Bericht von «Vorbehalten» spricht.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9919,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 557
+}

@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Durchsetzung I14Y-Nutzung durch zentrale Stelle (BFS)",
+  "Weisungsrechte des BFS statt blosser Koordination",
+  "Analoge Datenlieferung für KMU beibehalten"
+ ],
+ "beleg_zitat": "Daher begrüsst economiesuisse die Bestrebungen in Richtung Mehrfachnutzung und once-only-Prinzip und unterstützt die entsprechenden Anpassungen in der neuen Bundesstatistikverordnung.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 1 stammt von economiesuisse und unterstützt die Verordnung mit punktuellen Änderungswünschen (Durchsetzung, Schnittstellen), die weder Kernelement noch Kerngeschäft des Verbands betreffen. Brief 2 ist ein BFS-Schreiben (Adressenkorrektur) und nicht von economiesuisse; der Ergebnisbericht bestätigt die Aussage zum Once-Only-Prinzip.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4554,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 515
+}

@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Rechtsanspruch auf selbstbestimmtes Wohnen",
+  "Verbindliche Verpflichtungen von Bund und Kantonen",
+  "Weiterer Behinderungsbegriff und besserer Zugang zu Assistenz und Hilfsmitteln"
+ ],
+ "beleg_zitat": "Travail.Suisse begrüsst die Stossrichtung der Vorlage, erachtet die darin vorgesehenen Massnahmen jedoch als unzureichend",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt Travail.Suisse eine inhaltliche Stellungnahme zu: Die Stossrichtung wird begrüsst, die Vorlage aber als unzureichend bewertet. Gefordert werden subjektive Rechte, verbindliche Verpflichtungen und ein weiterer Behinderungsbegriff, also deutlich mehr als die Vorlage und Änderungen an Kernelementen. Das entspricht grundlegenden Vorbehalten.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4288,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 530
+}

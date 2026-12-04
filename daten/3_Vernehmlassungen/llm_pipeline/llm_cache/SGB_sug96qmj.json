@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "Anpassung mit Vorbehalten",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "NOx-Grenzwert Zementindustrie 200 mg/m3 statt 400",
+  "Sanierungskosten Vogelmasten nicht über Netznutzungsentgelt Netzebene 7",
+  "Arbeitssicherheit und Gesundheitsschutz in VREG ergänzen"
+ ],
+ "beleg_zitat": "Der SGB fordert, dass die Schweiz hier mindestens nachzieht und in der LRV – mit einer allfälligen Übergangszeit –ebenfalls 200 mg pro m3 als Schwellenwert festschreibt.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGB äussert sich in eigenem Brief zu LRV, LeV und VREG und verlangt einen deutlich strengeren Grenzwert sowie zusätzliche Bestimmungen zur Arbeitssicherheit, also mehr als die Vorlage und Änderung an Kernelementen. Der Ergebnisbericht nennt ihn bei den Organisationen, die die Anpassung mit Vorbehalten befürworten.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2740,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 557
+}

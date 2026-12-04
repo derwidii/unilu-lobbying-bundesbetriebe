@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Gegner der Initiative (Ablehnung)",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Ablehnung der Ausweitung bewilligungsfreier Sonntagsarbeit von vier auf zwölf Sonntage",
+  "Erhalt des arbeitsfreien Sonntags als Gesundheitsschutz",
+  "Ablehnung des Minderheitsantrags (GAV-Kopplung)"
+ ],
+ "beleg_zitat": "KV, SGB, SYNA, Travail.Suisse und Unia lehnen den Vernehmlassungsentwurf – zum Teil klar – ab.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt Travail.Suisse ausdrücklich die Ablehnung der Vorlage zu und nennt Argumente (Gesundheitsschutz, Belastung im Detailhandel, Wert des Sonntags). Ein Brief wurde nicht zugeordnet, die Teilnahme ist aber im Teilnehmerverzeichnis belegt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3838,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 498
+}

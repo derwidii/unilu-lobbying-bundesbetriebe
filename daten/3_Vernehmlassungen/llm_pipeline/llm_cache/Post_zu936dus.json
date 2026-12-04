@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Reziprozität aufnehmen",
+  "neues eigenes Gesetz statt Anpassung",
+  "Regelung unnötig, da öV Vertrieb bereits öffnet"
+ ],
+ "beleg_zitat": "Die öV-Branche (PostAuto, öV-Verbünde, LITRA, engadin mobil, ZVV, tnw, Libero, ZVB, ZSG, VZO, STI, SBW, TPF, SZU VBG, BeoAbo, A-Welle) sowie der VCS fordern in ihren Antworten zu dieser Frage die Schaffung eines neuen Gesetzes.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "PostAuto (Untereinheit der Post) steht im Ergebnisbericht bei Frage 1 bei den zustimmenden, lehnt aber die Zielsetzung des neuen Artikels ab (Nein) und verlangt ein neues Gesetz sowie Reziprozität. Das betrifft ein Kernelement der Vorlage und den Vertrieb von PostAuto, daher grundlegende Vorbehalte.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5145,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 544
+}

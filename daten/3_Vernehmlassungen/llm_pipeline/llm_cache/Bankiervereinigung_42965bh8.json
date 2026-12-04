@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Parallelmeldung an NCSC und FINMA über ein einheitliches Formular",
+  "Meldepflicht nur bei Cyberangriffen mit erheblichem Schadenspotenzial",
+  "Streichung der Strafdrohung in Art. 74h und 74i"
+ ],
+ "beleg_zitat": "Die SBVg unterstützt die Einführung einer Pflicht der Betreiberinnen kritischer Infrastrukturen, Cyberangriffe den Behörden zu melden, unter Vorbehalt nachfolgender Anliegen.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBVg reichte einen eigenen Brief ein, unterstützt die Meldepflicht und die Verankerung des NCSC und beantragt punktuelle Anpassungen (Formular, Schadensschwelle, Streichung der Strafnormen, Berufsgeheimnis). Diese berühren keine Kernelemente der Vorlage und kein Kerngeschäft. Die Bankenaufsicht ist nur über die Meldekoordination mit der FINMA betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6703,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 522
+}

@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "Eher ja",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Forschung und Entwicklung von Impfstoffen als eigenes Handlungsfeld",
+  "Versorgungssicherheit in Vision und Zielen verankern",
+  "Alle Akteure im Gesundheitswesen ins Zentrum der Vision"
+ ],
+ "beleg_zitat": "Economiesuisse und iph schlagen vor, sowohl die Vision als auch die strategischen Ziele mit der Schaffung guter Rahmenbedingungen zur Versorgung mit bestehenden und neuen, innovativen Impfstoffen zu ergänzen.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht ordnet economiesuisse der Kategorie «Eher ja» zu und schreibt ihm mehrere Ergänzungsvorschläge zu. Diese verlangen zusätzliche Handlungsfelder (Forschung, Versorgungssicherheit) und damit mehr als die Vorlage vorsieht (Kriterium c). Ein Brief liegt nicht vor.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4092,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 532
+}

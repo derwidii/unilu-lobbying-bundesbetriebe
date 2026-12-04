@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Verladebeiträge direkt an Verlader, Bemessung nach Ladeeinheit",
+  "Verzicht auf Obergrenze von 8'000 Wagen pro Anschlussgleis",
+  "Investitionsbeiträge auch für Anschlussgleise und unterirdischen Gütertransport"
+ ],
+ "beleg_zitat": "Entsprechend unterstützt economiesuisse die Vernehmlassungsvorlage mehrheitlich.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse unterstützt die Vorlage mehrheitlich und beantragt präzisierende Änderungen bei den Förderinstrumenten. Diese berühren weder ein Kernelement der Vorlage noch Auftrag oder Finanzierung des Verbands. Der Ergebnisbericht bestätigt, dass sie die richtigen Schwerpunkte sieht. Der Brief stammt vom Akteur.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10188,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 466
+}

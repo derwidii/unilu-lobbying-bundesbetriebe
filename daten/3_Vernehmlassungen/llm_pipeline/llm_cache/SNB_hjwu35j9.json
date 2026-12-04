@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "direkt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Die SNB wird im Ergebnisbericht nur als Adressatin von Art. 40d (Überprüfung klimabedingter finanzieller Risiken) erwähnt; andere Teilnehmende äussern sich dazu. Es gibt weder einen eigenen Brief noch Aussagen, die dem Akteur zugeschrieben werden. Die Vorlage betrifft die SNB über Art. 40d direkt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2048,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 333
+}

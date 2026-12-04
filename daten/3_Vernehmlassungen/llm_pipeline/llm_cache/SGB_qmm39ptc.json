@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "befürwortend (unterstützt den Vorentwurf, «unter klaren und gewichtigen Vorbehalten»)",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Journalisten im Zweckartikel (Art. 1) ergänzen",
+  "hälftige, unverzichtbare Beteiligung der Urheber",
+  "Medienförderung und Plattformregulierung separat vorantreiben"
+ ],
+ "beleg_zitat": "Der Schweizerische Gewerkschaftsbund (SGB) erachtet die vorgeschlagene Revision des Urheberrechtsgesetzes grundsätzlich als unterstützenswert.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGB unterstützt die Vorlage und ihre Kernelemente (kollektiver Vergütungsanspruch, hälftige Beteiligung der Urheber). Er beantragt nur punktuelle Änderungen (Zweckartikel, Verordnungsdefinition). Die «vorbehalte» betreffen vor allem flankierende Massnahmen ausserhalb der Vorlage, nicht Kernelemente. Der SGB ist als Gewerkschaftsdachverband nur indirekt betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9589,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 548
+}

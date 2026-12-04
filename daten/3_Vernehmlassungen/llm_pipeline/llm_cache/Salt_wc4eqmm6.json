@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "Vorbehalte",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Garantenpflicht (Art. 4 Abs. 2 Bst. b) streichen",
+  "Replay-TV aus Geltungsbereich ausnehmen (Art. 3, Art. 26)",
+  "Ausschlusskriterien in Art. 4 nicht kumulativ"
+ ],
+ "beleg_zitat": "Die in Art. 4 Abs. 2 Bst. b vorgesehene «Garantenstellung» von denjenigen Abruf- und Fernsehdiensten, welche Inhalte von einem Dritten übernehmen und unverändert anbieten, stellt eine unzulässige Rechtsausweitung dar.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Salt ist als Anbieterin von TV mit Replay und VoD unmittelbar betroffen und stellt materielle Anträge zu ihrem Geschäft (Replay-TV, Garantenpflicht). Der Ergebnisbericht ordnet Salt unter «Vorbehalte» ein; die Anträge betreffen ihr Kerngeschäft, daher grundlegende Vorbehalte.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8110,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 546
+}

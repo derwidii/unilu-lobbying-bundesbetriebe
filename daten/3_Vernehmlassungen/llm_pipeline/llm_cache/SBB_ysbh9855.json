@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Art. 33 MWSTG (Vorsteuerkürzung bei Subventionen) ersatzlos streichen",
+  "Steuerbefreiung für Beförderung an nichtsteuerpflichtige Personen im Ausland beibehalten (Doppelbesteuerung vermeiden)",
+  "Art. 20 soll Art. 20a vorgehen"
+ ],
+ "beleg_zitat": "Diese Doppelbesteuerung ist unbedingt zu vermeiden, was durch unterscheiden zwischen steuerpflichtigen und nichtsteuerpflichtigen Leistungsempfängern erreicht werden kann.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBB begrüsst die Subventionsvermutung und die Ausweitung der Bezugsteuer, beantragt aber punktuelle Änderungen (Streichung Art. 33, Beibehaltung der Steuerbefreiung für Auslandsbeförderungen, Vorrang Art. 20). Diese berühren kein Kernelement der Vorlage und nicht das Kerngeschäft wesentlich; die Vorlage betrifft die SBB als Unternehmen wie viele andere, daher zustimmung_mit_aenderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8229,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 576
+}

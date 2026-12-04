@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Keine Mengenrabatte, transparente Preisbildung bei Systemleistungen",
+  "Einbezug der Anschliesser/privaten Infrastrukturbetreiber bei TVS und Mitwirkung",
+  "Schutz des Güterverkehrs bei Trassenkonflikten (Art. 12b NZV)"
+ ],
+ "beleg_zitat": "economiesuisse kann den Vernehmlassungsvorlagen deshalb nur im Grundsatz zustimmen und spricht sich für wichtige Präzisierungen bzw. Verbesserungen an ausgewählten Stellen in den Verordnungsentwürfen aus.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse hat einen eigenen Brief eingereicht, stimmt nur im Grundsatz zu und verlangt Änderungen bei Systemleistungspreisen (Mengenrabatte, diskriminierungsfreier Zugang im Güterverkehr) sowie bei Mitwirkungsrechten. Der Bericht nennt das Nein bei Frage 3 zu den Systemführerschaften. Dies betrifft ein Kernelement der Vorlage, daher grundlegende Vorbehalte.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9703,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 577
+}

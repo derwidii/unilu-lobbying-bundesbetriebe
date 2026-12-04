@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "stimmen unter Vorbehalten zu (HHV)",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "HHV an gegenseitige Anerkennung mit der EU knüpfen",
+  "LeV-Revision ablehnen (Subsidiarität, Vogelschutzrichtlinie)",
+  "VREG-Revision ablehnen, B2B-Meldepflicht streichen"
+ ],
+ "beleg_zitat": "Darum fordert economiesuisse den Bundesrat auf, diese neue Holzhandelsverordnung an die gegenseitige Anerkennung mit der EU zu knüpfen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse lehnt drei der vier Verordnungsentwürfe (LeV, LRV, VREG) ab und stimmt der HHV nur mit einer Änderung zu. Die Ablehnung ganzer Kernelemente des Pakets, nicht des gesamten Pakets, ergibt grundlegende Vorbehalte. Der Ergebnisbericht nennt für die HHV «Zustimmung unter Vorbehalten».",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7197,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 520
+}

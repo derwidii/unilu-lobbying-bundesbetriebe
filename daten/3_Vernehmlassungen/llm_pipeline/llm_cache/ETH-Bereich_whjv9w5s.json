@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "direkt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Der ETH-Rat steht nur auf der Adressatenliste. Die Ergebnisbericht-Auszüge erwähnen den ETH-Bereich nur als Gegenstand, ohne ihm eigene Aussagen zuzuschreiben. Brief 1 stammt von suisse.ing und Verbänden, Brief 2 von Elternbildung CH, der dritte Brief aus dem Mittelteil von einem anderen Absender; keiner stammt vom ETH-Bereich.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 12159,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 350
+}

@@ -1,0 +1,20 @@
+{
+ "teilnahme": "verzicht",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "wovon 8 (GL, FL, FDK, Grüne Partei der Schweiz, Schweizerischer Arbeitgeberverband, Schweizerischer Städteverband, Städtische Steuerkonferenz, Stiftung für Konsumentenschutz) ausdrücklich auf eine inhaltliche Stellungnahme verzichten",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt den Schweizerischen Arbeitgeberverband ausdrücklich unter den Eingaben, die auf eine inhaltliche Stellungnahme verzichten. Ein Brief liegt nicht vor; das Verzeichnis bestätigt nur den Eingang.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1538,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 411
+}

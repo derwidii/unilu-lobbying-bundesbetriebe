@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Rentenzuschlag solidarisch finanziert beibehalten",
+  "Leistungsniveau trotz Senkung des Umwandlungssatzes halten"
+ ],
+ "beleg_zitat": "Für den SGB stellt die Einführung eines dauerhaften, solidarisch finanzierten Rentenzuschlags das Kernstück des Reformvorschlags dar",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGB mehrere Aussagen zu; er trägt als Sozialpartner den Kompromiss mit und unterstützt die Vorlage, die dessen Vorschlag übernimmt. Es werden keine Änderungsanträge gegenüber der Vorlage genannt. Die Vorlage betrifft den SGB als Sozialpartner nur indirekt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4904,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 433
+}

@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Unterstützung Pufferstreifen (Art. 21)",
+  "Änderung Anh. 4 Ziff. 2.1.1 Düngung unterstützt",
+  "Kritik an Vorschlag bei Zuchtorganisationen-Thema"
+ ],
+ "beleg_zitat": "Fünf Kantone (ZH, BE, FR, GR, VS), KBNL, Eawag, Bio Suisse, SAB, SAV sowie fünf Umweltorganisationen (BirdLife, Greenpeace, ProNatura, Pusch und die Fondation Franz Weber) unterstützen den Vorschlag.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt die Eawag, eine Institution des ETH-Bereichs, mehrfach mit inhaltlichen Aussagen, überwiegend Unterstützung einzelner Bestimmungen (Pufferstreifen, Kleinstrukturen, Saatmischungen, Düngung). Keine Gesamtbeurteilung, aber überwiegend Zustimmung; ein Antrag in einem Verzeichnis deutet auf punktuelle Kritik hin, die das Kerngeschäft nicht berührt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5371,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 586
+}

@@ -1,0 +1,20 @@
+{
+ "teilnahme": "verzicht",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "6 Vernehmlassungsteilnehmende haben explizit ihren Verzicht auf eine Stellungnahme erklärt (Die Mitte, Grüne, die GLP, der Schweizerische Arbeitgeberverband, Treuhand-Suisse und das Bundesgericht)",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt den Schweizerischen Arbeitgeberverband ausdrücklich unter jenen, die auf eine Stellungnahme verzichtet haben. Der Verband steht zwar im Verzeichnis, es liegt aber keine inhaltliche Aussage vor. Die Vorlage betrifft ihn als Verband von Unternehmen nur indirekt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1426,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 422
+}

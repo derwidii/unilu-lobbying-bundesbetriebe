@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "Grundsätzliche Zustimmung in den Begleitschreiben geäussert",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Vollständige Umsetzung Motion Reimann inkl. Wegfall der Gebühren",
+  "Verlängerung der Ausnahmebestimmungen für Fahrzeuge ohne EU-Gesamtgenehmigung",
+  "Gebühr für Papier-CoC unverhältnismässig, kostenlos"
+ ],
+ "beleg_zitat": "Bezüglich der Motion Reimann fordert der sgv jedoch eine vollständige Umsetzung, inklusive des Wegfalls der entsprechenden Gebühren.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der sgv unterstützt die Vorlage im Grundsatz, verlangt aber eine weitergehende Umsetzung der Motion Reimann (Wegfall der Gebühren) und eine Verlängerung der Übergangsfrist, also mehr als die Vorlage (Kriterium c). Der Brief stammt vom sgv, enthält aber am Ende auch fremde Eingabeblätter (ACVS-Verzichte), daher nur teilweise korrekt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10810,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 548
+}

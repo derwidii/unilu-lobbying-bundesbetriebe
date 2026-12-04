@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Quecksilber-Regeln nicht strenger als Minamata-Konvention und EU",
+  "Ausfuhr von recyceltem Quecksilber nicht verbieten",
+  "Längere Übergangsfrist für SCCP"
+ ],
+ "beleg_zitat": "Aus diesen Gründen lehnt economiesuisse über die Minamata-Konvention und die EU-Umsetzung hinausgehende Bestimmungen ab.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "economiesuisse hat einen eigenen Brief eingereicht. Sie stimmt SCCP, Künstlerfarben, Blei und VOCV zu, lehnt aber die Quecksilber-Regelung (Ausfuhrverbot, Batterieverbot), ein Kernelement des Pakets, in der vorliegenden Form ab. Der Brief enthält am Ende einen Text von ECO SWISS, also eines anderen Absenders, daher teilweise korrekte Zuordnung.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9737,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 497
+}

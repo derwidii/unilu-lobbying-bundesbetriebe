@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Medizinische Grundversorgung und Rettung/Sicherheit von Kontingentierung ausnehmen",
+  "Massnahmen in Anhängen 1 und 2 überprüfen (Tourismus vs. Haushalte)",
+  "Vorrang Gesundheitsschutz am Arbeitsplatz"
+ ],
+ "beleg_zitat": "Die sich aus den Verordnungsentwürfen ergebende Kaskade aus unterschiedlichen, zum Ausmass der allenfalls eintretenden Mangellage direkt in Bezug stehenden Bewirtschaftungsmassnahmen ist unserer Meinung nach grundsätzlich sinnvoll.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGB unterstützt die Stossrichtung der Verordnungsentwürfe und verlangt punktuelle Änderungen (Ausnahmen von der Kontingentierung, Überprüfung der Anhänge, Arbeitnehmerschutz). Diese berühren weder ein Kernelement der Vorlage noch Kerngeschäft oder Finanzierung des SGB.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4003,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 543
+}

@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Art. 10 um Sicherheitsberatungen ergänzen",
+  "«privat» vor Fachorganisationen in Art. 10 und 15 streichen",
+  "BFU bei Planung beiziehen"
+ ],
+ "beleg_zitat": "Zudem soll sowohl im Art. 10 als auch im Art. 15 des Veloweggesetzes der Terminus «privat» vor Fachorganisationen gestrichen werden.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Suva beantwortet alle Fragen mit Ja und stellt nur punktuelle Anträge (Sicherheitsberatung, Streichung «privat»), die weder Kernelement der Vorlage noch ihr Kerngeschäft wesentlich berühren. Als Unfallversicherer ist sie vom Veloweggesetz nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2432,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 454
+}

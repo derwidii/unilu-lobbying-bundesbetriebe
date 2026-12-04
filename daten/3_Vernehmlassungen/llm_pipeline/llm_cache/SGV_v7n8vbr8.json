@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Verzicht auf neue Kommission",
+  "Keine Neuregelung der Tarifierung",
+  "Kostenziele präzisieren"
+ ],
+ "beleg_zitat": "Der SGV lehnt den Entwurf ab und weist darauf hin, dass die geplante Änderung nicht nur die Effizienz des Systems gefährde, sondern auch dessen Fähigkeit, sich an die tatsächlichen Bedürfnisse der Be- völkerung anzupassen.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt den SGV unter den Teilnehmenden und schreibt ihm die Ablehnung des Entwurfs zu, insbesondere der neuen Kommission und der Tarifierungsneuregelung. Ein Brief liegt nicht vor.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5107,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 431
+}

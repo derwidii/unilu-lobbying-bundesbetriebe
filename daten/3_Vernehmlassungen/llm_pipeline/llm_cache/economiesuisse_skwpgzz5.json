@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Zuerst solide Grundlagen erarbeiten, dann umsetzen",
+  "Keine Ausdehnung der Vorbildfunktion auf kantonsnahe Betriebe",
+  "Priorisierung wirtschaftlich effizientester Massnahmen, kein zwingend linearer Absenkpfad"
+ ],
+ "beleg_zitat": "Wir sprechen uns dafür aus, dass zunächst vollständige und solide Grundlagen zu erarbeiten sind, bevor die Umsetzung erfolgt.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse hält die Vorlage für zu wenig ausgereift, fordert zuerst solide Grundlagen und bestreitet den Geltungsbereich (Ausdehnung auf kantonsnahe Betriebe als Verstoss gegen das Legalitätsprinzip). Das betrifft Kernelemente der Vorlage (Geltungsbereich, Fahrpläne, Absenkpfad), ohne dass die Vorlage als Ganzes abgelehnt wird. Der Brief stammt vom Akteur selbst.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6074,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 540
+}

@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Taxonomische Anpassungen bei sechs Fisch-Artengruppen",
+  "Gefährdungsstatus der Austropotamobius-Arten verschärfen",
+  "Cobitis taenia als lokal ausgestorben listen"
+ ],
+ "beleg_zitat": "Als Schweizer Wasserforschungsinstitut begrüssen wir die Revision der VBGF mit taxonomischen Anpassungen und der Aktualisierung des Gefährdungsstatus der einheimischen Fisch- und Krebsarten.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Eawag als Institution des ETH-Bereichs begrüsst die Revision und beantragt fachliche, taxonomische Präzisierungen, die weder Kernelement der Vorlage noch Kerngeschäft oder Finanzierung der Eawag berühren. Die VBGF betrifft die Eawag nur als Fachinstitut, daher indirekt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6441,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 487
+}

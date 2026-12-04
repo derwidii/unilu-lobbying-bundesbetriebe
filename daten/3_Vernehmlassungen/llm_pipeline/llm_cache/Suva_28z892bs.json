@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Grundsätzliche Zustimmung",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Kommunikation automatisierter Fahrzeuge mit nicht automatisierten Verkehrsteilnehmenden",
+  "Risiken des automatisierten Fahrens berücksichtigen"
+ ],
+ "beleg_zitat": "Aus Sicht Unfallprävention erachtet es die Suva als wichtig, dass automatisierte Fahrzeuge jederzeit mit Verkehrsteilnehmenden ohne Automatisierung kommunizieren können",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht ordnet die Suva der grundsätzlichen Zustimmung zu und schreibt ihr Bemerkungen zur Unfallprävention und zu Risiken zu. Es sind keine Anträge ersichtlich, die Kernelemente oder das Kerngeschäft der Suva wesentlich berühren; die Suva ist als Unfallversicherer nur indirekt betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4768,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 493
+}

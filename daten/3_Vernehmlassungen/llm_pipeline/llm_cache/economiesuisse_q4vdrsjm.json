@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "Nein mit Vorbehalt",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Flexiblere Planungsgrundsätze",
+  "Verbandsbeschwerderecht ablehnen",
+  "Kostenwahrheit statt Querfinanzierung durch MIV"
+ ],
+ "beleg_zitat": "Insgesamt sind wir der Ansicht, dass der derzeitige Gesetzesentwurf zu wenig flexible Planungsgrundsätze beinhaltet, planerische Inkohärenzen verursacht, verkehrspolitische Konflikte verschärft",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse stimmt einem Veloweggesetz grundsätzlich zu, regt aber eine Überarbeitung an und lehnt Kernelemente (absolute Planungsgrundsätze, Verbandsbeschwerderecht, Subventionen für Fachorganisationen) ab. Der Ergebnisbericht nennt sie uneinheitlich (Nein mit Vorbehalt bzw. Ja mit Präzisierungen), die Anträge berühren jedoch Kernelemente, daher grundlegende Vorbehalte.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9773,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 538
+}

@@ -1,0 +1,25 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Entzugsdauer von zwei Jahren ablehnen",
+  "Keine Erhöhung der Deckungssummen Betriebshaftpflicht"
+ ],
+ "beleg_zitat": "SGV lehnt die vorgeschlagene Regelung mit der Begründung ab, dass eine Entzugsdauer von zwei Jahren zu lange sei und für ein Unternehmen existenzgefährdend sein könne.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGV die Ablehnung der zweijährigen Entzugsdauer und der erhöhten Deckungssummen zu, zwei der Kernelemente der Vorlage. Die Vorlage wird nicht als Ganzes abgelehnt, daher grundlegende Vorbehalte nach Kriterium a.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3364,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 451
+}

@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Ergänzung Abschnitt Arbeitgeber: Impfberatungsangebot sicherstellen",
+  "Information über Kostenübernahme für Impfungen gegen berufsbedingte Risiken"
+ ],
+ "beleg_zitat": "Abschnitt «Arbeitgeber» nach Satz 2 ergänzen: «Sie stellen ein entsprechendes, leicht zugängliches Impfberatungsangebot sicher und informieren über die Übernahme der Kosten für die Beratung und die Impfungen gegen berufsbedingte Risiken durch den Arbeitgeber.» Suva",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt der Suva einen konkreten Ergänzungsantrag zum Abschnitt Arbeitgeber zu; sie steht zudem in der Liste der Organisationen, die sich äusserten. Der Antrag ist punktuell und berührt weder Kernelement noch Kerngeschäft der Suva wesentlich, eine Gesamthaltung ist nicht explizit, aber Stossrichtung wird mitgetragen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2390,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 555
+}

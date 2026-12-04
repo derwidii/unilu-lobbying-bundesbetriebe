@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "lehnen die Totalrevision ab",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "automatische Übernahme aller EU-PSM-Zulassungen",
+  "Gebührenerhöhung ablehnen",
+  "Parallelimporteure an Zulassungskosten beteiligen"
+ ],
+ "beleg_zitat": "Bayer Schweiz, Compo Jardin AG, economiesuisse Omya, Scienceindustries und Syngenta lehnen die geplante Gebührenerhöhung ab.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt economiesuisse in der Aufzählung der Akteure, die die Totalrevision ablehnen, und bei jenen, die die Gebührenerhöhung ablehnen. Ein Brief liegt nicht vor, aber das Verzeichnis bestätigt die Eingabe. Als Wirtschaftsverband ist economiesuisse nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2616,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 457
+}

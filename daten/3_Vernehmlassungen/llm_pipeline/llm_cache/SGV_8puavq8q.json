@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Verzicht auf Steuerdatenerhebung natürlicher Personen",
+  "Ablehnung der ganzen Vorlage",
+  "Falls doch: Datenumfang begrenzen, keine AHV-Nummer, keine zentrale Aufbewahrung"
+ ],
+ "beleg_zitat": "Entsprechend lehnt sie der sgv ab – und damit die ganze Vorlage.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der sgv lehnt die gesamte Verordnung ab, weil die Steuerdatenerhebung keine gesetzliche Grundlage habe; Brief 2 ist seine Vernehmlassungsantwort, Brief 1 ist ein BFS-Begleitschreiben und wurde falsch zugeordnet. Der Ergebnisbericht bestätigt die Ablehnung der Steuerdatenerhebung.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5570,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 442
+}

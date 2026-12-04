@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "begrüssen die Zielsetzungen und die Stossrichtungen des Vorentwurfs",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Meldepflicht auf wirklich kritische Bereiche beschränken (Art. 74b, Art. 74d überarbeiten)",
+  "Strafbestimmungen Art. 74h/74i ablehnen",
+  "keine zusätzlichen Kosten, Regulierungsfolgenabschätzung"
+ ],
+ "beleg_zitat": "Die Liste der Bereiche, welche einer Meldepflicht unterstehen (Art. 74b E-ISG), ist zu breit gefasst.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse hat einen eigenen Brief eingereicht, hat grundsätzlich keine Einwände gegen die Meldepflicht, verlangt aber grundlegende Änderungen am Geltungsbereich (Art. 74b/74d) und lehnt die Strafbestimmungen gänzlich ab, die ein Kernelement des Entwurfs sind. Bei fehlender Nachbesserung droht sie mit Ablehnung. Der Ergebnisbericht zählt sie zu den Befürwortern der Stossrichtung.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10840,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 557
+}

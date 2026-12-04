@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "lehnen die Vorlage ab",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Vorlage vollständig zurückweisen und gemeinsam überarbeiten",
+  "72-Stunden-Autonomie streichen",
+  "Kostenfrage klären, Kompetenz zur Dienstebeschränkung bei den Betreiberinnen"
+ ],
+ "beleg_zitat": "Die Vorlage ist deshalb in ihrer Gesamtheit zurückzuweisen und muss angepasst werden.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Salt reicht eine eigene Stellungnahme ein und verlangt die vollständige Zurückweisung der Vorlage. Der Ergebnisbericht führt Salt unter den Mobilfunkkonzessionärinnen, welche die Vorlage ablehnen. Der Brief stammt von Salt Mobile SA, die Zuordnung stimmt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10238,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 433
+}

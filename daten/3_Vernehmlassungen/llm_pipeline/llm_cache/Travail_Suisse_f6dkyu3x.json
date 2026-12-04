@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "befürwortet das Paket grundsätzlich",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Zustimmung zu den 14 innenpolitischen Lohnschutzmassnahmen zwingend",
+  "Schutzmassnahmen für Beschäftigte im Strombereich",
+  "Dauerhafte Ausgleichsfinanzierung für Hochschulen bei Studiengebühren"
+ ],
+ "beleg_zitat": "Für Travail.Suisse ist eine Zustimmung zu den 14 innenpolitischen Massnahmen, welche von Sozialpartnern, Kantonen und Bundesrat erarbeitet worden sind, zwingend für eine Unterstützung des Stabilisierungsabkommens.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Travail.Suisse unterstützt das Paket grundsätzlich, knüpft die Unterstützung aber ausdrücklich an den Lohnschutz (Massnahme 14) sowie an Schutzmassnahmen im Strombereich und Landverkehr. Das sind Bedingungen, die über die Vorlage hinausgehen und ein Kernelement betreffen. Der Brief stammt vom Akteur selbst.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9751,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 564
+}

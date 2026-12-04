@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "mit der gesamten Vorlage einverstanden",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Kostenanteil der Kantone von 75 auf 90 Prozent erhöhen"
+ ],
+ "beleg_zitat": "Was den pauschalen Anteil der Kantone an den Gesamtkosten betrifft, sprechen wir uns jedoch für eine Erhöhung von den vorgesehenen 75 Prozent auf 90 Prozent aus.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGB begrüsst die Ziele und die pauschale Kostenbeteiligung und beantragt nur eine Anpassung des Kantonsanteils. Dies berührt weder ein Kernelement der Vorlage noch Kerngeschäft oder Finanzierung des SGB; der Bericht nennt ihn als einverstanden.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4330,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 422
+}

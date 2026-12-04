@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Ablehnung der Änderung von Ziffer 2.3.11 Anhang NIV",
+  "Sanierungspflicht für veraltete Anlagen mit langer Frist (15 Jahre)"
+ ],
+ "beleg_zitat": "Antrag: die SBB lehnt die Revision von Ziffer 2.3.11 des Anhangs zur NIV ab.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBB äussert sich nur zu einer einzelnen NIV-Bestimmung (Kontrollintervall) und lehnt diese wegen Mehrkosten von rund 65'000 CHF jährlich ab, ohne die Vorlage als Ganzes oder ein Kernelement infrage zu stellen. Das Kerngeschäft der SBB ist nicht direkt berührt, die Betroffenheit ist als Anlagenbetreiberin indirekt; daher zustimmung_mit_aenderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3811,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 475
+}

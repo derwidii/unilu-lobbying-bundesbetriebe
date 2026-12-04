@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "keine",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Die Schweizerische Gesellschaft für Hotelkredit wird im Fliesstext nicht erwähnt und es liegt kein Brief vor. Die Zeile «SGH SSH» im Anhang ist nur ein Kürzel und nicht eindeutig dem Akteur zuzuordnen, vermutlich ist eine andere Organisation gemeint. Die Vorlage (Offenlegung im Heilmittelgesetz) hat keinen erkennbaren Bezug zum Akteur.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 509,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 354
+}

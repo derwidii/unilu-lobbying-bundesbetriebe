@@ -1,0 +1,25 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "SRG-Angebot und konzessionierte Veranstalter von DNS-Sperre ausnehmen",
+  "gesellschaftliche Relevanz bei Sperrliste berücksichtigen"
+ ],
+ "beleg_zitat": "Zumindest die konzessionierten und der Bekanntmachungspflicht nach Art. 8 des Bundesgesetzes vom 24. März 2006 über Radio und Fernsehen (RTVG) unterliegenden Veranstalter müssen in jedem Fall von einer DNS-Sperre ausgenommen werden.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SRG begrüsst die Stossrichtung, verlangt aber zwingend die Ausnahme ihres Angebots von der DNS-Sperre, was ihren verfassungsrechtlichen Leistungsauftrag (Kerngeschäft) direkt berührt. Brief und Ergebnisbericht stimmen überein.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3110,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 489
+}

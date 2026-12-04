@@ -1,0 +1,25 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Art. 132 Abs. 2 E-ERV ablehnen",
+  "Anschluss an SBVg-Stellungnahme zur Resolvability"
+ ],
+ "beleg_zitat": "UBS, SBVg, CS, PostFinance, ZKB und economiesuisse (PostFinance, ZKB und economie- suisse unter Verweis auf die Ausführungen der SBVg) lehnen die Regelung in Artikel 132 Absatz 2 E-ERV ab.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "PostFinance steht im Verzeichnis der Eingaben und begrüsst die Vorlage im Grundsatz. Sie lehnt aber mit der SBVg die Erweiterung der Bemessungsgrundlage (Art. 132 Abs. 2 E-ERV) ab, was ein Element der Resolvability-Regelungen ist; das wird als Ablehnung eines Kernelements gewertet. Das Material ist knapp, daher mittlere Konfidenz.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4421,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 503
+}

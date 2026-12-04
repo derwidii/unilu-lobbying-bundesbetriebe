@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Aufbau und Verwaltung der Rahmenlehrpläne stärker berücksichtigen",
+  "Stundenzahl für Allgemeinbildung beibehalten",
+  "Status der Nachdiplomstudien überdenken"
+ ],
+ "beleg_zitat": "USS begrüsst die Revisionsvorlage und teilt die gesetzten Ziele.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht führt die USS (französisches Kürzel des SGB) als Teilnehmerin, begrüsst die Vorlage und die Ziele und bringt punktuelle Änderungswünsche vor. Diese betreffen weder Kernelemente noch das Kerngeschäft des SGB, daher zustimmung_mit_aenderungen. Es liegt kein Brief vor.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4239,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 444
+}

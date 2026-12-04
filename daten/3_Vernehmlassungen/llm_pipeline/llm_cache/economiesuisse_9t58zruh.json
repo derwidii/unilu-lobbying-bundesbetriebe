@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Strategische Zwischenziele ergänzen",
+  "Weniger Schwerpunktländer, mehr Gewicht auf Good Governance",
+  "Berufsbildung und Privatsektor stärker gewichten"
+ ],
+ "beleg_zitat": "economiesuisse unterstützt die vier genannten Entwicklungsziele im Grundsatz. Letztere sind jedoch sehr allgemein gehalten, weshalb zusätzlich strategische Zwischenziele nötig sind.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse unterstützt die Ziele und den Ukraine-Betrag, verlangt aber zusätzliche strategische Zwischenziele, Reduktion der Schwerpunktländer, mehr Berufsbildung und eine höhere Gewichtung von Good Governance. Das geht über die Vorlage hinaus (Kriterium c). Die beiden Briefe sind deutsche und französische Fassung derselben Stellungnahme.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 14024,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 497
+}

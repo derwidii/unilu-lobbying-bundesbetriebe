@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "lehnt die Vorlage als Ganzes ab",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Ablehnung des Vorentwurfs",
+  "Parteivereinbarungen nur bei hohen Entgelten (ab 80 % des Höchstbetrags)",
+  "keine wirtschaftliche Abhängigkeit von einem Auftraggeber"
+ ],
+ "beleg_zitat": "Die SUVA lehnt den Vorentwurf ab; im Fall einer Annahme sollten die Parteivereinbarungen nur bei hohen Entgelten angewendet werden dürfen",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt die SUVA unter den Teilnehmenden, die die Vorlage als Ganzes ablehnen, und schreibt ihr zudem einen Eventualantrag zu. Sie steht im Teilnehmerverzeichnis; ein Brief liegt nicht vor.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3735,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 458
+}

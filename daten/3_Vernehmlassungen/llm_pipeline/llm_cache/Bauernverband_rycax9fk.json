@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Beschleunigte Verfahren auch für Geothermie, Solar, Biomasse",
+  "Harmonisierung der Meldeverfahren für Photovoltaik",
+  "Keine Solarpflicht auf Neubauten"
+ ],
+ "beleg_zitat": "L’union suisse des paysans approuve dans la globalité les modifications proposées dans le cadre de la consultation citée en objet en vue d’accélérer les procédures de planification et d’autorisation",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der Schweizer Bauernverband (Brief auf Briefkopf sbv-usp.ch) begrüsst die Vorlage insgesamt und fordert punktuelle Ergänzungen wie die Ausweitung auf weitere Technologien und die Harmonisierung der Meldeverfahren. Die Ablehnung einer Solarpflicht betrifft nicht die Vorlage selbst, daher Zustimmung mit Änderungen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3072,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 479
+}

@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "zustimmend (Wirtschaftsverbände)",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Abschaffung der Unternehmensabgabe"
+ ],
+ "beleg_zitat": "Die gesamtschweizerischen Dachverbände der Wirtschaft wie Economiesuisse und der Schweizerische Gewerbeverband sehen die Revision als Schritt in die richtige Richtung, plädieren jedoch für die Abschaffung der Unternehmensabgabe.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGV zu, die Revision als Schritt in die richtige Richtung zu sehen, aber die Abschaffung der Unternehmensabgabe zu fordern. Das geht deutlich über die Vorlage hinaus (Kriterium c), daher grundlegende Vorbehalte. Kein Brief vorhanden.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2539,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 464
+}

@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Parteiwillen nicht als gleichwertiges Kriterium in Art. 12 ATSG",
+  "Bundesrat muss Beitragsentrichtung durch Vertragspartner regeln (keine Kann-Vorschrift)",
+  "Aufklärungspflicht als Voraussetzung für Gültigkeit des Parteiwillens"
+ ],
+ "beleg_zitat": "Die kritische Hälfte in unserer Mitgliedschaft sorgt sich um einen Einbruch des Sozialversicherungsschutzes und spricht sich gegen den Vorentwurf für ein Bundesgesetz über die Anpassung von Bestimmungen für Selbstständigerwerbende im Sozialversicherungsrecht aus.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SAV äussert sich in einem eigenen Brief. Er unterstützt Modernisierung im Grundsatz, lehnt aber die Gleichwertigkeit des Parteiwillens (Kernelement) grossmehrheitlich ab und verlangt weitergehende Regelungen (Pflicht statt Kann-Vorschrift, Aufklärungspflicht). Die Mitglieder sind gespalten, daher keine Ablehnung als Ganzes.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5057,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 599
+}

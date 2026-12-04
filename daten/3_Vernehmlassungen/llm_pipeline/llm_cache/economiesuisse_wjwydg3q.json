@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "Zustimmung (Vorentwurf 2 und 3); alternative Konzeption",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Abschaffung in einer einzigen Gesetzesvorlage",
+  "Umsatzabgabe auf allen in- und ausländischen Wertschriften aufheben",
+  "Risikobelegenheitsprinzip und Verknüpfung mit Verrechnungssteuerreform"
+ ],
+ "beleg_zitat": "Der Abbau von Stempelabgaben muss im Rahmen einer einzigen Gesetzesvorlage und mit klarem Fokus auf den Steuerstandort beschlossen werden.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse unterstützt den Abbau der Stempelabgaben, verlangt aber eine einzige Vorlage statt der Staffelung in zwei Vorentwürfe sowie weitergehende Abschaffungen (gesamte Umsatzabgabe, Risikobelegenheitsprinzip). Das ist eine grundlegende Änderung am Konzept und mehr als die Vorlage. Der Bericht führt economiesuisse unter Zustimmung, nennt aber auch alternative Konzeption.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9719,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 561
+}

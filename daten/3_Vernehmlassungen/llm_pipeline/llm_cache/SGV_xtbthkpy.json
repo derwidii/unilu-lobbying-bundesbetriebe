@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "stimmen der Genehmigung des Übereinkommens ohne Einwände oder Ergänzungen zu",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Städteverband, Gemeindeverband, Gewerbeverband, KKJPD, KSSD und SVSP stimmen der Genehmigung des Übereinkommens ohne Einwände oder Ergänzungen zu.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt den Gewerbeverband in einer Aufzählung von Akteuren, die der Genehmigung ohne Einwände oder Ergänzungen zustimmen. Ein Brief liegt nicht vor; die Vorlage betrifft den Verband nur indirekt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 938,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 405
+}

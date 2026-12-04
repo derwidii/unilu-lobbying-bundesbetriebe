@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "keine",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Die Bankiervereinigung erscheint nur in einem Anhangsverzeichnis, dessen Überschrift «Anhang: Liste» nicht klar auf Teilnehmende hinweist (vermutlich Adressatenliste). Es gibt keine Erwähnung im Ergebnisbericht und keinen Brief. Die Vorlage (Spitalplanung, Tarife KVG) betrifft den Akteur nicht erkennbar.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 691,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 335
+}

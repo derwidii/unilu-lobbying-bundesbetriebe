@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Verkleinerung der Pflichtteile der Kinder gutgeheissen",
+  "Pflichtteil des Ehegatten nicht in dieser Form verkleinern"
+ ],
+ "beleg_zitat": "",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der SGB steht im Verzeichnis der Eingaben und wird im Ergebnisbericht mehrfach genannt: Er begrüsst die Verkleinerung der Kinderpflichtteile und äussert sich zum Unterhaltsvermächtnis. Die genaue Position zum Ehegattenpflichtteil ist aus den Fussnoten nicht eindeutig ableitbar. Ein Brief liegt nicht vor, die Gesamthaltung bleibt daher unsicher (Zustimmung mit Änderungen angenommen).",
+ "konfidenz": "tief",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5445,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 444
+}

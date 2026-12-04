@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "allgemein negativ zur Vorlage oder explizite Ablehnung des Entwurfs in seiner jetzigen Form (10 Teilnehmende, u.a. SGV)",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Entlastung der KMU von administrativer Last",
+  "Ausschluss von Wirtschaftsberatern und Immobilienmaklern von der SRO-Pflicht",
+  "Klarstellung zur Haftung der Finanzintermediäre"
+ ],
+ "beleg_zitat": "l’usam rejette catégoriquement l’idée d’une obligation d’affiliation à un organisme d’auto- régulation (OAR) pour les conseillers économiques et les courtiers immobiliers",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGV hat einen eigenen Brief eingereicht. Der Ergebnisbericht zählt ihn zu den Teilnehmenden, die den Entwurf allgemein negativ beurteilen oder in der jetzigen Form ablehnen. Der Verband anerkennt die Notwendigkeit der Vorlage im Grundsatz, lehnt aber die SRO-Pflicht für Berater und Makler kategorisch ab und beanstandet die unverhältnismässige Belastung der KMU. Das ist die Ablehnung eines Kernelements und damit grundlegende Vorbehalte, keine Gesamtablehnung.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9637,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 614
+}

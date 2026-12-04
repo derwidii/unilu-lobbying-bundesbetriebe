@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Hinweis in Botschaft: Publizität der IP-Register hat Vorrang"
+ ],
+ "beleg_zitat": "der Botschaft zur Revision des DSG darauf hinzuweisen, dass der Gesetzgeber im Be- reich der Register des Immaterialgüterrechts die Interessenabwägung bereits vorgenommen hat",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem IGE (Fussnote 39) eine Forderung zu, in der Botschaft auf den Vorrang der Registerpublizität hinzuweisen. Das ist ein punktueller, präzisierender Antrag ohne erkennbare Gesamtablehnung. Das Material ist knapp, daher mittlere Konfidenz.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1320,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 432
+}

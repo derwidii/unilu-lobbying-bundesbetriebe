@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "stimmen dem Vorhaben grundsätzlich zu",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Anhörung der Dachverbände der Sozialpartner (Art. 2 Abs. 1)",
+  "Keine Flexibilisierung des Arbeitsgesetzes",
+  "Präzisierung des Schutzes besonders gefährdeter Personen"
+ ],
+ "beleg_zitat": "Travail.Suisse fordert, dass neben den Kantonen auch die Dachverbände der Sozialpartner angehört werden, wenn die Massnahmen die Wirtschaft bzw. die Arbeitswelt betreffen.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht führt Travail.Suisse unter den Organisationen auf, die dem Vorhaben grundsätzlich zustimmen, und schreibt ihr punktuelle Anträge zu (Einbezug der Sozialpartner, ArG nicht flexibilisieren, Präzisierung Schutz gefährdeter Personen). Diese Anträge berühren weder ein Kernelement der Vorlage noch den Auftrag des Akteurs wesentlich, daher Zustimmung mit Änderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5202,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 567
+}

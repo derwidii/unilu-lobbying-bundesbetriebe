@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Der Brief stammt von fünf Professoren (darunter Prof. [Name entfernt], ETH Zürich) und beruht nach eigener Angabe auf rein wissenschaftlichen Überlegungen. Das ist keine Stellungnahme der ETH als Institution. Im Ergebnisbericht wird der ETH-Bereich nicht erwähnt, im Verzeichnis erscheint nur der einzelne Professor.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6680,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 327
+}

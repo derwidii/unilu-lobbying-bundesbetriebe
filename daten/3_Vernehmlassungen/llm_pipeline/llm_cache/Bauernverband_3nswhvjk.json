@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Härtefälle bei Witwen verhindern"
+ ],
+ "beleg_zitat": "Die vorgeschlagenen Anpassungen sind auch aus finanzieller Sicht zur Entlastung der AHV zu begrüssen.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der Brief stammt vom Schweizer Bauernverband und unterstützt die Vorlage. Er erwähnt nur, dass Härtefälle verhindert werden müssen, ohne materiellen Antrag. Der Verband steht auch im Teilnehmerverzeichnis.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1484,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 343
+}

@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Anpassung Fristen/Verfahren einzelner Artikel",
+  "Änderungen bei Art. 15 und weiteren Bestimmungen"
+ ],
+ "beleg_zitat": "",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Swisscom steht im Verzeichnis der Eingaben und wird im Ergebnisbericht in mehreren Fussnoten zu einzelnen Artikeln genannt, ohne Gesamtbeurteilung oder Kernbetroffenheit. Die Anliegen betreffen punktuelle Änderungen, daher zustimmung_mit_aenderungen; als Infrastrukturbetreiberin nur indirekt betroffen.",
+ "konfidenz": "tief",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4522,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 395
+}

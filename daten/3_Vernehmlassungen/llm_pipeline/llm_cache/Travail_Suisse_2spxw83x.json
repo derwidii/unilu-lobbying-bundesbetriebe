@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Die Post AG, SGB/USS, SGV, SAB, SBV-USP, Travail.Suisse, Konsumentenschutz und FRC (8) lehnen die Vorlage ab bzw. fordern ebenfalls die Sistierung",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "eignerpolitisch_organisatorisch",
+ "kernforderungen": [
+  "Sistierung bis Abschluss der Postgesetz-Revision",
+  "Handlungsspielraum der Post erhalten",
+  "Eigenwirtschaftlichkeit und Arbeitsplätze erhalten"
+ ],
+ "beleg_zitat": "Travail.Suisse lehnt die Vorlage ab.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Travail.Suisse hat einen eigenen Brief eingereicht und lehnt die Vorlage als Ganzes ab, ebenso alle drei Kernelemente; sie fordert die Sistierung. Der Ergebnisbericht ordnet sie ebenfalls den Ablehnenden bzw. Sistierungsfordernden zu. Als Dachverband der Arbeitnehmenden ist sie vom Postgesetz nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7624,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 515
+}

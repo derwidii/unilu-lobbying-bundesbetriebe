@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Ausnahme von der (Sofort-)Kontingentierung für unterbrechungsfreie Stromversorgung",
+  "Flugverkehrskontrolle explizit in Ausnahmen der Netzabschaltung aufnehmen",
+  "Referenzmenge Verbrauch über fünf Jahre berechnen"
+ ],
+ "beleg_zitat": "Par conséquent, Skyguide ne peut pas s'engager dans un programme de contingentement.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Skyguide hat einen eigenen Brief eingereicht (Brief 1), der Ergebnisbericht schreibt ihr Anträge zu. Sie verlangt eine Ausnahme von der Kontingentierung, da ihre Flugsicherung ununterbrochen Strom braucht, was ihr Kerngeschäft wesentlich betrifft. Der Brief enthält am Ende offenbar Teile eines anderen Absenders (Telekom-Anträge), daher ist die Zuordnung nur teilweise korrekt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8252,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 519
+}

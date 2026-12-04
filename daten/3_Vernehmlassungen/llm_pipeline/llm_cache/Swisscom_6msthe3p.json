@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Private Wallets im Gesetz (Art. 19) nennen",
+  "Überidentifikation abwehren / Art. 16 präzisieren",
+  "Standardisiertes Identifikationsverfahren für Personen ohne E-ID"
+ ],
+ "beleg_zitat": "Vor diesem Hintergrund begrüsst Swisscom den Vorentwurf grundsätzlich, regt aber an, nachfolgende Punkte in den weiteren Arbeiten zu berücksichtigen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Swisscom (Schweiz) AG begrüsst den Vorentwurf grundsätzlich und bringt punktuelle Anregungen (private Wallets, Art. 16, Art. 3-Kreis, Identifikationsverfahren). Diese berühren weder ein Kernelement der Vorlage noch zwingend das Kerngeschäft oder die Finanzierung, daher Zustimmung mit Änderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8949,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 483
+}

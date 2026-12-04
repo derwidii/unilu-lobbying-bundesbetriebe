@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Anspruch bereits ab 57 Jahren",
+  "Keine Plafonierung der ÜL",
+  "Härtefallregelung und Zuschlag mindestens 25 Prozent"
+ ],
+ "beleg_zitat": "Für SGB und Travail.Suisse sind die Anspruchsvoraussetzungen zu restriktiv ausgestaltet. Sie fordern, dass bereits Personen, die nach dem vollendeten 57. Altersjahr ausgesteuert werden, Anspruch auf eine ÜL haben.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGB Aussagen zu: Er begrüsst die ÜL, verlangt aber eine tiefere Altersgrenze (57 statt 60) und weitere Verbesserungen. Das ist deutlich mehr als die Vorlage, weshalb Kriterium c zutrifft. Als Arbeitnehmerverband ist der SGB direkt an Leistungen für ältere Arbeitslose interessiert, was Kriterium b stützt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4689,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 548
+}

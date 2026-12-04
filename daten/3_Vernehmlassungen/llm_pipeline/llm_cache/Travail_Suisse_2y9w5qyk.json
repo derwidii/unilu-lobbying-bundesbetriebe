@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Zustimmende Gesamtschweizerische Dachverbände der Wirtschaft",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Mit economiesuisse, dem Schweizerischen Gewerkschaftsbund (SGB), dem Schweizerischen Gewerbeverband (SGV) und Travail.Suisse haben vier gesamtschweizerische Dachverbände der Wirtschaft inhaltlich Stellung genommen.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht führt Travail.Suisse als inhaltlich Stellung nehmend auf und ordnet sie den zustimmenden Dachverbänden zu. Ohne Brief und ohne erkennbare Anträge ist Zustimmung die plausible Codierung; als Arbeitnehmerdachverband ist sie nur indirekt betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2656,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 451
+}

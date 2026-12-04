@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "heissen die Vorlage gut",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Risikokriterien nicht als Ausschlusskriterien für Bauvorhaben verwenden"
+ ],
+ "beleg_zitat": "Die SBB begrüsst die vorliegende Änderung von Art. 11a in der Verordnung, insbesondere die frühzeitige Koordination zwischen den Belangen der Raumplanung und der Störfallvorsorge",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBB begrüsst die Änderung von Art. 11a StFV und äussert nur eine präzisierende Bemerkung zu den Triagekriterien. Der Ergebnisbericht führt sie unter denen, die die Vorlage gutheissen. Die Bemerkung berührt kein Kernelement; sie ist eine Präzisierung und kein materieller Antrag zum Kerngeschäft.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3335,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 450
+}

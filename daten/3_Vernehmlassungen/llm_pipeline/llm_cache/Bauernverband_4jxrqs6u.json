@@ -1,0 +1,25 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Ziffer 1.2 Anhang GebV-TVD streichen: Ersatzohrmarken kostenlos",
+  "Unterstützung der Stellungnahme des Schweizer Obstverbands zur Obst- und Beerenobstpflanzgutverordnung"
+ ],
+ "beleg_zitat": "Die meisten landwirtschaftlichen Organisationen, die eine Stellungnahme abgegeben haben, unter- stützen den Schweizerischen Bauernverband in seiner Forderung, die Ziffer 1.2 des Anhangs zu strei- chen.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SBV die Forderung zu, Ziffer 1.2 im Anhang der GebV-TVD zu streichen. Der SBV unterstützt zudem die Stellungnahme des Obstverbands, der eine Beschränkung auf bestimmte Materialkategorien ablehnt. Das betrifft Kosten und Kerngeschäft der Landwirte, daher eher grundlegende Vorbehalte; die Gesamtposition ist aus dem Material nur indirekt erkennbar.",
+ "konfidenz": "tief",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2213,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 569
+}

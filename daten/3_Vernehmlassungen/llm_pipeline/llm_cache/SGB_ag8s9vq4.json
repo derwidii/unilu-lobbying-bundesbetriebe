@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "stimmen dem Vernehmlassungsentwurf zu",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Prüfung der Arbeits- und Lohnbedingungen durch die zuständige Behörde",
+  "Förderung bilateraler/multilateraler Kooperations- und Austauschprogramme (Brain Drain)"
+ ],
+ "beleg_zitat": "Der SGB hält fest, dass sich die Schweiz mit dieser Vorlage weiterhin als Brain-Drain-Profiteurin positioniere.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht führt den SGB unter den Dachverbänden, die dem Entwurf zustimmen, und schreibt ihm Bemerkungen zu Lohnkontrolle und Brain-Drain zu. Diese Anliegen sind ergänzend und berühren weder ein Kernelement der Vorlage noch das Kerngeschäft des SGB wesentlich, daher Zustimmung mit Änderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3333,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 497
+}

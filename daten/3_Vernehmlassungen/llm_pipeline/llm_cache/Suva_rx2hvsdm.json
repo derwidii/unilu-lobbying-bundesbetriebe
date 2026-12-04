@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Pro",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Keine längeren Fristen für bestimmte Transporte (Art. 45a Abs. 3)",
+  "Gleiche Fristen für alle Transporte"
+ ],
+ "beleg_zitat": "Grundsätzlich ist die Suva mit den Änderungen des Strassenverkehrsgesetzes (SVG) einverstanden.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Suva hat einen eigenen Brief eingereicht, unterstützt die Vorlage grundsätzlich und verlangt nur, auf die längeren Fristen für bestimmte Transporte zu verzichten. Das ist ein punktueller Antrag, der weder ein Kernelement der Vorlage noch das Kerngeschäft der Suva betrifft. Der Ergebnisbericht führt sie unter «Pro».",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7180,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 442
+}

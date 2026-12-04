@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Gesellschaftliche Veränderungen auch in Unfall- und Militärversicherung berücksichtigen",
+  "Einheitliche Regelung in den Sozialversicherungen",
+  "Kein Ausbau der Witwerrenten in der UV wegen Prämienerhöhung"
+ ],
+ "beleg_zitat": "Für die SUVA ist unverständlich, weshalb die Überlegungen zu gesellschaftlichen Veränderungen wie die aktive Erwerbsbeteiligung der Frauen und neue Familienmodelle in der Unfall- sowie Militärversicherung keinen Eingang gefunden haben.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt der SUVA Aussagen zu: Sie begrüsst die Gleichstellung im Grundsatz, kritisiert aber die vorgesehene UV-Regelung (zusätzliche Witwerrenten, Komplementärrenten), die zu Prämienerhöhungen und uneinheitlichen Regelungen führt. Das betrifft ihr Kerngeschäft und ihre Finanzierung wesentlich, daher grundlegende Vorbehalte.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3597,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 583
+}

@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Präzisierung unbestimmter Begriffe (nachweislich und ernsthaft) auf Weisungsstufe",
+  "Klare Rollenteilung IV-Stellen und Schulbehörden",
+  "Realer statt ausgeglichener Arbeitsmarkt bei Invaliditätsbemessung"
+ ],
+ "beleg_zitat": "Laut SGB und Travail.Suisse birgt die an sich begrüsste verstärkte Zusammenarbeit zwischen den IV-Stellen und den Schulbehörden auch Gefahren und bedingt klare Rollenteilungen.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt Travail.Suisse mehrere Aussagen zu: grundsätzliche Zustimmung mit Präzisierungswünschen und Einverständnis mit der Regelung auf Verordnungsstufe. Die Anträge sind präzisierend und berühren kein Kerngeschäft des Verbands. Kein Brief vorhanden, daher nur Ergebnisbericht als Quelle.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5257,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 537
+}

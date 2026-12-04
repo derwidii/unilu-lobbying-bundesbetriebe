@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Art. 55a (Filtern von Datenströmen) und Art. 60a ersatzlos streichen",
+  "Umsatzkriterium von 100 Mio. CHF für Einteilung der Mitwirkungspflichtigen streichen",
+  "Übergangsfristen von mindestens 18 Monaten"
+ ],
+ "beleg_zitat": "Der Verordnungsentwurf muss zwingend überarbeitet, gewisse Artikel müssen gestrichen werden.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Salt Mobile SA hat als Mobilnetzbetreiberin eine eigene Stellungnahme eingereicht und ist direkt betroffen. Sie verlangt die ersatzlose Streichung neuer Überwachungsmassnahmen (Art. 55a, 60a) und die Änderung der Einteilungskriterien, also Kernelemente der Vorlage, und betont die Überarbeitung des Entwurfs. Dies entspricht grundlegenden Vorbehalten ohne Ablehnung der Vorlage als Ganzes.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9339,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 537
+}

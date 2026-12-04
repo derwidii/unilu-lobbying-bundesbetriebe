@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Keine Swiss Finishes, EU-Recht übernehmen",
+  "Keine Minimalvergütung bei negativen Preisen",
+  "Beglaubigungspflicht Art. 6 Abs. 2bis VHBT streichen"
+ ],
+ "beleg_zitat": "economiesuisse befürwortet die vorgeschlagenen Verordnungsrevisionen. In Rücksprache mit unseren Mitgliedern sprechen wir uns jedoch für einige gezielte Anpassungen aus",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse befürwortet die Revisionen und verlangt gezielte Anpassungen (EU-Angleichung, Übergangsfristen, Minimalvergütung, Ablehnung der Beglaubigungspflicht). Diese betreffen weder Kernelemente der Vorlage noch Kerngeschäft oder Finanzierung des Verbands, daher zustimmung_mit_aenderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7762,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 485
+}

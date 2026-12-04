@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Bestandesschutz Betriebszeiten Landesflughäfen mit Ergänzung Art. 36abis Abs. 3",
+  "Keine Ausweitung der Aufsichts- und Genehmigungskompetenzen des BAZL",
+  "Engere Formulierung bei Redlichkeitskultur (Art. 237 StGB)"
+ ],
+ "beleg_zitat": "Vor diesem Hintergrund stimmen wir der Revision des Luftfahrtgesetzes grundsätzlich zu.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse stimmt der Revision grundsätzlich zu und verlangt punktuelle Ergänzungen (SIL, Bestandesschutz, Konzessionierung, Just Culture, Aufsicht). Als Wirtschaftsdachverband ist sie nur indirekt betroffen, und die Anträge berühren weder ein Kernelement der Vorlage noch ihr eigenes Kerngeschäft.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 11015,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 483
+}

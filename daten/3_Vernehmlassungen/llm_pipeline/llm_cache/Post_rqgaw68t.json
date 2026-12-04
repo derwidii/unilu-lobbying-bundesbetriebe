@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "stimmen dem Vorhaben grundsätzlich zu",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Art. 7b Covid-19-Verordnung 2 (Grundversorgung) ins Gesetz übernehmen",
+  "Grundlage für Covid-19-Massnahmen im öffentlichen Verkehr",
+  "frühzeitige Information bei justiziellen Massnahmen"
+ ],
+ "beleg_zitat": "Die Schweizerische Post beantragt, im Covid-19-Gesetz eine Grundlage zu schaffen, damit der Bundesrat Covid-19-bedingte Massnahmen im öffentlichen Verkehr erlassen kann.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Post unterstützt das Gesetz im Grundsatz, verlangt aber eine Grundlage für Erleichterungen bei der Grundversorgung (ihr Kerngeschäft/Auftrag) sowie zusätzliche Regelungen zum öffentlichen Verkehr, also deutlich mehr als die Vorlage. Der Ergebnisbericht führt sie unter den grundsätzlich Zustimmenden; nach Codebuch-Definition ergeben sich dennoch grundlegende Vorbehalte (b und c).",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7503,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 588
+}

@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Erweiterte Anrechenbarkeit liquiditätsgenerierender Massnahmen",
+  "Kleineres Ermessen der FINMA bei Zusatzanforderungen",
+  "Auswirkungen auf Leverage Ratio berücksichtigen"
+ ],
+ "beleg_zitat": "Die quantitativen Auswirkungen stossen auf heftige Kritik insbesondere bei allen betroffenen SIBs (Credit Suisse, PostFinance, Raiffeisen, UBS, ZKB)",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "PostFinance (zur Post gehörend) hat laut Ergebnisbericht und Verzeichnis eine Stellungnahme eingereicht. Sie stimmt dem Ziel zu, kritisiert aber die quantitativen Auswirkungen als SIB heftig und verlangt wesentliche Änderungen, die ihr Kerngeschäft und ihre Liquiditätsanforderungen direkt betreffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4587,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 511
+}

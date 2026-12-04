@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Gleiche Anforderungen für Abruf- und Plattformdienste",
+  "Ausnahme von der Alterskontrolle für kostenpflichtige Angebote mit volljährigen Vertragspartnern",
+  "Inkraftsetzung abgestimmt auf die E-ID"
+ ],
+ "beleg_zitat": "Die massiv erhöhten Anforderungen für Abrufdienste im Vergleich zu denjenigen der Plattformdienste sind unverhältnismässig und verstossen nach Ansicht von Sunrise eindeutig und nachweislich gegen den Willen des Gesetzgebers",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Sunrise unterstützt das Anliegen grundsätzlich, kritisiert aber Art. 1 E-JSFVV (Alterskontrolle für Abrufdienste) als unverhältnismässig und verlangt grundlegende Änderungen. Dies betrifft ein Kernelement der Verordnung und das Kerngeschäft von Sunrise als VoD-Anbieterin, daher grundlegende Vorbehalte.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10279,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 546
+}

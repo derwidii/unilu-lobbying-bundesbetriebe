@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Übergangsfrist Einlagensicherung von fünf auf zwei Jahre verkürzen"
+ ],
+ "beleg_zitat": "Teilweise wird beantragt, die Übergangsfrist von fünf auf zwei Jahre zu verkürzen (SP, SGB).",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der SGB hat gemäss Ergebnisbericht eine Stellungnahme eingereicht und begrüsst die Vorlage im Grundsatz, ebenso das Sanierungsrecht und die höhere Systemobergrenze. Sein einziger erkennbarer Antrag ist die kürzere Übergangsfrist, ein punktueller Änderungswunsch. Kein Brief vorhanden.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4699,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 414
+}

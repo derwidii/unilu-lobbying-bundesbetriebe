@@ -1,0 +1,20 @@
+{
+ "teilnahme": "verzicht",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Schweizerische Arbeitgeberverband erscheint in Fussnote 5 des Ergebnisberichts in einer Gruppe (zusammen mit Kantonen GL und SZ, Die Mitte usw.), für die Fussnote 6 festhält, dass ausdrücklich auf eine Stellungnahme verzichtet wurde. Gemäss der Fussnotenstruktur ist dies wahrscheinlich ein Verzicht. Das Verzeichnis im Anhang nennt ihn zwar, ein Brief fehlt aber.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1554,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 377
+}

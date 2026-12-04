@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Mehr Kapazitätsausbau und zusätzliche kantonale Projekte ins STEP aufnehmen",
+  "Zahlungsrahmen um Planungsmittel erhöhen",
+  "Zürcher Oberlandautobahn früher realisieren"
+ ],
+ "beleg_zitat": "Der Schweizerische Gewerbeverband sgv befürwortet die Vorlage.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der sgv befürwortet die Vorlage, verlangt aber deutlich mehr als vorgesehen: zusätzliche Projekte im STEP, frühere Realisierung und einen höheren Zahlungsrahmen für Planungsmittel. Das entspricht Kriterium c. Brief 1 stammt vom sgv, Brief 2 vom kantonalen Gewerbeverband AR, einer rechtlich eigenständigen Organisation und nicht einer Untereinheit des sgv.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10941,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 482
+}

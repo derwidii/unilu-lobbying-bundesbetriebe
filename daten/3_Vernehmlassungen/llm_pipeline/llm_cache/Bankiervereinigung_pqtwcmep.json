@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Verfügungsmacht in Art. 4 GwV beibehalten und präzisieren",
+  "Gewerbsmässigkeitsschwelle auf CHF 5 Mio. anheben",
+  "Abwicklungsfrist auch für DLT-Handelssysteme aufheben"
+ ],
+ "beleg_zitat": "Die Verordnungen sind weitgehend gelungen und praxistauglich gestaltet. Jedoch bestehen noch einige Inkonsistenzen, welche angepasst werden müssen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBVg begrüsst die Mantelverordnung, hält sie für weitgehend gelungen und verlangt präzisierende Änderungen an einzelnen Bestimmungen (GwV, BankV, FinfraV). Diese betreffen weder ein Kernelement der Vorlage noch den gesetzlichen Auftrag oder die Finanzierung der SBVg im Sinne von grundlegenden Vorbehalten.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9014,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 495
+}

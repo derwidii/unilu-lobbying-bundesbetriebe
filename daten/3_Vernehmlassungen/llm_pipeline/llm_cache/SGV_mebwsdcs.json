@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Ablehnung Revision Art. 133 und 135 (amtliche Verteidigung)",
+  "Verzicht auf Änderung von Art. 147/147a",
+  "Ablehnung Einschränkung Strafbefehlsverfahren (Art. 352/352a)"
+ ],
+ "beleg_zitat": "Der Schweizerische Gewerbeverband sgv lehnt jene Änderungsvorschläge ab, die zu einem finan- ziellen, personellen oder administrativen Mehraufwand führen.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der sgv äussert sich in eigenem Brief, begrüsst einzelne Punkte (Art. 78a, 123) und lehnt mehrere Bestimmungen ab, vor allem aus Kosten- und Regelungsdichtegründen. Die Vorlage betrifft ihn nur indirekt; die abgelehnten Punkte sind keine zentralen Kernelemente der Vorlage, daher Zustimmung mit Änderungen. Die Einordnung ist wegen der vielen Ablehnungen etwas unsicher.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4826,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 539
+}

@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Zentralisierung: einzige technische Infrastruktur für die ganze Schweiz",
+  "Anzahl Stammgemeinschaften so tief wie möglich",
+  "Unterscheidung Stammgemeinschaften/Gemeinschaften aufheben"
+ ],
+ "beleg_zitat": "spricht sich nebst CARA4, MDS und KSG auch die Post und Sanela für eine weitergehende Zentralisierung in Form einer einzigen technischen Infrastruktur für die ganze Schweiz aus",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt der Post (mit Sanela) Aussagen zu: Sie begrüsst Opt-out und Anschlusspflicht, fordert aber eine weitergehende Zentralisierung und weniger Stammgemeinschaften, was ein Kernelement der Vorlage und ihr Geschäft als Plattformbetreiberin (EPD) betrifft. Daher grundlegende Vorbehalte, auch wenn die Stossrichtung unterstützt wird.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4667,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 544
+}

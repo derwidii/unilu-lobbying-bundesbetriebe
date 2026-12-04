@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Renten gemäss zeitlicher Beanspruchung durch Kinder sukzessive senken",
+  "Mehr Einsparpotenzial ausschöpfen",
+  "Bessere Abstimmung mit beruflicher Vorsorge"
+ ],
+ "beleg_zitat": "Der SGV beantragt deshalb, dass die Witwen- und Witwerrenten dem Grad der zeitlichen Beanspruchung der Kinder entsprechend sukzessive gesenkt werden.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der SGV steht hinter der Stossrichtung, verlangt aber weitergehende Einsparungen durch sukzessive Rentensenkung (mehr als die Vorlage, Kriterium c) und Nachbesserungen bei der Koordination mit der 2. Säule. Er steht im Teilnehmerverzeichnis; kein Brief vorhanden, Position aus dem Ergebnisbericht.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4198,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 486
+}

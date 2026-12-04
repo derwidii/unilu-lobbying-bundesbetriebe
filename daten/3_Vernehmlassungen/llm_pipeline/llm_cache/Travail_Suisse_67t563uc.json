@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Observationen nur restriktiv, unabhängige Kontrolle, nur öffentlicher Raum",
+  "Keine vorsorgliche Leistungseinstellung ohne aufschiebende Wirkung",
+  "Keine Kostenpflicht im kantonalen Beschwerdeverfahren"
+ ],
+ "beleg_zitat": "Travail.Suisse und Syna äussern sich deshalb aus grundsätzlichen Überlegungen heraus sehr kritisch zur vorliegenden Vorlage und bitten Sie, diese zu überarbeiten.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Travail.Suisse hat einen eigenen Brief eingereicht und lehnt zentrale Elemente der Vorlage (Observationen, vorsorgliche Leistungseinstellung, Kostenpflicht) ab und verlangt Überarbeitung, aber keinen Nichteintretensantrag. Das ist die Ablehnung von Kernelementen, also grundlegende Vorbehalte.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6303,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 507
+}

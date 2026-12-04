@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Ablehnung des Leistungsausbaus",
+  "Keine Verlängerung ohne Nachweis der Erwerbstätigkeit per Arbeitsvertrag"
+ ],
+ "beleg_zitat": "Diesen Leistungsausbau lehnt der Schweizerische Gewerbeverband sgv ab.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der sgv lehnt die Vorlage als Leistungsausbau wegen der Mehrkosten ab; der Ergebnisbericht bestätigt, dass er sich klar dagegen ausspricht. Brief 2 stammt vom sgv, Brief 1 vom Schweizerischen Gemeindeverband (ebenfalls SGV-Kürzel) und ist falsch zugeordnet.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4562,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 407
+}

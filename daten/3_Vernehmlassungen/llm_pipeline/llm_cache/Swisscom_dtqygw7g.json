@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Art. 1 E-JSFVV ändern: Alterskontrolle nur bei ungeeigneten Inhalten",
+  "Keine Regulierung von Abrufdiensten über das Gesetz hinaus",
+  "Ausführungsbestimmungen zur Kostenverteilung (Art. 32 Abs. 2 JSFVG)"
+ ],
+ "beleg_zitat": "Im Ergebnis stellt Swisscom den Antrag, die Anbieterinnen von Abrufdiensten nicht über die gesetzlichen Vorgaben hinaus zu regulieren und sie insbesondere gegenüber den Anbieterinnen von Plattformdiensten nicht zu diskriminieren.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Swisscom (Schweiz) AG äussert sich in einem eigenen Brief. Sie verlangt eine wesentliche Änderung von Art. 1 E-JSFVV, der ihr Geschäft mit Abrufdiensten (blue) direkt betrifft, und schliesst sich asut vollumfänglich an. Die Vorlage lehnt sie nicht als Ganzes ab, daher grundlegende Vorbehalte nach Kriterium b.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6347,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 584
+}

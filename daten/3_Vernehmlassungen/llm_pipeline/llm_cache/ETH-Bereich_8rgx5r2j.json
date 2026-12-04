@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "keine_gesamtbeurteilung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Bundesarchiv-Archivierung von Personendaten der ETH regeln",
+  "Pilotversuche (Art. 28) begrüsst"
+ ],
+ "beleg_zitat": "Ein Teilnehmer471 begrüsst diese Bestimmung, da sie eine grössere Flexibilität für Pilotprojekte biete.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem ETH-Rat mehrere Einzelbemerkungen zu (z.B. Art. 28 begrüsst, Anmerkungen zu Archivierung und Empfehlungen guter Praxis). Eine Gesamtbeurteilung ist im Material nicht erkennbar; es werden keine klaren materiellen Anträge sichtbar. Das Verzeichnis ist nur die Adressatenliste und belegt nichts.",
+ "konfidenz": "tief",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5206,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 461
+}

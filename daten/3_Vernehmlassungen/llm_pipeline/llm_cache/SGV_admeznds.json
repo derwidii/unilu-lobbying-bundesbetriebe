@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Erleichterungen auch für Banken der Kategorie 3",
+  "nationalen Ermessensspielraum konsequent nutzen",
+  "Differenzierung G-SIBs/D-SIBs und Regulierungskosten ausweisen"
+ ],
+ "beleg_zitat": "In der derzeitigen Fassung kann der sgv den vorgeschlagenen Änderungen nicht zustimmen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGV hat einen eigenen Brief eingereicht und lehnt die Vorlage in der jetzigen Fassung ab, akzeptiert sie aber bei kumulativer Erfüllung von Forderungen (Kategorie 3, Ermessensspielraum, Differenzierung bei systemrelevanten Banken). Das ist die Ablehnung von Kernelementen, keine Gesamtablehnung; als KMU-Dachverband ist er nur indirekt betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10506,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 471
+}

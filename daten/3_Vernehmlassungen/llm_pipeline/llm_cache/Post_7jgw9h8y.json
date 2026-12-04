@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Präzisierung Importeur bei Plattform und Versandhändler",
+  "Umsetzung Art. 79a durch BAZG bzw. Abgeltung des Aufwands",
+  "Prüfung auf Vereinbarkeit mit Weltpostvertrag"
+ ],
+ "beleg_zitat": "Der Artikel 79a MWSTG birgt nicht kalkulierbare Kosten- und Haftungsrisiken, welche nicht auf die Post und die übrigen Zollanmelderinnen und Zollanmelder überwälzt werden dürfen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Post äussert sich in eigenem Brief, der Ergebnisbericht schreibt ihr Anträge zu. Sie verlangt, dass Umsetzungshandlungen und Kosten- und Haftungsrisiken der administrativen Massnahmen nicht auf sie überwälzt werden, und eine Überprüfung auf Weltpostvertrag-Konformität. Das berührt ihr Kerngeschäft (Postverzollung) wesentlich. Eine ausdrückliche Gesamtbeurteilung fehlt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8134,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 556
+}

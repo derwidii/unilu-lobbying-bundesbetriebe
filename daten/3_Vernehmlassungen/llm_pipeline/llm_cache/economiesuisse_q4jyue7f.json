@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Kriterium «Qualität der Ausbildung» aufnehmen",
+  "Variante 1 bei Verteilung der Grundbeiträge (30/15 Prozent Forschung)",
+  "Lehre nur Bachelor- und Masterstudierende"
+ ],
+ "beleg_zitat": "Die Qualität ist daher als Kriterium aufzunehmen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse hat einen eigenen Brief eingereicht. Sie bemängelt, dass das Finanzierungsmodell «Masse statt Klasse» belohne, und verlangt die Aufnahme des Qualitätskriteriums. Dies betrifft ein Kernelement des Verteilmodells und bedeutet eine grundlegende Änderung. Die Verordnung betrifft den Verband nur indirekt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5349,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 440
+}

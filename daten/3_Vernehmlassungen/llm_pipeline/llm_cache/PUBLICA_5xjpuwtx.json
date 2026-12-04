@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Vertiefte Prüfung eines generellen Zahlstellenprinzips"
+ ],
+ "beleg_zitat": "Der Wechsel zum Zahlstellenprinzip im Bereich der Zinserträge und damit zur Gleichbehandlung von direkten und indirekten Zinserträgen ist aus unserer Sicht zu begrüssen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "PUBLICA beantwortet alle Fragen zustimmend und begrüsst den Wechsel zum Zahlstellenprinzip sowie die Abschaffung der Umsatzabgabe. Der Wunsch nach vertiefter Prüfung eines generellen Zahlstellenprinzips ist ein Anregungspunkt, kein materieller Antrag. Als Anleger ist PUBLICA nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6376,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 439
+}

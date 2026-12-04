@@ -1,0 +1,25 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "Allgemeine Zustimmung zum Entwurf",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Risikoindikator um weitere Produktarten (11, 14, 17, 20) erweitern",
+  "Ergänzung Art. 2a Abs. 2 Bst. b: ökotoxikologisch basierte Anforderung herleiten bei Überschreitung von 0.1 µg/l"
+ ],
+ "beleg_zitat": "Eawag: Beantragt eine Erweiterung um folgende Produktarten: 11 (Schutzmittel für Flüssigkeiten in Kühl- und Verfahrenssystemen), 14 (Rodentizide), 17 (Fischbekämpfungsmittel) und 20 (Produkte gegen sonstige Wirbeltiere).",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Der Ergebnisbericht ordnet die Eawag der allgemeinen Zustimmung zu und schreibt ihr Anträge zu, etwa die Erweiterung des Risikoindikators um weitere Produktarten und die Ergänzung von Art. 2a. Diese Anträge gehen über die Vorlage hinaus (Kriterium c), daher grundlegende Vorbehalte. Der zugeordnete Brief ist nur die Teilnehmerliste und keine Stellungnahme des Akteurs.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6976,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 624
+}

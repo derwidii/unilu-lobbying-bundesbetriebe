@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "Grundsätzlich für die Revision, lehnt aber den Entwurf ab bzw. fordert Beschränkung auf die vom Parlament definierten Revisionspunkte",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Beschränkung auf Rückweisungsauftrag des Parlaments",
+  "Kein 14-tägiges Widerrufsrecht",
+  "Streichung direktes Forderungsrecht (Art. 60a)"
+ ],
+ "beleg_zitat": "Wir beantragen daher, dass bei der Überarbeitung des Gesetzesentwurfs auf alle Regulierungen verzichtet wird, die über den parlamentarischen Auftrag hinausgehen oder die gar in Widerspruch zu diesem stehen.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der SGV (Gewerbeverband) hat einen eigenen Brief eingereicht (Brief 1) und wird im Ergebnisbericht unter denen genannt, die den Entwurf ablehnen bzw. eine Beschränkung fordern. Er lehnt mehrere Kernelemente ab (Widerrufsrecht, Nachhaftung, direktes Forderungsrecht), unterstützt aber die Revision im Grundsatz. Brief 2 stammt vom Schweizerischen Gemeindeverband und ist falsch zugeordnet.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10649,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 602
+}

@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Grundlegende Korrektur der AP22+, insbesondere Direktzahlungssystem",
+  "Boden- und Pachtrecht (BGBB) nicht öffnen",
+  "Marktentlastungsmassnahmen beibehalten"
+ ],
+ "beleg_zitat": "Die Bauernfamilien fordern vom Bundesrat eine grundlegende Korrektur der im Rahmen der Botschaft zur AP22+ in die Vernehmlassung gegebenen Vorschläge für Gesetzesänderungen.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Briefe stammen von der Junglandwirtekommission des SBV, einer Untereinheit, und dem Fragebogen im Namen des SBV mit der übernommenen SBV-Resolution. Verlangt wird eine grundlegende Korrektur der Vorlage, insbesondere des Direktzahlungssystems (Kernelement) sowie Beibehaltung von Marktmassnahmen, die das Kerngeschäft der Landwirtschaft betreffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7279,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 525
+}

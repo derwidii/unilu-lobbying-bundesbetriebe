@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Implementierungskosten als Kriterium in Art. 1 Abs. 1 streichen",
+  "Angemessenheitsvorbehalt in Art. 2 streichen",
+  "Verzeichnis der Bearbeitungstätigkeiten auch für KMU bezüglich Mitarbeitende"
+ ],
+ "beleg_zitat": "Unter diesem Blickwinkel unterstützt der SGB den Inhalt der vorgeschlagenen Umsetzungsvorlage im Grundsatz, fordert allerdings in einigen Punkten klare Verbesserungen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGB unterstützt die Vorlage im Grundsatz und beantragt punktuelle Änderungen (Art. 1, Art. 2, Art. 26), die weder Kernelement der Vorlage noch sein eigenes Kerngeschäft oder seine Finanzierung betreffen. Der Brief stammt vom SGB; das Verzeichnis bestätigt die Eingabe.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9387,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 508
+}

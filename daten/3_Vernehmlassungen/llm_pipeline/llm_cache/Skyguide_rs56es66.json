@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "direkt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Skyguide wird im Ergebnisbericht-Auszug nur von anderen Teilnehmenden erwähnt (Doppelspurigkeiten bei der Beauftragung von Dritten). Es gibt keinen Brief und keine Aussage, die dem Akteur zugeschrieben wird. Die Vorlage betrifft Skyguide direkt (militärische Flugsicherung, Luftfahrtsicherheit).",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1293,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 329
+}

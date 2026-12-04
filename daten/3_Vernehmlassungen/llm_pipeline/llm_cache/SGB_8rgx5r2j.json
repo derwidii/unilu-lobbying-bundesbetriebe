@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "keine_gesamtbeurteilung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Biometrische Daten als besonders schützenswert einstufen",
+  "Einführung des Begriffs Profiling unterstützt"
+ ],
+ "beleg_zitat": "Nach Meinung einiger Teilnehmer100 sollten all jene biometrischen Daten, die zur Identifikation einer Person beitragen können, als besonders schützenswerte Personendaten gelten.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt den SGB mehrfach bei Aussagen zu einzelnen Bestimmungen (Begriffe, biometrische Daten, Profiling). Eine Gesamtbeurteilung ist im Material nicht erkennbar; das Adressatenverzeichnis belegt allein nichts. Die Codierung bleibt wegen der Unvollständigkeit des Materials unsicher.",
+ "konfidenz": "tief",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5258,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 454
+}

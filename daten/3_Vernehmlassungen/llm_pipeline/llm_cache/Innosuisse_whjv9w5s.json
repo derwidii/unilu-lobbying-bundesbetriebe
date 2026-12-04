@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Reales BFI-Wachstum von mindestens 2.5% jährlich",
+  "Rund 160 Mio. CHF mehr Mittel für Innosuisse",
+  "Kein Verbot von Flagship-Projekten im Energiebereich"
+ ],
+ "beleg_zitat": "Innosuisse benötigt in der Beitragsperiode 2025-2028 insgesamt rund 1'440 Millionen Franken oder rund 160 Millionen Franken mehr als in der Vernehmlassungsvorlage veranschlagt, um das im Jahr 2023 erzielte Förderniveau zu halten.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Innosuisse hat einen eigenen Brief (deutsch und französisch) eingereicht. Sie begrüsst die Priorisierung der kompetitiven Förderung, verlangt aber substanziell mehr Mittel für sich (Finanzierung, Kerngeschäft) und ein höheres Wachstum als vorgesehen. Das trifft die Kriterien b und c. Der zweite Brief ist die französische Fassung; sein gekürzter Teil enthält Kommentare zu sozialen Innovationen, die vermutlich von einem anderen Absender stammen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 15345,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 587
+}

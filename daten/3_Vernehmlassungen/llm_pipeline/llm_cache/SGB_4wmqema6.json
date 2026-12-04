@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Untergrenze technischer Zinssatz nicht unter 2 %",
+  "Kürzung von Leistungen nicht durch Freizügigkeitseinrichtungen",
+  "Keine separate Anlagekategorie Infrastruktur"
+ ],
+ "beleg_zitat": "Unter Berücksichtigung der Statistiken der Vorsorgeeinrichtungen sollte die Untergrenze nach Ansicht des SGB nicht unter 2 %, Travail.Suisse zufolge nicht unter 1,5 % festgesetzt werden.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGB Vorbehalte zu Zinsrahmen, Leistungskürzung und Anlagekategorie zu; er äussert sich nur zu Teilaspekten. Der Zinsrahmen ist ein Kernelement der Vorlage (technischer Zinssatz), daher Einstufung als grundlegende Vorbehalte; die Zuordnung zu b ist als Näherung gewählt, da der Vorbehalt eine zentrale Bestimmung betrifft.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4337,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 561
+}

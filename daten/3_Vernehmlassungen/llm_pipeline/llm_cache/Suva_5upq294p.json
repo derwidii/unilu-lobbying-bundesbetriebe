@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Materielle Stellungnahmen mit Änderungsanträgen",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Klarstellung Art. 11d Abs. 1: Absolventen nur Sicherheitsfachleute",
+  "Fortbildungspflicht für Fachausweis-Inhaber",
+  "Feststellungsverfügungen zur Eignung nicht streichen (ausländische Abschlüsse)"
+ ],
+ "beleg_zitat": "Nach Meinung der Suva schafft die vorgeschlagene Streichung von Feststellungsverfügungen zur Eignung von Spezialisten der Arbeitssicherheit Unklarheiten in Bezug auf Spezialisten mit ausländischer Grund- und Weiterbildung.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Der Ergebnisbericht schreibt der Suva Änderungsanträge zu (Klarstellung Art. 11d, Fortbildungspflicht, Feststellungsverfügungen). Die Stossrichtung wird unterstützt und die Anträge sind präzisierend. Sie berühren weder ein Kernelement der Vorlage noch den Kern des Suva-Auftrags wesentlich. Die zugeordneten Briefe stammen von PS, sgv und SECO, nicht von der Suva.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5627,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 591
+}

@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "institutionelle Anerkennung light für Bezeichnungsrecht HF",
+  "Titelzusatz umkehren zu «Bachelor/Master Professional»",
+  "einheitliche Qualitätskriterien bei NDS/NDK HF"
+ ],
+ "beleg_zitat": "Die Sonderlösung ist deshalb abzulehnen. Stattdessen ist eine Angleichung an das österreichische bzw. deutsche System mit der Verwendung von «Bachelor bzw. Master Professional» erstrebenswert.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der kfmv begrüsst die Massnahmen grundsätzlich, verlangt aber beim Bezeichnungsrecht eine zusätzliche institutionelle Anerkennung (mehr als die Vorlage) und lehnt die vorgesehene Form des Titelzusatzes (Kernelement) ab. Er ist als Bildungsanbieter und Organisation der Arbeitswelt direkt betroffen. Der Brief stammt vom Akteur.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8374,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 529
+}

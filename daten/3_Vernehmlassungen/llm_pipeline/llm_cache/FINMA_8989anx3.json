@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "direkt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Die beiden Briefe stammen von alliancefinance und vom Verband Digitalversicherung Schweiz (VDVS), nicht von der FINMA. Im Ergebnisbericht wird die FINMA nur als Aufsichtsbehörde und Adressatin von Kompetenzen erwähnt, ohne dass ihr Stellungnahmen zugeschrieben werden. Die Vorlage regelt ihre Aufsichtstätigkeit direkt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 13105,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 340
+}

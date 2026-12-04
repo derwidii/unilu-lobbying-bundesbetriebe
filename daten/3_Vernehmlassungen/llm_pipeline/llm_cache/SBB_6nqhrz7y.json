@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Grundsätzliche Zustimmung (Ja / eher Ja)",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Entscheide in Botschaft 2026 nur bei stabilem Angebotskonzept AK35 und positiver NIBA-Bewertung",
+  "Perspektive BAHN 2050 auf mittlere und lange Distanzen sowie Europa ausrichten",
+  "Finanzierung BIF, Substanzerhalt und ERTMS klären"
+ ],
+ "beleg_zitat": "Wir befürworten die vorgeschlagenen Anpassungen an den laufenden Ausbauprogrammen und ZEB, inkl. der Änderungen der einschlägigen Bundesbeschlüsse.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 2 stammt von der SBB AG (Konzernleitung), Brief 1 vom Kanton Obwalden und ist falsch zugeordnet. Die SBB befürwortet die Anpassungen und wird im Ergebnisbericht unter grundsätzlicher Zustimmung geführt. Ihre Anträge (Bedingungen für Botschaft 2026, Präzisierungen zu BAHN 2050, Finanzierungshinweise) sind eher präzisierend und stellen keine Vorlagenelemente grundlegend in Frage.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 15429,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 584
+}

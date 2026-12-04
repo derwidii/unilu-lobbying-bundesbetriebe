@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Arbeitgeberverband erscheint im Ergebnisbericht nur in einer Fussnote, die vermutlich die Eingabeliste betrifft, und im Verzeichnis der zugriffsberechtigten Behörden/Organisationen, das keine Teilnahme belegt. Es gibt keinen Brief und keine zugeschriebene inhaltliche Aussage. Die Fussnote 4 nennt den Verband neben Kanton Schwyz, vermutlich als Verzichtende oder Nicht-Teilnehmende, ohne Inhalt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1530,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 379
+}

@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Kapazitäten der ZSO bei Unterbestand aufstocken"
+ ],
+ "beleg_zitat": "Die angedachte Vorlage wird vom SAV als positiv und zielführend beurteilt.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SAV hat einen eigenen Brief eingereicht, befürwortet die Ausweitung der Schutzdienstpflicht und die Zivildienstverpflichtung und ist mit den weiteren Änderungen einverstanden. Er stellt keine materiellen Anträge, nur eine Anmerkung zur Aufstockung der Kapazitäten und zum Arbeitskräftemangel.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6775,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 374
+}

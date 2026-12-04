@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Kein Eintritt von PostFinance in den Kredit- und Hypothekenmarkt",
+  "Grundversorgung an veränderte Kundenbedürfnisse anpassen",
+  "PostFinance enger an die Post binden oder liquidieren"
+ ],
+ "beleg_zitat": "Für den SGV zeigt allein das Aufbringen des Themas durch den Bundesrat, dass das Anliegen der Vorlage weder gerechtfertigt noch realistisch sei.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt den SGV unter jenen, die den Eintritt von PostFinance in den Kredit- und Hypothekenmarkt als problematisch ablehnen, und hält fest, das Anliegen der Vorlage sei für ihn weder gerechtfertigt noch realistisch. Er lehnt auch die Klimavorgaben ab und fordert Liquidation oder engere Bindung an die Post. Das ergibt eine Ablehnung der Vorlage als Ganzes. Der SGV ist als Dachverband der KMU nur indirekt betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4754,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 533
+}

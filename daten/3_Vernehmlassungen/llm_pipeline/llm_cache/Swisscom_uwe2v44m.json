@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Institutionenreform (Trennung Untersuchung/Entscheid)",
+  "Art. 5 KG: Umsetzung Motion Français nicht im Sinne des Motionärs",
+  "Sanktionsbefreiung im Widerspruchsverfahren, Evaluation ohne WEKO"
+ ],
+ "beleg_zitat": "Swisscom vermisst in dieser Teilrevision eine Reform der Wettbewerbsbehörden, welche die Untersuchungsfunktion klar von der Entscheidfunktion trennt.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Swisscom hat einen eigenen Brief eingereicht und wird im Ergebnisbericht mehrfach genannt. Sie steht der Vorlage im Übrigen neutral gegenüber, verlangt aber eine Institutionenreform (deutlich mehr als die Vorlage) und kritisiert die Umsetzung von Art. 5 KG als Kernelement. Daher grundlegende Vorbehalte.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10329,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 508
+}

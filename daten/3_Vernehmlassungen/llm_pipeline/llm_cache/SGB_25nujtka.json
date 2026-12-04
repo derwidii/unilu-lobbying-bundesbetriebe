@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Wegentschädigung Physiotherapie auch in Pflegeheimen",
+  "Versorgungssicherheit und Behandlungsqualität gewährleisten"
+ ],
+ "beleg_zitat": "Der SGB unterstützt den Eingriff des Bundesrates in die Tarifstruktur TARMED.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGB unterstützt die Verordnungsänderung ausdrücklich und verlangt nur eine punktuelle Ergänzung (Wegentschädigung in Pflegeheimen) sowie die Beachtung der Versorgungssicherheit. Kernelemente oder sein Kerngeschäft sind nicht betroffen. Der Brief stammt vom SGB.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6477,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 403
+}

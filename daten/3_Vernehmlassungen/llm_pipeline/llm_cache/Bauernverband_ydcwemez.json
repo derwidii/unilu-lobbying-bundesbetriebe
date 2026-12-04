@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "keine_gesamtbeurteilung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Ausnahme für Beleuchtung in Tierhaltungsräumen"
+ ],
+ "beleg_zitat": "Die Verbände im Landwirtschaftsbereich (darunter der Schweizer Bauernverband) merken an, dass das Verbot der Beleuchtung in Räumen, in denen sich keine Personen aufhalten, auch Räume mit Tieren betreffen könnte.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SBV zusammen mit anderen Landwirtschaftsverbänden eine Anmerkung zum Beleuchtungsverbot zu. Es wird keine Gesamthaltung geäussert, nur ein Hinweis auf einen Einzelpunkt; ein formeller Antrag fehlt, daher keine Gesamtbeurteilung.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1380,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 457
+}

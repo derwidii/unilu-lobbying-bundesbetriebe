@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "direkt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Akteur erscheint nur in einem Verzeichnis der anerkannten Zuchtorganisationen (c/o Schweizerischer Bauernverband), das keine Teilnahme am Vernehmlassungsverfahren belegt. Weder im Ergebnisbericht noch in Briefen finden sich Aussagen des SBV; die Vorlage betrifft die Landwirtschaft und damit den SBV direkt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 497,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 328
+}

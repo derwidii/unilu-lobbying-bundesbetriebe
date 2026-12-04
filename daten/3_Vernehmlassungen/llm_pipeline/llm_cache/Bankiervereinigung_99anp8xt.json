@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Verzicht auf Malus-System statt Eigenmittel-Rabattierung (Resolvability)",
+  "SNB als Drittverwahrungsstelle für Banken aller Kategorien",
+  "Anpassung Art. 47f ERV zu Ausschüttungen bei Kantonalbanken"
+ ],
+ "beleg_zitat": "Für den vorgesehenen Ersatz der bisherigen Eigenmittel-Rabattierung durch ein «Malus-System» fehlt die gesetzliche Grundlage.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBVg unterstützt die Änderung grundsätzlich, lehnt aber das Malus-System bei der Resolvability (ein Kernelement der Vorlage) als gesetzwidrig ab und verlangt zusätzlich eine SNB-Hinterlegungslösung für alle Banken. Damit treffen die Kriterien a und c zu. Der Ergebnisbericht nennt keine ausdrückliche Kategorie.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10701,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 508
+}

@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Weiterentwicklung der LSE-Tabellen, Beibehaltung des leidensbedingten Abzugs",
+  "Keine Kürzung der Finanzhilfen an die private Invalidenhilfe",
+  "Nachtzuschläge/Modell-NAV beim Assistenzbeitrag garantieren"
+ ],
+ "beleg_zitat": "Schliesslich lehnt der SGB die Abschaffung des leidensbedingten Abzugs ab, solange den spezifischen Anforderungen beim Invalideneinkommen nicht Rechnung getragen wird.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGB hat einen eigenen Brief eingereicht. Er begrüsst viele Neuerungen, lehnt aber die Abschaffung des leidensbedingten Abzugs und die Kürzung der Finanzhilfen dezidiert ab und verlangt mehr beim Assistenzbeitrag und bei den Gutachten. Das sind Vorbehalte zu Kernelementen der Vorlage sowie Forderungen, die über die Vorlage hinausgehen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8955,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 556
+}

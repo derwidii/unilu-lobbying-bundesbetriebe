@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Klärung Zuständigkeiten Bund/Kantone bei Wildtierkorridoren",
+  "Klärung Kostenbeteiligung und Finanzierungsmodalitäten der Infrastrukturbetreiberinnen",
+  "Vollzugshilfe BAFU/BAV/SBB"
+ ],
+ "beleg_zitat": "Die SBB begrüsst die Bestrebungen des Bundes und der Kantone, einen angemessenen Ausgleich zwischen dem Schutz geschützter Tierarten und den Bedürfnissen der Verkehrsinfrastruktur zu erzielen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBB begrüsst die Stossrichtung und bittet nur um Klärungen zu Zuständigkeiten und Finanzierung bei Wildtierkorridoren und Biberschäden sowie um eine Vollzugshilfe. Es sind keine Kernelemente der Vorlage oder ihr Kerngeschäft wesentlich berührt, daher zustimmung_mit_aenderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4348,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 518
+}

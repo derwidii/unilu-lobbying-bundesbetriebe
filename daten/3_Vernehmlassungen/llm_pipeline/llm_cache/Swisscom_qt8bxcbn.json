@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Vertraulichkeitsstufe nicht im Dokument führen",
+  "Feld «Autor» präzisieren",
+  "qualifizierte elektronische Signatur für eRezept als Option"
+ ],
+ "beleg_zitat": "Die Swisscom weist darauf hin, dass ein On‐Demand‐Dokument eine höhere Komplexität darstellt und in der Praxis höhere Risiken als ein persistiertes Dokument birgt, welches die aktuelle Medikationsübersicht enthält.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt Swisscom mehrere technische Anträge zu den Austauschformaten zu, und sie steht im Teilnehmerverzeichnis. Die Anträge sind punktuell und technisch, berühren aber kein Kernelement der Vorlage; keine Gesamtablehnung erkennbar. Swisscom ist als EPD-Plattformanbieter nur indirekt betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3057,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 498
+}

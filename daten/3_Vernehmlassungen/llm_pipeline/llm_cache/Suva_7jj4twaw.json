@@ -1,0 +1,20 @@
+{
+ "teilnahme": "verzicht",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Expliziter Verzicht auf eine Stellungnahme",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "Expliziter Verzicht auf eine Stellungnahme Wer SZ; IVA; SUVA; SVA; Aqua Suisse",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht listet die SUVA unter 'Expliziter Verzicht auf eine Stellungnahme'. Sie steht zwar im Teilnehmerverzeichnis, hat sich aber inhaltlich nicht geäussert. Die Vorlage betrifft sie nur als Arbeitgeberin bzw. Versicherin, also indirekt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1431,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 383
+}

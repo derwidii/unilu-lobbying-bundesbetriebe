@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "weitgehende Zustimmung",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Der SGB unterstützt die mit dieser Vorlage vorgeschlagenen Anpassungen des Eisenbahngesetzes sowie der entsprechenden Verordnungen zur Umsetzung der technischen Säule des 4. Eisenbahnpakets der Europäischen Union",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 2 stammt vom SGB und unterstützt die Vorlage ohne materielle Anträge; die Kritik am Marktpfeiler betrifft nicht diese Vorlage. Brief 1 ist vom Kanton Zürich und erwähnt den SGB nur in einer Verzeichnisliste. Der Ergebnisbericht ordnet den SGB der «weitgehenden Zustimmung» zu.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5478,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 437
+}

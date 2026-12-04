@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Gleichbehandlung aller Akteure der Logistikkette",
+  "Einbezug privater Güterbahnen, Terminalbetreiber und Strassentransporteure"
+ ],
+ "beleg_zitat": "fordert eine Gleichbehandlung aller Akteure der Logistikkette und lehnt demzufolge die Vorlage in der vorliegenden Form ab.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 2 stammt vom sgv und lehnt die Vorlage in der vorliegenden Form ab, weil keine Gleichbehandlung der Logistikkette bestehe. Brief 1 ist die SVP-Stellungnahme und erwähnt den sgv nur in einer Liste, die Zuordnung ist daher nur teilweise korrekt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5478,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 416
+}

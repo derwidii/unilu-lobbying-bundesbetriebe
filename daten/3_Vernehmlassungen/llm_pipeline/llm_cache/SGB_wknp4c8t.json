@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Investitionsbeitrag Wasserkraft möglichst knapp bemessen"
+ ],
+ "beleg_zitat": "Der Schweizerische Gewerkschaftsbund (SGB) kann der vorgeschlagenen Änderungen der Energieeffizienzverordnung (EnEV), der Energieförderungsverordnung (EnFV), der Verordnung über den Herkunftsnachweis und die Stromkennzeichnung (HKSV)",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGB stimmt allen vier Verordnungsänderungen zu und äussert nur die Bemerkung, der neue Investitionsbeitrag sei möglichst knapp zu bemessen. Das ist kein materieller Antrag, der ein Kernelement berührt, daher Zustimmung.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5499,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 425
+}

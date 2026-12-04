@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Gesammelte menschliche Ausscheidungen als biogene Abfälle in Art. 14 Abs. 1 VVEA aufnehmen"
+ ],
+ "beleg_zitat": "Ergänzung, dass gesammelte menschliche Ausscheidungen als biogene Abfälle gelten (Eawag, VaLoo)",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt der Eawag (Institution des ETH-Bereichs) eine Befürwortung von Art. 14 Abs. 1 VVEA mit Anpassungsbedarf zu. Der Antrag ist punktuell und berührt weder ein Kernelement noch das Kerngeschäft des ETH-Bereichs wesentlich.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3920,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 428
+}

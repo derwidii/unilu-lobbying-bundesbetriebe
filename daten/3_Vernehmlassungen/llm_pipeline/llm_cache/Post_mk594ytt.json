@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "Unterstützung (mit Anpassungsvorschlägen)",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Verzicht auf gesamtschweizerische Limite von 10%",
+  "Kriterien zur Anpassung der Limiten präzisieren",
+  "Ausnahmen bei Offenlegung des Quellcodes in VEleS aufnehmen"
+ ],
+ "beleg_zitat": "Wir schlagen vor, auf die gesamtschweizerische Limite von 10% zu verzichten.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Post unterstützt als Systemanbieterin die Stossrichtung, verlangt aber den Verzicht auf die nationale Limitierung des Elektorats und Änderungen bei der Offenlegung des Quellcodes. Diese Anträge betreffen ihr Kerngeschäft als E-Voting-Anbieterin und gehen über die Vorlage hinaus, daher grundlegende Vorbehalte, obwohl der Ergebnisbericht sie unter Unterstützung führt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10884,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 519
+}

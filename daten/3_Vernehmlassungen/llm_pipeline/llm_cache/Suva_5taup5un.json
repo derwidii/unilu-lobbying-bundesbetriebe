@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Art. 4a: Geschlechterverteilung in Bezug zur Grundgesamtheit setzen",
+  "Art. 32a Abs. 2 HFV: Erinnerungspflicht nur bei bestehenden Patienten- und Versicherungsbeziehungen"
+ ],
+ "beleg_zitat": "Grundsätzlich begrüssen wir, dass mit der Teilrevision des Ausführungsrechts des HFG das Recht auf Selbstbestimmung von Personen, die an Humanforschungsprojekten teilnehmen, gestärkt werden soll.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Suva begrüsst die Stossrichtung und beantragt punktuelle Anpassungen zu Art. 4a KlinV und Art. 32a HFV zur Entlastung bei administrativem Aufwand. Diese berühren weder ein Kernelement der Vorlage noch das Kerngeschäft der Suva (Unfallversicherung) wesentlich; daher zustimmung_mit_aenderungen. Die Suva ist als Forschungsakteur (Rehakliniken) vom HFG-Ausführungsrecht direkt betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8956,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 565
+}

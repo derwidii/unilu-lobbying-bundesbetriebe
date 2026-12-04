@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "direkt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Wir verstehen und begrüssen die vorgeschlagenen Anpassungen und Streichungen allesamt.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Identitas AG hat einen eigenen Brief eingereicht, begrüsst alle Anpassungen und stellt keine materiellen Anträge; sie prüft lediglich den internen Anpassungsbedarf der TVD. Der angehängte Teil der Koordinationsstelle Aquakultur ist ein separates Formular, ändert aber nichts an der Zuordnung des Identitas-Briefs.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1886,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 362
+}

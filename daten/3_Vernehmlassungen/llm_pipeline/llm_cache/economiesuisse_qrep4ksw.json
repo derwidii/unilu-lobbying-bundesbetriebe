@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Unterstützung E-Voting, Ablehnung Vorlage",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Ablehnung der Überführung in den ordentlichen Betrieb zum jetzigen Zeitpunkt",
+  "Grundsatzdiskussion zu Volksrechten im digitalen Kontext",
+  "E-ID und digitale Verwaltung priorisieren"
+ ],
+ "beleg_zitat": "Ungeachtet der Wichtigkeit einer öffentlichen Verwaltung, die sich konsequent und «end-to-end» digitalisiert, ist die vorliegende Vorlage zum E-Voting zum jetzigen Zeitpunkt daher abzulehnen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse lehnt die Vorlage im eigenen Brief und laut Ergebnisbericht als Ganzes zum jetzigen Zeitpunkt ab, unterstützt aber E-Government generell. Als Wirtschaftsverband ist sie von der Vorlage nur indirekt betroffen; der Brief stammt klar vom Akteur.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7206,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 512
+}

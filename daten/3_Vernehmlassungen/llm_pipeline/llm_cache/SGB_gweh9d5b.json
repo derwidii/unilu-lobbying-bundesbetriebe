@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "Vorbehalte",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Sektorspezifische Datenbankarchitektur bzw. Identifikatoren prüfen",
+  "Bewilligungsverfahren einführen",
+  "Spezialgesetzliche Grundlage für paritätische Kontrollorgane"
+ ],
+ "beleg_zitat": "Der SGB hat Vorbehalte gegenüber der vorgeschlagenen Gesetzesänderung und regt an, die im Erläuternden Bericht explizit verworfene Alternative der sektorspezifischen Neuordnung der Datenbankarchitektur eingehender zu prüfen",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGB Vorbehalte zu: Er verlangt eine Prüfung der sektorspezifischen Datenbankarchitektur, ein Bewilligungsverfahren, ein vorgängiges Sicherheitskonzept und Rechtsgrundlagen für Kontrollorgane. Dies geht über die Vorlage hinaus und betrifft ein Kernelement der Vorlage, nämlich die systematische Verwendung der AHVN auf Basis der heutigen Architektur.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3398,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 579
+}

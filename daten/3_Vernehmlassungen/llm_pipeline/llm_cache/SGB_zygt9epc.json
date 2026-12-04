@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Betreiber tragen auch ausserhalb 50 km alle Kosten der Jodtabletten-Verteilung",
+  "Vorverteilung der Jodtabletten an die gesamte Schweizer Bevölkerung",
+  "Gesamte Notfallschutzkosten durch KKW-Betreiber"
+ ],
+ "beleg_zitat": "Daher unterstützen wir die Forderung nach einer Verteilung von Jodtabletten an die gesamte Schweizer Bevölkerung.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der SGB unterstützt die Stossrichtung, verlangt aber deutlich mehr als die Vorlage: volle Kostentragung durch die Betreiber auch ausserhalb von 50 km sowie Vorverteilung an die gesamte Bevölkerung (Kriterium c). Der Brief enthält zusätzlich eine Stellungnahme des Kantons Bern, die nicht vom SGB stammt; der SGB-Teil ist korrekt zugeordnet.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5754,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 521
+}

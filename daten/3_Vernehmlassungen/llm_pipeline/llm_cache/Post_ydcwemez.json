@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Best-Effort-Klausel für Grundversorgung bei Kontingentierung",
+  "Ausnahme der kritischen Post-Infrastruktur von Netzabschaltungen",
+  "Mindestöffnungszeit für Filialen bei reduzierten Ladenöffnungszeiten"
+ ],
+ "beleg_zitat": "Deshalb braucht die Post eine Lockerung der gesetzlichen Vorgaben zur Grundversorgung.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Post begrüsst die Vorbereitungen und die Kaskadierung im Grundsatz, verlangt aber wesentliche Ausnahmen und eine Best-Effort-Klausel, die ihren gesetzlichen Grundversorgungsauftrag direkt betreffen. Das entspricht Kriterium b. Der Brief stammt von der Post AG und der Ergebnisbericht bestätigt die Anträge.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9949,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 482
+}

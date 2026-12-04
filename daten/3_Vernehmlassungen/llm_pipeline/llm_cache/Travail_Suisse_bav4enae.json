@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Obergrenze für Repo-Geschäfte zur Währungsabsicherung auf 3 Prozent des Vorsorgevermögens senken"
+ ],
+ "beleg_zitat": "Travail.Suisse fordert deshalb eine Absenkung der Obergrenze auf 3 Prozent des Vorsorgevermögens, um die Risiken von Repo-Geschäften weiter zu reduzieren.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Travail.Suisse hat einen eigenen Brief eingereicht und unterstützt die Änderungen ausdrücklich. Es verlangt nur eine punktuelle Anpassung (Obergrenze 3 %), die weder ein Kernelement der Vorlage noch das eigene Kerngeschäft berührt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7966,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 429
+}

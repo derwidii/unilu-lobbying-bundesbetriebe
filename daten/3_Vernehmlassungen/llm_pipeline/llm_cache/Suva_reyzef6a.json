@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Einverständnis mit den Änderungen",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "direkt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Die Suva begrüsst, dass die Liste der Berufskrankheiten mit der Aktuali- sierung auf den neusten wissenschaftlichen Stand gebracht wurde.",
+ "quelle": "beide",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht führt die Suva unter «Einverständnis mit den Änderungen» auf, sie begrüsst die Verordnungsänderung ohne Bemerkungen. Ein Verzeichniseintrag bestätigt die Zustimmung; es werden keine Anträge gestellt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3099,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 364
+}

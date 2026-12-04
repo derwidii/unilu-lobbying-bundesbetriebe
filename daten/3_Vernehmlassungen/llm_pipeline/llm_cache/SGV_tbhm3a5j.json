@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Art. 160a Abs. 2-4 ersatzlos streichen",
+  "Vereinfachtes Verfahren ohne erneute Beurteilung (Art. 160b)",
+  "Frist 90 statt 30 Tage für Meldungen"
+ ],
+ "beleg_zitat": "Ersatzlos zu streichen, ansonsten gibt es immer einen Grund, dass Produkte, die in der EU genehmigt sind, in der Schweiz nicht genehmigt werden.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der sgv begrüsst die Stossrichtung, verlangt aber die ersatzlose Streichung der Schweizer Vorbehaltsklauseln (Art. 160a Abs. 2-4) und ein echtes vereinfachtes Verfahren ohne Neubeurteilung. Das betrifft Kernelemente der Vorlage und geht über sie hinaus, daher grundlegende Vorbehalte. Der Brief stammt vom sgv.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9982,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 511
+}

@@ -1,0 +1,20 @@
+{
+ "teilnahme": "verzicht",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Verzicht",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Im Verzeichnis der Adressaten des Ergebnisberichts steht die SNB in der Spalte ohne eingegangene Stellungnahme (Bindestrich); die Spalte «Verzicht» folgt erst danach bei den Steuerexperten. Die Zuordnung ist wegen der Tabellenstruktur unsicher, die SNB wird aber am ehesten als nicht eingegangen geführt. Ein Brief liegt nicht vor.",
+ "konfidenz": "tief",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1302,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 347
+}

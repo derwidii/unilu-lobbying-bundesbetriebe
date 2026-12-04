@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Zwei weitere Stufen von 150 und 180 Tagen prüfen"
+ ],
+ "beleg_zitat": "Der SSV und der SGV begrüssen die Vorlage auch als einfach und pragmatisch. Auch sie regen an, zwei weitere Stufen von 150 und 180 Tagen einzuführen.",
+ "quelle": "beide",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGV (zusammen mit dem SSV) eine Befürwortung der Vorlage zu, mit der Anregung zweier weiterer Stufen. Dies ist ein punktueller Ausbau, der weder Kernelement noch Kerngeschäft des Verbands berührt; der SGV steht zudem im Teilnehmerverzeichnis.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3110,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 420
+}

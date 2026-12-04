@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "keine_gesamtbeurteilung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Genauere Definition der Kompetenzen im Bereich Wirtschaft"
+ ],
+ "beleg_zitat": "kfmv verlangt eine genauere Definition der Kompetenzen im Bereich Wirtschaft.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem kfmv einen konkreten Antrag zu einzelnen Abschnitten zu. Eine Gesamtbeurteilung ist im Material nicht erkennbar. Der Antrag ist ein präzisierender Punkt, doch gilt ein materieller Antrag formal als mindestens zustimmung_mit_aenderungen; mangels erkennbarer Haltung bleibt die Einordnung unsicher.",
+ "konfidenz": "tief",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1501,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 419
+}

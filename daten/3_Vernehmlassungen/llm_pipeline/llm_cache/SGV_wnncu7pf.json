@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Stabilisierungsziel statt 101% auf 102% (Entwicklungsspielraum plus 2%)",
+  "Geltungsbereich Art. 25a Abs. 2 auf ganzjährig bewirtschaftete Landwirtschaftszone beschränken",
+  "Energieanlagen vom Stabilisierungsziel ausnehmen"
+ ],
+ "beleg_zitat": "Der sgv lehnt dieses Stabilisierungsziel von 101 Prozent ab.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 2 stammt vom Schweizerischen Gewerbeverband, Brief 1 vom Gemeindeverband (SGV) und ist falsch zugeordnet. Der sgv nimmt differenziert Stellung, unterstützt die Stossrichtung bei erneuerbaren Energien, lehnt aber das Stabilisierungsziel von 101 % und mehrere Verschärfungen der Verordnung kategorisch ab, was ein Kernelement der Vorlage betrifft.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 16563,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 514
+}

@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "keine_gesamtbeurteilung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "direkt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der SBV steht im Teilnehmerverzeichnis und hat laut Ergebnisbericht teilgenommen. Der zugeordnete Brief enthält zwar das SBV-Formular (Absender SBV, 5. August 2022), davor steht aber der Text von economiesuisse, und der SBV-Inhalt ist im gekürzten Material nicht erkennbar. Eine Position des SBV lässt sich daher nicht ableiten.",
+ "konfidenz": "tief",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7467,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 344
+}

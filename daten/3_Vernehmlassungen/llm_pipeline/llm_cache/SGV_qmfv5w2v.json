@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Verzicht auf Abschaffung der gleichwertigen kantonalen Weinkontrolle",
+  "Keine unnötigen Änderungen, administrative Entlastung",
+  "Kein doppeltes Kontrollsystem bei Weinlese"
+ ],
+ "beleg_zitat": "L’usam rejette cependant avec véhémence les modifications superflues proposées dans ce projet de plus de 250 pages.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der SGV-Brief (Brief 1) ist eine eigene Stellungnahme; er lehnt die vielen Änderungen scharf ab, begrüsst aber einzelne Entlastungen und die Senkung der Biodiversitätsbeiträge. Er lehnt zudem ein Kernelement der Weinverordnung (Abschaffung der kantonalen Kontrolle) ab. Der zweite Brief (SBV) stammt von einem anderen Absender, daher nur teilweise korrekte Zuordnung.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7607,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 488
+}

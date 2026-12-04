@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Zustimmung",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "dauerhafte Kürzung der NAF-Einlage aus der Mineralölsteuer",
+  "Mehreinnahmen nicht den Nationalstrassen zugute kommen lassen"
+ ],
+ "beleg_zitat": "Der SGB unterstützt die mit der vorgeschlagenen Verordnungsänderung beabsichtigte Aufhebung der Befreiung der Inverkehrbringung von E-Autos von der Automobilsteuer.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGB unterstützt die Aufhebung der Steuerbefreiung und der Ergebnisbericht ordnet ihn der Zustimmung zu. Seine Forderung nach dauerhafter NAF-Kürzung betrifft einen Punkt ausserhalb der Vernehmlassungsvorlage und kein Kernelement oder Kerngeschäft, daher zustimmung_mit_aenderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3728,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 475
+}

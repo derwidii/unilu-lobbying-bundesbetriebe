@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Verbesserungen an der zielgruppenspezifischen Werbung"
+ ],
+ "beleg_zitat": "Auch Telebasel, SWA, Travail Suisse und die Kantone AR, BL, FR, NE, SO, SG, TI, VD und ZG sind nicht grundsätzlich gegen eine Einführung der zielgruppenspezifischen Werbung",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt Travail.Suisse Aussagen zu: nicht grundsätzlich gegen zielgruppenspezifische Werbung, mit Bedenken und Verbesserungswünschen; Zustimmung zur sda-Unterstützung und zum Ausbau der Untertitelung. Konkrete Anträge sind nicht erkennbar, Kernelemente oder Kerngeschäft sind nicht betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3200,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 470
+}

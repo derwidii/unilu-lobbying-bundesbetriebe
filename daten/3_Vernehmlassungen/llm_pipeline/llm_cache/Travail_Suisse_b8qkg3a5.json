@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Überschüssige Gewinne verbindlich begrenzen und präzisieren",
+  "Zusätzliche Massnahmen solidarisch finanzieren",
+  "Priorität Wasserkraftreserve vor Reservekraftwerken"
+ ],
+ "beleg_zitat": "Sur le principe, nous sommes donc d’accord avec l’extension de l’ordonnance sur l’instauration d’une réserve hydroélectrique en réserve hivernale, incluant des centrales de réserve et des groupes électrogènes.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Travail.Suisse unterstützt die Verordnung im Grundsatz und verlangt nur punktuelle Präzisierungen (Gewinnbegrenzung als Pflicht, Priorisierung). Kernelemente oder ein eigenes Kerngeschäft sind nicht berührt; der Brief stammt vom Akteur selbst.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2765,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 466
+}

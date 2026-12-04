@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "keine",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Beide zugeordneten Briefe stammen von der Wettbewerbskommission WEKO; Salt Mobile SA wird nur in einer Fussnote (Entscheid ComCom Salt gegen Swisscom) erwähnt. Im Ergebnisbericht findet sich keine Erwähnung, und die Vorlage (Stromversorgungsverordnung) hat keinen Bezug zu Salt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 12572,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 320
+}

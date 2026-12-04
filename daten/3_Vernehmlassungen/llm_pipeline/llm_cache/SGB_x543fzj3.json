@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Keine Senkung des Wasserzinsmaximums auf 80 Fr./kWbr",
+  "Ablehnung des variablen, marktpreisorientierten Wasserzinsmodells",
+  "Beibehaltung der heutigen Fristen bei Ermässigung für Investitionsbeiträge"
+ ],
+ "beleg_zitat": "Die im erläuternden Bericht angestellten Schätzungen zur wirtschaftlichen Lage der Wasserwirtschaft würden laut SGB nicht ausreichen, um den Bergkantonen einen solch massiven Einnahmenverlust zuzumuten.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt den SGB unter jenen, die den Vorschlag zu Art. 49 (Wasserzinse, Senkung auf 80 Fr./kWbr) ablehnen, und ebenso das variable Modell. Damit wird das Kernelement der Vorlage abgelehnt, die Hauptvariante wird insgesamt zurückgewiesen. Ein eigener Brief fehlt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4326,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 531
+}

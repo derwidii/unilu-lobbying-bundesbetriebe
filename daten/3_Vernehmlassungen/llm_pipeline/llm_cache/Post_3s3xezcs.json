@@ -1,0 +1,20 @@
+{
+ "teilnahme": "verzicht",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Im Verzeichnis (eingeladen/geantwortet/verzichtet) steht «Die Schweizerische Post» mit nur einem Kreuz. Die Spaltenzuordnung ist aus dem Textauszug nicht eindeutig lesbar. Da die Post eher nur eingeladen war und kein Inhalt vorliegt, wird ein Verzicht angenommen. Die Vorlage betrifft die Post als Fahrzeughalterin und Verkäuferin von Vignetten, also nur indirekt.",
+ "konfidenz": "tief",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1289,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 364
+}

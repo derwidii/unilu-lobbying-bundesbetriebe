@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Mehrheitlich abgelehnt (Verkehrswirtschaft)",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Keine Erhöhung des Netzzuschlags"
+ ],
+ "beleg_zitat": "Mehrheitlich abgelehnt wird die vorgesehene Erhöhung des Netzzuschlags von Vertreterinnen und Ver- tretern der Industrie- und Dienstleistungswirtschaft",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt die SBB ausdrücklich unter den Vertretern der Verkehrswirtschaft, die die Erhöhung des Netzzuschlags ablehnen. Die SBB sind als Stromverbraucher wie viele andere Unternehmen von den höheren Kosten betroffen. Ein Brief liegt nicht vor.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1482,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 427
+}

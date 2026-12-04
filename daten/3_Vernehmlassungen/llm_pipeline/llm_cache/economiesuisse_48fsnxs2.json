@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Flexiblere Inland-Ausland-Aufteilung, keine Inlandziele",
+  "Befreiung von der CO2-Abgabe für alle Unternehmen",
+  "Opt-out/Opt-in beim Emissionshandel, kein Luftverkehr im EHS"
+ ],
+ "beleg_zitat": "Economiesuisse erklärt sich beispielsweise mit dem Gesamtziel von 50 % einverstanden, wenn dafür keine Durchschnittsziele und Inlandziele definiert werden.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der Ergebnisbericht schreibt economiesuisse mehrere Positionen zu: Es akzeptiert das Gesamtziel nur ohne Inlandziele, verlangt eine flexiblere Inland-Ausland-Aufteilung, eine offene Befreiung von der CO2-Abgabe und lehnt den Luftverkehr im EHS ab. Das betrifft Kernelemente des CO2-Gesetzes (Inlandziel, Befreiungskriterien), daher grundlegende Vorbehalte. Der Brief von economiesuisse (Fragebogen) ist teilweise erkennbar, die anderen zugeordneten Briefe (Centre Patronal, UIGEM, öbu, SMP) stammen von anderen Absendern.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 15931,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 619
+}

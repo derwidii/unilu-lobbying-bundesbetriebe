@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Nein (verwirft ein neues Gesetz im Mobilitätsdatenbereich)",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Ablehnung der Vorlage",
+  "privatwirtschaftliche Mobilitätsdatenplattform statt staatlicher MDA",
+  "Keine Konkurrenzierung privater Anbieter"
+ ],
+ "beleg_zitat": "Die Vorlage zur Mobilitätsdateninfrastruktur erachtet der sgv allerdings nicht als zweckdienlich und lehnt sie daher ab.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der sgv hat einen eigenen Brief eingereicht und lehnt die Vorlage ausdrücklich ab; der Ergebnisbericht führt ihn unter den Nein-Stimmen zum neuen Gesetz. Als Wirtschaftsdachverband ist er nur indirekt betroffen, die Argumente betreffen Marktordnung und Staatsaufgaben.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 11327,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 462
+}

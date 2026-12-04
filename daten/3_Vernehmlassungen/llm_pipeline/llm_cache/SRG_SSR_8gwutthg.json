@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Zustimmung ohne Vorbehalte",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Die SRG begrüsst die Neuausrichtung der Unterstützung von Verständigungsorganisationen, die klärenden sprachlichen Anpassungen der förderbaren Tätigkeiten",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SRG begrüsst die Revision und stellt keine materiellen Anträge; der Ergebnisbericht ordnet sie unter «Zustimmung ohne Vorbehalte» ein. Die Vorlage betrifft Finanzhilfen des BAK und die SRG nur am Rande (nahestehende Stiftungen, Programme).",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2715,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 378
+}

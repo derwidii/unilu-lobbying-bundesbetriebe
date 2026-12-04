@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "unterstützen grundsätzlich die Vorlage und äussern verschiedene Änderungswünsche",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Ablehnung zentrale Bundesdatenbank (Art. 14 Abs. 1 lit. d)",
+  "freie Wahl der Stammgemeinschaft",
+  "Finanzierung nach Zürcher Modell (Pauschale pro EPD)"
+ ],
+ "beleg_zitat": "Nous rejetons fermement cette proposition, qui va dans la direction d’un DEP centralisé et unique.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der sgv unterstützt grundsätzlich die Vorlage (Opt-out, Anschlusspflicht), lehnt aber die zentrale Bundesdatenbank (Kernelement der Zentralisierung) fest ab und verlangt Änderungen bei Wahlfreiheit und Finanzierung. Der erste Brief ist vom sgv, der zweite Teil stammt vom Aargauischen Ärzteverband und ist falsch zugeordnet.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10250,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 512
+}

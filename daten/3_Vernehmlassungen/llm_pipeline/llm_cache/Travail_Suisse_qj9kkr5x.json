@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Inkrafttreten gleichzeitig wie in der EU"
+ ],
+ "beleg_zitat": "Travail.Suisse soutient une date d’entrée en vigueur identique à celle de l'UE, afin de garantir que la Suisse ne renonce pas à du substrat fiscal au profit d'autres États.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Travail.Suisse antwortet selbst, verzichtet auf eine detaillierte Antwort, akzeptiert aber alle vorgeschlagenen Lösungen (Verfahren, Rechtsmittel, Strafbestimmungen). Einzig beim Inkrafttreten wird die Angleichung an die EU unterstützt, was dem Entwurf nicht widerspricht und keinen materiellen Änderungsantrag darstellt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5923,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 429
+}

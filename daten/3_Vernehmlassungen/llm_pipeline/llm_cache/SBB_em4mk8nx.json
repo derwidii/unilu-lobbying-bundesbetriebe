@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Gebühren (Art. 37) für 3-5 Jahre aussetzen",
+  "Nachweisprozess für private Aussteller/Verifikatoren einfach gestalten",
+  "«Weite Verbreitung» (Art. 16) grosszügig auslegen"
+ ],
+ "beleg_zitat": "Die SBB beantragt, die vorgesehenen Gebühren für Austeller:innen und Verifikator:innen für eine Einführungsphase von 3 bis 5 Jahren auszusetzen.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBB AG ist mehrheitlich einverstanden und unterstützt die Stossrichtung der E-ID-Verordnung. Sie beantragt punktuelle Änderungen (Gebührenaussetzung, grosszügige Auslegung von Art. 16), die ihr Kerngeschäft nicht direkt berühren. Die SBB ist nur als Unternehmen und mögliche Ausstellerin bzw. Verifikatorin betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7062,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 496
+}

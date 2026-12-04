@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Höhere, planbare Pauschalförderung für Busse mit alternativen Antrieben (Art. 41a, VöV-Modell)",
+  "Ladeinfrastruktur des öV in Art. 37 einbeziehen",
+  "Einsparungen aus Aufhebung der Mineralölsteuerbefreiung vollständig für Förderung einsetzen"
+ ],
+ "beleg_zitat": "Gleichzeitig fordert PostAuto eine Nachbesserung im revidierten CO2-Gesetz, da die vorgeschlagene finanzielle Förderung zu tief ausfällt, zu wenig Planungssicherheit für uns entsteht und die Ladeinfrastruktur im öV ausser Acht lässt.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 2 stammt von der Post CH AG (mit PostAuto) und begrüsst die Vorlage grundsätzlich, verlangt aber wesentlich höhere Förderbeiträge und die Einbeziehung der öV-Ladeinfrastruktur, was Kerngeschäft (PostAuto, Finanzierung) berührt und mehr als die Vorlage fordert. Brief 1 stammt von Energie Wasser Bern und ist falsch zugeordnet (nur Adressat Post CH AG).",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10852,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 621
+}

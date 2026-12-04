@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Ziele und Erfolgsindikatoren für Kreislaufwirtschaft durch Bundesrat",
+  "Gesundheit in Art. 30a Bst. b einbeziehen",
+  "Neue Gesetze vorab auf Umweltwirkung prüfen"
+ ],
+ "beleg_zitat": "Die Hälfte dieser Organisationen bewertet die Vorlage als wichtigen Schritt in Richtung Kreislaufwirtschaft und begrüsst daher den Entwurf zur Teilrevision des USG (ETHR, ETHZ, NK-NFP73, TGE-NFP73, Wyss).",
+ "quelle": "beide",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt ETHR und ETHZ (sowie EMPA) als Teilnehmende; ETHR und ETHZ begrüssen die Vorlage. Sie stellen punktuelle Anträge (Ziele/Indikatoren, Gesundheit in Art. 30a, Gesetzesprüfung), die weder Kernelemente noch den Auftrag des ETH-Bereichs wesentlich berühren. Die Vorlage betrifft den ETH-Bereich nur indirekt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5649,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 563
+}

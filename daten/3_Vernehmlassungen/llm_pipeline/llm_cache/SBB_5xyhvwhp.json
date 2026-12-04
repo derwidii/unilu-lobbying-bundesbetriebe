@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Interessenabwägung Ortsbildschutz und Innenentwicklung im Kommentar zu Art. 17b NHG",
+  "Breiterer Einsatz des Verpflichtungskredits Baukultur"
+ ],
+ "beleg_zitat": "Nous soutenons les grandes lignes de la stratégie envisagée par le Conseil fédéral.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBB (CFF) unterstützen die Grundzüge der Kulturbotschaft und fordern punktuelle Präzisierungen (Interessenabwägung im Kommentar, breitere Verwendung des Kredits für Baukultur). Diese berühren weder ein Kernelement der Vorlage noch das Kerngeschäft der SBB wesentlich. Beide Briefseiten stammen von der SBB.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1742,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 445
+}

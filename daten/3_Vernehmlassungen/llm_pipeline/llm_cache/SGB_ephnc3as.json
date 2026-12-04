@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Präzisierung der Kostentragung für PSA durch den Arbeitgeber"
+ ],
+ "beleg_zitat": "Der Schweizerische Gewerkschaftsbund SGB begrüsst den Erlass der PSAV. Er wünscht sich eine Präzisierung in der PSAV, wer die Kosten für Beschaffung der persönlichen Schutzausrüstungen zu tragen hat.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGB zu, den Erlass zu begrüssen, und nennt als einzigen Wunsch eine Präzisierung zur Kostentragung. Er zeigt Verständnis dafür, dass dies nicht in der PSAV geregelt wird; das berührt kein Kernelement der Vorlage. Der SGB ist als Arbeitnehmerverband nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2864,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 476
+}

@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Medienförderung auch für textbasierte Online-Medien (vektorunabhängig)",
+  "Melde-/Aufsichtspflicht für alle Medienanbieter statt Deregulierung",
+  "Produktion der SRG-Programme in den Sprachregionen gesetzlich verankern"
+ ],
+ "beleg_zitat": "Die Medienförderung muss auch für reine Online-Medienangebote möglich sein, wenn dieses Gesetz den Service public in der Schweiz stützen will.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGB begrüsst das Gesetz im Grundsatz (Ergebnisbericht), verlangt aber deutlich weitergehende Regulierung und Förderung, insbesondere auch für textbasierte Online-Medien, und lehnt die Deregulierung ab. Das betrifft ein Kernelement der Vorlage und geht deutlich über sie hinaus.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8425,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 482
+}

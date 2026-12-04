@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "Grundsätzliche Zustimmung",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Gebiete statt Strecken definieren",
+  "Fördergelder von 2 Mio. CHF pro Jahr deutlich erhöhen",
+  "Nationale Einzel-/Typengenehmigungen auch ohne EU-Konformität"
+ ],
+ "beleg_zitat": "Die Post erachtet die vorgeschlagenen Fördergelder von zwei Millionen Franken pro Jahr für die gesamte Branche als deutlich zu gering, um wichtige Projekte umzusetzen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Post (inkl. PostAuto) begrüsst die Vorlage grundsätzlich, verlangt aber eine wesentliche Änderung des Einsatzbereichs von Gebiet statt Strecke, was ihr Geschäft mit autonomen On-Demand-Diensten direkt betrifft, sowie deutlich mehr Fördermittel. Damit treffen die Kriterien b und c zu; der Ergebnisbericht führt sie unter grundsätzlicher Zustimmung.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10539,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 542
+}

@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Kreditaufstockung um 210 Mio. CHF auf 3706 Mio.",
+  "gestaffelter Anpassungspfad (90/70/50 Mio.)"
+ ],
+ "beleg_zitat": "schlägt die SBB in Übereinstimmung mit der Branche eine moderate Erhöhung des Verpflichtungskredits um 210 MCHF vor",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBB hat einen eigenen Brief eingereicht und verlangt eine Erhöhung des Verpflichtungskredits um 210 Mio. CHF. Dies betrifft ihre Finanzierung direkt und geht deutlich über die Vorlage hinaus, daher grundlegende Vorbehalte (Kriterien b und c). Der Ergebnisbericht bestätigt die Forderung.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4773,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 457
+}

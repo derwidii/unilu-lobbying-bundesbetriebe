@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "Variante 1",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Organisatorische und finanzielle Trennung der Netzwerkanbieterin (keine Querfinanzierung)",
+  "Förderung gleichermassen für Ganzzug und EWLV",
+  "DAK im Ganzzugverkehr nicht verpflichtend, etappiert"
+ ],
+ "beleg_zitat": "Von den beiden vorgeschlagenen Vernehmlassungsvarianten unterstützen wir Variante 1",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "BLS AG und BLS Cargo unterstützen Variante 1 und lehnen Variante 2 ab. Sie verlangen aber gesetzlich verankerte Trennung der subventionierten Netzwerkanbieterin, gleiche Förderung für Ganzzüge und eine nicht verpflichtende DAK im Ganzzugverkehr. Diese Anträge betreffen ihr Kerngeschäft (Ganzzug- und Transitverkehr), daher grundlegende Vorbehalte nach Kriterium b.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7408,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 508
+}

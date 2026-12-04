@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Umsetzungsfristen erst ab Vorliegen aller Grundlagen (TAV, Routingtabellen)",
+  "Koordinationspflicht bei Fehlalarmen auf betroffene Anbieterin beschränken",
+  "Anschluss an asut-Stellungnahme"
+ ],
+ "beleg_zitat": "economiesuisse begrüsst die vorgeschlagene Teilrevision der FDV.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "economiesuisse hat einen eigenen Brief eingereicht, begrüsst die Revision und verlangt nur punktuelle Anpassungen bei Fristen und Koordinationspflicht. Der Ergebnisbericht ordnet sie ebenfalls den Begrüssenden mit materiellen Anpassungen zu. Der erste Teil des zugeordneten Briefs stammt vom Schweizerischen Gemeindeverband (keine Stellungnahme), nur der zweite Teil ist von economiesuisse.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4743,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 494
+}

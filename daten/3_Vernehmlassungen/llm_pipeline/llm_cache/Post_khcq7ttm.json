@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Ausreichende Mittel für Elektrobusse",
+  "Erweiterung des RPV-Geltungsbereichs"
+ ],
+ "beleg_zitat": "Die Mitte, PostAuto AG und Travail.Suisse sprechen sich für eine Erweiterung des RPV-Geltungsbe- reichs im Rahmen des Verpflichtungskredits RPV 2022–2025 aus.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "PostAuto AG (Untereinheit der Post) begrüsst den Kredit von 4398 Mio., verlangt aber ausreichende Mittel für Elektrobusse und eine Erweiterung des RPV-Geltungsbereichs. Dies betrifft Finanzierung und Kerngeschäft von PostAuto und geht über die Vorlage hinaus, daher grundlegende Vorbehalte.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3567,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 470
+}

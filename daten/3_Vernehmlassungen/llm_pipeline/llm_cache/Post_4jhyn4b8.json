@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "Variante 1",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Variante 1 (Einzelwagenladungsverkehr stützen)",
+  "Höherer Bundesanteil bei DAK-Finanzierung",
+  "Förderung der Dekarbonisierung des Strassengüterverkehrs prüfen"
+ ],
+ "beleg_zitat": "Variante 1 stützt den Schienenverkehr langfristig und ist somit klar die bevorzugte Variante der Post.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Post unterstützt Variante 1 und die Stossrichtung, verlangt aber einen höheren Bundesanteil bei der DAK-Finanzierung (laut Ergebnisbericht Erhöhung ohne konkrete Zahl, Anteil sei \"an der unteren Grenze\") sowie die Prüfung der Strassendekarbonisierung. Das geht über die Vorlage hinaus und berührt ihre Finanzierungsinteressen als Verlader, daher grundlegende Vorbehalte (c). Der Brief stammt von der Post selbst.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7040,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 514
+}

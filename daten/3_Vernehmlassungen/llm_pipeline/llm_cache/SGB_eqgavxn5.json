@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "keine_gesamtbeurteilung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Keine Erhöhung der Netznutzungsrabatte für lokale Elektrizitätsgemeinschaften (LEG)"
+ ],
+ "beleg_zitat": "Klar in diese Richtung äussern sich auch die WEKO und der SGB, weil Rabatte für die LEG die anderen Endverbraucher belasten.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGB die Position zu, gegen höhere Netznutzungsrabatte für LEG zu sein, weil diese andere Endverbraucher belasten. Eine Gesamthaltung zur Vorlage ist im Material nicht erkennbar; der Antrag betrifft nur eine einzelne Bestimmung. Als Arbeitnehmerorganisation ist er nur indirekt betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1595,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 452
+}

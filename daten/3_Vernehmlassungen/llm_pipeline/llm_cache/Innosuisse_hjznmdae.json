@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Keine Kompensation zulasten des BFI-Bereichs",
+  "Keine überlappende, rasche Lancierung von SWEETER",
+  "Zusammenarbeit und Koordination mit Innosuisse nutzen"
+ ],
+ "beleg_zitat": "Aus Sicht von Innosuisse darf deshalb eine Realisierung von SWEETER keinesfalls zulasten des BFI-Bereichs erfolgen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Innosuisse begrüsst SWEETER als wichtigen Beitrag und den systemischen Ansatz, lehnt aber eine Kompensation im BFI-Bereich ab und kritisiert die zeitliche Überlappung mit SWEET. Das sind Anträge zur Finanzierungsart, die die Vorlage nicht im Kern in Frage stellen und Innosuisse nur indirekt betreffen; daher Zustimmung mit Änderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6670,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 478
+}

@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Verbandbeschwerderecht in Zulassungsprozess integrieren",
+  "Gesundheitliche Orientierungswerte statt Grenzwerte für Metaboliten",
+  "Risikobasierte Beurteilung neuer Züchtungsverfahren und Biologicals"
+ ],
+ "beleg_zitat": "Economiesuisse, scienceindustries und BASF stellen in ihrer Stellungnahme fest, dass mit dem vorliegenden Entwurf der Rechtsrahmen für die Beurteilung von Zulassungsgesuchen für PSM -Produkte für den Schweizer Markt an bereits gültige Abkommen mit der EU angepasst wird.",
+ "quelle": "beide",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "economiesuisse steht in der Liste der eingegangenen Stellungnahmen und der Ergebnisbericht schreibt dem Verband Aussagen zu. Er unterstützt die Stossrichtung, verlangt aber über die Vorlage hinausgehende Regelungen (Verbandsbeschwerderecht, Orientierungswerte, risikobasierte Beurteilung neuer Verfahren), daher grundlegende Vorbehalte nach Kriterium c.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4310,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 573
+}

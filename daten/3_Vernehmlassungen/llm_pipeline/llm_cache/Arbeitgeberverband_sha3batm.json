@@ -1,0 +1,20 @@
+{
+ "teilnahme": "verzicht",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "Die Kantone Glarus und Graubünden sowie der Schweizerische Arbeitgeberverband haben explizit auf eine Stellungnahme verzichtet.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht hält ausdrücklich fest, dass der Schweizerische Arbeitgeberverband auf eine Stellungnahme verzichtet hat. Er steht zwar im Verzeichnis der Eingaben, aber ohne inhaltliche Aussage; die Vorlage (Bankeneigenmittel) betrifft ihn nur indirekt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1476,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 373
+}

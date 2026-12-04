@@ -1,0 +1,25 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "stimmen dem Vernehmlassungsentwurf zu",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Einmalige bewilligungspflichtige Verlängerung der Stellensuchdauer auf max. 12 Monate",
+  "Freiwilliges Praktikum während oder nach dem Studium (max. 6 Monate)"
+ ],
+ "beleg_zitat": "economiesuisse begrüsst die Zulassungserleichterung für an Schweizer Hochschulen ausgebildete Fachkräfte aus Drittstaaten.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse begrüsst die Vorlage, hält sie aber allein nicht für ausreichend und fordert zwei zusätzliche Massnahmen (Verlängerung der Suchdauer, Praktikum). Das ist deutlich mehr als die Vorlage (Kriterium c), obwohl der Ergebnisbericht von Zustimmung spricht.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5647,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 469
+}

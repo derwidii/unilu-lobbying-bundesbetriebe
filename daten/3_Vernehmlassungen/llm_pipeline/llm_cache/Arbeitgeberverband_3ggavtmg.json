@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "MWST-Erhöhung nur 0,6% statt 1,5%, Zeithorizont bis Mitte 2020er",
+  "Flexibilisierungsmodell des Rentenbezugs ablehnen",
+  "Ausgleichsmassnahmen auf vier Jahrgänge begrenzen"
+ ],
+ "beleg_zitat": "Die Ausrichtung der Vorlage auf das Jahr 2030 mit einem zu rund 90% einnahmeseitigen Konzept lehnt der SAV hingegen ab.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SAV unterstützt das Ziel und die Angleichung des Rentenalters, lehnt aber die Finanzierungsausrichtung (MWST-Erhöhung) und das Flexibilisierungsmodell ab, also Kernelemente der Vorlage. Er verlangt deshalb eine grundlegende Überarbeitung, lehnt die Vorlage aber nicht als Ganzes ab.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6838,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 491
+}

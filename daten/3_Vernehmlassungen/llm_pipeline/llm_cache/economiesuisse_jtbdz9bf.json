@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "weniger staatliche Eingriffe, mehr unternehmerische Freiheit",
+  "Senkung des Grenzschutzes einbeziehen",
+  "administrative Vereinfachung"
+ ],
+ "beleg_zitat": "Die Wirtschaftsseite (economiesuisse, Nestlé) verlangt weniger staatliche Eingriffe und mehr unternehmerische Freiheiten, damit sich die Landwirtschaft auf die Bedürfnisse der Märkte ausrichten kann.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt economiesuisse mehrere Positionen zu: Reformbedarf, weniger Staatseingriffe, Kritik an der Ausklammerung des Grenzschutzes (verlangt mehr als die Vorlage) und Forderung nach administrativer Vereinfachung. Die Kritik am Grenzschutz-Verzicht und am Grundansatz spricht für grundlegende Vorbehalte, ohne dass eine Gesamtablehnung belegt wäre. Es liegt kein Brief vor.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4453,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 550
+}

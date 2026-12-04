@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Ablehnung der Vorlage in vorgeschlagener Form",
+  "Verbindliches Konzept für Datenschutz und Datensicherheit",
+  "Kosten nach Verursacherprinzip den Behörden, nicht der AHV"
+ ],
+ "beleg_zitat": "Wir stehen der vorgeschlagenen Gesetzesrevision daher skeptisch gegenüber und lehnen diese in der vorgeschlagenen Form ab.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 2 stammt vom Schweizerischen Gewerbeverband und lehnt die Vorlage in der vorgeschlagenen Form ab; der Ergebnisbericht bestätigt dies. Brief 1 stammt vom Schweizerischen Gemeindeverband (ebenfalls SGV) und ist falsch zugeordnet.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6784,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 439
+}

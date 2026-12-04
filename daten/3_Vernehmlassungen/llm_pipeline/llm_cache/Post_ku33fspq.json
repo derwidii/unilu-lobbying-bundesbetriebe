@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Grundsätzlich positiv, mit spezifischen Bemerkungen oder Änderungsvorschlägen",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Konsultation parlamentarischer Kommissionen bei internationaler Positionierung",
+  "Festlegung der Positionierung durch FINMA-Verwaltungsrat",
+  "Klarere Trennung von Regulierung und Aufsicht in der FINMA"
+ ],
+ "beleg_zitat": "Ferner wird von PostFinance gefordert, dass die Festlegung der Positionierung (nach Konsultation der parlamentarischen Kommissionen) Sache des FINMA- Verwaltungsrats sein muss.",
+ "quelle": "beide",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "PostFinance AG zählt zum Akteur und wird im Ergebnisbericht der grundsätzlich positiven Gruppe mit Änderungsvorschlägen zugeordnet. Die Anträge betreffen Verfahrens- und Governance-Fragen der FINMA, nicht Kernelement der Vorlage oder das Kerngeschäft der Post, daher zustimmung_mit_aenderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4714,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 533
+}

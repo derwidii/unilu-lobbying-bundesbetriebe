@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "10 Verbände der Wirtschaft (economiesuisse, FER, Handel Schweiz, SBMV, SBV, AGV BS, CP, SOHK, Swissmem und ZHK) lehnen die Vorlage ab",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Umsetzung und Finanzierung durch Kantone, nicht Bund",
+  "Keine Finanzierung über Familienzulagen",
+  "Keine Programmvereinbarungen"
+ ],
+ "beleg_zitat": "Eine Abwicklung und Finanzierung der Massnahmen über das System der Familienzulagen wie es die WBK-S neu vorschlägt wird deshalb ebenso abgelehnt",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse hat einen eigenen Brief eingereicht und lehnt die Finanzierung über Familienzulagen, die Bundeszuständigkeit und die Programmvereinbarungen ab. Der Ergebnisbericht führt economiesuisse unter den Verbänden, die die Vorlage ablehnen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5772,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 492
+}

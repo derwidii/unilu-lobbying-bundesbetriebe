@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Spielraum der OECD-Regeln konsequent nutzen",
+  "Einfache, praktikable Verfahren",
+  "Inkraftsetzung abhängig von internationaler Entwicklung (nicht 2024)"
+ ],
+ "beleg_zitat": "economiesuisse unterstützt den vorliegenden Entwurf der Mindestbesteuerungsverordnung (MindStV), verbunden mit Anpassungsvorschlägen gemäss folgenden Stossrichtungen",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse unterstützt den Entwurf und verlangt Anpassungen bei Verfahren, Spielraumnutzung und Inkraftsetzungszeitpunkt. Die Anträge sind überwiegend präzisierend; die Verschiebung der Inkraftsetzung betrifft den Zeitpunkt, nicht ein Kernelement der Vorlage, daher zustimmung_mit_aenderungen. Als Dachverband ist economiesuisse nur indirekt betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9125,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 501
+}

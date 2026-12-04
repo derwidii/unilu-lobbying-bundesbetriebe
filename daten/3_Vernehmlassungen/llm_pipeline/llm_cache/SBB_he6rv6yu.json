@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Ja",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [],
+ "beleg_zitat": "Die SBB begrüsst das zweite Massnahmenpaket, denn die Covid-19-Krise wirkt sich auch 2021 auf das Gesamtsystem öV Schweiz und die SBB aus und ist noch lange nicht ausgestanden.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBB begrüsst das Paket und die einzelnen Massnahmen (Defizitdeckung, Schienengüterverkehr). Es werden nur Erwartungen und Hinweise geäussert (unveränderte Rahmenbedingungen, Prüfung tieferer Deckungsbeiträge im Rahmen einer anderen Arbeitsgruppe), keine materiellen Anträge zur Vorlage. Der Ergebnisbericht ordnet die SBB bei «Ja» ein.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6222,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 440
+}

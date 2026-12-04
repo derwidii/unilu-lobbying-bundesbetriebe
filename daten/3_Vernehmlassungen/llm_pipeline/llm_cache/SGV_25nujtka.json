@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "lehnen die Verordnungsänderung ab",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Revision sistieren",
+  "Tarifpartner zurück an den Verhandlungstisch",
+  "Seriöse Kostenfolgeabschätzung"
+ ],
+ "beleg_zitat": "lehnt auch der Schweizerische Gewerbeverband sgv die vorgeschlagene Änderung der Verord- nung über die Festlegung und die Anpassung von Tarifstrukturen in der Krankenversicherung ab.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der Brief stammt vom Schweizerischen Gewerbeverband sgv/USAM und lehnt die Verordnungsänderung als Ganzes ab (falscher Zeitpunkt, Zweifel an Einsparungen, Rechtmässigkeit). Der Ergebnisbericht führt den SGV (Gewerbeverband) ebenfalls unter den Ablehnenden; die Nennung 'SGV grundsätzlich einverstanden' betrifft den Gemeindeverband.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7174,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 498
+}

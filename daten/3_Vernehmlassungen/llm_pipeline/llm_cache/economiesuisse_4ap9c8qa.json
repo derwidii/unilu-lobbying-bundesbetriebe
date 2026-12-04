@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Erschliessungsverbot (Art. 14b) durch Kann-Bestimmung ersetzen",
+  "Keine garantierte Mindestbandbreite (Art. 15 Abs. 1 Bst. d)",
+  "Prüfung der Gleichwertigkeit durch BAKOM/ComCom statt Konzessionärin"
+ ],
+ "beleg_zitat": "Die Telekom-Grundversorgung ist für eine solche Förderung des Hochbreitbandausbaus eigentlich das falsche Instrument, da sie explizit ein Mindestangebot darstellt und keine marktkonforme Vollversorgung.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse trägt die Ausweitung der Grundversorgung als pragmatischen Zwischenschritt mit, verlangt aber grundlegende Änderungen am Subsidiaritätsprinzip (Art. 14b, Erschliessungsverbot) und an der Technologieneutralität, beides Kernelemente der Vorlage. Der Ergebnisbericht hält fest, dass economiesuisse die Erhöhung ohne Umsetzung dieser Massnahmen ablehnt. Das ergibt grundlegende Vorbehalte nach Kriterium a. Der Verband ist nur als Wirtschaftsdachverband indirekt betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8347,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 622
+}

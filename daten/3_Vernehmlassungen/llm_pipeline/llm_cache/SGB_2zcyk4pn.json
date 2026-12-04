@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Da es sich um eine Angleichung an internationale Standards handle und mit keinen erhöhten Risiken in Bezug auf die Finanzmarktstabilität zu rechnen sei, können sich der SGB mit den vorgeschlagenen Änderungen jedoch einverstanden erklären.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt den SGB unter den materiell Antwortenden. Er beanstandet die deregulative Wirkung, erklärt sich aber mit den Änderungen einverstanden und begrüsst die Verlängerung der Ausnahme für Vorsorgeeinrichtungen. Anträge werden keine genannt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2365,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 406
+}

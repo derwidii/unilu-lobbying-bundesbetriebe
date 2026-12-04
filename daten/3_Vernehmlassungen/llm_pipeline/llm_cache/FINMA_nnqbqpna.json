@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "direkt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Der zugeordnete Brief stammt vom Kanton Waadt (Département de l'économie, de l'innovation et du sport) und erwähnt die FINMA nur als Behörde. Im Ergebnisbericht kommt die FINMA nur als Aufsichtsbehörde und Bezugspunkt vor, nicht als Teilnehmerin mit eigener Stellungnahme. Die Vorlage betrifft die FINMA direkt, da sie deren Aufsicht und Bewilligungspflicht berührt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4886,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 358
+}

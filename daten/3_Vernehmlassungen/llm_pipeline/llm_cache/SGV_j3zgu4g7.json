@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Suspendierung der Umsetzung der OECD-Mindestbesteuerung",
+  "Kostentragung des IT-Systems durch den Bund",
+  "Gleichbehandlung bei Nicht-Partnerstaaten"
+ ],
+ "beleg_zitat": "l’usam est d’avis que le Conseil fédéral doit suspendre la mise en œuvre de cet impôt, qui tend à réduire la saine concurrence fiscale internationale",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGV lehnt die Mindestbesteuerung grundsätzlich ab und verlangt die Suspendierung (laut Ergebnisbericht auch der Genehmigung), was ein Kernelement der Vorlage berührt. Er lehnt die Vorlage aber nicht ausdrücklich als Ganzes ab und macht für den Fall der Ratifizierung konkrete Bemerkungen; daher grundlegende Vorbehalte.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7712,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 475
+}

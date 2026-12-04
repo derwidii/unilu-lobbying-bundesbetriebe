@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "direkt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Die FINMA erscheint im Ergebnisbericht nur als Mitverfasserin der Grundlagen (QIS, Rundschreiben) und im Briefkopf als Mitadressatin. Beide Briefe stammen von economiesuisse und der Schweizerischen Bankiervereinigung, nicht von der FINMA. Die FINMA ist daher nicht als Teilnehmerin belegt, wird aber von der Vorlage direkt betroffen (Aufsicht).",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10363,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 345
+}

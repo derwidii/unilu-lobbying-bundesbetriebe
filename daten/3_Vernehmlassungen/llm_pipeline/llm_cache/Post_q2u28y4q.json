@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Zustimmung",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [],
+ "beleg_zitat": "Während sich economiesuisse, PostFinance, VAV und VSPB der Stellungnahme der SBVg anschliessen",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "PostFinance (Teil der Post) reichte laut Ergebnisbericht eine Stellungnahme ein, schliesst sich der SBVg an und wird unter den Teilnehmenden mit Zustimmung aufgeführt. Der Inhalt der SBVg-Stellungnahme ist nicht im Material, daher Zustimmung ohne erkennbare Anträge; Interessenbereich ist eine Einschätzung.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2355,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 378
+}

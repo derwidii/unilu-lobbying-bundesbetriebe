@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Unternehmenszweck der Post noch enger und abschliessend fassen",
+  "Keine Ausweitung der Grundversorgung auf digitale Dienste",
+  "Übergangsregelung: PostCom überprüft bestehende Geschäftsfelder und ordnet Desinvestitionen an"
+ ],
+ "beleg_zitat": "economiesuisse fordert, dass der Unternehmenszweck der Post im Gesetz noch präziser formuliert wird, um Interpretationsspielräume zu minimieren.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse unterstützt die Vorlage laut Ergebnisbericht und Brief, verlangt aber deutlich weitergehende Regelungen (noch engerer Unternehmenszweck, Übergangsregelung mit Überprüfung und Desinvestition bestehender Tätigkeiten, Verzicht auf digitale Grundversorgung). Das ist mehr als die Vorlage (Kriterium c). Als Dachverband der Wirtschaft ist economiesuisse von der Postgesetzgebung nur indirekt betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10043,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 538
+}

@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Filmförderabgabe auch für ausländische Anbieter",
+  "Auslandangebot der SRG als Pflicht statt Kann-Vorschrift",
+  "Nutzungsforschung im Gesetz verankern"
+ ],
+ "beleg_zitat": "Die GRÜNEN und Travail.Suisse etwa bemängeln, dass das Medienangebot nach Artikel 34 Absatz 1 VE-BGeM (Präsenz der Schweiz und Förderung des Verständnisses der Anliegen der Schweiz im Ausland) als blosse Kann-Vorschrift ausgestaltet ist.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt Travail.Suisse mehrere Kritikpunkte zu (Online-Werbeverbot auf Gesetzesstufe, Beschränkung auf Audio/audiovisuell, Plafonierung der SRG-Einnahmen, Auslandangebot) sowie Mehrforderungen (Filmförderabgabe, Nutzungsforschung). Dies betrifft Kernelemente der Vorlage und geht über sie hinaus, weshalb grundlegende Vorbehalte. Keine Gesamtbeurteilung im Bericht erkennbar, daher mittlere Konfidenz.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5252,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 634
+}

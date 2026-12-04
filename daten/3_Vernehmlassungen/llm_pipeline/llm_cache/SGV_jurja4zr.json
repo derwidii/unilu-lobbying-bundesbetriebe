@@ -1,0 +1,25 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Erhöhung Abgabenanteil regionaler Service public unterstützen",
+  "Allgemeine Fördermassnahmen ablehnen"
+ ],
+ "beleg_zitat": "Der Schweizerische Gewerbeverband (sgv) und die FDP sprechen sich für die Erhöhung des Abga- benanteils für den regionalen Service public aus, lehnen jedoch die allgemeinen Fördermassnahmen ab.",
+ "quelle": "beide",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem sgv zu, die Erhöhung des Abgabenanteils zu unterstützen, die allgemeinen Fördermassnahmen aber abzulehnen. Letztere sind ein Kernelement der Vorlage, daher grundlegende Vorbehalte. Der sgv steht zudem im Verzeichnis der Eingaben.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1464,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 459
+}

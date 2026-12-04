@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Technologieoffene Förderung (Biogas, erneuerbare Gase)",
+  "Mineralölsteuerbefreiung für inländische biogene Treibstoffe beibehalten",
+  "Landwirtschaftliche Ställe ins Gebäudeprogramm aufnehmen"
+ ],
+ "beleg_zitat": "Der Schweizer Bauernverband unterstützt deshalb grundsätzlich das Klimaabkommen von Paris und auch dessen Umsetzung auf gesetzlicher Ebene.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der SBV (Brief 1) unterstützt die Vorlage im Grundsatz und verlangt punktuelle Änderungen (Technologieoffenheit, Biogas, Steuerbefreiung, Ställe im Gebäudeprogramm). Diese berühren weder ein Kernelement der Vorlage noch den gesetzlichen Auftrag des SBV. Brief 2 stammt von der Junglandwirtekommission, einer Untereinheit beim SBV, und ist inhaltlich gleich; der Ergebnisbericht listet den SBV als Teilnehmer ohne Kategorie.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 13128,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 559
+}

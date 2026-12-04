@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht enthält keine Aussagen zur Post. Die Verzeichniszeile mit der Überschrift «Anhang: Liste» ist nicht eindeutig als Teilnehmerverzeichnis erkennbar und steht zudem mit der FER zusammen, vermutlich als Adressatenliste. Ein Brief liegt nicht vor. Die Post ist vom Netzzuschlag nur als Stromverbraucherin indirekt betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 639,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 348
+}

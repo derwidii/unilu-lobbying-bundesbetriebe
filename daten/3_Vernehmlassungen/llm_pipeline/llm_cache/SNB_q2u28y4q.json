@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Zustimmung",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Die SNB ist im Ergebnisbericht unter den Teilnehmenden aufgeführt, die der Vorlage insgesamt zustimmen, und steht im Verzeichnis der Eingaben. Die beiden zugeordneten Briefe stammen von den Kantonen Aargau und Appenzell Innerrhoden, nicht von der SNB. Ihre Einzelanträge sind im vorliegenden Material nicht erkennbar, daher keine Kernforderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6681,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 351
+}

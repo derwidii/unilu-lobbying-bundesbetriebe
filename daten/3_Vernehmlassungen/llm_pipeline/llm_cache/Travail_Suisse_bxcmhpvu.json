@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Nationale einheitliche Gutachterliste in Erläuterungen und Ausführungsbestimmungen",
+  "Gegenvorschlag einer eigenen sachverständigen Person explizit verankern",
+  "Runder Tisch mit RAD vor dessen Stellungnahme"
+ ],
+ "beleg_zitat": "Travail.Suisse begrüsst die Einführung eines echten Einigungsverfahrens bei monodisziplinären Gutachten im Bereich der IV.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Travail.Suisse hat einen eigenen Brief eingereicht und begrüsst die Vorlage, verlangt aber nur präzisierende Änderungen (nationale Gutachterliste, Gegenvorschlag, runder Tisch mit RAD), die kein Kernelement berühren. Der Ergebnisbericht bestätigt die Unterstützung.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6608,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 455
+}

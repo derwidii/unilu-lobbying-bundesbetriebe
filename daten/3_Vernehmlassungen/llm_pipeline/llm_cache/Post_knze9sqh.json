@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Konkretisierung der angemessenen Vorkehrungen",
+  "Standards sozialpartnerschaftlich mit Ermessensspielraum für Einzelfallabwägung"
+ ],
+ "beleg_zitat": "Vor diesem Hintergrund begrüsst die Schweizerische Post die vorliegende Vernehmlassungsvorlage.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Post begrüsst die Vorlage und die Zielsetzung, kritisiert aber die Unbestimmtheit der Begriffe und Rechtsunsicherheit bei Arbeitsverhältnissen. Sie stellt keine materiellen Anträge zu Kernelementen, sondern wünscht Konkretisierung und sozialpartnerschaftlich erarbeitete Standards; das ist zustimmung_mit_aenderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9072,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 447
+}

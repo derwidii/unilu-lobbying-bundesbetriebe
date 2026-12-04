@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Explizites Recht der versicherten Person auf Datenherausgabe an Dritte",
+  "Offenes API-Modell",
+  "Grundlage für privatwirtschaftliches Pension Tracking System"
+ ],
+ "beleg_zitat": "Der versicherten Person muss deshalb im BISS oder einer anderen gesetzlichen Grundlage explizit ein Recht zur Gewährung des Datenzugriffs für Dritte auf die Daten aus der 1. Säule eingeräumt werden.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBVg reichte zusammen mit SFTI eine Stellungnahme ein (beide Briefe identisch). Sie begrüsst die Digitalisierung, verlangt aber deutlich mehr als die Vorlage, nämlich einen expliziten Datenzugang für die Privatwirtschaft und ein offenes API-Modell. Das entspricht Kriterium c.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 13293,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 484
+}

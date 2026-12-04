@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Verbände der Wirtschaft: unterstützen die Verordnungsänderungen",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Obergrenze für Liquiditätsbedarf aus Währungsabsicherungen auf 2–3 % statt 4 % senken",
+  "Weitere Regulierung der Teilliquidationen gegen Wettbewerb der Sammelstiftungen"
+ ],
+ "beleg_zitat": "Verbände der Wirtschaft SGV, SAV, SGB und Travail. Suisse unterstützen die Verordnungsänderungen.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGB Unterstützung der Verordnungsänderungen zu, mit punktuellen Änderungswünschen (Obergrenze 4 % zu hoch, weitere Regulierung bei Teilliquidationen). Diese berühren weder ein Kernelement der Vorlage noch den Auftrag des SGB als Dachverband, daher Zustimmung mit Änderungen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4556,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 509
+}

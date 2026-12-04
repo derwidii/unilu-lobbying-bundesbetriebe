@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Limitierung auf zwei Stammgemeinschaften pro Kanton aufheben",
+  "Chronologische Mittelvergabe durch Prioritätenliste mit Kriterien ersetzen",
+  "Trennung von Primär- und Sekundärspeicher aufheben"
+ ],
+ "beleg_zitat": "economieuisse beantragt eine Überarbeitung der Vorlagen mit dem Ziel, diese Eckpunkte zu berücksichtigen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Economiesuisse hat eine eigene Stellungnahme eingereicht und verlangt die Überarbeitung der Verordnungen. Sie lehnt Kernelemente wie die Beschränkung auf zwei Stammgemeinschaften pro Kanton, das First-come-first-served-Prinzip und die Trennung von Primär- und Sekundärspeicher ab. Die Vorlage betrifft den Verband nur indirekt, als Wirtschaftsdachverband.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10825,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 492
+}

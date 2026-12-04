@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Wissenschaft: stimmen der Vorlage zu",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Vernetzung der Schutzgebiete betonen und im Fischereigesetz unterstreichen",
+  "Subventionen auf Fehlanreize überprüfen",
+  "Vernetzungsgebiete stärken"
+ ],
+ "beleg_zitat": "Es sind drei Stellungnahmen der Wissenschaft eingegangen (ETH-Rat, FiBL, gemeinsame Stellungnahme von a+). Diese Stellungnehmenden stimmen der Vorlage zu.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem ETH-Rat eine Stellungnahme zu, mit Zustimmung zur Vorlage. Die Anträge (Vernetzung, Subventionsüberprüfung) sind punktuell und betreffen weder Kernelement noch Kerngeschäft des ETH-Bereichs.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5325,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 488
+}

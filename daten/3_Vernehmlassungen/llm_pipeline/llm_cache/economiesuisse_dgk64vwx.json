@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Pro",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Gutheissung der UREK-N-Vorlage",
+  "Ablehnung des Minderheitsantrags (Art. 11 Abs. 3bis)"
+ ],
+ "beleg_zitat": "economiesuisse unterstützt die vorgesehene Änderung des Zweitwohnungsgesetzes (ZWG).",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "economiesuisse unterstützt die Vorlage ausdrücklich und lehnt lediglich den Minderheitsantrag ab, der nicht Teil der Vorlage ist. Brief 1 stammt vom Akteur; Brief 2 ist nur das Einladungsschreiben mit Verteilerliste und stammt nicht von ihm. Der Ergebnisbericht führt ihn unter Pro.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6345,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 408
+}

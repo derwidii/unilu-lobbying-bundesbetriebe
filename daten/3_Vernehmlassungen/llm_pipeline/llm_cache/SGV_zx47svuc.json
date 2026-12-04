@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Art. 5 Abs. 1 (45-Stunden-Woche) ersatzlos streichen",
+  "Art. 11 Abs. 2 (bezahlte Pausen), Art. 16 und Art. 19 (Klagerecht) streichen",
+  "Keine Verhandlungspflicht für GAV, Variante 1 zu Art. 15"
+ ],
+ "beleg_zitat": "L’usam ne partage cependant pas la direction prise par le Conseil fédéral et s’oppose fermement à plusieurs dispositions prévues dans le cadre de la nouvelle Loi fédérale sur les conditions de travail dans le domaine des soins infirmiers (LCTSI).",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der SGV/USAM hat eine eigene Stellungnahme eingereicht (Brief 1, Anfang) und teilt das Ziel, lehnt aber Kernelemente wie die 45-Stunden-Höchstarbeitszeit, die GAV-Verhandlungspflicht, die bezahlten Pausen und das Klagerecht ab, daher grundlegende Vorbehalte. Der Brief enthält am Ende zusätzlich den Text einer SAV-Stellungnahme (anderer Absender), die nicht zählt, daher teilweise korrekte Zuordnung.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10515,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 612
+}

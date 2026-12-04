@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "Änderungswünsche / Vorbehalte",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Zweckartikel: schädliche Auswirkungen einschränken statt Schutz",
+  "Keine Swiss-Finish-Bestimmungen, differenzierte Regulierung neuer Produkte",
+  "Streichung von Verboten (Inhalationszutaten, Angaben wie «natürlich», Passivrauchschutz-Ausdehnung)"
+ ],
+ "beleg_zitat": "Dieser zweite Vorentwurf, wenn auch besser als der erste, hat die klaren Richtlinien des Parlaments nur teilweise berücksichtigt.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der sgv/AWMP befürwortet eine Diskussion der Vorlage, verlangt aber grundlegende Änderungen am Zweckartikel und an weiteren Kernpunkten (differenzierte Regulierung, Streichung neuer Beschränkungen). Das ist ein Vorbehalt gegen Kernelemente der Vorlage. Brief 1 stammt vom sgv, Brief 2 ist die französische Fassung desselben Schreibens und ebenfalls korrekt; der am Ende angehängte Teil der IG Detailhandel ist fremd, daher teilweise.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 16067,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 583
+}

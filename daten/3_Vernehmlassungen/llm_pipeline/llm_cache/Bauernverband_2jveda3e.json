@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Umtauschfrist beibehalten bzw. auf zehn Jahre verkürzen",
+  "Fondssuisse-Finanzierung sichern",
+  "Keine Änderung bei beschädigten Münzen/Banknoten"
+ ],
+ "beleg_zitat": "Die Aufhebung der Befristung passt somit nicht zur Weissgeldstrategie der Schweiz.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der SBV lehnt gemäss Ergebnisbericht und eigenem Fragenkatalog sowohl die Aufhebung der Umtauschfrist als auch die Änderungen beim Ersatz beschädigter Zahlungsmittel ab. Der erste Brief (Arbeitgeberverband) stammt von einem anderen Absender, der zweite ist der des SBV. Der Bauernverband ist als Branchenverband nur indirekt betroffen (Fondssuisse-Finanzierung).",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5803,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 462
+}

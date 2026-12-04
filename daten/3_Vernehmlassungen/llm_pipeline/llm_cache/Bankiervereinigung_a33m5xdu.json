@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Unterstützung des Modells SBV/Swiss Retail/Banken statt Sozialpartnerkompromiss"
+ ],
+ "beleg_zitat": "Dieses Modell wird unter- stützt vom Schweizerischen Gewerbeverband (sgv), Schweizerischen Bauernverband (sbv) und Swissbanking (SBVg)",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt Swissbanking (SBVg) die Unterstützung eines eigenen Modells zu, das vom Sozialpartnerkompromiss der Vorlage abweicht. Damit lehnt sie das Kernelement (Ausgleichsmassnahmen/Kompromissmodell) sinngemäss ab, ohne dass eine Ablehnung der Vorlage als Ganzes belegt ist. Der Brief fehlt, daher nur mittlere Sicherheit.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1352,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 482
+}

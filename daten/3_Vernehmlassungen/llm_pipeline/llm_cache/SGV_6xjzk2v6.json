@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Vorlage als Ganzes zurückweisen",
+  "Heutige gesetzliche Bestimmungen beibehalten",
+  "Keine Betreuungsurlaube und -entschädigungen auf Kosten der Arbeitgeber"
+ ],
+ "beleg_zitat": "Wir weisen daher die Vorlage als Ganzes zurück.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der SGV steht im Teilnehmerverzeichnis und weist die Vorlage laut Brief und Ergebnisbericht als Ganzes zurück, vor allem wegen Mehrkosten und organisatorischer Probleme für KMU. Der erste Brief (Seiten 144-150) stammt vom SGV. Der Schluss des Textes (französischer Fragebogen zu Betreuungsgutschriften) stammt offenbar von einem anderen Absender, daher nur teilweise korrekt. Als Arbeitgeberverband ist der SGV von der Vorlage indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9961,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 478
+}

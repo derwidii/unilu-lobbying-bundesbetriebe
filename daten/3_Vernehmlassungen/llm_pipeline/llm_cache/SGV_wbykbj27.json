@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Keine neuen Zugangsbeschränkungen zu Naturräumen",
+  "Kein zentralisierter eidgenössischer Jagdschein",
+  "Administrativen Aufwand für Kantone minimieren"
+ ],
+ "beleg_zitat": "L’Union suisse des arts et métiers usam accepte le projet de modification de la loi fédérale sur la chasse et la protection des mammifères et oiseaux sauvages",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 1 stammt vom Schweizerischen Gewerbeverband (usam) und unterstützt die Vorlage mit punktuellen Vorbehalten (Zonen, Jagdprüfung). Brief 2 stammt von der Chambre vaudoise des arts et métiers, ist also falsch zugeordnet; die Zuordnung ist nur teilweise korrekt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3171,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 446
+}

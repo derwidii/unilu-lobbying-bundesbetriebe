@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Keine neue bürokratische Einheit eOperations",
+  "Art. 12 Abs. 3 und 4 streichen oder grundlegend überarbeiten",
+  "Verwaltungswachstum und administrative Belastung der KMU begrenzen"
+ ],
+ "beleg_zitat": "Dans ce contexte, l’usam ne peut approuver le projet en l’état.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGV/USAM hat einen eigenen Brief eingereicht und im Ergebnisbericht wird ihm zugeschrieben, dass er dem Projekt in der vorliegenden Form nicht zustimmen kann. Er begrüsst die Digitalisierung im Grundsatz, lehnt aber Kernelemente (eOperations als neue Verwaltungseinheit, Art. 12 Abs. 3/4) ab und verlangt eine Überarbeitung. Das ist keine Gesamtablehnung, sondern grundlegende Vorbehalte.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9460,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 489
+}

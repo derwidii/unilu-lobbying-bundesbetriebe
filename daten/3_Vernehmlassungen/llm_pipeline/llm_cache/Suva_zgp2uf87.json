@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Koordination des Pauschalabzugs mit Unfall- und Militärversicherung",
+  "Regelung im ATSG bzw. dessen Verordnung"
+ ],
+ "beleg_zitat": "Die SUVA würde sich daher eine Regelung des Pauschalabzuges im ATSG beziehungsweise in den dazugehörigen Verordnungsbestimmungen wünschen.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt der Suva eine inhaltliche Aussage zu: Sie wünscht eine Koordination bzw. Regelung des Pauschalabzugs im ATSG für die Unfallversicherung. Ein Antrag, der eine einzelne Bestimmung betrifft, keine ausdrückliche Ablehnung; daher zustimmung_mit_aenderungen, mit mittlerer Sicherheit, da die Gesamthaltung nicht explizit genannt ist.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3495,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 487
+}

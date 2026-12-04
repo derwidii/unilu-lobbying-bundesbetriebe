@@ -1,0 +1,6 @@
+# Lokale Ausgaben und heruntergeladene Rohdaten gehören nicht ins Repository
+ergebnisse/
+rohdaten/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

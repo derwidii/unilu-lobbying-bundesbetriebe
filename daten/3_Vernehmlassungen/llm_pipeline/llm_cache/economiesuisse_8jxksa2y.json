@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Alle fünf Dachverbände stimmen dem zweiten Beitrag grundsätzlich zu, sofern bestimmte Bedingungen eingehalten werden",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Gesamtbeurteilung mit laufenden Verhandlungen mit der EU"
+ ],
+ "beleg_zitat": "economiesuisse hat schon den ersten, vom Schweizer Stimmvolk angenommenen Erweiterungsbeitrag unterstützt und wird nach Absprache mit den Mitgliedern auch den zweiten Schweizer Beitrag an ausgewählte EU-Staaten befürworten.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Economiesuisse reicht eine eigene Stellungnahme ein und befürwortet den Beitrag sowie die Schwerpunkte Migration und Berufsbildung. Die Forderung, über den Beitrag im Rahmen einer Gesamtbeurteilung der EU-Dossiers zu entscheiden, ist ein Vorbehalt, aber kein materieller Antrag an die Vorlage. Der Brief stammt von economiesuisse; der erste Teil der Zuordnung (SGV) ist ein anderer Absender, im Brieftext aber klar getrennt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5375,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 574
+}

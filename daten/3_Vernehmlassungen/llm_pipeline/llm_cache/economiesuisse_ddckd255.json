@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Ja oder eher Ja zum direkten Gegenentwurf (Anpassungen hin zu einer weniger ambitionierten Klimapolitik)",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Enge Anlehnung des Verfassungsartikels an das CO2-Gesetz",
+  "Zwischenziele nur als Richtwerte, dynamische Gesetzgebung im 5-Jahres-Rhythmus",
+  "Präzisierung: nur klimawirksame Emissionen erfassen"
+ ],
+ "beleg_zitat": "Daher werden die Änderungen des Bundesrates im Rahmen seines direkten Gegenentwurfs zur Initiative begrüsst.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse begrüsst den Gegenentwurf, v.a. den Verzicht auf ein Verbot fossiler Energieträger und die Zulassung von Auslandsenken, und verlangt nur punktuelle Anpassungen (Richtwerte, Präzisierung). Der Ergebnisbericht ordnet sie den Zustimmenden mit Wunsch nach weniger ambitionierter Politik zu; als Dachverband der Wirtschaft nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10216,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 553
+}

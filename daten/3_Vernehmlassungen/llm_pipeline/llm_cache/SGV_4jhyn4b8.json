@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Ablehnung",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Grundlegende Überarbeitung der Vorlage",
+  "Keine Subventionen für EWLV/SBB Cargo, Marktöffnung",
+  "Gesamtsicht aller Verkehrsträger"
+ ],
+ "beleg_zitat": "Der Schweizerische Gewerbeverband sgv lehnt die Vorlage ab. Keine der beiden vorgeschlagenen Varianten ist zweckdienlich",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 1 stammt vom SGV, der die Vorlage und beide Varianten ablehnt; der Ergebnisbericht ordnet ihn ebenfalls der Ablehnung zu und nennt ihn bei den Gegnern der DAK-Finanzierung. Brief 2 stammt von Coop und ist falsch zugeordnet. Der Verband vertritt als Dachverband der KMU nur indirekt betroffene Interessen und ist kein Bundesbetrieb.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 14004,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 479
+}

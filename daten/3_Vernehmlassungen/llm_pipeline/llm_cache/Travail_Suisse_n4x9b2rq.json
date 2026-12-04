@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "unterstützen grundsätzlich den Mehrheitsantrag",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Zusatzmandat zur Identifizierung des wirkungsvollsten Mitteleinsatzes der Förderung"
+ ],
+ "beleg_zitat": "Travail.Suisse estime bienvenue la proposition de la Commission des transports et des télécommunications du Conseil national pour une forme d’aide indirecte à la presse limitée dans le temps.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Travail.Suisse unterstützt die befristete Ausweitung der indirekten Presseförderung und beantragt nur ein ergänzendes Mandat zur Wirkungsanalyse des Mitteleinsatzes. Dies berührt weder ein Kernelement der Vorlage noch ein Kerngeschäft des Verbands, daher Zustimmung mit Änderungen. Der Brief stammt vom Akteur selbst.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3901,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 469
+}

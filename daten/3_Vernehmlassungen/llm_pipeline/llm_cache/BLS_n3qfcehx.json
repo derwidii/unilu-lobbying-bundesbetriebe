@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "weitgehende Zustimmung",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Art. 15o EBV an EU-Richtlinie angleichen (Grenzstrecken)",
+  "Rollen EVU/ISB/ECM in EBV präziser trennen",
+  "sinngemässe Übernahme der EU-Richtlinien"
+ ],
+ "beleg_zitat": "Wir begrüssen die vorgesehene Harmonisierung und erachten sie insbesondere für den grenzüberschreitenden Verkehr von zentraler Bedeutung.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "BLS unterstützt die Stossrichtung der Vorlage und verlangt punktuelle, präzisierende Änderungen (Art. 15o EBV, Rollentrennung), die weder Kernelement noch ihr Kerngeschäft wesentlich berühren. Der Ergebnisbericht führt sie unter «weitgehende Zustimmung».",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4052,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 463
+}

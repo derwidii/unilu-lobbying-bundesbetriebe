@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "lehnen die Vorlage ab bzw. fordern ebenfalls die Sistierung",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Sistierung der Vorlage",
+  "Keine Einschränkung des Unternehmenszwecks der Post",
+  "Post soll digitale Dienstleistungen modernisieren können"
+ ],
+ "beleg_zitat": "Die Post AG, SGB/USS, SGV, SAB, SBV-USP, Travail.Suisse, Konsumentenschutz und FRC (8), lehnen die Vorlage ab bzw. fordern ebenfalls die Sistierung aus den bereits genannten Gründen.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt den SGB/USS ausdrücklich unter jenen, die die Vorlage ablehnen bzw. die Sistierung fordern, und er lehnt die Einschränkung des Unternehmenszwecks ab. Als Gewerkschaftsdachverband ist er von der Postvorlage nur indirekt betroffen; ein Brief liegt nicht vor.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4420,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 506
+}

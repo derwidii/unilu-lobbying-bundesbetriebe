@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Verbrauchsrichtwerte überprüfen (Energieperspektiven 2050+)",
+  "Keine Verbindlichkeit der Ausbauziele",
+  "Keine Richtwerte für 2050"
+ ],
+ "beleg_zitat": "Gegen Richtwerte für 2050 haben sich Economiesuisse, Grimselverein, SGV, Scienceindustries und Travail.Suisse geäussert.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt Travail.Suisse Aussagen zu: Ablehnung verbindlicher Ziele und von 2050-Richtwerten (Kernelemente der Vorlage), aber Zustimmung zu Investitionsbeiträgen und zur Förderverlängerung bis 2035. Insgesamt Vorbehalte zu Kernelementen, keine Ablehnung der Vorlage.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4783,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 478
+}

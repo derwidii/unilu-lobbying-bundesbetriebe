@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Empa im Fachgremium berücksichtigen"
+ ],
+ "beleg_zitat": "",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Die Empa als Institution des ETH-Bereichs wird im Verzeichnis der eingegangenen Stellungnahmen genannt; die Auszüge deuten darauf hin, dass sie sich zur Zusammensetzung des Fachgremiums (Holzhandelsverordnung) geäussert und dessen Erweiterung um die Empa gefordert hat. Es liegt kein Brief vor, die Aussagen sind nur fragmentarisch, daher ist die Einordnung unsicher.",
+ "konfidenz": "tief",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1012,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 387
+}

@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Art. 39 Abs. 1bis EnV streichen (Wirtschaftlichkeitskriterium)",
+  "Knick im Zielpfad zulassen",
+  "SEFV: über Bundesgerichtsurteil hinausgehende Änderungen ablehnen"
+ ],
+ "beleg_zitat": "Diese neue Festlegung lehnen wir klar ab, da es sich hierbei um eine massive Verschärfung der Voraussetzungen für die Rückerstattung des Netzzuschlags gemäss EnG handelt.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse hat einen eigenen Brief eingereicht und lehnt die Anpassung der Wirtschaftlichkeitskriterien (Art. 39 Abs. 1bis EnV), ein Kernelement der EnV-Revision, ab. Zudem lehnt sie die über das Bundesgerichtsurteil hinausgehenden SEFV-Änderungen ab. Die Vorlage wird damit nicht als Ganzes abgelehnt, aber in Kernelementen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8702,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 529
+}

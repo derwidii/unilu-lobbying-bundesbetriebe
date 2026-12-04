@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Netzzuschlagserhöhung kritisch",
+  "Nationales Interesse Wasserkraft ab 200 Stunden Stauinhalt",
+  "Längere Frist für intelligente Messsysteme"
+ ],
+ "beleg_zitat": "Deswegen betrachtet die SBB die Erhöhung des Netzzuschlags um 0.8 Rp./kWh im Interesse des schweizerischen Schienenverkehrs kritisch.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBB hat einen eigenen Brief eingereicht und wird im Ergebnisbericht mehrfach genannt. Sie stellt punktuelle Anträge (Wasserkraft, Netznutzungstarif, Messsysteme) und äussert Kritik am Netzzuschlag, ohne die Vorlage insgesamt oder ein Kernelement abzulehnen. Der Netzzuschlag betrifft sie finanziell, wird aber nur kritisch betrachtet, ohne expliziten Antrag. Daher zustimmung_mit_aenderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8104,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 520
+}

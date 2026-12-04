@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Vereinfachter SA-CCR auch für Banken der Kategorie 3",
+  "Wahlrecht für vorgezogene Anwendung SA-CCR bei Risikoverteilung und Leverage Ratio",
+  "Übergangsfrist bis mindestens 1.1.2018"
+ ],
+ "beleg_zitat": "Grundsätzlich anerkennen wir die Notwendigkeit der vorgeschlagenen Anpassungen, mittels welchen die revidierten Vorgaben zu Kreditrisiken von Basel III nachvollzogen und in nationales Recht umgesetzt werden sollen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBVg unterstützt die Stossrichtung (Umsetzung von Basel III) und beantragt punktuelle, technische Anpassungen (Proportionalität, Wahlrecht, Übergangsfrist). Diese betreffen weder ein Kernelement der Vorlage noch Auftrag oder Finanzierung der SBVg als Branchenverband. Der Ergebnisbericht bestätigt die Eingabe, ordnet sie aber keiner Kategorie zu.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8768,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 550
+}

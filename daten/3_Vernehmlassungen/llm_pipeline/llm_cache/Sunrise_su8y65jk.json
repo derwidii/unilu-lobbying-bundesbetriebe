@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "keine_gesamtbeurteilung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Technische Mindestanforderungen bei Datenaustauschformaten"
+ ],
+ "beleg_zitat": "Verschiedene Akteure betonen die Wichtigkeit technischer Mindestanforderungen bei den Austausch- formaten von Daten (z.B. UPC).",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt UPC (zu Sunrise gehörend) als Akteur, der technische Mindestanforderungen bei Datenaustauschformaten betont; UPC steht auch im Verzeichnis. Es wird nichts Konkretes beantragt und keine Haltung zur Vorlage erkennbar.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1523,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 391
+}

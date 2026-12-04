@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Anschubfinanzierung für Gesundheitsfachpersonen",
+  "Regulierungsdichte verringern"
+ ],
+ "beleg_zitat": "Wir plädieren dafür, die Regulierungsdichte durchgehend zu verringern.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der sgv hat einen eigenen Brief eingereicht. Er begrüsst die Versichertenkarte, kritisiert die fehlende Finanzhilfe und die hohe Regulierungsdichte, lehnt aber kein Kernelement ab. Als Dachverband der KMU ist er nur indirekt betroffen. Die Anträge sind punktuell, daher Zustimmung mit Änderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2644,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 407
+}

@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Abrufdienste generell vom Geltungsbereich des JSFVG ausnehmen",
+  "Keine Schweiz-spezifische Altersklassifizierung, nur Übernahme bestehender Klassifizierungen",
+  "Artikel 1 ablehnen"
+ ],
+ "beleg_zitat": "Asut, Salt, Sunrise, Swisscom und UPC fordern daher, Abrufdienste und somit auch deren Anbieterinnen generell vom Geltungsbereich des JSFVGs auszunehmen.",
+ "quelle": "beide",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt Swisscom mehrfach Aussagen zu (Ablehnung von Art. 1 und Art. 5, Ausnahme der Abrufdienste vom Geltungsbereich). Das betrifft ein Kernelement der Vorlage (Regulierung der Abrufdienste) und das Geschäft von Swisscom als Anbieterin von Abrufdiensten, ohne dass die Vorlage als Ganzes abgelehnt wird.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4759,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 527
+}

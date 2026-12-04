@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "Für eine befristete Verlängerung bis Ende 2020",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Nur befristete Verlängerung bis Ende 2020",
+  "Strikte Einhaltung und Weiterentwicklung des Landes-GAV",
+  "Strukturelle Massnahmen statt Sondersatz"
+ ],
+ "beleg_zitat": "Der SGB erachtet strukturelle Massnahmen und innovative Lösungen als langfristig erfolgversprechender als einen Sondersatz und knüpft seine Zustimmung zu dessen befristeter Verlängerung an die Bedingung",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGB eine Position zu: Er will nur eine befristete Verlängerung bis 2020 und knüpft sie an Bedingungen. Damit lehnt er die unbefristete Verankerung, das Kernelement der Vorlage, ab.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3941,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 478
+}

@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "keine_gesamtbeurteilung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Im Fokus unserer Bemerkungen stehen nicht die Auflagen oder Lockerungen bisheriger Bestimmungen, die im Rahmen der neuen Verordnung für die Post gelten sollen",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Swisscom (Schweiz) AG hat einen eigenen Brief eingereicht. Darin äussert sie sich nur zu den Annahmen über die Telekommunikationsnetze (Festnetz, Mobilfunk) in einer Strommangellage, ohne konkrete Anträge zu stellen. Der Ergebnisbericht zählt Swisscom zwar zu den Befürwortern, im Brief ist aber keine ausdrückliche Haltung erkennbar.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6425,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 430
+}

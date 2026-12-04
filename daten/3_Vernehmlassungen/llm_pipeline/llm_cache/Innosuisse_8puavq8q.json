@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Begriff «Innovation» zusätzlich zu «Forschung» aufnehmen",
+  "Innosuisse-finanzierte Innovationsprojekte in Art. 48 berücksichtigen"
+ ],
+ "beleg_zitat": "Innosuisse begrüsst die neue Verordnung sowie die Zusammenlegung der beiden bisherigen Verordnungen. Sie schaffen Klarheit und sorgen für eine bessere Verständlichkeit.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Innosuisse begrüsst die Verordnung ausdrücklich und beantragt nur punktuelle terminologische Ergänzungen (Innovation neben Forschung) in mehreren Artikeln. Diese berühren weder ein Kernelement der Vorlage noch das Kerngeschäft oder die Finanzierung wesentlich. Der Brief stammt tatsächlich von Innosuisse.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5085,
+ "_cache_write_tokens": 4600,
+ "_cache_read_tokens": 0,
+ "_output_tokens": 467
+}

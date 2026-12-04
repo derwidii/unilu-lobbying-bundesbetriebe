@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Titelzusätze an NQR-BB knüpfen, ohne dritte Titelstufe",
+  "Durchlässigkeit HBB–Hochschulen weiterentwickeln",
+  "Passerellen einrichten"
+ ],
+ "beleg_zitat": "befürwortet die EHB die vorliegende Revision des BBG und der BBV sowie die weiteren Massnahmen, unter Vorbehalt der Empfehlung, die Titelzusatzvergabe an den NQR-BB zu knüpfen.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Die EHB hat eine eigene Stellungnahme eingereicht (Brief 2 im Dokument); der Brief der BFH im selben Dokument stammt von einem anderen Absender. Sie unterstützt Ziel und Revision, empfiehlt lediglich eine Prüfung der Anknüpfung an den NQR-BB und mehr Durchlässigkeit. Das berührt weder ein Kernelement noch ihr Kerngeschäft wesentlich, daher Zustimmung mit Änderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9707,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 517
+}

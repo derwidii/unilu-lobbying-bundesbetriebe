@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "ausdrücklich ablehnend",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Ablehnung der Vorlage; Fintech instrumentell definieren (akteurs-, innovations- und technologieneutral)",
+  "Keine Industriepolitik",
+  "Separate Behandlung, nicht mit FIDLEG/FINIG vermengen"
+ ],
+ "beleg_zitat": "Dennoch lehnt der sgv diese Vorlage ab.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGV hat einen eigenen Brief eingereicht und lehnt die Vorlage ausdrücklich als Ganzes ab; der Ergebnisbericht bestätigt dies («SGV lehnt die Vorlage so ab»). Als KMU-Dachverband ist er von der Bankengesetz-Revision nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9163,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 418
+}

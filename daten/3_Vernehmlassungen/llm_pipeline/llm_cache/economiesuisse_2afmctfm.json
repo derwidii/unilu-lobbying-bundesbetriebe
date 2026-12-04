@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Selbstregulierung der SIX beibehalten, keine Verlagerung zur FINMA",
+  "Kein Ausbau der Strafbarkeit",
+  "WB-Identifizierung beim Auftragseingang streichen"
+ ],
+ "beleg_zitat": "Die geplante faktische Abschaffung der bewährten Selbstregulierung der SIX zugunsten neuer Regelungen im FinfraG und FinfraV wird klar abgelehnt.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse unterstützt die Revision grundsätzlich, lehnt aber die Verlagerung der Emittentenregulierung von der SIX-Selbstregulierung zur FINMA, ein Kernelement der Vorlage, mit Nachdruck ab. Zudem fordert sie Streichungen bei Strafbarkeit und WB-Identifizierung. Der Brief stammt vom Akteur.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6365,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 469
+}

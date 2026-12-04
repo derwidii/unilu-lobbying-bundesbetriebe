@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Änderung von Art. 30 LeV ablehnen (generelle Sanierungspflicht)",
+  "Umsetzungsfrist bis Ende 2050",
+  "Einbezug der SBB bei Überarbeitung der Vogelschutzrichtlinie"
+ ],
+ "beleg_zitat": "Entsprechend schliesst sich die SBB der Stellungnahme des Verbands Schweizerischer Elektrizitätsunternehmungen (VSE) vom 2. Juli 2020 vollumfänglich an und lehnt die Änderung vom Art. 30 LeV ab.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBB lehnt die Änderung von Art. 30 LeV (Sanierungspflicht Vogelschutz), ein Kernelement des LeV-Teils, ab und verweist auf Mehrkosten von 240–480 Mio. CHF, die sie über den Bahnstrompreis selbst finanzieren müsste. Das berührt die Finanzierung des Akteurs wesentlich; sie lehnt jedoch nicht das ganze Verordnungspaket ab, sondern äussert sich nur zur LeV.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3098,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 570
+}

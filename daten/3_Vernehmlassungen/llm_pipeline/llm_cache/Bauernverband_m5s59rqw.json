@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "keine_gesamtbeurteilung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Agrarprodukte neben lebenswichtigen Gütern priorisieren"
+ ],
+ "beleg_zitat": "Der Schweizer Bauernverband fordert, dass nebst lebenswichtigen Gütern auch sämtliche Agrarprodukte priorisiert werden.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem Bauernverband eine konkrete Forderung zu (Priorisierung von Agrarprodukten). Eine Gesamtbeurteilung ist nicht erkennbar. Die Forderung betrifft einen einzelnen Punkt, aber es wird ein materieller Antrag gestellt, daher ist mindestens zustimmung_mit_aenderungen zu erwägen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1437,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 429
+}

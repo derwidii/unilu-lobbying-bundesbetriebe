@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Keine Ersatzpflicht-Ausnahme bei verfärbten Banknoten",
+  "Abgeltung der Kosten für Münzwechsel bei Post und SBB"
+ ],
+ "beleg_zitat": "Die Post hält die Aufhebung der Frist, die in anderen Ländern geltende Praxis entspreche, für angemessen.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt der Post die Zustimmung zur Aufhebung der Umtauschfrist zu. Sie ist auch mit dem Abzug vom Nennwert einverstanden, ausser bei verfärbten Banknoten, und verlangt eine Abgeltung der Münzwechselkosten. Diese Anträge sind punktuell und berühren weder ein Kernelement der Vorlage noch das Kerngeschäft der Post wesentlich.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4413,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 453
+}

@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Einmalige Sonderfinanzierung",
+  "Prüfung Mischfinanzierung Berufs-/Nichtberufsunfallversicherung"
+ ],
+ "beleg_zitat": "Der Schweizerische Gewerbeverband sgv unterstützt die Vorlage. Ihm ist aber wichtig, auf folgende Aspekte hinzuweisen:",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der sgv unterstützt die Vorlage und regt lediglich an, eine Mischfinanzierung zu prüfen und die Finanzierung als einmalig zu betonen. Dies berührt kein Kernelement und nicht das Kerngeschäft des Verbands. Brief und Ergebnisbericht stimmen überein.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5523,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 411
+}

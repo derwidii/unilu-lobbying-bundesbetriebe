@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Wasserzins bis Ende 2022 max. 41 Fr./kWbr",
+  "Wasserzins ab 2023 ersatzlos abschaffen",
+  "Reduktion nur bei effizienter Betriebs- und Kapitalstruktur und auf Basis des Markterlöses"
+ ],
+ "beleg_zitat": "Der sgv ist mit der Revision nur dann einverstanden, wenn folgende Anliegen kumuliert berücksichtigt werden:",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 1 stammt vom Gewerbeverband (sgv/USAM), Brief 2 vom Schweizerischen Gemeindeverband und ist falsch zugeordnet. Der sgv hält die Revision für einen Schritt in die richtige Richtung, verlangt aber deutlich tiefere Wasserzinsen (41 Fr.) und die Abschaffung ab 2023, also weit mehr als die Vorlage und eine grundlegende Änderung des Kernelements. Der Ergebnisbericht ordnet den SGV dagegen bei den Ablehnenden der Senkung ein, vermutlich weil er mit dem Gemeindeverband verwechselt wurde.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8970,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 581
+}

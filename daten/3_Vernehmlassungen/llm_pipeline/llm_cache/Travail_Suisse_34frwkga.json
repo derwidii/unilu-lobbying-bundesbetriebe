@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Zeitnahe Umsetzung"
+ ],
+ "beleg_zitat": "Aufgrund der oben aufgeführten Überlegungen begrüsst Travail.Suisse die vorliegende Regelung und hofft auf eine baldige Umsetzung",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Travail.Suisse hat einen eigenen Brief eingereicht und begrüsst die Vorlage ohne materielle Anträge. Der Ergebnisbericht bestätigt dies. Der Verband ist als Arbeitnehmerdachverband nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3332,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 352
+}

@@ -1,0 +1,20 @@
+{
+ "teilnahme": "teilnahme_ohne_inhalt",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "direkt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "SBB AG steht in der Liste der Vernehmlassungsteilnehmenden, aber der Ergebnisbericht schreibt ihr keine inhaltlichen Aussagen zu; SBB Cargo wird nur als Trägerin von CST erwähnt (Aussagen anderer über sie). Die Angabe «Stellung bezogen: 34 (ohne SBB, SKS)» spricht zusätzlich gegen eine inhaltliche Stellungnahme. Es liegt kein Brief vor.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3247,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 370
+}

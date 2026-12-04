@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Begriff «bekannte Kapazitätseinschränkungen» enger fassen und ISB rechenschaftspflichtig machen",
+  "Verbindlichkeit der Zeitangaben und Definition «Netzfahrplanwechsel» klären",
+  "Kriterien für Ausnahmefall in Art. 11b Abs. 6 eng fassen"
+ ],
+ "beleg_zitat": "Die BLS fordert mit Blick auf Artikel 9a Buchstabe e in Verbindung mit Artikel 11 b Absatz 2, dass der Begriff «bekannte Kapazitätseinschränkungen» klarer eingegrenzt werde und der ISB Rechenschaft über die Anwendung ablegen muss.",
+ "quelle": "beide",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt der BLS mehrere präzisierende Anträge zu einzelnen Artikeln zu (Art. 9a, 11b); sie steht zudem im Teilnehmerverzeichnis. Die Anträge sind punktuell und präzisierend, eine Gesamthaltung ist nicht ausdrücklich erkennbar, aber kein Kernelement wird abgelehnt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4709,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 566
+}

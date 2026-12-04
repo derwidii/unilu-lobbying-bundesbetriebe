@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Unterstützung (unterstützen grundsätzlich den Mehrheitsantrag)",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Kompensation der Mehrausgaben durch Einsparungen",
+  "Befristung auf sieben Jahre sicherstellen",
+  "Anbieterneutrale Ausschreibung der Zustellermässigung"
+ ],
+ "beleg_zitat": "Vor diesem Hintergrund befürworten wir die Stossrichtung der Vernehmlassungsvorlage. Diese Zustimmung ist mit vier Forderungen verbunden:",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse hat einen eigenen Brief eingereicht und unterstützt die Stossrichtung des befristeten Ausbaus. Die vier Forderungen (Kompensation, Befristung, anbieterneutrale Ausschreibung, Fachpresse) sind präzisierend und berühren weder ein Kernelement der Vorlage noch Kerngeschäft oder Finanzierung des Verbands. Daher zustimmung_mit_aenderungen; die Vorlage betrifft den Wirtschaftsverband nur indirekt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6876,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 530
+}

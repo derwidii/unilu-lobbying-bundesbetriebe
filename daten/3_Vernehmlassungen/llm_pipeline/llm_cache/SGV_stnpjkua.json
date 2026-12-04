@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Ablehnung der VÜPF",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Keine Automatisierungspflicht der Auskunftserteilung",
+  "KMU, Vereine und Privatpersonen vom Geltungsbereich ausnehmen",
+  "Höhere Entschädigung der Mitwirkungspflichtigen"
+ ],
+ "beleg_zitat": "Das angegebene Ziel der Vorlage wird in der Vorlage selbst ausgehöhlt. Einerseits wird die Überwachung deutlich ausgebaut, andererseits wird sogar auf eine Begründung der Ausweitung verzichtet.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGV hat eine eigene Stellungnahme eingereicht. Auf die Frage, ob er die Teilrevisionen grundsätzlich begrüsst, antwortet er mit NEIN. Der Ergebnisbericht führt ihn unter den Ablehnenden der VÜPF, und der Brief kritisiert den Ausbau der Überwachung und die neuen Pflichten für Unternehmen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10659,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 497
+}

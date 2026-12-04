@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Skyguide entscheidet selbst über den zu überprüfenden Personenkreis (Art. 108b Abs. 2 lit. c)",
+  "Gebühr Art. 49 auch für Luftinformationsdienste und Investitionen",
+  "Wortlaut «schweres Verschulden» in Art. 20/91ter übernehmen"
+ ],
+ "beleg_zitat": "So sollte Skyguide auch uber den zu iiberprufenden Personenkreis entscheiden kdnnen, gemass Risikoanalyse.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 2 stammt von Skyguide, Brief 1 vom Kanton Uri und ist falsch zugeordnet. Skyguide unterstützt die Vorlage im Grundsatz, verlangt aber wesentliche Änderungen bei Zuverlässigkeitsüberprüfung (Personenkreis) und Gebührenfinanzierung, die ihr Kerngeschäft und ihre Finanzierung direkt betreffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 13209,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 513
+}

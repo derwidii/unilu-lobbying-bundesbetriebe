@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Neuer Art. 6b MWSTV: Ort der Leistung bei Unterhaltsarbeiten an schienengebundenen Fahrzeugen",
+  "Empfängerortsprinzip statt Zollstatus-Kriterium"
+ ],
+ "beleg_zitat": "Als Ort der Leistung bei Arbeiten an schienengebundenen Fahrzeugen wie Unterhaltsarbeiten, Instandhaltungsarbeiten und ähnlichen Leistungen gilt der Ort, an dem der Empfänger oder die Empfängerin der Leistung den Sitz der wirtschaftlichen Tätigkeit",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die SBB beantragen einen einzigen zusätzlichen, technischen Artikel zum Leistungsort bei Unterhalt an Schienenfahrzeugen; eine Gesamtbeurteilung fehlt. Der Antrag ist punktuell und präzisierend, betrifft weder ein Kernelement der Vorlage noch Auftrag oder Finanzierung wesentlich, daher Zustimmung mit Änderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6387,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 546
+}

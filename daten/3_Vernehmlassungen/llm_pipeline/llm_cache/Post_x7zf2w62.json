@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Schadloshaltung der Anmelderin durch Antragsteller (Art. 77i Abs. 4 URG)",
+  "Kleinsendung gemäss UPU-Definition, unabhängig von Anzahl Einheiten",
+  "Prüfung der Vereinbarkeit mit UPU-Recht"
+ ],
+ "beleg_zitat": "Der Antragsteller oder die Antragstellerin hält die Anmelderin oder den Anmelder für Kosten schadlos, die aus der Erfüllung von staatsvertraglich vorgesehenen Pflichten resultieren.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Post begrüsst die Stossrichtung, verlangt aber eine Kostenregelung (Schadloshaltung) und eine UPU-konforme Definition der Kleinsendung. Das betrifft ihr defizitäres Importverzollungsgeschäft, also Kerngeschäft und Finanzierung, daher grundlegende Vorbehalte nach Kriterium b. Der Brief stammt von der Post CH AG.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6928,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 525
+}

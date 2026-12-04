@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Verzicht auf subsidiären Tarifeingriff",
+  "Tarifpartner weiterverhandeln lassen",
+  "Datenbasierte Grundlage"
+ ],
+ "beleg_zitat": "Der SGB lehnt diesen Tarifeingriff ab.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 2 stammt vom SGB und lehnt den Tarifeingriff als Ganzes ab, verlangt Verzicht darauf. Brief 1 ist das Einladungsschreiben des BAG und keine Stellungnahme des SGB. Der SGB ist als Dachverband der Arbeitnehmenden nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3897,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 381
+}

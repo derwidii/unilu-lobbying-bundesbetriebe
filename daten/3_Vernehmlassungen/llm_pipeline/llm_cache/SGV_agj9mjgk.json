@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Streichung von Art. 65 Abs. 5 und 6 VE-BGG",
+  "Keine höheren Gerichtsgebühren"
+ ],
+ "beleg_zitat": "lehnt aber • Art. 65 Abs. 5 und 6 E-BGG zu den Gerichtskosten ab und fordert die Streichung des Arti- kels.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGV unterstützt die organisatorischen Neuerungen und begrüsst den Vorentwurf grundsätzlich, lehnt aber die Erhöhung der Gerichtsgebühren ab. Dies ist ein punktueller Antrag, der weder ein Kernelement der Vorlage noch das Kerngeschäft des Verbands berührt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3436,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 414
+}

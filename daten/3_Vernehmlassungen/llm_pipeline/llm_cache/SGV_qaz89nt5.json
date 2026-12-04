@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Drei Spitzenverbände der Wirtschaft (Economiesuisse, SGB, sgv) lehnen die Vorlage ab",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Keine Ausweitung der Grundversorgung auf digitale Kommunikation",
+  "Zahlungsverkehr der Post auf Kerndienste beschränken",
+  "Meldepflicht und Transparenz bei Akquisitionen"
+ ],
+ "beleg_zitat": "L'usam appelle le Conseil fédéral à rejeter catégoriquement l'extension du service universel de la Poste à la communication numérique.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der sgv hat einen eigenen Brief eingereicht, und der Ergebnisbericht führt ihn unter den Verbänden, die die Vorlage ablehnen. Er wendet sich vor allem gegen die Ausweitung der Grundversorgung auf den digitalen Bereich und fordert Einschränkungen beim Zahlungsverkehr. Betroffen ist er als Wirtschaftsverband nur indirekt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6762,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 493
+}

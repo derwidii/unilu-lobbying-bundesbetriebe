@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Verzicht auf Verbandsklage-Ausbau (Art. 89a)",
+  "Verzicht auf Gruppenvergleichsverfahren (Art. 352a ff.)",
+  "Berufsgeheimnisschutz für Unternehmensjuristen"
+ ],
+ "beleg_zitat": "economiesuisse lehnt beide Vorschläge entschieden ab. Instrumente des kollektiven Rechtsschutzes sind systemfremd und bergen hohe Risiken für den Wirtschaftsstandort Schweiz.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse unterstützt die technischen Anpassungen zur Verfahrenskoordination, lehnt aber die Verbandsklage und das Gruppenvergleichsverfahren, also das Kernelement der Vorlage, entschieden ab. Die Vorlage wird nicht als Ganzes abgelehnt, daher grundlegende Vorbehalte. Der Brief im Briefkopf stammt von economiesuisse; die angehängten Seiten anderer Absender sind irrelevant.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10074,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 524
+}

@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "direkt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Der Brief stammt vom Bundesverwaltungsgericht (Präsidentin der Präsidentenkonferenz), das die FINMA nur als Vergleichsbeispiel erwähnt. Der Ergebnisbericht erwähnt die FINMA nur im Zusammenhang mit der Zusammenarbeit der ElCom, ohne ihr eine Aussage zuzuschreiben. Die Vorlage regelt die Zusammenarbeit mit der FINMA, daher direkte Betroffenheit.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2352,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 359
+}

@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "LRV-Revision ablehnen (keine Technologievorschriften, Grenzwerte nur)",
+  "VREG-Entwurf ablehnen",
+  "LeV Art. 30 ablehnen"
+ ],
+ "beleg_zitat": "Der sgv lehnt die Revision ab. Drei Gründe sprechen dagegen:",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 2 stammt vom Schweizerischen Gewerbeverband; Brief 1 stammt vom Schweizerischen Gemeindeverband (ebenfalls SGV) und zählt nicht. Der sgv lehnt LeV Art. 30, LRV und VREG ab, unterstützt aber LSV, WaV und HHV. Das sind Ablehnungen von Kernelementen des Pakets, nicht des ganzen Pakets, daher grundlegende Vorbehalte (a). Der Ergebnisbericht bezeichnet ihn nur für WaV und HHV als vorbehaltlos zustimmend, was zum Gesamtbild nicht passt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 11780,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 527
+}

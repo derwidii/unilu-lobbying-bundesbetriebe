@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "lehnt die Verordnungsänderung ab",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Tarifpartnern zweite Chance geben",
+  "Tarmed mit Zeittarifen und zusammengefassten Positionen vereinfachen",
+  "einheitliche Finanzierung ambulant/stationär"
+ ],
+ "beleg_zitat": "economiesuisse lehnt die Verordnungsänderung ab.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse hat einen eigenen Brief eingereicht und lehnt darin die Verordnungsänderung als Ganzes ab; der Ergebnisbericht bestätigt dies. Die Vorlage betrifft den Verband nur indirekt als Wirtschaftsdachverband.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 6871,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 389
+}

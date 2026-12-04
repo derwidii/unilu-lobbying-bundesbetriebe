@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Erläuterungen zu Plätzen auf DAB+ für Radios ohne Gebührenanteil",
+  "Verlängerung aller Konzessionen bis zur UKW-Abschaltung",
+  "Rechts- und Planungssicherheit für private Veranstalter"
+ ],
+ "beleg_zitat": "Wir begrüssen die Migration von der UKW - zur DAB+-Technologie im Grundsatz.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse hat einen eigenen Brief eingereicht, begrüsst die Migration im Grundsatz und verlangt punktuelle Klärungen sowie eine Konzessionsverlängerung. Diese Anträge berühren weder ein Kernelement der Vorlage noch das Kerngeschäft des Verbands wesentlich, daher Zustimmung mit Änderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2822,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 451
+}

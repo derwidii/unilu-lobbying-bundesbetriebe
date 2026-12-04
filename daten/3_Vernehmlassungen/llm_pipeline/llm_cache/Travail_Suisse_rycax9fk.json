@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Gemeinden-Kompetenzen nicht einschränken",
+  "Biodiversität und Landschaft schützen",
+  "Rückhalt in der Bevölkerung sichern"
+ ],
+ "beleg_zitat": "Travail Suisse erachtet es als legitim, im Rahmen der Planung der wichtigsten Energieproduktionsanlagen eine gesamtschweizerische Perspektive entwickeln zu wollen, auch wenn die Kompetenzen des Bundes ansonsten beschränkt sind.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt Travail Suisse Unterstützung der Stossrichtung zu. Zugleich kritisiert der Verband die starke Einschränkung der Gemeindekompetenzen im Planungsverfahren, das ein Kernelement der Vorlage ist, und warnt vor Akzeptanzverlust. Dies stuft die Codierung als grundlegende Vorbehalte (Kriterium a) ein; mangels Brief bleibt die Einstufung unsicher.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5263,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 529
+}

@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Margenbesteuerung und fiktiver Vorsteuerabzug für Plattformen bei C2C/C2B",
+  "Verzicht auf Neuregelung Saldo- und Pauschalsteuersatzmethode",
+  "Plattformdefinition klären, Wahlrecht für Hersteller"
+ ],
+ "beleg_zitat": "Auf Anpassungen, die nicht im Zusammenhang mit der Teilrevision MWSTG stehen, ist in der entsprechenden Verordnung grundsätzlich zu verzichten.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse ist ein Verband und kein Bundesbetrieb. Er äussert sich kritisch, lehnt die Neuregelung der Saldo- und Pauschalsteuersatzmethode ab und verlangt grundlegende Änderungen bei der Plattformbesteuerung, die ein Kernelement der Revision ist. Das ergibt grundlegende Vorbehalte, ohne dass die Vorlage als Ganzes abgelehnt wird.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7773,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 522
+}

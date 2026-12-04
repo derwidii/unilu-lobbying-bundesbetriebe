@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Zustimmung",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Verpflichtende Berücksichtigung des Beschäftigungsgrades bei selbstständiger Teilzeitarbeit"
+ ],
+ "beleg_zitat": "Der SGB befürwortet die Vorlage, bedauert aber, dass die Flexibilisierung der Eintrittsschwelle bei selbstständiger Teilzeitarbeit «nur» fakultativ ist.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "falsch",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGB die Befürwortung der Vorlage zu, mit dem Bedauern, dass die Flexibilisierung nur fakultativ ist. Das ist kein Kernelement und betrifft nicht den Auftrag des SGB, daher Zustimmung mit Änderungen. Der zugeordnete Brief ist die Eröffnungsmail des BAG, kein Brief des SGB.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4320,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 475
+}

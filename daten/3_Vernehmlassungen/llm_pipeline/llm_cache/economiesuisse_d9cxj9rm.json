@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "billigen die Änderungen grundsätzlich, formulieren jedoch Einwände gegen gewisse Artikel",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Keine Löschung nicht versteigerter Emissionsrechte, Übertrag in nächste Periode",
+  "Verzicht auf Eingriff in den Markt (10%-Begrenzung)",
+  "Streichung Art. 96b und Art. 135a"
+ ],
+ "beleg_zitat": "Das Abkommen stellt sicher, dass die Schweizer Unternehmen Zugang zu einem grösseren Markt erhalten und in den Genuss derselben Wettbewerbsbedingungen wie Unternehmen aus dem EU-Raum kommen.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 1 stammt von economiesuisse, Brief 2 von cemsuisse und ist falsch zugeordnet. economiesuisse unterstützt die Verknüpfung, beantragt aber Änderungen an einzelnen Artikeln, die weder Kernelement der Vorlage noch das Kerngeschäft des Verbands berühren; der Ergebnisbericht ordnet sie als grundsätzlich billigend mit Einwänden ein.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 13003,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 560
+}

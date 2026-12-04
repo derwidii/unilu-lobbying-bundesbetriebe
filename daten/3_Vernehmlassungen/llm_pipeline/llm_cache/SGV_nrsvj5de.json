@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "In zahlreichen Stellungnahmen (SO, VD, ZG, ZH, CCIG, Centre patronal, SGV, SBV, Zuger-Rigi- Chriesi AG, CVP, FDP, SP und SVP) wird betont, dass die Anerkennung und der Schutz der GA",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt den SGV in einer Aufzählung von Stellungnehmenden, die die Bedeutung der Anerkennung und des Schutzes der geografischen Angaben betonen. Das spricht für eine unterstützende Haltung ohne erkennbare Anträge; der Satz ist im Auszug abgeschnitten, daher bleibt Unsicherheit.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1059,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 428
+}

@@ -1,0 +1,25 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Streichung Art. 3 Abs. 1 Bst. b AZGV",
+  "Keine Unterstellung verliehener Arbeitnehmender unter das AZG"
+ ],
+ "beleg_zitat": "Der SGV lehnt die vorgesehenen Änderungen ab.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SGV die Ablehnung der Änderungen zu, insbesondere der Ausdehnung des Geltungsbereichs auf verliehene Arbeitnehmende (Art. 3 Abs. 1 Bst. b), und er verlangt deren Streichung. Das ist die Ablehnung eines Kernelements, nicht der gesamten Vorlage. Der SGV ist als Dachverband nur indirekt betroffen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2559,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 444
+}

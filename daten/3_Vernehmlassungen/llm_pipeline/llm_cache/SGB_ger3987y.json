@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Einverstanden",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Der Bundesrat schlägt hier eine Totalrevision der Verordnung vor, was der SGB unterstützt",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der SGB unterstützt die Totalrevision und stimmt Kompetenzen, gebührenfreiem Grundangebot und Beschwerderecht ohne Anträge zu; der Ergebnisbericht ordnet ihn unter «Einverstanden» ein. Der erste Brief stammt vom SGB, der zweite (Meteoradar GmbH) von einem anderen Absender und ist falsch zugeordnet.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 8492,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 367
+}

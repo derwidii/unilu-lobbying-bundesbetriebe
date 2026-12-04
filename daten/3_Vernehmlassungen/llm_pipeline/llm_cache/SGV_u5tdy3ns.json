@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Keine Erhöhung der Ausgaben oder Subventionen für die Landwirtschaft",
+  "Abbau der administrativen Belastung, Digitalisierung",
+  "Unterstützung der Stellungnahmen von UPSV und FROMARTE"
+ ],
+ "beleg_zitat": "l’usam s’oppose à toute augmentation des dépenses ou des subventions en faveur de l’agriculture et demande que la charge administrative soit réduite pour les entreprises agricoles",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der sgv/USAM hat einen eigenen Brief eingereicht. Er lehnt jede Erhöhung der Ausgaben oder Subventionen für die Landwirtschaft ab und verlangt weniger Bürokratie, was sich gegen ein Kernelement des Pakets (Umlagerung der Direktzahlungen) richtet, ohne die Vorlage insgesamt abzulehnen. Der beigefügte SBV-Text stammt von einem anderen Absender und wird nicht dem sgv zugerechnet.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5416,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 523
+}

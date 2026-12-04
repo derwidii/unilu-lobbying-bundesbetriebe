@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Eskalationsschritt 4 vor Kontingentierung",
+  "Einsatz von Notstromaggregaten ohne Einschränkungen ermöglichen",
+  "Einheitliche Ausnahmeregelung auf Bundesebene bei Netzabschaltungen"
+ ],
+ "beleg_zitat": "Economiesuisse und der Schweizerische Arbeitgeberverband (SAV) erachten die Anwendbarkeit sowie die Überprüfbarkeit der Verordnung als problematisch, begrüssen jedoch, dass sowohl Haushalte als auch Unternehmen einen Beitrag zur Bewältigung einer Mangellage leisten sollen.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt dem SAV mehrere inhaltliche Positionen zu. Er verlangt eine andere Reihenfolge der Massnahmen (Eskalationsschritt 4 vor Kontingentierung) und die Prüfung höherer Kontingentierung statt Netzabschaltung, was Kernelemente der Bewirtschaftung betrifft. Das ist mehr als punktuelle Präzisierung, aber keine Gesamtablehnung.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3190,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 585
+}

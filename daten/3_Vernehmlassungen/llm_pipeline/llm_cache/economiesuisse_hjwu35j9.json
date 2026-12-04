@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "mindestens grundsätzlicher Zuspruch",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Synthetische Treibstoffe an Neuwagenflotte anrechnen",
+  "Keine Erhöhung der Teilzweckbindung der CO2-Abgabe",
+  "Melde- und Beratungspflicht im Gebäudebereich ablehnen"
+ ],
+ "beleg_zitat": "economiesuisse begrüsst die Stossrichtung des bundesrätlichen Entwurfs zum CO₂-Gesetz.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse begrüsst die Stossrichtung, lehnt aber laut Ergebnisbericht die Meldepflicht, die Beratungspflicht und die höhere Teilzweckbindung ab. Das sind Kernelemente der Vorlage, daher grundlegende Vorbehalte. Der Brief stammt von economiesuisse, am Ende ist aber eine fremde Stellungnahme der Akademien angehängt. Für economiesuisse als Wirtschaftsdachverband ist die Vorlage nur indirekt relevant.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10273,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 523
+}

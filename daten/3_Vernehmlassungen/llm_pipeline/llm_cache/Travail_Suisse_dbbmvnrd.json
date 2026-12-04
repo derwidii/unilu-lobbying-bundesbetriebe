@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Zentrales Veröffentlichungsinstrument bzw. Transparenzplattform",
+  "Zusätzliche Ressourcen und Know-how der ElCom für Gas",
+  "Enge Zusammenarbeit der ElCom mit ACER"
+ ],
+ "beleg_zitat": "Travail.Suisse salue une loi fédérale sur la surveillance et la transparence des marchés de gros de l’énergie. Elle est absolument nécessaire pour prévenir ou corriger les dysfonctionnements du marché",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Travail.Suisse unterstützt die Vorlage klar und verlangt nur punktuelle Präzisierungen (zentrale Veröffentlichungsplattform, Ressourcen für ElCom). Diese berühren weder ein Kernelement der Vorlage noch das Kerngeschäft des Verbands. Der Brief stammt vom Akteur selbst.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4739,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 468
+}

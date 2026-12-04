@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Stehen Winterspielen eher positiv bis sehr positiv gegenüber und/oder befürworten eine Beteiligung des Bundes unter bestimmten Voraussetzungen",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Sozialpakt für die Beteiligten",
+  "Einhaltung arbeitsrechtlicher Bestimmungen und GAV",
+  "Kein Leistungsabbau bei anderen Bundesaufgaben"
+ ],
+ "beleg_zitat": "Travail.Suisse unterstützt die Vorlage unter der Voraussetzung einer nachhaltigen Entwicklung und der Einhaltung der arbeitsrechtlichen Bestimmungen sowie bestehender Kollektiv-/Mantel- verträge.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt Travail.Suisse eine Unterstützung der Vorlage unter Voraussetzungen zu (Nachhaltigkeit, Arbeitsrecht, Sozialpakt). Die Anliegen sind ergänzend und berühren weder ein Kernelement der Vorlage noch das Kerngeschäft des Verbands, daher Zustimmung mit Änderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3243,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 570
+}

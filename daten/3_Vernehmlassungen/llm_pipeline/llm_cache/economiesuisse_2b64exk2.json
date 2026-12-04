@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Aufhebung des Neubauverbots für Kernkraftwerke",
+  "Technologieoffenheit",
+  "Investitionssicherheit für Weiterbetrieb bestehender KKW"
+ ],
+ "beleg_zitat": "economiesuisse unterstützt vollumfänglich die Änderung des Kernenergiegesetzes im Sinne des Bundesrates.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse hat einen eigenen Brief eingereicht und unterstützt die Vorlage vollumfänglich; der Ergebnisbericht nennt sie ausdrücklich unter den Unterstützern. Es werden keine materiellen Änderungsanträge gestellt. Als Dachverband der Wirtschaft ist sie nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7066,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 416
+}

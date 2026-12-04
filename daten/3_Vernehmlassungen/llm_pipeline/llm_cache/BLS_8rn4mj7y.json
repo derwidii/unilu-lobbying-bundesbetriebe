@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Abgeltung für historisches Rollmaterial (Art. 3 Bst. g, Art. 43a neu)",
+  "Datenschutz: Profiling und Protokollierungspflicht lockern (Art. 79a VPB)",
+  "Art. 4 Abs. 2 lit. a streichen, keine Risikoüberwälzung"
+ ],
+ "beleg_zitat": "Der in der Verordnung vorgeschlagene Umgang mit historischem Rollmaterial gemäss dem ergänzten Art. 28 PGB widerspricht der Absicht des Parlaments.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die BLS AG hat einen eigenen Brief eingereicht (Brief 1, korrekt zugeordnet) und unterstützt die Vorlage grundsätzlich, verlangt aber wesentliche Änderungen bei Abgeltung (Finanzierung), Risikoüberwälzung und Datenschutzkosten (Kerngeschäft) sowie neue Regelungen zum historischen Rollmaterial, die über die Vorlage hinausgehen. Brief 2 stammt von der BLS-Stiftung, einer separaten Einheit, und zählt nicht als Brief der BLS AG.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 15083,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 597
+}

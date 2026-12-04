@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "E-Lieferwagen bis 4,25 t dauerhaft von der LSVA befreit lassen"
+ ],
+ "beleg_zitat": "Die Post begrüsst daher, dass mit den vorgeschlagenen Änderungen das verbleibende Ungleichgewicht zwischen diesel- und elektrobetriebenen Nutzfahrzeugen ausgeglichen werden soll.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Post begrüsst die Vorlage ausdrücklich und äussert nur den Hinweis, dass E-Lieferwagen bis 4,25 t von der LSVA befreit bleiben müssen. Dies ist eine Sicherstellung, kein Antrag, der ein Kernelement der Vorlage ändert; daher Zustimmung mit Änderungen. Der Brief stammt von der Post selbst.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3877,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 451
+}

@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der einzige Treffer im Verzeichnis ist «SSR Schweizerischer Seniorenrat», ein gleichlautendes Kürzel einer anderen Organisation, nicht die SRG SSR. Im Ergebnisbericht wird der Akteur nicht erwähnt und es liegt kein Brief vor. Die Vorlage betrifft die SRG höchstens indirekt (Information der Bevölkerung im Krisenfall).",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 731,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 336
+}

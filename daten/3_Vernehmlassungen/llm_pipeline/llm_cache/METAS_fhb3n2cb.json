@@ -1,0 +1,20 @@
+{
+ "teilnahme": "keine_teilnahme",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "direkt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "METAS wird im Ergebnisbericht nur als Stelle erwähnt, die ein Startdatum für den Rollout intelligenter Messsysteme bestimmen soll; Aussagen werden ihm nicht zugeschrieben. Es liegt kein Brief und kein Teilnehmerverzeichnis-Eintrag vor. Die Vorlage betrifft METAS als Aufsichts- und Prüfstelle direkt.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1366,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 332
+}

@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Variante Branche beim Grenzschutz Zucker"
+ ],
+ "beleg_zitat": "Fünf Kantone (BE, GE, LU, NE, UR), economiesuisse, swiss granum, VSF, SWISSCOFEL, BioSuisse, SVZ, Schweizer Zucker AG und Emmi AG stimmen der Änderung der AEV grundsätzlich zu.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt economiesuisse grundsätzliche Zustimmung zur Änderung der AEV zu und die Unterstützung der Variante Branche beim Zucker-Grenzschutz. Es liegt kein Brief vor; die Gesamtposition ist nur aus diesem Auszug erkennbar, daher ist die Codierung als Zustimmung mit Unsicherheit behaftet.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1579,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 455
+}

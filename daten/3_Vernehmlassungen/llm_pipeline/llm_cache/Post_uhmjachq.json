@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Verzicht auf Gebühren der Identitätsstelle, Finanzierung durch den Bund",
+  "Bund als Herausgeber der E-ID im Gesetz verankern",
+  "Internationale Interoperabilität regeln"
+ ],
+ "beleg_zitat": "Die im Vorentwurf definierte Aufgabenteilung zwischen Staat und Markt, wonach der Staat die Personenidentifizierungsdaten herausgibt und die vom Staat anerkannten IdP diese nutzbar machen, wird damit ausdrücklich begrüsst.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Die Post (Brief Post CH AG) begrüsst die Aufgabenteilung ausdrücklich, verlangt aber den Verzicht auf Gebühren für Identitätsstelle und Aktualisierung, was den Business-Case der IdP (SwissSign) und damit ihr Kerngeschäft betrifft. Das ist eine wesentliche Änderung an einer Finanzierungsbestimmung, daher grundlegende Vorbehalte (Kriterium b).",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10618,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 526
+}

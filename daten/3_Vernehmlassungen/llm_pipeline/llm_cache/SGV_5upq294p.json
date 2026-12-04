@@ -1,0 +1,20 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Materielle Stellungnahmen ohne Änderungsanträge",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [],
+ "beleg_zitat": "Der sgv begrüsst die vorgeschlagene Verordnungsänderung, die zum Ziele hat, einen zweiten Bil- dungsweg zur Erlangung der Eignung als Spezialist der Arbeitssicherheit zuzulassen.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht ordnet den sgv unter materiellen Stellungnahmen ohne Änderungsanträge ein und gibt an, er begrüsse die Änderung. Es werden keine Anträge gestellt, daher Zustimmung. Als Dachverband des Gewerbes ist er nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1281,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 415
+}

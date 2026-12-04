@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Abschaffung des Götti-Systems, gleicher Zugang für alle registrierten Interessenvertretenden (Tagespass)",
+  "Keine weiteren Dauerausweise ausser für Parlamentsmitglieder und persönliche Mitarbeitende",
+  "Verbindliche Regelung zur finanziellen Transparenz"
+ ],
+ "beleg_zitat": "Der Kaufmännische Verband erachtet den Vorschlag der Mehrheit der Kommission nicht als zielführend, da der Zugang zu Parlamentsmitgliedern zu stark limitiert wird.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der KV Schweiz äussert sich in eigenem Brief und lehnt den Mehrheitsvorschlag als nicht zielführend ab. Er verlangt die Abschaffung des Götti-Systems (Kernelement) und eine zusätzliche Regelung zur finanziellen Transparenz (mehr als die Vorlage). Der zweite Brief in der Sammlung stammt von Travail.Suisse (Verzicht) und gehört nicht zum Akteur.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3549,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 556
+}

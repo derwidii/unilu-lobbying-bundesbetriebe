@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Lager 1: lehnt die Abschaffung der Stempelabgaben kategorisch ab",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "Verzicht auf Abschaffung der Umsatz- und Versicherungsabgabe"
+ ],
+ "beleg_zitat": "Lager 1 (GPS, SPS, SGB und Travail.Suisse) lehnt die Abschaffung der Stempelabgaben kategorisch ab.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt Travail.Suisse ausdrücklich zu, die Abschaffung der Stempelabgaben kategorisch abzulehnen, ebenso Vorentwurf 2 und 3. Damit liegt eine Ablehnung der Vorlage als Ganzes vor. Die Betroffenheit ist nur indirekt, da es sich um einen Arbeitnehmerdachverband handelt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4803,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 451
+}

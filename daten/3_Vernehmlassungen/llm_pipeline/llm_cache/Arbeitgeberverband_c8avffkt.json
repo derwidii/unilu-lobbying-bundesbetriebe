@@ -1,0 +1,20 @@
+{
+ "teilnahme": "teilnahme_ohne_inhalt",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Akteur steht im Anhang 1 («Liste»), vermutlich einem Verzeichnis der Teilnehmenden, doch der Überschrift ist nicht eindeutig zu entnehmen, ob es sich um Adressaten oder Eingaben handelt. Weder der Ergebnisbericht noch ein Brief enthält eine inhaltliche Aussage von ihm. Als Arbeitgeberverband ist er von der Bahninfrastruktur-Organisation nur indirekt betroffen.",
+ "konfidenz": "tief",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 586,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 364
+}

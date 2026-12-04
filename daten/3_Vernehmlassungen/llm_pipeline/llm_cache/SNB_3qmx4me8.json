@@ -1,0 +1,20 @@
+{
+ "teilnahme": "verzicht",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "auf eine Stellungnahme verzichtet bzw. keine Anmerkungen angebracht",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht nennt die Schweizerische Nationalbank ausdrücklich unter den Teilnehmenden, die auf eine Stellungnahme verzichtet bzw. keine Anmerkungen angebracht haben. Ein Brief liegt nicht vor. Die Vorlage betrifft die SNB nur indirekt (Finanzplatz, Informationsaustausch).",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2345,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 354
+}

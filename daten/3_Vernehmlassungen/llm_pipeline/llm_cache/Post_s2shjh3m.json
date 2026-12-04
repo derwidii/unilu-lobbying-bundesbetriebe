@@ -1,0 +1,22 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "finanziell",
+ "kernforderungen": [
+  "PostAuto von Ausrüstungspflicht (Art. 29a Abs. 2 lit. c) ausnehmen"
+ ],
+ "beleg_zitat": "Da die Umrüstung unserer Postautos mit erheblichen Mehrkosten und Aufwänden verbunden wäre, macht es – wie von Ihnen vorgeschlagen – aus einer volkswirtschaftlichen Perspektive Sinn, unsere Fahrzeuge gemäss Artikel 29a Absatz 2 lit c. von der Ausrüstungspflicht auszunehmen.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht schreibt der Post (PostAuto) eine Aussage zu, mit der sie die vorgeschlagene Ausnahme von der Ausrüstungspflicht unterstützt. Es wird kein Antrag über die Vorlage hinaus gestellt, sondern der Vorschlag begrüsst, daher Zustimmung.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2264,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 493
+}

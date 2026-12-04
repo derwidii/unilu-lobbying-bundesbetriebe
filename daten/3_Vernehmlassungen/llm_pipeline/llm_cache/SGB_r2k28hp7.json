@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "c_mehr_als_vorlage"
+ ],
+ "kategorie_ergebnisbericht": "lehnen die Vorlage ab (SP und SGB)",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Wirkungen genauer untersuchen (Verteilung, Steuerausfälle)",
+  "Keine Steuererleichterungen für höhere Lohnklassen",
+  "Expliziter Abzug für Gewerkschafts- und Verbandsbeiträge"
+ ],
+ "beleg_zitat": "Der Schweizerische Gewerkschaftsbund (SGB) stellt sich nicht grundsätzlich gegen die Stossrichtung des Vorschlages. Allerdings birgt er nennenswerte Risiken",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der Ergebnisbericht führt den SGB unter den Ablehnenden, der Brief stellt sich aber nicht grundsätzlich gegen die Stossrichtung, verlangt jedoch vertiefte Abklärungen der Wirkungen und eine zusätzliche Regelung zum Abzug der Gewerkschaftsbeiträge. Letzteres geht über die Vorlage hinaus, daher grundlegende Vorbehalte (Kriterium c).",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 5054,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 545
+}

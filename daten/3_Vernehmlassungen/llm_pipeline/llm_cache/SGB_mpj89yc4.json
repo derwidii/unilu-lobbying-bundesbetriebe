@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Gegner der Initiative (Ablehnung)",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Ablehnung der Ausweitung auf zwölf Sonntage",
+  "Sonntagsarbeitsverbot als Gesundheitsschutz stärken",
+  "Verstärkte Kontrollen und deren Finanzierung"
+ ],
+ "beleg_zitat": "Auf der Gegenseite lehnen SGB, KV, SYNA, Travail.Suisse und Unia die Vorlage klar ab.",
+ "quelle": "beide",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht ordnet den SGB ausdrücklich den Gegnern zu und schreibt ihm detaillierte Argumente gegen die Ausweitung der Sonntagsarbeit zu. Er steht zudem im Teilnehmerverzeichnis. Die Vorlage lehnt er als Ganzes ab.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3763,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 440
+}

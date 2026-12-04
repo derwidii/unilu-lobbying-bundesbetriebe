@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "Grundsätzliche Zustimmung (Ja / eher Ja)",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Verlagerungsziel der Perspektive BAHN 2050 ablehnen",
+  "Bahn eigenwirtschaftlich ausrichten",
+  "Verfahren vereinfachen und beschleunigen"
+ ],
+ "beleg_zitat": "Der Fokus auf die Verlagerung widerspricht dem verfassungsmässigen Recht auf die freie Wahl des Verkehrsmittels und ist daher klar abzulehnen.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der sgv unterstützt die Ausbauprogramme (STEP, Kredite), lehnt aber den Verlagerungsfokus und das Modalsplit-Ziel der Perspektive BAHN 2050 klar ab, die ein Kernelement der Vorlage ist. Der Ergebnisbericht führt ihn unter grundsätzlicher Zustimmung, nach Codebuch-Definition gilt jedoch grundlegende_vorbehalte (Kriterium a).",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10447,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 511
+}

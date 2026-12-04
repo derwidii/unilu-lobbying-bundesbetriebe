@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Anhang 1 KHV enger am OECD-Entscheid des Direktionsausschusses ausrichten",
+  "Formulierung Art. 2a Bst. b an Art. 123 StSV angleichen",
+  "Zuständigkeit des ENSI in der KHV-Gesetzgebung prüfen"
+ ],
+ "beleg_zitat": "Das ENSI beteiligt sich nicht an der Vernehmlassung, nimmt mit vorliegendem Schreiben jedoch zu einigen Punkten der Vorlage Stellung.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Das ENSI steht im Teilnehmerverzeichnis und hat einen eigenen Brief mit fachlichen und präzisierenden Änderungsanträgen zur KHV-Revision eingereicht. Die Anträge sind punktuell und technisch, betreffen weder ein Kernelement noch das Kerngeschäft des ENSI wesentlich, daher zustimmung_mit_aenderungen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 4350,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 504
+}

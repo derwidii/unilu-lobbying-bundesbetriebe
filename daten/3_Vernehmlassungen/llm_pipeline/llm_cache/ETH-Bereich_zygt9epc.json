@@ -1,0 +1,20 @@
+{
+ "teilnahme": "verzicht",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "direkt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "Aus unserer Sicht ergeben sich somit keine weiteren Fragen oder Bemerkungen, weshalb wir auf eine Stellungnahme im Rahmen dieser Vernehmlassung verzichten.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Das PSI (Teil des ETH-Bereichs) hat per E-Mail ausdrücklich auf eine Stellungnahme verzichtet, nachdem es einen Punkt (Kostentragung Immissionsüberwachung) mit dem BAG geklärt hatte. Die Zuordnung des Briefs ist korrekt; die Vorlage betrifft das PSI als Betreiber von Anlagen direkt.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 1586,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 403
+}

@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Verzicht auf höhere Risikogewichte für Wohnrenditeliegenschaften (Selbstregulierung statt Verordnung)",
+  "Kein neuer Swiss Finish (Gone-Concern-Puffer Parent-Bank)",
+  "Kleinbankenregime: LCR 110 %, gleiche Leverage Ratio für Kategorie 4 und 5"
+ ],
+ "beleg_zitat": "economiesuisse fordert aufgrund dieser Überlegungen, auf die Erhöhung der Risikogewichte für die Eigenmittelunterlegung von Wohnrenditeliegenschaften zu verzichten.",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "economiesuisse begrüsst das Kleinbankenregime mit Anpassungsanträgen, lehnt aber zwei weitere Kernelemente der Vorlage ab: die höheren Risikogewichte für Wohnrenditeliegenschaften und den neuen Kapitalpuffer für Parent-Banken. Damit trifft Kriterium a zu. Als Wirtschaftsdachverband ist der Verband nur indirekt betroffen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10368,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 544
+}

@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Kontrollperiode für Installationen mit Nullung Schema III von 20 auf 10 Jahre verkürzen",
+  "Mehr technische Massnahmen bei Alt-Installationen"
+ ],
+ "beleg_zitat": "Wir unterstützen es sehr, dass die Regelungen bezüglich Ausbildung und Installationsbewilligung in der neuen Fassung klarer definiert und den heutigen Situationen angepasst wurden.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Die Suva unterstützt die Revision (Ausbildung, Installationsbewilligung) und beantragt als einzige Änderung eine kürzere Kontrollperiode für Nullung Schema III. Das betrifft weder ein Kernelement der Vorlage noch Kerngeschäft oder Finanzierung der Suva. Der zweite Teil des Briefs (Befundliste) stammt von Swisscom und ist falsch zugeordnet.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 3535,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 486
+}

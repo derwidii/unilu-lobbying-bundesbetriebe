@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Priorität für erneuerbare Energien und Energieeffizienz",
+  "Kulturlandschutz nicht aufweichen",
+  "Endlager nur mit Einverständnis der Landnutzer"
+ ],
+ "beleg_zitat": "Der SBV anerkennt die Bedeutung einer technologieoffenen Energiepolitik für die langfristige Versorgungssicherheit und unterstützt daher den indirekten Gegenvorschlag.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SBV unterstützt den indirekten Gegenvorschlag ausdrücklich. Seine Anliegen (Vorrang erneuerbarer Energien, Kulturlandschutz, Einverständnis bei Endlagern) sind Ergänzungen und Prioritäten, die kein Kernelement der Vorlage oder das Kerngeschäft des Verbands betreffen und keine materielle Änderung der Vorlage verlangen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2759,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 481
+}

@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Vermutungstatbestand: Banken der Kategorien 4 und 5 automatisch unter die Vereinfachungen",
+  "Vollständige Ablehnung der höheren Risikogewichte für Wohnrenditeliegenschaften",
+  "Selbstregulierung statt Verordnung"
+ ],
+ "beleg_zitat": "Der sgv lehnt den Entwurf vollständig ab.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Der sgv stimmt den Vereinfachungen für Kleinbanken im Grundsatz zu, verlangt aber einen anderen Mechanismus. Den Teil zu den Hypotheken für Wohnrenditeliegenschaften, ein Kernelement der Vorlage, lehnt er vollständig ab, zum TBTF-Teil äussert er sich nicht. Das ergibt grundlegende Vorbehalte, nicht Ablehnung der Gesamtvorlage. Der erste Brief stammt vom sgv, der angehängte Brief der Bellerive Bank nicht.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 7544,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 517
+}

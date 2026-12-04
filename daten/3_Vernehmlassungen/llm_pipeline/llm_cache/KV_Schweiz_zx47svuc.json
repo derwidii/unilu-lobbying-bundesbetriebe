@@ -1,0 +1,20 @@
+{
+ "teilnahme": "teilnahme_ohne_inhalt",
+ "position_gesamt": "nicht_anwendbar",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "nicht_anwendbar",
+ "kernforderungen": [],
+ "beleg_zitat": "",
+ "quelle": "keine",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der KV Schweiz erscheint im Verzeichnis, das als Liste der Adressaten bzw. Teilnehmenden überschrieben ist; dies belegt die Teilnahme nicht eindeutig. Es gibt weder einen Brief noch Aussagen im Ergebnisbericht. Als Arbeitnehmerverband ist er von der Vorlage nur indirekt betroffen. Da der Titel auch Teilnehmende erwähnt, wird eine Teilnahme ohne Inhalt codiert.",
+ "konfidenz": "tief",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 857,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 368
+}

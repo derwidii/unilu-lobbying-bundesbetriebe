@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Mit der Vorlage einverstanden",
+ "schwerpunkt": "nicht_anwendbar",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Bahnunternehmen bei Projektierung von Vermessungen im Bahngebiet vorgängig kontaktieren",
+  "Feldaufnahmen im Bahngebiet selbst ausführen dürfen"
+ ],
+ "beleg_zitat": "SBB, BLS, SOB und VöV sind der Ansicht, es sei unangemessen und kontraproduktiv, die Bahnen aus der Planung von Vermessungen auf dem Bahngebiet ganz auszuschliessen.",
+ "quelle": "ergebnisbericht",
+ "brief_zuordnung": "kein_brief",
+ "begruendung": "Der Ergebnisbericht führt BLS unter «Mit der Vorlage einverstanden» auf und schreibt ihr zusammen mit SBB, SOB und VöV einen Antrag zu Art. 44 zu. Dieser Antrag ist punktuell und betrifft weder ein Kernelement der Vorlage noch das Kerngeschäft der BLS wesentlich. Er wäre formal als zustimmung_mit_aenderungen einzuordnen, die Einordnung des Berichts als einverstanden wurde jedoch übernommen.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2644,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 543
+}

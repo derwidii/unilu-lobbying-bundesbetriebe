@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "zustimmung_mit_aenderungen",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Unterstützung der Vorlage",
+ "schwerpunkt": "beides",
+ "betroffenheit": "direkt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Allein der Bund definiert die Anforderungen an E-Voting (Art. 6/8a II klären)",
+  "Einheitliche Anforderungen für alle Kantone",
+  "Physische Abstimmungsunterlagen weiterhin unentgeltlich auf Wunsch"
+ ],
+ "beleg_zitat": "Die Post unterstützt die Überführung der elektronischen Stimmabgabe vom Versuchsbetrieb in den ordentlichen Betrieb.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 2 stammt von der Post CH AG und unterstützt die Vorlage; die Anträge sind punktuell (Zuständigkeitsklärung Art. 6/8a, Dematerialisierung) und berühren kein Kernelement. Der Ergebnisbericht ordnet die Post der Unterstützung zu. Brief 1 stammt vom Kanton Waadt und ist falsch zugeordnet.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 14473,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 479
+}

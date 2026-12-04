@@ -1,0 +1,26 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement"
+ ],
+ "kategorie_ergebnisbericht": "Ja (Frage 1: generelle Zielsetzung einverstanden); Frage 2a: Dachverbände «Teilweise»",
+ "schwerpunkt": "beides",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Keine Bevorzugung des öV, freie Verkehrsmittelwahl",
+  "Keine Bundesregulierung ohne öV-Beteiligung",
+  "Preisüberwacher statt RailCom, diskriminierungsfreier Zugang"
+ ],
+ "beleg_zitat": "Der sgv unterstützt die vorgesehenen Änderungen des Bundesgesetzes über die Personenbe­ förderung (RGB) unter Berücksichtigung der unten angegebenen Forderungen:",
+ "quelle": "beide",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SGV hat einen eigenen Brief eingereicht und unterstützt die Stossrichtung. Er lehnt aber die Rolle des öV als Schlüsselelement und eine Bevorzugung des öV ab und bestreitet die Bundeskompetenz ohne öV-Beteiligung; das betrifft ein Kernelement der Vorlage. Damit sind es grundlegende Vorbehalte.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 10911,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 529
+}

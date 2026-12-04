@@ -1,0 +1,24 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "ablehnung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "Teilnehmer, welche die Vorlage ablehnen",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "regulatorisch",
+ "kernforderungen": [
+  "Verzicht auf Verbot von Preisparitätsklauseln",
+  "Bestehendes Kartellrecht nutzen",
+  "Eventualiter Befristung auf zehn Jahre"
+ ],
+ "beleg_zitat": "economiesuisse lehnt ein absolutes Verbot von Preisparitätsklauseln in Verträgen zwischen Online- Hotelbuchungsplattformen und Hotels ab.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 1 stammt von economiesuisse und lehnt die Vorlage ab; der Ergebnisbericht führt economiesuisse unter den Ablehnenden. Brief 2 stammt von der Glarner Handelskammer und ist falsch zugeordnet.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 9303,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 417
+}

@@ -1,0 +1,23 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "keine_gesamtbeurteilung",
+ "vorbehalt_kriterien": [],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "gesamtvorlage",
+ "betroffenheit": "indirekt",
+ "interessenbereich": "fachlich_sonstiges",
+ "kernforderungen": [
+  "Keine KI-Fragen im Zusammenhang mit dem Leistungsschutzrecht",
+  "Verweis auf Stellungnahme economiesuisse"
+ ],
+ "beleg_zitat": "Deshalb verzichtet der SAV auf eine Positionierung zu Gunsten oder gegen die Einführung eines Leistungsschutzrechts.",
+ "quelle": "stellungnahme",
+ "brief_zuordnung": "korrekt",
+ "begruendung": "Der SAV hat einen eigenen Brief eingereicht, verzichtet aber wegen unterschiedlicher Mitgliederinteressen auf eine Positionierung zur Vorlage. Er verlangt lediglich, KI-Fragen auszuklammern, und schliesst sich economiesuisse an, deren Haltung im Material nicht erkennbar ist. Daher keine Gesamtbeurteilung.",
+ "konfidenz": "mittel",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 2755,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 443
+}

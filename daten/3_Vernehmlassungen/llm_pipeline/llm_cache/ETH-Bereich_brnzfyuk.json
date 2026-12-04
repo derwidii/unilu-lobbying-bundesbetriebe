@@ -1,0 +1,27 @@
+{
+ "teilnahme": "eigene_stellungnahme",
+ "position_gesamt": "grundlegende_vorbehalte",
+ "vorbehalt_kriterien": [
+  "a_kernelement",
+  "b_kerngeschaeft"
+ ],
+ "kategorie_ergebnisbericht": "",
+ "schwerpunkt": "einzelne_bestimmungen",
+ "betroffenheit": "direkt",
+ "interessenbereich": "eignerpolitisch_organisatorisch",
+ "kernforderungen": [
+  "Art. 25 Abs. 4 (Massnahmenkompetenz ETH-Rat) streichen",
+  "Art. 37 Abs. 2bis (Entzug Beschwerderecht) ablehnen",
+  "Autonomie der Institutionen wahren"
+ ],
+ "beleg_zitat": "Die Institutionen des ETH-Bereichs lehnen die vorgeschlagene Anpassung von Art. 25 Abs. 4 aus den genannten Gründen ab. Wir beantragen die Beibehaltung von Art. 25 Abs. 1 Bst. f und die Streichung von Art. 25 Abs. 4.",
+ "quelle": "beide",
+ "brief_zuordnung": "teilweise",
+ "begruendung": "Brief 1 enthält die gemeinsame Stellungnahme der sechs Institutionen des ETH-Bereichs und ist korrekt zugeordnet. Sie lehnt die Aufsichts-/Massnahmenkompetenz des ETH-Rats und den Entzug des Beschwerderechts ab, was Kernelemente der Vorlage und die Autonomie der Institutionen betrifft. Brief 2 (Hochschulversammlung ETH Zürich) ist ein Mitwirkungsgremium und teils ein Gremium, Brief 3 ([Name entfernt]) stammt von einer Privatperson und ist nicht zuzuordnen.",
+ "konfidenz": "hoch",
+ "_modell": "claude-sonnet-5-5",
+ "_input_tokens": 16633,
+ "_cache_write_tokens": 0,
+ "_cache_read_tokens": 4600,
+ "_output_tokens": 639
+}
